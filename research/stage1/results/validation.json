@@ -1,0 +1,17 @@
+{
+  "scipy_version": "1.18.1",
+  "numpy_version": "2.5.4",
+  "mpmath_version": "1.4.1",
+  "random_checks": 32,
+  "max_density_eq32_relative_error": 6.661338147750939e-16,
+  "max_density_independent_angular_relative_error": 4.440892098500626e-16,
+  "max_growth_polynomial_relative_error": 2.5912605394751154e-13,
+  "max_60_digit_momentum_pullback_relative_error": 1.5557538194652854e-61,
+  "max_double_vs_mp60_integral_relative_error": 1.6884933997655866e-15,
+  "T_half_limit": 1.2143253239437908,
+  "C_density_limit": 122.07729653663549,
+  "X_star": 1.2599210498948732,
+  "G_star": 3.338738023566916,
+  "G_second_at_star": 2.1032731579881814,
+  "scope": "Critical-shell measure and its defined exponential tilt only. No physical n-slice volume, escape probability or flux."
+}
