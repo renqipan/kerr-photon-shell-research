@@ -14,11 +14,10 @@
 
 ## 阅读入口
 
-- [课题调研与研究方案](review/新课题调研与研究方案.md)
 - [第一阶段研究记录：推导、证明、数值结果与限制](research/stage1/阶段研究记录.md)
 - [第一阶段代码与复现说明](research/stage1/README.md)
-- [原稿审稿报告](review/审稿报告与修改路线.md)
-- [原稿 LaTeX](geodesics/geodesics.tex) 与 [原稿 PDF](geodesics/geodesics.pdf)
+
+原稿和评审目录仅在本地保留，不纳入后续研究版本。
 
 ## 复现
 
