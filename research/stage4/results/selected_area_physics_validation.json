@@ -1,0 +1,8 @@
+{
+  "endpoint_rays": 9,
+  "full_Hamilton_rays": 4,
+  "max_endpoint_dot_difference": 7.835621040896967e-12,
+  "max_full_Hamilton_duration_error": 6.742200575615698e-09,
+  "max_full_Hamilton_dot_difference": 4.0828736835862856e-08,
+  "max_mp90_radial_phi_error": 2.6742820344426943e-13
+}

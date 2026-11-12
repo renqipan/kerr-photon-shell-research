@@ -1,0 +1,7 @@
+{
+  "max_normalized_closed_coefficient_error": 2.2848839812428646e-16,
+  "max_density_over_proved_bound": 0.24480664074756203,
+  "global_time_enclosures": 240,
+  "min_monotonic_N_increment": 7.976194187077255,
+  "max_uniform_time_mp90_relative_error": 8.099134187770667e-13
+}

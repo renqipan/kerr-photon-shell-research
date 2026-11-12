@@ -1,0 +1,20 @@
+
+COMMAND: compact_samples.py
+connected_area_samples.csv 12288
+connected_linear_pilot_samples.csv 3072
+connected_log_pre_axis_fix_pilot.csv 12288
+
+COMMAND: validate_joint.py
+Joint independent checks {'max_normalized_closed_coefficient_error': 2.2848839812428646e-16, 'max_density_over_proved_bound': np.float64(0.24480664074756203), 'global_time_enclosures': 240, 'min_monotonic_N_increment': 7.976194187077255, 'max_uniform_time_mp90_relative_error': 8.099134187770667e-13}
+
+COMMAND: validate_screen.py
+Screen validation {'max_endpoint_dot_difference': np.float64(4.5503989465345285e-11), 'max_band_interpolation_t_error': 1.3351382222026587e-08, 'max_radial_order_dot_difference': np.float64(2.8902816806564147e-09), 'radial_order_hit_disagreements': 0, 'max_visibility_edge_error': np.float64(8.104628079763643e-15), 'max_jacobian_relative_difference': np.float64(2.2011269884547602e-07), 'max_observer_null_error': np.float64(7.771561172376096e-16), 'max_exact_meridional_direction_error': 4.0190073491430667e-13, 'max_near_axis_polar_phi_error': 1.2318868698843345e-14}
+
+COMMAND: validate_area_endpoints.py
+Selected 2D physical checks {'endpoint_rays': 9, 'full_Hamilton_rays': 4, 'max_endpoint_dot_difference': 7.835621040896967e-12, 'max_full_Hamilton_duration_error': 6.742200575615698e-09, 'max_full_Hamilton_dot_difference': 4.0828736835862856e-08, 'max_mp90_radial_phi_error': 2.6742820344426943e-13}
+
+COMMAND: finalize.py
+Final source-area convergence [{'inclination_deg': 30.0, 'scrambles': 4, 'power': 20, 'source_solid_angle': 2.179234864639209e-09, 'empirical_t95_halfwidth': 1.2078683569086889e-12, 'relative_t95_halfwidth': 0.0005542625884469144, 'relative_change_from_power18': 0.00011046104291012604}, {'inclination_deg': 60.0, 'scrambles': 4, 'power': 20, 'source_solid_angle': 1.5061191589805102e-07, 'empirical_t95_halfwidth': 8.310434204775307e-10, 'relative_t95_halfwidth': 0.005517780021071259, 'relative_change_from_power18': -0.00019449881639510558}, {'inclination_deg': 80.0, 'scrambles': 8, 'power': 20, 'source_solid_angle': 9.707973265853871e-08, 'empirical_t95_halfwidth': 5.756709548839238e-10, 'relative_t95_halfwidth': 0.0059298778346325645, 'relative_change_from_power18': -0.0019744025186969605}]
+
+COMMAND: plot_results.py
+Matplotlib is building the font cache; this may take a moment.

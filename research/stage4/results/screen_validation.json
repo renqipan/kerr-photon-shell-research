@@ -1,0 +1,11 @@
+{
+  "max_endpoint_dot_difference": 4.5503989465345285e-11,
+  "max_band_interpolation_t_error": 1.3351382222026587e-08,
+  "max_radial_order_dot_difference": 2.8902816806564147e-09,
+  "radial_order_hit_disagreements": 0,
+  "max_visibility_edge_error": 8.104628079763643e-15,
+  "max_jacobian_relative_difference": 2.2011269884547602e-07,
+  "max_observer_null_error": 7.771561172376096e-16,
+  "max_exact_meridional_direction_error": 4.0190073491430667e-13,
+  "max_near_axis_polar_phi_error": 1.2318868698843345e-14
+}
