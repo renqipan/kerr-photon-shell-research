@@ -3,8 +3,8 @@
 See [the derivation and scope](第二阶段研究记录.md).
 
 This stage uses exact critical recentering and the canonical incoming section at
-`R=10`, `M=E=1`. The window is `Y in [0,10]`, scaled positive angular-momentum
-offset `delta in (0,1]`. Results concern actual continuous polar-half-period
+$R=10$, $M=E=1$. The window is $Y\in[0,10]$, scaled positive angular-momentum
+offset $\delta\in(0,1]$. Results concern actual continuous polar-half-period
 durations. The phase-averaged integer turning-count leading limit is derived in
 the record. These are not fixed-observer image fluxes or a global-dominance proof.
 
@@ -31,5 +31,5 @@ The stage-one numerical modules are used for common angular conventions.
 - Other CSV files record inverse widths, high-precision values and tail behavior.
 
 `run_stage2.py --postprocess` recomputes only matching predictions from the saved
-measure table. A normal run executes all checks. The original scalar `Z` from
+measure table. A normal run executes all checks. The original scalar $Z$ from
 stage one is not used to generate any stage-two measure or scattering duration.

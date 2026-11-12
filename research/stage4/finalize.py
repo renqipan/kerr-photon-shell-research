@@ -13,6 +13,31 @@ def read(name):
     with (OUT/name).open() as f:return list(csv.DictReader(f))
 
 
+def scientific_tex(value,digits):
+    formatted=f'{value:.{digits}g}'
+    if 'e' not in formatted:return formatted
+    mantissa,exponent=formatted.split('e')
+    return rf'{mantissa}\times 10^{{{int(exponent)}}}'
+
+
+def write_markdown_summary(table):
+    text=['# 第四阶段结果摘要','',
+        r'以下屏幕结果限于 $\kappa=0.001$、$R_s=10$ 的0.4弧度圆帽、$R_o=30$ ZAMO、连续时长带 $8\le N_\theta\le9$。',
+        r'区间为跨独立scramble的经验95% $t$ 半宽，不是严格误差证书；物理与算法误差另有独立核验。','',
+        '| 倾角 | 心射源面积 | 源立体角 / sr | 源占本时长带立体角 | 相对经验半宽 | 18→20层级均值变化 |',
+        '|---:|---:|---:|---:|---:|---:|']
+    for deg,area,ah,solid,sh,fraction,rel,change in table:
+        area_tex=rf'${scientific_tex(area,7)}\pm {scientific_tex(ah,2)}$'
+        solid_tex=rf'${scientific_tex(solid,7)}\pm {scientific_tex(sh,2)}$'
+        text.append(rf'| ${deg:g}^\circ$ | {area_tex} | {solid_tex} | {100*fraction:.4f}% | {100*rel:.3f}% | {100*change:+.3f}% |')
+    text+=['','所有面积对两个极向动量符号求和。积分使用面积权重；命中总数不作为面积或概率。','',
+        r'全壳交叉函数：$F(2)=147.069711413$，$F(4)=0.0656047349584$，$F(8)=5.77516319409\times10^{-8}$。',
+        r'$s=2$ 时，$X\in[0.5,4]$ 的临界标签/真实转向占比分别为74.2229%/84.3542%。','',
+        '解析证明与范围见《全壳联合极限与时长界.md》，二维方法和验证见《二维屏幕区域与数值记录.md》。',
+        r'没有计算辐射通量，也未证明全相位测度的 $F(s)$ 直接传递到固定观测者屏幕。']
+    (ROOT/'结果摘要.md').write_text('\n'.join(text)+'\n')
+
+
 def main():
     rows=read('area_scrambles.csv')+read('area_extra_scrambles.csv')
     metrics=['band_screen_area','band_solid_angle','source_screen_area','source_solid_angle']
@@ -61,19 +86,7 @@ def main():
             screen='Finite-ZAMO geometry, kappa=.001, Rs10 cap.4, Ro30, inclinations30/60/80; continuous 8<=N_half<=9 band',
             total_cumulative_screen_area=False,flux=False,inheritance_of_F_by_screen_proved=False))
     (OUT/'validation_summary.json').write_text(json.dumps(summary,indent=2)+'\n')
-    text=['# 第四阶段结果摘要','',
-        '以下屏幕结果限于 κ=0.001、Rs=10 的0.4弧度圆帽、Ro=30 ZAMO、连续时长带 8≤Nθ≤9。',
-        '区间为跨独立scramble的经验95% t半宽，不是严格误差证书；物理与算法误差另有独立核验。','',
-        '| 倾角 | 心射源面积 | 源立体角 / sr | 源占本时长带立体角 | 相对经验半宽 | 18→20层级均值变化 |',
-        '|---:|---:|---:|---:|---:|---:|']
-    for deg,area,ah,solid,sh,fraction,rel,change in table:
-        text.append(f'| {deg:g}° | {area:.7g} ± {ah:.2g} | {solid:.7g} ± {sh:.2g} | {100*fraction:.4f}% | {100*rel:.3f}% | {100*change:+.3f}% |')
-    text+=['','所有面积对两个极向动量符号求和。积分使用面积权重；命中总数不作为面积或概率。','',
-        '全壳交叉函数：F(2)=147.069711413，F(4)=0.0656047349584，F(8)=5.77516319409×10⁻⁸。',
-        's=2 时，X∈[0.5,4] 的临界标签/真实转向占比分别为74.2229%/84.3542%。','',
-        '解析证明与范围见《全壳联合极限与时长界.md》，二维方法和验证见《二维屏幕区域与数值记录.md》。',
-        '没有计算辐射通量，也未证明全相位测度的F(s)直接传递到固定观测者屏幕。']
-    (ROOT/'结果摘要.md').write_text('\n'.join(text)+'\n')
+    write_markdown_summary(table)
     files=list(ROOT.glob('*.py'))+list(ROOT.glob('*.md'))
     files+=[p for p in OUT.iterdir() if p.suffix in ['.csv','.json','.png','.txt'] and p.name!='artifact_manifest.json']
     deps=['stage1/kerr_shell.py','stage1/requirements.txt','stage2/scattering_measure.py',

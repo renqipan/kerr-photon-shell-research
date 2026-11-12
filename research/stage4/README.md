@@ -40,9 +40,9 @@ Python 3.12；依赖沿用 [requirements.txt](../stage1/requirements.txt)。从�
 
 `results/` 中 CSV 为未人为舍入的数值输出。主要入口：
 
-- `full_shell_cubic_limit.csv`：F(s)、两个无穷尾部和内部浮点带宽截断的上界、真实/标签径向占比及鞍点对照。
+- `full_shell_cubic_limit.csv`：$F(s)$、两个无穷尾部和内部浮点带宽截断的上界、真实/标签径向占比及鞍点对照。
 - `finite_full_shell_limit.csv`、`full_shell_quadrature_nodes.csv`：有限参数全壳积分及全部Gaussian标签节点的生存宽度；浮点尾部保留上界。
-- `uniform_time_enclosures.csv`、`global_time_enclosures.csv`、`uniform_time_mp90_checks.csv`：时长上下界与精确参考，含 δ=10⁻⁶⁰。
+- `uniform_time_enclosures.csv`、`global_time_enclosures.csv`、`uniform_time_mp90_checks.csv`：时长上下界与精确参考，含 $\delta=10^{-60}$。
 - `global_comparability_scan.csv`：7200点审计。网格扫描不等于全域比较引理的证明，证明另见笔记。
 - `actual_turning_cutoff_sensitivity.csv`：三种带宽下五个真实转向区域的测度及占比。`reused_stage3=1` 标记复用父阶段已核验的同一定义数据。
 - `band_edges.csv`：2049节点的实际时长边界反演；`area_scrambles.csv`、`area_extra_scrambles.csv`：全部最终独立重复的面积、立体角、命中总数。
@@ -51,12 +51,12 @@ Python 3.12；依赖沿用 [requirements.txt](../stage1/requirements.txt)。从�
 - `selected_2D_*`：二维区域内实际命中光线的独立物理核验。
 - `validation_summary.json`、`artifact_manifest.json`：适用范围、数值结果、软件版本及代码/数据SHA256。
 
-`pilot`、`pre_axis_fix` 表保留探索历史，**不参与最终精度判定**。其中初期点云已按相同批次规则压缩为诊断子样本；面积估计和命中总数未改变。历史预试使用1025训练节点，近轴写法当时把 u_plus 截到 1−2×10⁻¹⁶、第三类积分以 1−u_plus 作为极点距离；最终代码已改为稳定的 ell²/[a²(1−u_minus)] 并通过90位参考。复核全部最终数值应使用当前脚本，而非这些历史表。
+`pilot`、`pre_axis_fix` 表保留探索历史，**不参与最终精度判定**。其中初期点云已按相同批次规则压缩为诊断子样本；面积估计和命中总数未改变。历史预试使用1025训练节点，近轴写法当时把 $u_+$ 截到 $1-2\times10^{-16}$、第三类积分以 $1-u_+$ 作为极点距离；最终代码已改为稳定的 $\ell^2/[a^2(1-u_-)]$ 并通过90位参考。复核全部最终数值应使用当前脚本，而非这些历史表。
 
 ## 结论限制
 
-全壳定理针对固定正法向宽度、外部散射支、全方位和全极向相位的入射正则测度。已有显式逐点时长包络及紧X域内一致余项，尚未给出可直接使用的全壳有限参数误差率和显式数值全域比较常数。
+全壳定理针对固定正法向宽度、外部散射支、全方位和全极向相位的入射正则测度。已有显式逐点时长包络及紧 $X$ 域内一致余项，尚未给出可直接使用的全壳有限参数误差率和显式数值全域比较常数。
 
-屏幕结果只对应 κ=0.001、源半径10的0.4弧度圆帽、半径30的ZAMO观测者、倾角30/60/80°和连续时长带8≤Nθ≤9。经验t区间不是严格概率保证或全部数值误差界。没有计算通量，也未证明入射测度F(s)直接成为屏幕分布。
+屏幕结果只对应 $\kappa=0.001$、源半径10的0.4弧度圆帽、半径30的ZAMO观测者、倾角 $30^\circ/60^\circ/80^\circ$ 和连续时长带 $8\le N_\theta\le9$。经验 $t$ 区间不是严格概率保证或全部数值误差界。没有计算通量，也未证明入射测度 $F(s)$ 直接成为屏幕分布。
 
 本目录不包含原稿或评审记录。

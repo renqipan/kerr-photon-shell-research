@@ -13,7 +13,7 @@
     "research/stage1/kerr_shell.py": "3b73f7205c6591d559ede124be5eb059da4d41dcd5b980f07f7907dab09841c0",
     "research/stage1/requirements.txt": "ebd07d212fa3096db85524fcd467583f2d2434f5e8c14a1458befd5d11ae6066",
     "research/stage2/scattering_measure.py": "b7b37bce8ff9ecf301d86ba4ea35f04fcadd64810319472c54f20a3904c076de",
-    "research/stage3/README.md": "44d0b272bbeb82e121ed64e824b315d282292653dd5fff2a1b61b29ae7e8b31e",
+    "research/stage3/README.md": "3d6e1e371a1a63d4622b92410eae23ea1daa242762bd6cddf67a88c9c7dc41f6",
     "research/stage3/finalize.py": "f110dbdc31750e502620e761cc33826066eb218db955f2f8ea21a98bb367a5eb",
     "research/stage3/high_precision.py": "1423af964ea5049b039d8785c6efac30a40d91672e8716074daadadb20452e19",
     "research/stage3/normal_tube.py": "24f2e60faaf7d7be25361228e535e32ccc3a8de5b1721956ab9086c7c3efe29a",
@@ -58,6 +58,6 @@
     "research/stage3/results/validation_summary.json": "5830959788dd7b176d18c7894befa4e2c7579b8c5a57733d74829656859e3cde",
     "research/stage3/run_stage3.py": "3835fe2433c3db6c56b8253810f6ff1b54ce9e6320d108360829f29532bb646f",
     "research/stage3/turning_regions.py": "b170e3bb4fbf4821376f9f51548b47d8334682e6fbe551a82097b15baf11bde1",
-    "research/stage3/\u7b2c\u4e09\u9636\u6bb5\u7814\u7a76\u8bb0\u5f55.md": "4e06655a6d329ca0f57c53b47e458ef02ff2873fec3b6c1d31857ef691c7e56a"
+    "research/stage3/\u7b2c\u4e09\u9636\u6bb5\u7814\u7a76\u8bb0\u5f55.md": "e2c37e21d062da075640a26c2a6b4774ebf6c4d0112d8c3ddd08cc3a8391f43f"
   }
 }

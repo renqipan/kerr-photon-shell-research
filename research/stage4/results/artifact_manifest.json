@@ -19,11 +19,11 @@
     "research/stage3/results/scene.json": "a71153aa70e094a506630d1859e410c5e72935a52ca008b6430042a57c7925a8",
     "research/stage3/results/source_observer_rays.csv": "0d657703b376cc46f02bd5d1e29d423fececca4c5c5806eb7eae51c372dbe051",
     "research/stage3/turning_regions.py": "b170e3bb4fbf4821376f9f51548b47d8334682e6fbe551a82097b15baf11bde1",
-    "research/stage4/README.md": "b6a821bf3d5b9ebdc983d48349fcb0581a0c4f955c14fdca74974046a84d2a99",
+    "research/stage4/README.md": "06d86ae09e2eef3d7d7eb474bd01d678a1906e11c651b4d134bf8e30207f452c",
     "research/stage4/area_diagnostics.py": "ac4b0d7c3aa2398098404ab1a83c40c01f36fb1a8e43e83174315a70394a686f",
     "research/stage4/compact_samples.py": "f097d2acb41a8d12e55074109c0d930c4a2fad43cd71d4fc832e61a89255e6e3",
     "research/stage4/fast_screen.py": "914ebd601a0998f27009cc196c6a84c8b26f0870e759283c930337c14bd5ef38",
-    "research/stage4/finalize.py": "f26598e34f55d9b53214c78d6d979f0bf4195ff5adacc2f773de2a49ce7e6d10",
+    "research/stage4/finalize.py": "de6a59bc92f73de620bf95e48a3fc4ab58c7ee908b6c3b6c53625ae9951d4165",
     "research/stage4/joint_limit.py": "daa2b4ae1b1c69791682168826ae529b71be4686f225bd214311043a3c6cdd15",
     "research/stage4/plot_results.py": "b148657cdd237b1a8c01c41409e3c09a3492f95e81f725727664c420f6a3d8fd",
     "research/stage4/refine_area.py": "db0684e2ce3bc105d87fc2ce56d629f88a3bcc256ac5687365a41579e0221623",
@@ -85,8 +85,8 @@
     "research/stage4/validate_area_endpoints.py": "2d78f6e35d76b3f83b07f4dc4c299d653995f7f8a0a3c08321777ae192151d22",
     "research/stage4/validate_joint.py": "f7ecd881f1308ebc6adeb6b8229bbae22dae2c52870aaef501690eaa72b0a1f5",
     "research/stage4/validate_screen.py": "aaee1462b30ea755cc4a45312e2a5f33ea73b7bcb456bffed180bd753418fb11",
-    "research/stage4/\u4e8c\u7ef4\u5c4f\u5e55\u533a\u57df\u4e0e\u6570\u503c\u8bb0\u5f55.md": "78468eaa2a862aa6d34edcd3e8fe1caeb661310c8a2e8311a7eadfda51027231",
-    "research/stage4/\u5168\u58f3\u8054\u5408\u6781\u9650\u4e0e\u65f6\u957f\u754c.md": "4247f5bf5b36ba46564d1bca98f2231620af22cca589b5d4da3ea283cb3db133",
-    "research/stage4/\u7ed3\u679c\u6458\u8981.md": "d5b293113eeb5d8a9f692e3d9cb784db984e1506fd856d77c60be7eadfd30f34"
+    "research/stage4/\u4e8c\u7ef4\u5c4f\u5e55\u533a\u57df\u4e0e\u6570\u503c\u8bb0\u5f55.md": "8a10da6b70efd71b2cae7acc642489b00b8790674f81ae064d5e5f0693d1d8c1",
+    "research/stage4/\u5168\u58f3\u8054\u5408\u6781\u9650\u4e0e\u65f6\u957f\u754c.md": "eeb033a8f3ab031ad301a3bc24086aa5713f13c3a946f0474dfd95d4fbe59763",
+    "research/stage4/\u7ed3\u679c\u6458\u8981.md": "6d9a461f098884fdc81c7a852a7d9d6233a3d8bbe16299f1206b58fbfb0070b9"
   }
 }
