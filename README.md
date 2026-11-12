@@ -12,6 +12,8 @@
 
 2026-11-12：完成第二阶段的精确临界重心化、双根附近时长反演、真实入射截面累计测度、有限半径首修正及两组独立 Hamilton 轨道核验。
 
+2026-11-12：第三阶段扩展到共同法向入射带，分别按临界轨道标签和真实转向半径比较区域测度；补充显式局部余项、81点有限参数误差图，以及有限距离源—ZAMO观测者的404条端点样本。独立径向Hamilton积分的失败区域与高精度替代核验一并保留。
+
 **结论边界：** 加权诊断量尚未被证明等于真实高阶光线切片体积、逃逸概率或观测通量。先行文献中的标准结果与本项目推导明确区分；原创性优先权仍需继续核查。
 
 ## 阅读入口
@@ -20,6 +22,8 @@
 - [第一阶段代码与复现说明](research/stage1/README.md)
 - [第二阶段研究记录：真实散射与截面测度](research/stage2/第二阶段研究记录.md)
 - [第二阶段代码与复现说明](research/stage2/README.md)
+- [第三阶段研究记录：区域比较、有限余项与端点选择](research/stage3/第三阶段研究记录.md)
+- [第三阶段代码、原始数据与完整复现](research/stage3/README.md)
 
 原稿和评审目录仅在本地保留，不纳入后续研究版本。
 
@@ -34,12 +38,13 @@ python3.12 -m venv .venv
 .venv/bin/python research/stage1/extremal_branches.py
 .venv/bin/python research/stage1/scattering_map.py
 .venv/bin/python research/stage2/run_stage2.py
+.venv/bin/python research/stage3/reproduce.py
 ```
 
-原始数据和图表位于 [research/stage1/results](research/stage1/results)。详细验证范围见 [validation.json](research/stage1/results/validation.json)。
+原始数据和图表分别位于各阶段的 `results/` 目录。最新验证范围见 [第三阶段验证汇总](research/stage3/results/validation_summary.json)，完整运行记录及文件校验值随数据保存。
 
 ## 下一研究里程碑
 
-比较不同径向区域的真实入射测度，补充有限参数下的余项与适用域，再施加指定源、观测者及屏幕倾角约束。
+建立全壳共同入射带的联合极限及一致时长余项，继续检验真实转向分区的截断稳健性；将一维源连接样本推进到经过收敛验证的二维屏幕区域。当前端点样本计数不能解释成面积、概率或通量。
 
 阶段更新应同时提交推导说明、代码、原始数据、验证结果和适用范围；不要仅提交图像或在没有物理验证时升级结论。

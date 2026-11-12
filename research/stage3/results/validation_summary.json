@@ -1,0 +1,155 @@
+{
+  "status": "validated within stated domains; radial ODE failures retained",
+  "created_utc": "2026-11-12T01:09:57.289410+00:00",
+  "checks": {
+    "tube_validation": {
+      "max_potential_relative_error": 7.871674316229272e-16,
+      "max_jacobian_relative_error": 1.1039378300381486e-09,
+      "max_log_slope_relative_error": 9.720657612177774e-11,
+      "min_jacobian_factor": 1.0,
+      "max_turning_radius": 4.143481315430332,
+      "min_duration_monotonic_increment": 1.4654180993934567,
+      "monotonic_samples": 1440
+    },
+    "turning_region_validation": {
+      "max_cut_radius_error": 1.6653345369377348e-16,
+      "max_transition_refinement_difference": 0.0,
+      "max_total_partition_difference": 2.6403323971635473e-12
+    },
+    "observer_validation": {
+      "ray_count": 404,
+      "source_hits": 9,
+      "max_local_null_error": 7.771561172376096e-16,
+      "max_Carter_drift": 1.7670043206408081e-10,
+      "max_N_inverse_residual": 1.0264145089422527e-10,
+      "max_N8_angular_periodicity_error": 1.3214340732758956e-10,
+      "Hamilton_comparisons": 32,
+      "Hamilton_passes": 28,
+      "Hamilton_failures": 4,
+      "max_passing_cap_dot_error": 8.611749393594437e-07,
+      "scope": "1D N_half=8 and 8.5 contours; ODE failures retained; no image area or flux"
+    },
+    "precision_validation": {
+      "max_duration_relative_error": 1.3321267878904974e-14,
+      "max_radial_phi_absolute_error": 3.6907743713634314e-12,
+      "max_cap_dot_absolute_error": 3.2551183970497277e-12,
+      "max_mp70_mp90_difference": 4.157065283294481e-62
+    },
+    "local_remainder_validation": {
+      "epsilon_max": 0.1,
+      "Y_min": 0,
+      "Y_max": 10,
+      "center_domain": [
+        0.5,
+        2.0
+      ],
+      "derivative_lower_bound": 8.964,
+      "max_observed_shift_over_bound": 0.19022715636230828,
+      "scope": "rigorous algebraic center/polynomial bounds with floating evaluations; not interval arithmetic or a duration bound"
+    }
+  },
+  "stage2_regression_max_relative_difference": 2.220446049250313e-15,
+  "finite_parameter_grid": [
+    {
+      "kappa": 1e-06,
+      "spin": 0.9999999999995,
+      "max_grid_matched_relative_error": 8.539166824927946e-05
+    },
+    {
+      "kappa": 0.0001,
+      "spin": 0.9999999949999999,
+      "max_grid_matched_relative_error": 0.001834046304532544
+    },
+    {
+      "kappa": 0.001,
+      "spin": 0.999999499999875,
+      "max_grid_matched_relative_error": 0.008536007151868308
+    },
+    {
+      "kappa": 0.003,
+      "spin": 0.9999954999898749,
+      "max_grid_matched_relative_error": 0.017903850445835534
+    },
+    {
+      "kappa": 0.01,
+      "spin": 0.9999499987499375,
+      "max_grid_matched_relative_error": 0.0409313510643694
+    },
+    {
+      "kappa": 0.03,
+      "spin": 0.9995498987044118,
+      "max_grid_matched_relative_error": 0.08971031476961389
+    },
+    {
+      "kappa": 0.06321392251711642,
+      "spin": 0.998,
+      "max_grid_matched_relative_error": 0.15770487387787635
+    },
+    {
+      "kappa": 0.14106735979665894,
+      "spin": 0.99,
+      "max_grid_matched_relative_error": 0.30449005793318884
+    },
+    {
+      "kappa": 0.4358898943540673,
+      "spin": 0.9,
+      "max_grid_matched_relative_error": 1.3205893595264104
+    }
+  ],
+  "source_counts": [
+    {
+      "N": 8.0,
+      "inclination_deg": 30.0,
+      "theta_allowed": 18,
+      "cap_connected_samples": 0
+    },
+    {
+      "N": 8.0,
+      "inclination_deg": 60.0,
+      "theta_allowed": 90,
+      "cap_connected_samples": 0
+    },
+    {
+      "N": 8.0,
+      "inclination_deg": 80.0,
+      "theta_allowed": 94,
+      "cap_connected_samples": 8
+    },
+    {
+      "N": 8.5,
+      "inclination_deg": 30.0,
+      "theta_allowed": 18,
+      "cap_connected_samples": 0
+    },
+    {
+      "N": 8.5,
+      "inclination_deg": 60.0,
+      "theta_allowed": 90,
+      "cap_connected_samples": 1
+    },
+    {
+      "N": 8.5,
+      "inclination_deg": 80.0,
+      "theta_allowed": 94,
+      "cap_connected_samples": 0
+    }
+  ],
+  "min_sample_cap_boundary_margin": 0.00381803300076089,
+  "scope": {
+    "incoming_measure": "Canonical incoming section r=10, E=1, all phi and polar phases; external scattering tube only",
+    "normal_tube_kappa": [
+      0.01,
+      0.001,
+      0.0001
+    ],
+    "normal_width": 0.01,
+    "measure_comparison": "Critical labels and actual turning radii reported separately",
+    "remainder_window": "Y in [0,10], delta in (0,1], R=5,10,30, s=2,4,8",
+    "local_algebraic_bound": "epsilon<=0.1, Y in [0,10]; not an integrated-duration bound",
+    "endpoint_sample": "kappa=.001; N=8 and 8.5 1D contours; source cap Rs=10, Ro=30 ZAMO",
+    "full_uniform_duration_remainder_proved": false,
+    "screen_area_computed": false,
+    "radiative_flux_computed": false,
+    "global_joint_limit_theorem_proved": false
+  }
+}

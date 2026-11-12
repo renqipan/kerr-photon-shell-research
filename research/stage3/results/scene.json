@@ -1,0 +1,37 @@
+{
+  "M": 1,
+  "kappa": 0.001,
+  "E_abs": 1,
+  "observer": {
+    "radius": 30,
+    "frame": "ZAMO",
+    "phi": 0,
+    "inclinations_deg": [
+      30,
+      60,
+      80
+    ]
+  },
+  "source": {
+    "radius": 10,
+    "theta_center": 1.5707963267948966,
+    "phi_center": 0,
+    "angular_radius": 0.4,
+    "stationary": true,
+    "transparent": true,
+    "crossing": "outgoing past ray after radial turn"
+  },
+  "contours": [
+    8,
+    8.5
+  ],
+  "x_samples": 48,
+  "polar_signs": [
+    -1,
+    1
+  ],
+  "normal_w_max": 0.01,
+  "screen": "gnomonic (-p_phi_hat/p_r_hat, p_theta_hat/p_r_hat), future momenta",
+  "sampling": "deterministic 1D contour samples; counts are not probabilities",
+  "emission_or_transfer_model": null
+}

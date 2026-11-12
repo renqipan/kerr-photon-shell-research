@@ -1,0 +1,98 @@
+[
+  {
+    "command": [
+      "run_stage3.py",
+      "checks"
+    ],
+    "start_utc": "2026-11-12T01:04:52.757077+00:00",
+    "elapsed_seconds": 1.7641825890000291,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "run_stage3.py",
+      "regions"
+    ],
+    "start_utc": "2026-11-12T01:04:54.521972+00:00",
+    "elapsed_seconds": 26.277181919000213,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "run_stage3.py",
+      "remainders"
+    ],
+    "start_utc": "2026-11-12T01:05:20.800312+00:00",
+    "elapsed_seconds": 25.74919214199963,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "run_stage3.py",
+      "cutoff"
+    ],
+    "start_utc": "2026-11-12T01:05:46.550728+00:00",
+    "elapsed_seconds": 10.781155416000274,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "run_stage3.py",
+      "finite_spin"
+    ],
+    "start_utc": "2026-11-12T01:05:57.332752+00:00",
+    "elapsed_seconds": 1.5452205759997923,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "run_stage3.py",
+      "screens"
+    ],
+    "start_utc": "2026-11-12T01:05:58.878647+00:00",
+    "elapsed_seconds": 26.09384464300001,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "run_stage3.py",
+      "ode_audit"
+    ],
+    "start_utc": "2026-11-12T01:06:24.973680+00:00",
+    "elapsed_seconds": 12.449389183999756,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "turning_regions.py"
+    ],
+    "start_utc": "2026-11-12T01:06:37.423998+00:00",
+    "elapsed_seconds": 86.20658963200003,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "high_precision.py"
+    ],
+    "start_utc": "2026-11-12T01:08:03.633109+00:00",
+    "elapsed_seconds": 9.577315797999745,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "remainder_bounds.py"
+    ],
+    "start_utc": "2026-11-12T01:08:13.211310+00:00",
+    "elapsed_seconds": 0.5962678330001836,
+    "returncode": 0
+  },
+  {
+    "command": [
+      "run_stage3.py",
+      "plots"
+    ],
+    "start_utc": "2026-11-12T01:08:13.808240+00:00",
+    "elapsed_seconds": 2.15678660399999,
+    "returncode": 0
+  }
+]

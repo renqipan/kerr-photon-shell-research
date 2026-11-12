@@ -11,7 +11,7 @@ if (BASE/'vendor').exists():sys.path.insert(0,str(BASE/'vendor'))
 sys.path.insert(0,str(BASE))
 import numpy as np
 from scipy import integrate,optimize,special
-from kerr_shell import angular,T0,XSTAR,G,GSTAR,GSECOND
+from kerr_shell import angular,shell_bounds,T0,XSTAR,G,GSTAR,GSECOND
 
 
 def center(k,Y):
@@ -23,7 +23,10 @@ def center(k,Y):
         def f(X):
             return (8*X-4/X**2+eps*(6*X*X-12/X)-9*eps*eps
                     -eps**3*(X**4+4*X))/(1-k*k)-Y
-        X=optimize.brentq(f,.05,20.,xtol=1e-13)
+        # On the rising eta branch, eta_c=0 at the prograde endpoint and
+        # eta_c=27 at x=2. This also brackets moderate-spin reference cases
+        # (the old fixed X<=20 bracket need not do so).
+        X=optimize.brentq(f,shell_bounds(k)[0]/eps,2/eps,xtol=1e-13)
     # Retain small ell-2 without subtracting two nearly equal numbers.
     b=k*k/(1+a)
     Zc=((2*b+k*k)/(eps*eps)-X*X+2/X)/a if k else -X*X+2/X
