@@ -1,0 +1,7 @@
+{
+  "log_derivative_points": 594,
+  "all_positive_test_bounds_passed": true,
+  "max_local_model_derivative_relative_difference": 0.0016415631188584356,
+  "max_tail_refinement_difference_div_main_area": 2.9510857104837655e-12,
+  "scope": "Finite audit of analytic derivative and tail formulas; does not turn a grid into a uniform proof or an interval certificate."
+}

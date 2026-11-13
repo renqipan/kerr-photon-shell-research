@@ -1,0 +1,7 @@
+{
+  "profiles": 36,
+  "all_profile_discrepancies_inside_BV_bound": true,
+  "max_refinement_change_div_unselected_area": 3.652002463342599e-10,
+  "max_boundary_roots": 7256,
+  "scope": "Fixed-coordinate profiles resolve cap phases; not a direct full-screen selected-area quadrature. Floating roots/interpolants are refinement-checked, not interval certified."
+}
