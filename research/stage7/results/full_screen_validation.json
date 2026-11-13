@@ -1,0 +1,7 @@
+{
+  "max_refinement_difference": 2.5232245182138513e-09,
+  "max_critical_limit_quad_difference": 1.880273714505165e-12,
+  "censoring_width_floor": 1.285880161551771e-252,
+  "censoring_solid_angle_bound": 1.1339665610377455e-126,
+  "scope": "Full eta_c>=0 common tube w<=.01, Ro30 ZAMO, Rs10, no source; below-threshold values may be censoring upper replacements."
+}

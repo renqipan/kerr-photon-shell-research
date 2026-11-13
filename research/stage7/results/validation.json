@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-11-13T11:47:06.371276+00:00",
+  "validations": {
+    "analytic_validation": {
+      "global_strip_points": 3840,
+      "local_fold_points": 165,
+      "phase_C1_points": 40,
+      "max_J_inverse_numerator": 0.0011507630111769545,
+      "max_tube_density_over_h_over_x": 64.7241831752264,
+      "max_MP90_mino_relative_error": 1.302169439025088e-13,
+      "max_MP90_radial_phi_absolute_error": 5.44280810301982e-05,
+      "cap_fraction_double": 0.03919701704723115,
+      "cap_fraction_mp80": "0.03919701704723115695301600234859377736787640152597328391898174605693508368429894602",
+      "cap_integral_difference": 6.7422317239060056e-18,
+      "phase_proof_scope": "C2 expansion and strict model delta derivatives in note; sampled C1 checks are implementation audits, not a proof of uniformity."
+    },
+    "full_screen_validation": {
+      "max_refinement_difference": 2.5232245182138513e-09,
+      "max_critical_limit_quad_difference": 1.880273714505165e-12,
+      "censoring_width_floor": 1.285880161551771e-252,
+      "censoring_solid_angle_bound": 1.1339665610377455e-126,
+      "scope": "Full eta_c>=0 common tube w<=.01, Ro30 ZAMO, Rs10, no source; below-threshold values may be censoring upper replacements."
+    },
+    "source_physics_validation": {
+      "radial_order_rays": 768,
+      "angular_ODE_source_rays": 6,
+      "full_Hamilton_source_rays": 4,
+      "max_log_width_interpolation_error": 9.461977867886162e-10,
+      "max_mino_relative_192_256": 7.216449660063518e-15,
+      "max_radial_phi_192_256": 1.0132789611816406e-06,
+      "max_source_dot_192_256": 8.836911840059969e-07,
+      "max_ODE_source_dot_error": 3.395039077647155e-07,
+      "max_ODE_Carter_drift": 4.4983750058236183e-10,
+      "max_Hamilton_source_dot_error": 7.929194179023824e-07,
+      "max_Hamilton_duration_error": 1.7855573686276216e-09,
+      "max_integer_contour_theta_error": 9.745175777453596e-10
+    }
+  },
+  "source_weak_limit_fraction": 0.03919701704723115,
+  "source_max_relative_empirical_t95": 0.019050458579288904,
+  "source_max_refinement_relative_change": 0.012440239708224943,
+  "max_unfiltered_QMC_regression_difference": 6.519867312704264e-09,
+  "full_critical_cumulative_s2_nu0": 0.006011704385847803,
+  "scope": {
+    "global_screen_limits": "Full common tube at fixed w0<=.03, Ro30 ZAMO/Rs10, compact positive s; ordinary kappa^2 and critical kappa^(5/3)",
+    "lower_inclination": "30deg<=i<i_star: faster than every power in kappa at fixed scaled threshold; no finite-kappa absence claim",
+    "screen_tail_proof": "Constant-space strip area <=400W and whole-screen Omega<=sqrt(W), combined with radial exponential tails",
+    "source_weak_limit": "Fixed stationary finite cap; 2D fixed scaled bands or cumulative regions; full-shell extension uses bounded selection and proved tails",
+    "source_direct_numerics": "Compact X=[.25,8], scaled N=[2,2.2], 60deg/i_star, kappa=.001/.0001/1e-6/1e-8; full selected screen not directly integrated",
+    "pointwise_source_phase_convergence": false,
+    "single_integer_order_source_limit_proved": false,
+    "sharp_global_screen_error_rate": false,
+    "rigorous_numerical_interval_certificate": false,
+    "radiative_flux": false
+  },
+  "statistical_caveat": "Empirical t intervals across four independent Sobol scrambles are convergence diagnostics; phase errors and interpolation are checked separately, not included in a rigorous total-error bound."
+}
