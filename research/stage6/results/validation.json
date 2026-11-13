@@ -1,0 +1,102 @@
+{
+  "created_utc": "2026-11-13T11:14:24.168493+00:00",
+  "validations": {
+    "comparison_validation": {
+      "global_m": 6.103515625e-05,
+      "global_M": 256.0,
+      "root_bracket": [
+        0.3333333333333333,
+        4.0
+      ],
+      "max_scanned_R_p_third": -0.13215736775076325,
+      "min_scanned_A_ratio": 0.5000000228723394,
+      "max_mp100_absolute_difference": 1.847953503485758e-14,
+      "local_time_enclosures_checked": 48,
+      "scope": "Constants proved by inequalities in note; floating scans and MP checks audit implementation, not interval certificates."
+    },
+    "screen_limit_validation": {
+      "X_window": [
+        0.25,
+        8.0
+      ],
+      "scaled_phase_band": [
+        2.0,
+        2.2
+      ],
+      "source_filter_applied": false,
+      "max_quadrature_difference": 1.2869705301454815e-12,
+      "scope": "Compact-transition, source-free fixed-observer solid angle; not a proof of the full source-selected screen limit."
+    },
+    "integer_physics_validation": {
+      "ODE_rays": 18,
+      "full_Hamilton_selected_rays": 6,
+      "radial_order_rays": 864,
+      "max_band_log_width_error": 3.6567282535315826e-08,
+      "max_visibility_edge_error": 1.694200335577989e-13,
+      "max_radial_relative_128_192": 1.396660564978447e-13,
+      "max_radial_phi_128_192": 3.3178366720676422e-09,
+      "max_ODE_source_dot_error": 2.1915247394588278e-12,
+      "max_ODE_Carter_drift": 4.179767643108789e-12,
+      "max_Hamilton_source_dot_error": 3.494336153764266e-09,
+      "max_Hamilton_duration_error": 5.3125281951338366e-12,
+      "event_count_mismatches": 0
+    },
+    "critical_screen_validation": {
+      "inclination_star_deg": 47.05859713512011,
+      "theta_inclination_derivative": 12.894839181882496,
+      "kernel_prefactor": 0.00018632552658357244,
+      "max_refinement_difference": 4.248779106319489e-11,
+      "X_window": [
+        0.25,
+        8.0
+      ],
+      "scaled_phase_band": [
+        2.0,
+        2.2
+      ],
+      "source_filter_applied": false,
+      "scope": "Critical-inclination boundary layer only on a compact transition window. Full-shell tightness and source-selected phase mixing not proved."
+    },
+    "critical_physics_validation": {
+      "original_geometry_points": 18,
+      "original_duration_rays": 2,
+      "max_Theta_relative_error": 6.410431464891326e-12,
+      "max_kernel_relative_error": 3.2050907826191284e-12,
+      "max_null_error": 4.440892098500626e-16,
+      "max_duration_mp90_relative_error": 1.2852545075775283e-13,
+      "max_limit_independent_quad_difference": 1.851852005074761e-12
+    }
+  },
+  "complete_integer_event_bins": [
+    8,
+    9
+  ],
+  "partial_bins_not_reported_as_complete": [
+    7,
+    10
+  ],
+  "max_source_solid_relative_t95": 0.015164459154916184,
+  "max_source_solid_refinement_change": 0.011677532417797343,
+  "max_coordinate_combined_SE": 2.5479906446789307,
+  "max_stage4_band_relative_difference": 0.0,
+  "scope": {
+    "global_comparison": {
+      "kappa_max": 0.01,
+      "w_max": 0.03,
+      "m_star": 6.103515625e-05,
+      "M_star": 256,
+      "proof": "Explicit polynomial sign and coefficient inequalities; not a minimum certified by scanning"
+    },
+    "global_measure_rate": "Q/kappa^2 = F(s+B_R*kappa^(1/3)) + O(kappa^(2/3)*log(1/kappa)^4), compact positive s, fixed w0",
+    "finite_error": "Explicit analytical enclosure; floating evaluations are not interval certificates; practical kappa=.001 outside conservative domain",
+    "observer_kernel": "Exact invariant-to-finite-ZAMO solid-angle kernel, both polar signs",
+    "ordinary_screen_limit": "Source-free compact X=[.25,8], scaled N=[2,2.2], inclinations60/80",
+    "critical_screen_limit": "Source-free compact window, i=i_star+epsilon*nu, nu=-.1/0/.1, Omega scales kappa^(5/3)",
+    "integer_screen": "kappa=.001, Ro30 ZAMO, Rs10 stationary transparent cap radius.4, inclinations30/60/80, complete m8/m9",
+    "integer_definition": "Number of p_theta=0 events before the far-side source crossing; not a universal disk image-order convention",
+    "full_shell_screen_tail_proved": false,
+    "source_phase_average_limit_proved": false,
+    "radiative_flux": false
+  },
+  "statistical_caveat": "Four independent Sobol scrambles; empirical t halfwidths and coordinate comparisons diagnose convergence, not rigorous total-error bounds."
+}

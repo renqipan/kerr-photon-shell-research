@@ -1,0 +1,16 @@
+{
+  "inclination_star_deg": 47.05859713512011,
+  "theta_inclination_derivative": 12.894839181882496,
+  "kernel_prefactor": 0.00018632552658357244,
+  "max_refinement_difference": 4.248779106319489e-11,
+  "X_window": [
+    0.25,
+    8.0
+  ],
+  "scaled_phase_band": [
+    2.0,
+    2.2
+  ],
+  "source_filter_applied": false,
+  "scope": "Critical-inclination boundary layer only on a compact transition window. Full-shell tightness and source-selected phase mixing not proved."
+}

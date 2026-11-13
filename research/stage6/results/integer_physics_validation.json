@@ -1,0 +1,14 @@
+{
+  "ODE_rays": 18,
+  "full_Hamilton_selected_rays": 6,
+  "radial_order_rays": 864,
+  "max_band_log_width_error": 3.6567282535315826e-08,
+  "max_visibility_edge_error": 1.694200335577989e-13,
+  "max_radial_relative_128_192": 1.396660564978447e-13,
+  "max_radial_phi_128_192": 3.3178366720676422e-09,
+  "max_ODE_source_dot_error": 2.1915247394588278e-12,
+  "max_ODE_Carter_drift": 4.179767643108789e-12,
+  "max_Hamilton_source_dot_error": 3.494336153764266e-09,
+  "max_Hamilton_duration_error": 5.3125281951338366e-12,
+  "event_count_mismatches": 0
+}

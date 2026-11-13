@@ -1,0 +1,55 @@
+{
+  "M": 1,
+  "E": 1,
+  "incoming_band": {
+    "chart": "(-ell,sqrt(eta)) auxiliary impact plane; outward unit normal w",
+    "global_proof_kappa_max": 0.01,
+    "global_proof_w_max": 0.03,
+    "integer_area_w_max": 0.01,
+    "all_azimuth_and_polar_phases_in_invariant_measure": true
+  },
+  "observer": {
+    "radius": 30,
+    "frame": "ZAMO",
+    "phi": 0,
+    "integer_inclinations_deg": [30, 60, 80],
+    "screen": "gnomonic; solid angle has factor (1+alpha^2+beta^2)^(-3/2)",
+    "polar_signs": [-1, 1]
+  },
+  "integer_source": {
+    "kappa": 0.001,
+    "radius": 10,
+    "theta_center": 1.5707963267948966,
+    "phi_center": 0,
+    "angular_radius": 0.4,
+    "stationary": true,
+    "transparent": true,
+    "crossing": "past-directed ray after one radial turn, far-side outgoing crossing",
+    "event_count": "p_theta=0 before source crossing",
+    "complete_event_bins": [8, 9],
+    "partial_bins": [7, 10],
+    "continuous_N_bands": [[7, 8], [8, 9], [9, 10]],
+    "band_training_nodes": 2049,
+    "radial_Gauss_order": 128,
+    "visibility_edge_training_nodes": 65,
+    "main_Sobol_powers": [16, 18, 19],
+    "main_scramble_seeds": [173, 439, 781, 991],
+    "linear_coordinate_Sobol_power": 17,
+    "linear_coordinate_seeds": [1237, 1871, 2389, 3001],
+    "phase_average_substitution": false,
+    "emission_or_radiative_transfer_model": null
+  },
+  "source_free_joint_tests": {
+    "kappa_grid": [0.001, 0.0001, 0.000001, 0.00000001],
+    "X_window": [0.25, 8],
+    "scaled_N_band": [2, 2.2],
+    "source_radius_for_duration": 10,
+    "source_cap_filter": false,
+    "ordinary_inclinations_deg": [30, 60, 80],
+    "critical_inclination_layer": "i=i_star+kappa^(2/3)*nu",
+    "critical_nu_radians": [-0.1, 0, 0.1],
+    "critical_width_training_nodes": 513,
+    "critical_X_Gauss_nodes": 96,
+    "critical_band_fraction_Gauss_nodes": 12
+  }
+}

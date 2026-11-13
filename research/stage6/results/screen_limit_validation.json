@@ -1,0 +1,13 @@
+{
+  "X_window": [
+    0.25,
+    8.0
+  ],
+  "scaled_phase_band": [
+    2.0,
+    2.2
+  ],
+  "source_filter_applied": false,
+  "max_quadrature_difference": 1.2869705301454815e-12,
+  "scope": "Compact-transition, source-free fixed-observer solid angle; not a proof of the full source-selected screen limit."
+}

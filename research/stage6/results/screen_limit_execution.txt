@@ -1,0 +1,4 @@
+Screen kernel joint grid kappa= 0.001
+Screen kernel joint grid kappa= 0.0001
+Screen kernel joint grid kappa= 1e-06
+Screen kernel joint grid kappa= 1e-08
