@@ -16,6 +16,8 @@
 
 2026-11-12：第四阶段给出全壳共同入射带的联合极限推导、退化边界比较证明和可计算时长包络；补充真实转向分区的带宽稳健性，并将有限圆帽源推进到二维连续时长带的屏幕面积与立体角积分，记录独立采样收敛及物理核验。
 
+2026-11-13：第五阶段计算完整极向初相平均下的真实整数转向累计测度，核验半步修正；研究 $w_{\max}=D\kappa^{4/3}$ 的截断依赖交叉函数，并推导先取近极端极限、再缩小 $D$ 时的 $D\log^2(1/D)$ 渐近式。有限自旋轨道核验与极限模型结果分别记录。
+
 **结论边界：** 加权诊断量尚未被证明等于真实高阶光线切片体积、逃逸概率或观测通量。先行文献中的标准结果与本项目推导明确区分；原创性优先权仍需继续核查。
 
 ## 阅读入口
@@ -29,6 +31,7 @@
 - [第四阶段：全壳联合极限与时长界](research/stage4/全壳联合极限与时长界.md)
 - [第四阶段：二维屏幕方法与数值验证](research/stage4/二维屏幕区域与数值记录.md)
 - [第四阶段结果摘要](research/stage4/结果摘要.md) · [代码与复现说明](research/stage4/README.md)
+- [第五阶段：整数计数与缩小带宽](research/stage5/第五阶段研究记录.md) · [代码与复现说明](research/stage5/README.md)
 
 原稿和评审目录仅在本地保留，不纳入后续研究版本。
 
@@ -45,9 +48,11 @@ python3.12 -m venv .venv
 .venv/bin/python research/stage2/run_stage2.py
 .venv/bin/python research/stage3/reproduce.py
 .venv/bin/python research/stage4/reproduce.py
+.venv/bin/python research/stage5/run_stage5.py
+.venv/bin/python research/stage5/finalize.py
 ```
 
-原始数据和图表分别位于各阶段的 `results/` 目录。最新验证范围见 [第四阶段验证汇总](research/stage4/results/validation_summary.json)，运行记录、复核模式及文件校验值随数据保存。
+原始数据和图表分别位于各阶段的 `results/` 目录。最新验证范围见 [第五阶段验证结果](research/stage5/results/validation.json)，运行记录、复核模式及文件校验值随数据保存。
 
 ## 下一研究里程碑
 

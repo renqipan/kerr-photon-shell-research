@@ -39,9 +39,9 @@ def limit_turn(s,low=.5,high=4.):
     return label,val
 
 
-def finite_measure(k,s,wcap=.01,order=48):
+def finite_measure(k,s,wcap=.01,order=48,extra_bounds=()):
     eps=k**(2/3);N=s/k**(1/3);lo,hi=shell_bounds(k)
-    bounds=sorted(set([lo,2*k,.5*eps,4*eps,.5,hi]))
+    bounds=sorted(set([lo,2*k,.5*eps,4*eps,.5,hi,*extra_bounds]))
     z,b=gauss(order);p,c=gauss(8);values=[];nodes=[];floors=0
     floor=np.exp(-580.)
     for low,high in zip(bounds[:-1],bounds[1:]):

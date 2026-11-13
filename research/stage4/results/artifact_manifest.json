@@ -79,7 +79,7 @@
     "research/stage4/results/verification_execution.txt": "9afdd1f173fc7bb2db288ecadcc63697680cc683c6248864b033409fbba38da6",
     "research/stage4/results/visibility_edge_interpolation.csv": "d0888371a49ad5e5501f41d0f2e36723dfb6430840be484a950b6cb3edbcc879",
     "research/stage4/results/visibility_topology_checks.csv": "9119438a539a055030f29047da718379e60fd5eaa04e3d1cd6da018eaf21ae40",
-    "research/stage4/run_joint.py": "e5bf96706d4a6c02222373cf59e36df4fae60119d46a0f9644c8b08c99cf705d",
+    "research/stage4/run_joint.py": "4364fcc1b6a8dc1a82f32f1d92aae673fa8a6d52a29a9c3837efd1122e71994c",
     "research/stage4/screen_area.py": "f08918c60b50b0191b44e58826f17a89d246777c7232e1f39f41ff5317d27ccf",
     "research/stage4/turning_cutoffs.py": "07429ef2a15fd92be149c3f2f304735ad185f86eec07843014ed0f6d6bb6d360",
     "research/stage4/validate_area_endpoints.py": "2d78f6e35d76b3f83b07f4dc4c299d653995f7f8a0a3c08321777ae192151d22",
