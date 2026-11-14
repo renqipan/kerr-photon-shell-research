@@ -1,0 +1,177 @@
+{
+  "records": [
+    {
+      "method": "duplication",
+      "relative_input_radius": "0",
+      "status": "finite_local_enclosure",
+      "B": "[3.68675462102479961e-10 +/- 5.28e-28]",
+      "Bt": "[-1.3819823795443071e-10 +/- 7.43e-27]",
+      "phase_speed": "[165.734971076114609 +/- 2.99e-16]",
+      "relative_B_interval_width": 4.510576319254125e-19,
+      "seconds": 0.06424026099989533
+    },
+    {
+      "method": "duplication",
+      "relative_input_radius": "1e-11",
+      "status": "finite_local_enclosure",
+      "B": "[3.68675e-10 +/- 5.40e-16]",
+      "Bt": "[-1.38198e-10 +/- 4.60e-16]",
+      "phase_speed": "[165.7350 +/- 7.42e-5]",
+      "relative_B_interval_width": 4.213390077352867e-07,
+      "seconds": 0.04930609500001992
+    },
+    {
+      "method": "duplication",
+      "relative_input_radius": "1e-8",
+      "status": "finite_local_enclosure",
+      "B": "[3.69e-10 +/- 4.05e-13]",
+      "Bt": "[-1.38e-10 +/- 4.25e-13]",
+      "phase_speed": "[165.7 +/- 0.0813]",
+      "relative_B_interval_width": 0.000431497072727244,
+      "seconds": 0.05786669700000857
+    },
+    {
+      "method": "duplication",
+      "relative_input_radius": "1e-6",
+      "status": "needs_subdivision",
+      "reason": "leading term in denominator is not nonzero",
+      "seconds": 0.030082579999998416
+    },
+    {
+      "method": "duplication",
+      "relative_input_radius": "1e-4",
+      "status": "needs_subdivision",
+      "reason": "leading term in denominator is not nonzero",
+      "seconds": 0.0017205629999352823
+    },
+    {
+      "method": "duplication",
+      "relative_input_radius": "1e-3",
+      "status": "needs_subdivision",
+      "reason": "leading term in denominator is not nonzero",
+      "seconds": 0.0016006029998152371
+    },
+    {
+      "method": "integral_96",
+      "relative_input_radius": "0",
+      "status": "finite_local_enclosure",
+      "B": "[+/- 5.66e-10]",
+      "Bt": "[+/- 6.81e-10]",
+      "phase_speed": "[+/- 2.45e+2]",
+      "relative_B_interval_width": 0.7914971017768004,
+      "seconds": 0.08868684399999438
+    },
+    {
+      "method": "integral_96",
+      "relative_input_radius": "1e-11",
+      "status": "finite_local_enclosure",
+      "B": "[+/- 5.66e-10]",
+      "Bt": "[+/- 6.81e-10]",
+      "phase_speed": "[+/- 2.45e+2]",
+      "relative_B_interval_width": 0.7914971041294434,
+      "seconds": 0.09769344999995155
+    },
+    {
+      "method": "integral_96",
+      "relative_input_radius": "1e-8",
+      "status": "finite_local_enclosure",
+      "B": "[+/- 5.66e-10]",
+      "Bt": "[+/- 6.81e-10]",
+      "phase_speed": "[+/- 2.45e+2]",
+      "relative_B_interval_width": 0.7915091473088605,
+      "seconds": 0.09307529800003067
+    },
+    {
+      "method": "integral_96",
+      "relative_input_radius": "1e-6",
+      "status": "finite_local_enclosure",
+      "B": "[+/- 5.66e-10]",
+      "Bt": "[+/- 6.83e-10]",
+      "phase_speed": "[+/- 2.45e+2]",
+      "relative_B_interval_width": 0.7926996105360531,
+      "seconds": 0.09727685600000768
+    },
+    {
+      "method": "integral_96",
+      "relative_input_radius": "1e-4",
+      "status": "finite_local_enclosure",
+      "B": "[+/- 6.12e-10]",
+      "Bt": "[+/- 8.70e-10]",
+      "phase_speed": "[+/- 2.55e+2]",
+      "relative_B_interval_width": 0.9438921363916386,
+      "seconds": 0.09557134000010592
+    },
+    {
+      "method": "integral_96",
+      "relative_input_radius": "1e-3",
+      "status": "finite_local_enclosure",
+      "B": "[+/- 1.68e-9]",
+      "Bt": "[+/- 1.15e-8]",
+      "phase_speed": "[+/- 3.44e+2]",
+      "relative_B_interval_width": 3.9887504190177685,
+      "seconds": 0.09444646700012527
+    },
+    {
+      "method": "integral_768",
+      "relative_input_radius": "0",
+      "status": "finite_local_enclosure",
+      "B": "[4e-10 +/- 4.60e-11]",
+      "Bt": "[-1e-10 +/- 6.73e-11]",
+      "phase_speed": "[2e+2 +/- 42.8]",
+      "relative_B_interval_width": 0.08258149990640404,
+      "seconds": 0.6276880290001827
+    },
+    {
+      "method": "integral_768",
+      "relative_input_radius": "1e-11",
+      "status": "finite_local_enclosure",
+      "B": "[4e-10 +/- 4.60e-11]",
+      "Bt": "[-1e-10 +/- 6.73e-11]",
+      "phase_speed": "[2e+2 +/- 42.8]",
+      "relative_B_interval_width": 0.08258150696433297,
+      "seconds": 0.61181603
+    },
+    {
+      "method": "integral_768",
+      "relative_input_radius": "1e-8",
+      "status": "finite_local_enclosure",
+      "B": "[4e-10 +/- 4.60e-11]",
+      "Bt": "[-1e-10 +/- 6.73e-11]",
+      "phase_speed": "[2e+2 +/- 42.8]",
+      "relative_B_interval_width": 0.08258943066589121,
+      "seconds": 0.662886472000082
+    },
+    {
+      "method": "integral_768",
+      "relative_input_radius": "1e-6",
+      "status": "finite_local_enclosure",
+      "B": "[4e-10 +/- 4.61e-11]",
+      "Bt": "[-1e-10 +/- 6.77e-11]",
+      "phase_speed": "[2e+2 +/- 42.8]",
+      "relative_B_interval_width": 0.08337593215380006,
+      "seconds": 0.6145739600001434
+    },
+    {
+      "method": "integral_768",
+      "relative_input_radius": "1e-4",
+      "status": "finite_local_enclosure",
+      "B": "[4e-10 +/- 6.13e-11]",
+      "Bt": "[+/- 2.09e-10]",
+      "phase_speed": "[2e+2 +/- 51.4]",
+      "relative_B_interval_width": 0.17822271861942954,
+      "seconds": 0.6310372729999472
+    },
+    {
+      "method": "integral_768",
+      "relative_input_radius": "1e-3",
+      "status": "finite_local_enclosure",
+      "B": "[+/- 6.75e-10]",
+      "Bt": "[+/- 1.19e-9]",
+      "phase_speed": "[+/- 2.57e+2]",
+      "relative_B_interval_width": 1.1411906112887789,
+      "seconds": 0.6623717749998832
+    }
+  ],
+  "whole_domain_BV_integral_certified": false,
+  "conclusion": "Exact local Taylor coefficients remove finite differencing, but their interval dependency and radial/angular cancellation prevent a tight whole-domain integration at this resolution. A successful scalar check is not a global certificate."
+}

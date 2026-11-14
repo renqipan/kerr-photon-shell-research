@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-11-14T03:24:18.106983+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "mpmath": "1.4.1",
+  "python_flint": "0.8.0",
+  "input_repository_HEAD": "0edf2705e20fa87d16e39c2c847db0bbcae3da20",
+  "note": "Current outputs generated and validated in the cloud task; archive audit is distinct from a complete replay."
+}

@@ -1,0 +1,92 @@
+{
+  "kappa": "[1.0000000000000000000000000000000000000e-5 +/- 8.10e-44]",
+  "integer_order": 58,
+  "inclination_degree": "[60.00000000000000000000000000000000000 +/- 1.80e-36]",
+  "observer_azimuth_offset": "0",
+  "precision_bits": 128,
+  "leaves": 8000,
+  "function_calls": 15999,
+  "w_censor_log": -89.08937012334007,
+  "censoring_solid_angle_bound": "[4.5132467656990006228682445881751703202e-20 +/- 4.09e-58]",
+  "domain_logx": [
+    -11.512925464971229,
+    1.0986122886691099
+  ],
+  "domain_logw": [
+    -89.08937012334007,
+    -4.605170185987092
+  ],
+  "direct_cap_evaluated": false,
+  "geometry_lower": "0",
+  "geometry_upper": "[6.271736544226618107433719797405862e-18 +/- 4.06e-52]",
+  "azimuth_average_lower": "0",
+  "azimuth_average_upper": "[8.937617664747291410298137790776773e-19 +/- 4.10e-53]",
+  "actual_cap_lower": "0",
+  "actual_cap_upper": "[6.271736544226618107433719797405862e-18 +/- 4.06e-52]",
+  "enclosure_kind": "Outward ball arithmetic plus positive-cell coverage and analytic thin-strip bound",
+  "narrow_error_functional_certificate": false,
+  "scope": "Upper bound for all single-order rays outside the declared stage9 main chart, including crossing boxes and thin strip; not a full-area certificate for the floating main quadrature.",
+  "status_counts": {
+    "reference_excluded": 2631,
+    "invisible": 437,
+    "inside_declared_main": 229,
+    "unresolved:Carlson RF endpoint not finite": 76,
+    "unresolved:Outer root needs parameter subdivision": 88,
+    "unresolved:Positive root-after coefficients not certified": 72,
+    "excluded|excluded": 572,
+    "event_excluded": 124,
+    "event_boundary|excluded": 687,
+    "excluded|event_boundary": 425,
+    "excluded|no_direct_cap": 152,
+    "no_direct_cap|excluded": 301,
+    "no_direct_cap|no_direct_cap": 341,
+    "event_boundary|event_boundary": 573,
+    "no_direct_cap|event_boundary": 705,
+    "event_boundary|no_direct_cap": 587
+  },
+  "region_budgets": {
+    "main": {
+      "geometry_lower": "0",
+      "geometry_upper": "0",
+      "leaves": 229
+    },
+    "boundary": {
+      "geometry_lower": "0",
+      "geometry_upper": "[2.176353167077917479643724018180391285e-19 +/- 7.18e-56]",
+      "leaves": 295
+    },
+    "outside": {
+      "geometry_lower": "0",
+      "geometry_upper": "[6.0089687598618363532406649497060715e-18 +/- 7.24e-53]",
+      "leaves": 7476
+    }
+  },
+  "evaluation_failures": {
+    "Carlson RF endpoint not finite": 1193,
+    "Outer root needs parameter subdivision": 855,
+    "max() iterable argument is empty": 14,
+    "Positive root-after coefficients not certified": 1315
+  },
+  "case_index": 41,
+  "declared_main_chart": {
+    "kappa": "1e-05",
+    "n": "58.0",
+    "observer": "60",
+    "nu": "0.0",
+    "coordinate_low": "0.08",
+    "coordinate_high": "72.0"
+  },
+  "boundary_charged_in_full": true,
+  "main_quadrature_interval_certified": false,
+  "refinement_history": [
+    {
+      "leaves": 2000,
+      "upper": "[4.98447321828241364061773076795900324e-12 +/- 3.33e-48]"
+    },
+    {
+      "leaves": 8000,
+      "upper": "[6.271736544226618107433719797405862e-18 +/- 4.06e-52]"
+    }
+  ],
+  "elapsed_seconds": 40.971076425999854
+}

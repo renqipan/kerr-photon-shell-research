@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-14",
+  "claim_status": {
+    "local_BV_derivative_kernel": true,
+    "original_BV_tight_whole_domain_enclosure": false,
+    "original_midpoint_functional_tight_whole_domain_enclosure": false,
+    "complete_critical_finite_geometric_cover": true,
+    "critical_cap_precision_claim": false,
+    "all_103_declared_main_domain_complements_have_upper_budgets": true,
+    "stage9_main_quadratures_promoted_to_interval_certificates": false,
+    "stronger_asymptotic_derivative_constants": true,
+    "new_full_single_order_relative_error_rate": false,
+    "research_project_complete": false,
+    "publication_priority_verified": false,
+    "manuscript_included": false
+  },
+  "improved_constants": {
+    "beta": "[0.63245553203367586639977870888654370674391102786 +/- 5.11e-48]",
+    "denominator_C": "[46.080000061035156250000000000000000000000000000 +/- 3.00e-46]",
+    "radial_lower_constant_L": "[0.0040438150554418435101058419347041452841214092165 +/- 6.58e-50]",
+    "radial_constant_improvement": "[23.424278917670356458407706287454164284102227459 +/- 6.30e-46]",
+    "final_event_constant_improvement": "[46.84855783534071291681541257490832856820445492 +/- 2.04e-45]",
+    "sufficient_h0": "2**(-34)/(1+4*sqrt(D))**2",
+    "local_h0_improvement_factor": 67108864,
+    "event_lower_bound": "L/(4*T0*sqrt(rho+h))",
+    "scope": "Improved sufficient asymptotic derivative/tail domain under the stage9 coefficient and angular bounds. Not a finite-area relative error rate or practical-spin accuracy certificate."
+  },
+  "critical_finite_budgets": [
+    {
+      "leaves": 64000,
+      "geometry_lower": "[1.316108297766825173242756750757967e-8 +/- 4.61e-42]",
+      "geometry_upper": "[2.051596856658265228755616658086221e-8 +/- 4.95e-42]",
+      "interval_midpoint_relative_error_upper": "[0.27941794764892004297075813159712723334600210299 +/- 3.44e-48]",
+      "given_stage8_decimal_predictor": "[1.5933357433194195000000000000000000000000000000e-8 +/- 2.52e-56]",
+      "given_predictor_relative_error_upper": "[0.34819407651818925179791225401021878878969092051 +/- 4.15e-48]",
+      "source_lower": "0",
+      "source_upper": "[1.613130281196561456321637210365247e-8 +/- 4.99e-42]",
+      "source_fraction_upper": "1.0000000000000000000000000000000000000000000000"
+    },
+    {
+      "leaves": 128000,
+      "geometry_lower": "[1.422746471552902774799211154095293e-8 +/- 4.82e-42]",
+      "geometry_upper": "[1.901859943159663482470673745028831e-8 +/- 6.65e-42]",
+      "interval_midpoint_relative_error_upper": "[0.16837626421375579721372620982181245452611739542 +/- 3.44e-48]",
+      "given_stage8_decimal_predictor": "[1.5933357433194195000000000000000000000000000000e-8 +/- 2.52e-56]",
+      "given_predictor_relative_error_upper": "[0.21685114390302809142466428461419514020874359457 +/- 2.13e-48]",
+      "source_lower": "0",
+      "source_upper": "[1.277399833081354897674078699793945e-8 +/- 3.62e-42]",
+      "source_fraction_upper": "[0.89784080201379478727429744021621856539043317687 +/- 2.54e-49]"
+    }
+  ],
+  "omissions": {
+    "cases": 103,
+    "leaves": 824000,
+    "all_thin_bounds_below_floating_main_times_1e_8": true,
+    "diagnostic_ratio_median": 3.114693591918814e-06,
+    "diagnostic_ratio_max": 5.977856477001781,
+    "diagnostic_cases_below_one_percent": 80,
+    "diagnostic_cases_below_ten_percent": 91,
+    "scope": "Ratios to floating main quadrature are diagnostics only; broad omitted bounds are retained."
+  },
+  "jets": {
+    "phase_derivative_cases": 24,
+    "local_parameter_boxes": 8,
+    "special_function_derivative_checks": 9,
+    "max_MP80_fivepoint_relative_difference": 1.4593050251604356e-12
+  },
+  "physics": {
+    "polar_ODE_rays": 12,
+    "max_polar_theta_error": 2.3813839788999758e-11,
+    "full_Hamilton_rays": 4,
+    "max_Hamilton_cap_dot_error": 1.908567104358383e-08,
+    "all_event_counts_match": true,
+    "scope": "Independent finite-ray checks; not certificates for untested trajectories or numerical integration over the full screen."
+  },
+  "audit": {
+    "critical_partitions": [
+      {
+        "leaves": 64000,
+        "complete_partition": true,
+        "exact_coordinates": true,
+        "inside_main_predicates_checked": 0,
+        "meanvalue_nonnegative_Carter_boxes_checked": 4668,
+        "positive_sums_checked": true,
+        "thin_upper": "[4.2483542552915889953292347828586580178795655542e-18 +/- 3.90e-65]"
+      },
+      {
+        "leaves": 128000,
+        "complete_partition": true,
+        "exact_coordinates": true,
+        "inside_main_predicates_checked": 0,
+        "meanvalue_nonnegative_Carter_boxes_checked": 6324,
+        "positive_sums_checked": true,
+        "thin_upper": "[4.2483542552915889953292347828586580178795655542e-18 +/- 3.90e-65]"
+      }
+    ],
+    "omitted_domain_cases": 103,
+    "omitted_leaves": 824000,
+    "omitted_main_predicates": 28620,
+    "phase_derivative_cases": 24,
+    "local_derivative_boxes": 8,
+    "independent_polar_ODE_rays": 12,
+    "independent_full_Hamilton_rays": 4,
+    "global_BV_tight_enclosure": false,
+    "full_single_order_asymptotic_error_rate_proved": false,
+    "scope": "Archive, exact partition/predicate and positive-sum audit; not a replay of every interval kernel or a new independent proof of analytic input lemmas."
+  },
+  "remaining_work": [
+    "Tight entire-domain original BV and midpoint functional integrals",
+    "Fold-coordinate event-strip certificate to sharpen the critical budget",
+    "Tighten unresolved complement bounds and certify each main-domain quadrature",
+    "Prove a useful full single-order relative asymptotic remainder rate"
+  ]
+}

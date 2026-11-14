@@ -1,0 +1,61 @@
+{
+  "kappa": "[1.0000000000000000000000000000000000000e-5 +/- 8.10e-44]",
+  "integer_order": 278,
+  "inclination_degree": "[47.05859713512008970300305934554839079 +/- 5.10e-36]",
+  "observer_azimuth_offset": "0",
+  "precision_bits": 128,
+  "leaves": 8000,
+  "function_calls": 15999,
+  "w_censor_log": -119.87507780669549,
+  "censoring_solid_angle_bound": "[9.3208945652889525459017893486604729856e-27 +/- 8.29e-65]",
+  "domain_logx": [
+    -11.512925464971229,
+    1.0986122886691099
+  ],
+  "domain_logw": [
+    -119.87507780669549,
+    -4.605170185987092
+  ],
+  "direct_cap_evaluated": false,
+  "geometry_lower": "0",
+  "geometry_upper": "[4.1169200210327380987414091694280790e-25 +/- 3.74e-60]",
+  "azimuth_average_lower": "0",
+  "azimuth_average_upper": "[6.0552375142913655212973617962976057e-26 +/- 4.94e-61]",
+  "actual_cap_lower": "0",
+  "actual_cap_upper": "[4.1169200210327380987414091694280790e-25 +/- 3.74e-60]",
+  "enclosure_kind": "Outward ball arithmetic plus positive-cell coverage and analytic thin-strip bound",
+  "narrow_error_functional_certificate": false,
+  "scope": "Full eta_c>=0 shell, w<=.01, Ro30, Rs10, both signs; unresolved cells explicitly charged",
+  "status_counts": {
+    "reference_excluded": 1867,
+    "invisible": 2020,
+    "inside_declared_main": 292,
+    "unresolved:Carlson RF endpoint not finite": 75,
+    "unresolved:Outer root needs parameter subdivision": 91,
+    "unresolved:max() iterable argument is empty": 3650,
+    "unresolved:Positive root-after coefficients not certified": 5
+  },
+  "region_budgets": {
+    "main": {
+      "geometry_lower": "0",
+      "geometry_upper": "0",
+      "leaves": 292
+    },
+    "boundary": {
+      "geometry_lower": "0",
+      "geometry_upper": "[9.769442606769905221843398372301720715e-28 +/- 3.06e-65]",
+      "leaves": 99
+    },
+    "outside": {
+      "geometry_lower": "0",
+      "geometry_upper": "[4.0139416327730786680605478775691726e-25 +/- 5.32e-60]",
+      "leaves": 7609
+    }
+  },
+  "evaluation_failures": {
+    "Carlson RF endpoint not finite": 1943,
+    "Outer root needs parameter subdivision": 538,
+    "Positive root-after coefficients not certified": 383,
+    "max() iterable argument is empty": 8956
+  }
+}

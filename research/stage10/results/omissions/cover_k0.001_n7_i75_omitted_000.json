@@ -1,0 +1,74 @@
+{
+  "kappa": "[0.0010000000000000000000000000000000000000 +/- 8.46e-42]",
+  "integer_order": 7,
+  "inclination_degree": "[75.00000000000000000000000000000000000 +/- 2.23e-36]",
+  "observer_azimuth_offset": "0",
+  "precision_bits": 128,
+  "leaves": 8000,
+  "function_calls": 15999,
+  "w_censor_log": -80.0,
+  "censoring_solid_angle_bound": "[4.2483542552915889953292347828586580179e-18 +/- 4.32e-56]",
+  "domain_logx": [
+    -6.907755278983137,
+    1.0986122886691099
+  ],
+  "domain_logw": [
+    -80.0,
+    -4.605170185987092
+  ],
+  "direct_cap_evaluated": false,
+  "geometry_lower": "0",
+  "geometry_upper": "[2.1892612609344667910633870403260271e-5 +/- 5.39e-40]",
+  "azimuth_average_lower": "0",
+  "azimuth_average_upper": "[2.8492427502238539021916035212147355e-6 +/- 6.82e-41]",
+  "actual_cap_lower": "0",
+  "actual_cap_upper": "[2.1892612609344667910633870403260271e-5 +/- 5.39e-40]",
+  "enclosure_kind": "Outward ball arithmetic plus positive-cell coverage and analytic thin-strip bound",
+  "narrow_error_functional_certificate": false,
+  "scope": "Full eta_c>=0 shell, w<=.01, Ro30, Rs10, both signs; unresolved cells explicitly charged",
+  "status_counts": {
+    "unresolved:Carlson RF endpoint not finite": 88,
+    "inside_declared_main": 79,
+    "reference_excluded": 497,
+    "invisible": 1696,
+    "unresolved:Initial phase needs equatorial treatment": 325,
+    "event_excluded": 625,
+    "unresolved:Outer root needs parameter subdivision": 18,
+    "excluded|excluded": 342,
+    "event_boundary|excluded": 466,
+    "no_direct_cap|excluded": 445,
+    "no_direct_cap|event_boundary": 351,
+    "no_direct_cap|no_direct_cap": 86,
+    "event_boundary|no_direct_cap": 202,
+    "excluded|no_direct_cap": 259,
+    "excluded|event_boundary": 128,
+    "unresolved:Positive root-after coefficients not certified": 8,
+    "event_boundary|event_boundary": 554,
+    "visibility_boundary": 1816,
+    "unresolved:Mean-value time chart requires nonnegative Carter box": 15
+  },
+  "region_budgets": {
+    "main": {
+      "geometry_lower": "0",
+      "geometry_upper": "0",
+      "leaves": 79
+    },
+    "boundary": {
+      "geometry_lower": "0",
+      "geometry_upper": "[3.196738395040302752286286481855455451e-7 +/- 9.07e-44]",
+      "leaves": 102
+    },
+    "outside": {
+      "geometry_lower": "0",
+      "geometry_upper": "[2.1572938769836389281149950166079396e-5 +/- 3.10e-40]",
+      "leaves": 7819
+    }
+  },
+  "evaluation_failures": {
+    "Carlson RF endpoint not finite": 564,
+    "Outer root needs parameter subdivision": 135,
+    "Initial phase needs equatorial treatment": 833,
+    "Mean-value time chart requires nonnegative Carter box": 673,
+    "Positive root-after coefficients not certified": 176
+  }
+}

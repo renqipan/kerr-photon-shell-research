@@ -1,0 +1,78 @@
+{
+  "kappa": "[0.0010000000000000000000000000000000000000 +/- 8.46e-42]",
+  "integer_order": 20,
+  "inclination_degree": "[47.05859713512008970300305934554839079 +/- 5.10e-36]",
+  "observer_azimuth_offset": "0",
+  "precision_bits": 128,
+  "leaves": 128000,
+  "function_calls": 255999,
+  "w_censor_log": -80,
+  "censoring_solid_angle_bound": "[4.2483542552915889953292347828586580179e-18 +/- 4.32e-56]",
+  "domain_logx": [
+    -6.907755278983137,
+    1.0986122886691099
+  ],
+  "domain_logw": [
+    -80.0,
+    -4.605170185987092
+  ],
+  "direct_cap_evaluated": true,
+  "geometry_lower": "[1.422746471552902774799211154095293e-8 +/- 4.81e-42]",
+  "geometry_upper": "[1.901859943159663482470673745028831e-8 +/- 6.64e-42]",
+  "azimuth_average_lower": "[3.900522555485834829140058213135330e-10 +/- 3.67e-44]",
+  "azimuth_average_upper": "[1.528729479091084135369639921893207e-9 +/- 6.78e-43]",
+  "actual_cap_lower": "0",
+  "actual_cap_upper": "[1.277399833081354897674078699793945e-8 +/- 3.62e-42]",
+  "enclosure_kind": "Outward ball arithmetic plus positive-cell coverage and analytic thin-strip bound",
+  "narrow_error_functional_certificate": false,
+  "scope": "Full eta_c>=0 shell, w<=.01, Ro30, Rs10, both signs; unresolved cells explicitly charged",
+  "status_counts": {
+    "invisible": 4705,
+    "reference_excluded": 3354,
+    "unresolved:Outer root needs parameter subdivision": 50,
+    "unresolved:Positive root-after coefficients not certified": 60,
+    "event_excluded": 6324,
+    "excluded|excluded": 3865,
+    "unresolved:Carlson RF endpoint not finite": 16,
+    "cap_outside|excluded": 9935,
+    "excluded|cap_outside": 7154,
+    "excluded|cap_unresolved": 2195,
+    "excluded|event_boundary": 5466,
+    "event_boundary|excluded": 7747,
+    "cap_unresolved|excluded": 3110,
+    "event_boundary|event_boundary": 3148,
+    "cap_unresolved|event_boundary": 79,
+    "excluded|cap_boundary": 23579,
+    "event_boundary|cap_outside": 4195,
+    "cap_outside|event_boundary": 4188,
+    "cap_boundary|excluded": 31921,
+    "cap_boundary|event_boundary": 642,
+    "event_boundary|cap_boundary": 652,
+    "event_boundary|cap_unresolved": 79,
+    "visibility_boundary": 5473,
+    "cap_outside|cap_outside": 62,
+    "cap_unresolved|cap_outside": 1
+  },
+  "region_budgets": {
+    "main": {
+      "geometry_lower": "[1.422746471552902774799211154095293e-8 +/- 4.81e-42]",
+      "geometry_upper": "[1.901590117059149780721246600685382e-8 +/- 9.27e-42]",
+      "leaves": 127522
+    },
+    "boundary": {
+      "geometry_lower": "0",
+      "geometry_upper": "[1.7051799553228316541170718543339018275e-13 +/- 9.17e-52]",
+      "leaves": 24
+    },
+    "outside": {
+      "geometry_lower": "0",
+      "geometry_upper": "[2.527738761250479037270740919817179771e-12 +/- 6.40e-49]",
+      "leaves": 454
+    }
+  },
+  "evaluation_failures": {
+    "Carlson RF endpoint not finite": 285,
+    "Outer root needs parameter subdivision": 552,
+    "Positive root-after coefficients not certified": 1653
+  }
+}

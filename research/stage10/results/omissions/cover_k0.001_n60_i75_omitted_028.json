@@ -1,0 +1,60 @@
+{
+  "kappa": "[0.0010000000000000000000000000000000000000 +/- 8.46e-42]",
+  "integer_order": 60,
+  "inclination_degree": "[75.00000000000000000000000000000000000 +/- 2.23e-36]",
+  "observer_azimuth_offset": "0",
+  "precision_bits": 128,
+  "leaves": 8000,
+  "function_calls": 15999,
+  "w_censor_log": -106.49199989959196,
+  "censoring_solid_angle_bound": "[7.5085493304282790256662169303971648858e-24 +/- 7.57e-62]",
+  "domain_logx": [
+    -6.907755278983137,
+    1.0986122886691099
+  ],
+  "domain_logw": [
+    -106.49199989959196,
+    -4.605170185987092
+  ],
+  "direct_cap_evaluated": false,
+  "geometry_lower": "0",
+  "geometry_upper": "[7.65059689233636267620795041891440895e-24 +/- 1.82e-60]",
+  "azimuth_average_lower": "0",
+  "azimuth_average_upper": "[7.526635387733737852096533860587953876e-24 +/- 4.94e-61]",
+  "actual_cap_lower": "0",
+  "actual_cap_upper": "[7.65059689233636267620795041891440895e-24 +/- 1.82e-60]",
+  "enclosure_kind": "Outward ball arithmetic plus positive-cell coverage and analytic thin-strip bound",
+  "narrow_error_functional_certificate": false,
+  "scope": "Full eta_c>=0 shell, w<=.01, Ro30, Rs10, both signs; unresolved cells explicitly charged",
+  "status_counts": {
+    "inside_declared_main": 98,
+    "reference_excluded": 1875,
+    "invisible": 1625,
+    "unresolved:Carlson RF endpoint not finite": 120,
+    "unresolved:Outer root needs parameter subdivision": 47,
+    "unresolved:max() iterable argument is empty": 4235
+  },
+  "region_budgets": {
+    "main": {
+      "geometry_lower": "0",
+      "geometry_upper": "0",
+      "leaves": 98
+    },
+    "boundary": {
+      "geometry_lower": "0",
+      "geometry_upper": "[1.7836247709696357708933010985615075556e-28 +/- 3.23e-66]",
+      "leaves": 175
+    },
+    "outside": {
+      "geometry_lower": "0",
+      "geometry_upper": "[1.4186919943098668696464415840738791e-25 +/- 3.75e-60]",
+      "leaves": 7727
+    }
+  },
+  "evaluation_failures": {
+    "Carlson RF endpoint not finite": 1520,
+    "Outer root needs parameter subdivision": 611,
+    "Positive root-after coefficients not certified": 309,
+    "max() iterable argument is empty": 9961
+  }
+}
