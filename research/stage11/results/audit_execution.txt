@@ -1,0 +1,48 @@
+{
+  "main_domains": 103,
+  "main_strips": 210944,
+  "critical_refined_strips": 32768,
+  "excluded_rectangles": 441014,
+  "charged_rectangles_retained": 40848,
+  "normalized_monotonicity_covers": [
+    {
+      "boxes": 131,
+      "rho_leaves": 9731,
+      "positive_normalized_derivatives_replayed": true
+    },
+    {
+      "boxes": 129,
+      "rho_leaves": 14785,
+      "positive_normalized_derivatives_replayed": true
+    },
+    {
+      "boxes": 162,
+      "rho_leaves": 24802,
+      "positive_normalized_derivatives_replayed": true
+    },
+    {
+      "boxes": 512,
+      "rho_leaves": 33884,
+      "positive_normalized_derivatives_replayed": true
+    },
+    {
+      "boxes": 512,
+      "rho_leaves": 39493,
+      "positive_normalized_derivatives_replayed": true
+    },
+    {
+      "boxes": 513,
+      "rho_leaves": 49604,
+      "positive_normalized_derivatives_replayed": true
+    }
+  ],
+  "BV_tiles": 32,
+  "BV_cells": 27404,
+  "BV_root_trials": 27404,
+  "additional_sharp_charts": 20,
+  "independent_MP80_cases": 24,
+  "independent_polar_ODE_rays": 12,
+  "independent_full_Hamilton_rays": 4,
+  "hashes_checked": true,
+  "limitation": "Complete retained dyadic BV partitions, event trial inequalities, stored exclusion inequalities, sums, hashes and normalized derivative replay. Does not independently replay every finite Kerr/BV jet or prove the analytic Kerr formulas."
+}

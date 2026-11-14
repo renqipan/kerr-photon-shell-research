@@ -1,0 +1,30 @@
+{
+  "case_index": 17,
+  "chart_bins": 16384,
+  "tile": 27,
+  "tiles": 32,
+  "y_low_hex": "0x1.b000000000000p-1",
+  "y_high_hex": "0x1.c000000000000p-1",
+  "cells": 194,
+  "evaluations": 352,
+  "BV_lower": "[3.6450040888933456098540368805214009761961335697e-17 +/- 7.28e-65]",
+  "BV_upper": "[1.3764336372047611452592038580400850108997412066e-14 +/- 4.50e-61]",
+  "average_lower": "[4.6800284320268376096465070998172211536036968479e-18 +/- 4.82e-65]",
+  "average_upper": "[5.6978268037968730490385649651581349004521998006e-17 +/- 2.92e-65]",
+  "tolerance": "[9.3750000000000000000000000000000000000000000000e-13 +/- 2.10e-60]",
+  "tolerance_attained": true,
+  "all_leaf_cells_certified": true,
+  "radial_mapping": "tangent",
+  "radial_relative_tolerance": ".02",
+  "radial_evaluation_budget": 500,
+  "radial_second_absolute_tolerance": ".0001",
+  "failed_trials_subdivided": {
+    "No relative sign-changing root bracket": 4,
+    "Radial jet integral not finite/real": 8,
+    "Selected fold branch endpoints do not bracket all roots": 9,
+    "Direct event derivative not strictly negative": 87,
+    "Event derivative not negative": 50
+  },
+  "elapsed_seconds": 187.89461490699978,
+  "scope": "Original mid plus both signed-variation terms on the complete declared label tile; cap support outside [.25,.75] separately certified."
+}

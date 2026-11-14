@@ -1,0 +1,6 @@
+BV progress 8 added 250 leaves 250 seconds 121.4
+BV progress 8 added 500 leaves 500 seconds 201.8
+BV progress 8 added 750 leaves 750 seconds 296.3
+BV progress 8 added 1000 leaves 1000 seconds 401.1
+BV tile 8 cells 1056 bounds [3.0419033253102831362629440703493344244634499772e-12 +/- 5.57e-60] [7.2298052788763160700225878078765721218254030190e-12 +/- 2.36e-59] seconds 425.3
+BV progress 9 added 250 leaves 250 seconds 233.1

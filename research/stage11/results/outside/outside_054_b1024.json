@@ -1,0 +1,15 @@
+{
+  "case_index": 54,
+  "chart_bins": 1024,
+  "main_area_lower": "[4.0970689418208351056210625661242081853925908819e-17 +/- 3.81e-64]",
+  "main_area_upper": "[9.2486277064254658146196634623321371522275695436e-6 +/- 4.60e-53]",
+  "outside_verified_rectangles_upper": "0",
+  "omitted_domain_upper": "[1.12925902689801848228271509985250570e-24 +/- 5.12e-60]",
+  "full_area_lower": "[4.0970689418208351056210625661242081853925908819e-17 +/- 3.81e-64]",
+  "full_area_upper": "[9.2486277064254658157489224892301556345102846434e-6 +/- 1.13e-53]",
+  "excluded_boxes": 2368,
+  "charged_boxes": 0,
+  "failures": {},
+  "elapsed_seconds": 4.31668804400033,
+  "scope": "Full declared-main interval: validated event strips plus all outside-rectangle regions excluded by finite-time monotonicity or explicitly charged. Old complement gives whole-shell bound."
+}

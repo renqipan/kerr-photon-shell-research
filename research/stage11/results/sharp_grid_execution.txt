@@ -1,0 +1,371 @@
+chart 0 256 1024 seconds 68.2
+chart 0 512 1024 seconds 121.9
+chart 0 768 1024 seconds 157.5
+{
+  "case_index": 0,
+  "scene": {
+    "kappa": "0.001",
+    "n": "7.0",
+    "observer": "75",
+    "nu": "0.0",
+    "scaled_n": "0.7000000000000002",
+    "coordinate_nodes": "40.0",
+    "t_nodes": "20.0",
+    "radial_order": "160.0",
+    "main_area": "4.917288594657485e-06",
+    "azimuth_average": "1.8748747388505095e-07",
+    "average_fraction": "0.0381282225510928",
+    "q0_min": "0.09196313397496736",
+    "q0_max": "0.9080368769603877",
+    "minimum_minus_event_derivative": "0.5374579222446465",
+    "scaled_residual": "2.5757174171303635e-15",
+    "max_sampled_w": "0.009626198915716836",
+    "coordinate_low": "0.20000000000000004",
+    "coordinate_high": "72.0",
+    "coordinate_chart": "X"
+  },
+  "bins": 1024,
+  "sharp_derivatives": true,
+  "strips": 2048,
+  "certified_strips": 1848,
+  "fallback_strips": 200,
+  "label_low_hex": "-0x1.9c041f7ed8d33p+0",
+  "label_high_hex": "0x1.11b4e5cf4573fp+2",
+  "chart_area_lower": "[2.8126143528088138582673362147871786735822532731e-6 +/- 4.03e-54]",
+  "chart_area_upper": "[8.2334303919987851464729296150562419057657914197e-6 +/- 3.17e-53]",
+  "label_rounding_collar_upper": "[1.7811414826364090698700131923904087081432888589e-21 +/- 3.66e-68]",
+  "main_area_lower": "[2.8126143528088138582673362147871786735822532731e-6 +/- 4.03e-54]",
+  "main_area_upper": null,
+  "elapsed_seconds": 198.1377141760022,
+  "scope": "Validated event-component interval quadrature; fallback boxes retained. A separate residual-main cover is required to exclude or charge additional event components. No source BV certificate."
+}
+chart 1 256 1024 seconds 34.2
+chart 1 512 1024 seconds 77.0
+chart 1 768 1024 seconds 137.2
+{
+  "case_index": 1,
+  "scene": {
+    "kappa": "0.001",
+    "n": "7.0",
+    "observer": "85",
+    "nu": "0.0",
+    "scaled_n": "0.7000000000000002",
+    "coordinate_nodes": "40.0",
+    "t_nodes": "20.0",
+    "radial_order": "160.0",
+    "main_area": "4.585709897859057e-06",
+    "azimuth_average": "1.746794100013627e-07",
+    "average_fraction": "0.03809211962643248",
+    "q0_min": "0.030619358727429602",
+    "q0_max": "0.969380642439325",
+    "minimum_minus_event_derivative": "0.537468144558534",
+    "scaled_residual": "7.105427357601003e-16",
+    "max_sampled_w": "0.009142987437603941",
+    "coordinate_low": "0.20000000000000004",
+    "coordinate_high": "72.0",
+    "coordinate_chart": "X"
+  },
+  "bins": 1024,
+  "sharp_derivatives": true,
+  "strips": 2048,
+  "certified_strips": 1849,
+  "fallback_strips": 199,
+  "label_low_hex": "-0x1.9c041f7ed8d33p+0",
+  "label_high_hex": "0x1.11b4e5cf4573fp+2",
+  "chart_area_lower": "[2.6389458630957674727062839131279172271292565214e-6 +/- 3.00e-54]",
+  "chart_area_upper": "[7.6657120412104159520396721794199626383545675333e-6 +/- 7.61e-54]",
+  "label_rounding_collar_upper": "[1.6393822683030882879770198611029869050430675054e-21 +/- 7.87e-69]",
+  "main_area_lower": "[2.6389458630957674727062839131279172271292565214e-6 +/- 3.00e-54]",
+  "main_area_upper": null,
+  "elapsed_seconds": 189.99857910599894,
+  "scope": "Validated event-component interval quadrature; fallback boxes retained. A separate residual-main cover is required to exclude or charge additional event components. No source BV certificate."
+}
+chart 2 256 1024 seconds 42.8
+chart 2 512 1024 seconds 69.3
+chart 2 768 1024 seconds 98.6
+{
+  "case_index": 2,
+  "scene": {
+    "kappa": "0.001",
+    "n": "7.0",
+    "observer": "critical",
+    "nu": "-0.5",
+    "scaled_n": "0.7000000000000002",
+    "coordinate_nodes": "40.0",
+    "t_nodes": "20.0",
+    "radial_order": "160.0",
+    "main_area": "8.454952050765507e-06",
+    "azimuth_average": "3.061894371079423e-07",
+    "average_fraction": "0.0362142133118567",
+    "q0_min": "0.2967353197730498",
+    "q0_max": "0.7032658270120131",
+    "minimum_minus_event_derivative": "0.6411374596733148",
+    "scaled_residual": "1.462570951114014e-13",
+    "max_sampled_w": "0.008653287547141553",
+    "coordinate_low": "0.0",
+    "coordinate_high": "24.0",
+    "coordinate_chart": "Z"
+  },
+  "bins": 1024,
+  "sharp_derivatives": true,
+  "strips": 2048,
+  "certified_strips": 1464,
+  "fallback_strips": 584,
+  "label_low_hex": "0x0.0p+0",
+  "label_high_hex": "0x1.8000000000000p+4",
+  "chart_area_lower": "[3.1415556623003055335966730132580148300702564397e-6 +/- 4.89e-53]",
+  "chart_area_upper": "[3.2099767479307260804107168377132792979144427330e-5 +/- 1.73e-52]",
+  "label_rounding_collar_upper": "0",
+  "main_area_lower": "[3.1415556623003055335966730132580148300702564397e-6 +/- 4.89e-53]",
+  "main_area_upper": null,
+  "elapsed_seconds": 122.50234403099967,
+  "scope": "Validated event-component interval quadrature; fallback boxes retained. A separate residual-main cover is required to exclude or charge additional event components. No source BV certificate."
+}
+chart 3 256 1024 seconds 32.7
+chart 3 512 1024 seconds 68.5
+chart 3 768 1024 seconds 99.7
+{
+  "case_index": 3,
+  "scene": {
+    "kappa": "0.001",
+    "n": "7.0",
+    "observer": "critical",
+    "nu": "0.0",
+    "scaled_n": "0.7000000000000002",
+    "coordinate_nodes": "40.0",
+    "t_nodes": "20.0",
+    "radial_order": "160.0",
+    "main_area": "8.80739667306941e-06",
+    "azimuth_average": "3.2079228789367655e-07",
+    "average_fraction": "0.03642305437139795",
+    "q0_min": "0.2949577315121814",
+    "q0_max": "0.7050434340663135",
+    "minimum_minus_event_derivative": "0.6429777605862528",
+    "scaled_residual": "2.0566787193803002e-13",
+    "max_sampled_w": "0.009193649603566952",
+    "coordinate_low": "0.0",
+    "coordinate_high": "24.0",
+    "coordinate_chart": "Z"
+  },
+  "bins": 1024,
+  "sharp_derivatives": true,
+  "strips": 2048,
+  "certified_strips": 1422,
+  "fallback_strips": 626,
+  "label_low_hex": "0x0.0p+0",
+  "label_high_hex": "0x1.8000000000000p+4",
+  "chart_area_lower": "[3.0262575818491444515130901421756280620475919658e-6 +/- 1.95e-53]",
+  "chart_area_upper": "[3.5467889718154160366997315523035161966997206554e-5 +/- 5.85e-53]",
+  "label_rounding_collar_upper": "0",
+  "main_area_lower": "[3.0262575818491444515130901421756280620475919658e-6 +/- 1.95e-53]",
+  "main_area_upper": null,
+  "elapsed_seconds": 131.37565225599974,
+  "scope": "Validated event-component interval quadrature; fallback boxes retained. A separate residual-main cover is required to exclude or charge additional event components. No source BV certificate."
+}
+chart 4 256 1024 seconds 31.9
+chart 4 512 1024 seconds 59.3
+chart 4 768 1024 seconds 90.2
+{
+  "case_index": 4,
+  "scene": {
+    "kappa": "0.001",
+    "n": "7.0",
+    "observer": "critical",
+    "nu": "0.5",
+    "scaled_n": "0.7000000000000002",
+    "coordinate_nodes": "40.0",
+    "t_nodes": "20.0",
+    "radial_order": "160.0",
+    "main_area": "9.16349158006639e-06",
+    "azimuth_average": "3.356750357149462e-07",
+    "average_fraction": "0.03663178306892864",
+    "q0_min": "0.2931751182907894",
+    "q0_max": "0.706826065943067",
+    "minimum_minus_event_derivative": "0.644815531697135",
+    "scaled_residual": "2.852112043670378e-13",
+    "max_sampled_w": "0.009710442897198312",
+    "coordinate_low": "0.0",
+    "coordinate_high": "24.0",
+    "coordinate_chart": "Z"
+  },
+  "bins": 1024,
+  "sharp_derivatives": true,
+  "strips": 2048,
+  "certified_strips": 1385,
+  "fallback_strips": 663,
+  "label_low_hex": "0x0.0p+0",
+  "label_high_hex": "0x1.8000000000000p+4",
+  "chart_area_lower": "[2.9301970871622837942437899958753660559369123534e-6 +/- 5.00e-53]",
+  "chart_area_upper": "[3.6364738712293973128575482326259766010974752468e-5 +/- 3.53e-52]",
+  "label_rounding_collar_upper": "0",
+  "main_area_lower": "[2.9301970871622837942437899958753660559369123534e-6 +/- 5.00e-53]",
+  "main_area_upper": null,
+  "elapsed_seconds": 125.21847843700016,
+  "scope": "Validated event-component interval quadrature; fallback boxes retained. A separate residual-main cover is required to exclude or charge additional event components. No source BV certificate."
+}
+chart 5 256 1024 seconds 40.4
+chart 5 512 1024 seconds 69.4
+chart 5 768 1024 seconds 112.0
+{
+  "case_index": 5,
+  "scene": {
+    "kappa": "0.001",
+    "n": "12",
+    "observer": "50",
+    "nu": "0.0",
+    "scaled_n": "1.2000000000000002",
+    "coordinate_nodes": "40",
+    "t_nodes": "20",
+    "radial_order": "160",
+    "main_area": "3.0951042825737243e-07",
+    "azimuth_average": "1.194937128261998e-08",
+    "average_fraction": "0.03860733013067824",
+    "q0_min": "0.24820337852355506",
+    "q0_max": "0.7517966214860903",
+    "minimum_minus_event_derivative": "0.5374423398065634",
+    "scaled_residual": "7.105427357601003e-16",
+    "max_sampled_w": "0.0010441219177570239",
+    "coordinate_low": "0.3661189130428354",
+    "coordinate_high": "72.0",
+    "coordinate_chart": "X"
+  },
+  "bins": 1024,
+  "sharp_derivatives": true,
+  "strips": 2048,
+  "certified_strips": 2046,
+  "fallback_strips": 2,
+  "label_low_hex": "-0x1.013a61f8b74fep+0",
+  "label_high_hex": "0x1.11b4e5cf4573fp+2",
+  "chart_area_lower": "[2.9527563321313868070389182025957311317775000881e-7 +/- 1.45e-54]",
+  "chart_area_upper": "[4.0079286020337013832825910577081930082902991990e-7 +/- 1.26e-54]",
+  "label_rounding_collar_upper": "[1.5355184427115143801835270763697026403439900911e-21 +/- 1.48e-68]",
+  "main_area_lower": "[2.9527563321313868070389182025957311317775000881e-7 +/- 1.45e-54]",
+  "main_area_upper": null,
+  "elapsed_seconds": 142.11970338699757,
+  "scope": "Validated event-component interval quadrature; fallback boxes retained. A separate residual-main cover is required to exclude or charge additional event components. No source BV certificate."
+}
+chart 6 256 1024 seconds 36.5
+chart 6 512 1024 seconds 65.9
+chart 6 768 1024 seconds 96.5
+{
+  "case_index": 6,
+  "scene": {
+    "kappa": "0.001",
+    "n": "12.0",
+    "observer": "60",
+    "nu": "0.0",
+    "scaled_n": "1.2000000000000002",
+    "coordinate_nodes": "40.0",
+    "t_nodes": "20.0",
+    "radial_order": "160.0",
+    "main_area": "2.921609866986215e-07",
+    "azimuth_average": "1.156771294325252e-08",
+    "average_fraction": "0.039593626356366284",
+    "q0_min": "0.18482956204930273",
+    "q0_max": "0.8151704379553104",
+    "minimum_minus_event_derivative": "0.5375613451271465",
+    "scaled_residual": "7.105427357601003e-16",
+    "max_sampled_w": "0.0009872143123512056",
+    "coordinate_low": "0.20000000000000004",
+    "coordinate_high": "72.0",
+    "coordinate_chart": "X"
+  },
+  "bins": 1024,
+  "sharp_derivatives": true,
+  "strips": 2048,
+  "certified_strips": 1884,
+  "fallback_strips": 164,
+  "label_low_hex": "-0x1.9c041f7ed8d33p+0",
+  "label_high_hex": "0x1.11b4e5cf4573fp+2",
+  "chart_area_lower": "[1.6365503287836832114227393059968155230605578798e-7 +/- 2.49e-54]",
+  "chart_area_upper": "[5.6119941325611787893774275088870321993276651558e-6 +/- 3.94e-53]",
+  "label_rounding_collar_upper": "[2.7659402428517118476297121141091650299110422708e-21 +/- 2.06e-69]",
+  "main_area_lower": "[1.6365503287836832114227393059968155230605578798e-7 +/- 2.49e-54]",
+  "main_area_upper": null,
+  "elapsed_seconds": 127.0457244399986,
+  "scope": "Validated event-component interval quadrature; fallback boxes retained. A separate residual-main cover is required to exclude or charge additional event components. No source BV certificate."
+}
+chart 7 256 1024 seconds 37.2
+chart 7 512 1024 seconds 68.1
+chart 7 768 1024 seconds 97.2
+{
+  "case_index": 7,
+  "scene": {
+    "kappa": "0.001",
+    "n": "12.0",
+    "observer": "75",
+    "nu": "0.0",
+    "scaled_n": "1.2000000000000002",
+    "coordinate_nodes": "40.0",
+    "t_nodes": "20.0",
+    "radial_order": "160.0",
+    "main_area": "2.1011027478984367e-07",
+    "azimuth_average": "8.302861709608033e-09",
+    "average_fraction": "0.03951668578755948",
+    "q0_min": "0.09196309623977306",
+    "q0_max": "0.908036903761225",
+    "minimum_minus_event_derivative": "0.5375613484416091",
+    "scaled_residual": "8.881784197001254e-16",
+    "max_sampled_w": "0.0009314847259836941",
+    "coordinate_low": "0.20000000000000004",
+    "coordinate_high": "72.0",
+    "coordinate_chart": "X"
+  },
+  "bins": 1024,
+  "sharp_derivatives": true,
+  "strips": 2048,
+  "certified_strips": 1885,
+  "fallback_strips": 163,
+  "label_low_hex": "-0x1.9c041f7ed8d33p+0",
+  "label_high_hex": "0x1.11b4e5cf4573fp+2",
+  "chart_area_lower": "[1.2198668257296192997814055876978971566703788252e-7 +/- 2.65e-54]",
+  "chart_area_upper": "[3.7401601139045671387151397906918711731616591949e-6 +/- 1.34e-53]",
+  "label_rounding_collar_upper": "[1.7811414826364090698700131923904087081432888589e-21 +/- 3.66e-68]",
+  "main_area_lower": "[1.2198668257296192997814055876978971566703788252e-7 +/- 2.65e-54]",
+  "main_area_upper": null,
+  "elapsed_seconds": 127.04696986899944,
+  "scope": "Validated event-component interval quadrature; fallback boxes retained. A separate residual-main cover is required to exclude or charge additional event components. No source BV certificate."
+}
+chart 8 256 1024 seconds 49.8
+chart 8 512 1024 seconds 80.3
+chart 8 768 1024 seconds 110.9
+{
+  "case_index": 8,
+  "scene": {
+    "kappa": "0.001",
+    "n": "12.0",
+    "observer": "85",
+    "nu": "0.0",
+    "scaled_n": "1.2000000000000002",
+    "coordinate_nodes": "40.0",
+    "t_nodes": "20.0",
+    "radial_order": "160.0",
+    "main_area": "1.9575655289163385e-07",
+    "azimuth_average": "7.733358963217878e-09",
+    "average_fraction": "0.039504981309611026",
+    "q0_min": "0.030619347892359483",
+    "q0_max": "0.9693806521077468",
+    "minimum_minus_event_derivative": "0.5375613503466877",
+    "scaled_residual": "1.0658141036401504e-15",
+    "max_sampled_w": "0.000899377911341658",
+    "coordinate_low": "0.20000000000000004",
+    "coordinate_high": "72.0",
+    "coordinate_chart": "X"
+  },
+  "bins": 1024,
+  "sharp_derivatives": true,
+  "strips": 2048,
+  "certified_strips": 1886,
+  "fallback_strips": 162,
+  "label_low_hex": "-0x1.9c041f7ed8d33p+0",
+  "label_high_hex": "0x1.11b4e5cf4573fp+2",
+  "chart_area_lower": "[1.1472788948801568665400217378725188777124215333e-7 +/- 1.44e-54]",
+  "chart_area_upper": "[3.4330505499806685792226917191285790395988905972e-6 +/- 9.85e-54]",
+  "label_rounding_collar_upper": "[1.6393822683030882879770198611029869050430675054e-21 +/- 7.87e-69]",
+  "main_area_lower": "[1.1472788948801568665400217378725188777124215333e-7 +/- 1.44e-54]",
+  "main_area_upper": null,
+  "elapsed_seconds": 136.37202067300314,
+  "scope": "Validated event-component interval quadrature; fallback boxes retained. A separate residual-main cover is required to exclude or charge additional event components. No source BV certificate."
+}
+chart 9 256 1024 seconds 45.2
+chart 9 512 1024 seconds 77.9

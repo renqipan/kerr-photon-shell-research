@@ -1,0 +1,26 @@
+{
+  "case_index": 17,
+  "chart_bins": 16384,
+  "tile": 3,
+  "tiles": 32,
+  "y_low_hex": "0x1.8000000000000p-4",
+  "y_high_hex": "0x1.0000000000000p-3",
+  "cells": 1800,
+  "evaluations": 3594,
+  "BV_lower": "[1.0665284635346504762983764203541990391629438652e-11 +/- 3.06e-58]",
+  "BV_upper": "[1.2810675743580479868323877588166732046375790373e-11 +/- 4.46e-58]",
+  "average_lower": "[7.4423439312688864755271529738411828702737693595e-11 +/- 4.30e-58]",
+  "average_upper": "[1.1050446456870256663845019132978025888647266587e-10 +/- 2.80e-57]",
+  "tolerance": "[3.1250000000000000000000000000000000000000000000e-13 +/- 3.88e-61]",
+  "tolerance_attained": false,
+  "all_leaf_cells_certified": true,
+  "failed_trials_subdivided": {
+    "Direct event derivative not strictly negative": 117,
+    "Selected fold branch endpoints do not bracket all roots": 6,
+    "leading term in denominator is not nonzero": 1,
+    "Outer root needs parameter subdivision": 13,
+    "Positive root-after coefficients not certified": 3
+  },
+  "elapsed_seconds": 996.005573344999,
+  "scope": "Original mid plus both signed-variation terms on the complete declared label tile; cap support outside [.25,.75] separately certified."
+}

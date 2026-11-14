@@ -1,0 +1,309 @@
+{
+  "stage": 11,
+  "model": {
+    "observer_radius": 30,
+    "source_radius": 10,
+    "cap_radius": ".4",
+    "common_width": ".01"
+  },
+  "claims": {
+    "original_BV_global_declared_domain_enclosure": true,
+    "whole_shell_BV_functional": false,
+    "exact_critical_complete_geometric_budget": true,
+    "all_103_main_domains_have_complete_interval_covers": true,
+    "all_103_complements_have_upper_budgets": true,
+    "all_103_intervals_are_narrow": false,
+    "finite_parameter_derivative_bounds": true,
+    "new_full_single_order_asymptotic_remainder_rate": false,
+    "manuscript_included": false
+  },
+  "critical": {
+    "case_index": 17,
+    "kappa": "0.001",
+    "n": "20.0",
+    "observer": "critical",
+    "nu": "0.0",
+    "scaled_n": "2.0000000000000004",
+    "main_lower": "[1.5948455858265804786384751819098499326556316406e-8 +/- 1.82e-55]",
+    "main_upper": "[1.6095650072928413023796689378862866056777563610e-8 +/- 1.34e-55]",
+    "complement_upper": "[2.9966995149205026372723761362859674476145865563e-16 +/- 1.25e-63]",
+    "full_lower": "[1.5948455858265804786384751819098499326556316406e-8 +/- 1.82e-55]",
+    "full_upper": "[1.6095650372598364515846953106100479685374308372e-8 +/- 4.03e-55]",
+    "midpoint": "[1.6022053115432084651115852462599489505965312389e-8 +/- 3.23e-55]",
+    "midpoint_relative_error_upper": "[0.0045934972650535421139083123861113121259208342933 +/- 4.16e-50]",
+    "main_source": "outside/outside_017_b16384.json",
+    "main_lower_source": "outside/outside_017_b16384.json",
+    "complement_source": "tails/tail_017_p256.json",
+    "true_relative_error_for_midpoint_upper": "[0.0046146948532409611257428679013596098039063107212 +/- 1.86e-50]",
+    "old_complement_upper": "[5.5823543829100375803024099337423695e-14 +/- 8.43e-49]",
+    "complement_improvement_factor": 186.2834213145367,
+    "diagnostic_old_float_main": "1.6021951243238098e-08"
+  },
+  "BV": {
+    "case_index": 17,
+    "original_functional": true,
+    "all_32_tiles_certified": true,
+    "selected_tiles": [
+      "bv/bv_017_tile000_of32.json",
+      "bv/bv_017_tile001_of32.json",
+      "bv/bv_017_tile002_of32.json",
+      "bv/bv_017_tile003_of32.json",
+      "bv/bv_017_tile004_of32.json",
+      "bv/bv_017_tile005_of32.json",
+      "bv/bv_017_tile006_of32.json",
+      "bv/bv_017_tile007_of32.json",
+      "bv/bv_017_tile008_of32_refined.json",
+      "bv/bv_017_tile009_of32_refined.json",
+      "bv/bv_017_tile010_of32_refined.json",
+      "bv/bv_017_tile011_of32_refined.json",
+      "bv/bv_017_tile012_of32_refined.json",
+      "bv/bv_017_tile013_of32_coarse.json",
+      "bv/bv_017_tile014_of32_fast.json",
+      "bv/bv_017_tile015_of32_coarse.json",
+      "bv/bv_017_tile016_of32_fast.json",
+      "bv/bv_017_tile017_of32_fast.json",
+      "bv/bv_017_tile018_of32_fast.json",
+      "bv/bv_017_tile019_of32_fast.json",
+      "bv/bv_017_tile020_of32_fast.json",
+      "bv/bv_017_tile021_of32_fast.json",
+      "bv/bv_017_tile022_of32_fast.json",
+      "bv/bv_017_tile023_of32_fast.json",
+      "bv/bv_017_tile024_of32_fast.json",
+      "bv/bv_017_tile025_of32_fast.json",
+      "bv/bv_017_tile026_of32_fast.json",
+      "bv/bv_017_tile027_of32_fast.json",
+      "bv/bv_017_tile028_of32_fast.json",
+      "bv/bv_017_tile029_of32_fast.json",
+      "bv/bv_017_tile030_of32_fast.json",
+      "bv/bv_017_tile031_of32_fast.json"
+    ],
+    "cells": 27404,
+    "BV_lower": "[8.3887220695336299762749658947795147423317661964e-11 +/- 2.88e-58]",
+    "BV_upper": "[1.0340278592316442876699939614138214041894426877e-10 +/- 1.89e-57]",
+    "midpoint_relative_enclosure_width": "[0.10419971455060196667466884294578529198259979141 +/- 2.15e-48]",
+    "average_lower": "[5.2877200215286833985676920752469983512178202812e-10 +/- 4.08e-57]",
+    "average_upper": "[7.1958114920742401355296935077719104449841940747e-10 +/- 3.78e-57]",
+    "source_lower": "[4.2536921622970391108976981138331769470283775936e-10 +/- 4.44e-57]",
+    "source_upper": "[8.2298423480053993437023247415618681351410843769e-10 +/- 3.75e-57]",
+    "source_fraction_lower": "[0.026427587974566286771128038711249794070011231468 +/- 1.48e-49]",
+    "source_fraction_upper": "[0.051602753402236220148384853779378020358395258286 +/- 4.32e-49]",
+    "phase_averaging_error_over_geometry_upper": "[0.0064835609692942517362387537487222656200384599410 +/- 2.35e-50]",
+    "phase_averaging_error_over_average_upper": "[0.19555268717361214243003581433725368170633089733 +/- 1.87e-48]",
+    "positive_source_lower": true,
+    "tolerance_attained_tiles": 21,
+    "limitation": "Original functional on the complete declared near-branch main domain, not the entire shell functional. The whole-shell selected-source bound charges every complementary ray by its geometric upper bound. No midpoint functional or new asymptotic remainder rate is certified."
+  },
+  "grid": {
+    "cases": 103,
+    "positive_lower_bounds": 103,
+    "midpoint_relative_error_below_1_percent": 1,
+    "midpoint_relative_error_below_10_percent": 8,
+    "complements_improved": 71,
+    "previously_wide_complements": 12,
+    "previously_wide_complements_improved": 12,
+    "widest_remaining_complement_over_positive_main_lower": 3.067678687411153
+  },
+  "kernel_validation": {
+    "cases": 24,
+    "all_passed": true,
+    "practical_lower_over_direct_derivative_range": [
+      0.9235386517830193,
+      0.9592729955911636
+    ],
+    "max_phase_derivative_midpoint_relative_difference": 0.0004913480534361296
+  },
+  "independent_physics": {
+    "polar_ODE_rays": 12,
+    "max_polar_theta_error": 2.3813839788999758e-11,
+    "full_Hamilton_rays": 4,
+    "max_Hamilton_cap_dot_error": 1.908567104358383e-08,
+    "all_event_counts_match": true,
+    "scope": "Independent finite-ray checks; not certificates for untested trajectories or numerical integration over the full screen."
+  },
+  "tiny_width_validation": {
+    "cases": 15,
+    "all_passed": true,
+    "records": [
+      {
+        "case_index": 62,
+        "coordinate": 1.26,
+        "x": 0.0005848401930352104,
+        "w": 1.4568811587455344e-13,
+        "time_ball": "[337.16210094937145580367664318590 +/- 6.88e-30]",
+        "MP80_real_integral": "337.162100949371455803676643185895282900758372636285200944634324752369157436",
+        "rho_ball": "[3.1168696864984953938811788196645e-7 +/- 3.29e-39]",
+        "MP80_scaled_root": "0.000000311686968649849539388117881966451814877050162854866586565706361782038521106",
+        "contained": true
+      },
+      {
+        "case_index": 62,
+        "coordinate": 4.0,
+        "x": 0.0018566355334451124,
+        "w": 4.023550217420329e-17,
+        "time_ball": "[336.84748315162490667888266188214 +/- 2.41e-30]",
+        "MP80_real_integral": "336.847483151624906678882661882139523429093267577037180143938024413113839738",
+        "rho_ball": "[6.2969918174712463868989452469751e-9 +/- 7.79e-41]",
+        "MP80_scaled_root": "0.00000000629699181747124638689894524697507174076888454093901242402146243655546772036",
+        "contained": true
+      },
+      {
+        "case_index": 62,
+        "coordinate": 20.0,
+        "x": 0.009283177667225561,
+        "w": 2.9227554554400424e-31,
+        "time_ball": "[335.19102290399155809532374607478 +/- 5.23e-30]",
+        "MP80_real_integral": "335.191022903991558095323746074775938625430590195443596593686928034832458237",
+        "rho_ball": "[5.4184130039481067187571171840019e-16 +/- 3.12e-48]",
+        "MP80_scaled_root": "0.000000000000000541841300394810671875711718400191750544830545330773178816673196667093175357",
+        "contained": true
+      },
+      {
+        "case_index": 65,
+        "coordinate": 1.26,
+        "x": 0.0006035789838499015,
+        "w": 1.4256680189818487e-13,
+        "time_ball": "[336.87477391103524912713636669178 +/- 4.07e-30]",
+        "MP80_real_integral": "336.874773911035249127136366691779074437568265706774019681316100101523857536",
+        "rho_ball": "[3.1307780367240934842763844815315e-7 +/- 4.88e-39]",
+        "MP80_scaled_root": "0.000000313077803672409348427638448153151712969963698013616799691326509921928549502",
+        "contained": true
+      },
+      {
+        "case_index": 65,
+        "coordinate": 4.0,
+        "x": 0.0013289745248946004,
+        "w": 1.5063826497831914e-15,
+        "time_ball": "[336.69671770830294466192432163429 +/- 2.53e-30]",
+        "MP80_real_integral": "336.696717708302944661924321634290752366522950508415917698181983829430870767",
+        "rho_ball": "[3.8022452418237116445473044834617e-8 +/- 6.76e-40]",
+        "MP80_scaled_root": "0.0000000380224524182371164454730448346164935959776284478214684732396223449501079567",
+        "contained": true
+      },
+      {
+        "case_index": 65,
+        "coordinate": 20.0,
+        "x": 0.022958597927267264,
+        "w": 1.564585790574542e-46,
+        "time_ball": "[331.97276300635231542855157511632 +/- 3.52e-30]",
+        "MP80_real_integral": "331.972763006352315428551575116318427423834697434092151875094699922277448771",
+        "rho_ball": "[1.25794707461340651767407329673408e-23 +/- 7.34e-56]",
+        "MP80_scaled_root": "0.0000000000000000000000125794707461340651767407329673407875357863965129887415777390613531867901831",
+        "contained": true
+      },
+      {
+        "case_index": 96,
+        "coordinate": 1.26,
+        "x": 2.714587709440175e-05,
+        "w": 3.1326227368375725e-16,
+        "time_ball": "[1569.6226233154921286677901738396 +/- 3.54e-29]",
+        "MP80_real_integral": "1569.62262331549212866779017383961979716200850621057815770222815720821195686",
+        "rho_ball": "[1.44530845692799784964735156624104e-8 +/- 9.52e-41]",
+        "MP80_scaled_root": "0.0000000144530845692799784964735156624103329834488100784673126964495972013777931096",
+        "contained": true
+      },
+      {
+        "case_index": 96,
+        "coordinate": 4.0,
+        "x": 8.61773876012754e-05,
+        "w": 8.574231292020519e-20,
+        "time_ball": "[1569.5545079939394115730505815944 +/- 1.57e-29]",
+        "MP80_real_integral": "1569.55450799393941157305058159441025143891247900712246079354459710525585727",
+        "rho_ball": "[2.9056277932704540355252525488977e-10 +/- 2.32e-42]",
+        "MP80_scaled_root": "0.000000000290562779327045403552525254889772159429271362577102825378674663682796131587",
+        "contained": true
+      },
+      {
+        "case_index": 96,
+        "coordinate": 20.0,
+        "x": 0.00043088693800637695,
+        "w": 5.679012605859131e-34,
+        "time_ball": "[1569.1935128496941499048405560821 +/- 1.89e-29]",
+        "MP80_real_integral": "1569.19351284969414990484055608210541084253882821539653567249134533771596173",
+        "rho_ball": "[2.3831755566064563862989429465934e-17 +/- 1.65e-49]",
+        "MP80_scaled_root": "0.0000000000000000238317555660645638629894294659339877505391317407670530768918338921079641734",
+        "contained": true
+      },
+      {
+        "case_index": 101,
+        "coordinate": 1.26,
+        "x": 1.8650582730667156e-05,
+        "w": 1.4801836466762582e-16,
+        "time_ball": "[1569.5119140531324971297215269393 +/- 3.30e-29]",
+        "MP80_real_integral": "1569.51191405313249712972152693932130704603652383502432276931759732756426136",
+        "rho_ball": "[7.6325332345063897196060132016512e-9 +/- 6.09e-41]",
+        "MP80_scaled_root": "0.0000000076325332345063897196060132016511590947668611810567071370838066713259572251",
+        "contained": true
+      },
+      {
+        "case_index": 101,
+        "coordinate": 4.0,
+        "x": 4.550174635281688e-05,
+        "w": 3.7591296807366454e-17,
+        "time_ball": "[1569.4732786793446856009253922284 +/- 3.84e-29]",
+        "MP80_real_integral": "1569.47327867934468560092539222842017422289362960528031018145285445611414286",
+        "rho_ball": "[5.8296623974849774791210511508772e-9 +/- 4.81e-41]",
+        "MP80_scaled_root": "0.00000000582966239748497747912105115087720148946815826053507866384262042553879857866",
+        "contained": true
+      },
+      {
+        "case_index": 101,
+        "coordinate": 20.0,
+        "x": 0.001075852399179597,
+        "w": 1.348125779647052e-49,
+        "time_ball": "[1568.4050924157975437787310581757 +/- 3.83e-29]",
+        "MP80_real_integral": "1568.40509241579754377873105817566909688713667930140150891452705957368803831",
+        "rho_ball": "[3.6726556241813819599876163143846e-25 +/- 6.74e-57]",
+        "MP80_scaled_root": "3.67265562418138195998761631438454945778536819299635374535762451743305389903e-25",
+        "contained": true
+      },
+      {
+        "kappa": 0.001,
+        "x": 0.0126,
+        "w": 1e-180,
+        "time_ball": "[1484.7837616322227571606313514195 +/- 1.51e-29]",
+        "MP80_real_integral": "1484.78376163222275716063135141950353368392521272445014509701892874717318005",
+        "rho_ball": "[8.1649844256930089649347950251051e-91 +/- 7.53e-123]",
+        "MP80_scaled_root": "8.16498442569300896493479502510511255879279847790593495431089403093218460614e-91",
+        "contained": true
+      },
+      {
+        "kappa": 1e-07,
+        "x": 0.0001,
+        "w": 1e-240,
+        "time_ball": "[26783.356970268779317739302034476 +/- 5.52e-28]",
+        "MP80_real_integral": "26783.3569702687793177393020344755558319141414944485395190101762944738788009",
+        "rho_ball": "[9.950615676757944315461379413110e-121 +/- 4.02e-152]",
+        "MP80_scaled_root": "9.95061567675794431546137941310969396643411490996044400034434410369324738436e-121",
+        "contained": true
+      },
+      {
+        "kappa": 1e-07,
+        "x": 0.001,
+        "w": 1e-280,
+        "time_ball": "[10035.1017505158848414015975901118 +/- 6.87e-29]",
+        "MP80_real_integral": "10035.1017505158848414015975901117524698699615796748168476189722156428527468",
+        "rho_ball": "[1.00024490009140290689783848769602e-140 +/- 7.97e-173]",
+        "MP80_scaled_root": "1.00024490009140290689783848769601526251277210488960794637015858255986259301e-140",
+        "contained": true
+      }
+    ],
+    "limitation": "Independent high-precision point diagnostics, not a certification of untested boxes."
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "flint_precision_bits": 160,
+    "packages": {
+      "python-flint": "0.8.0",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "mpmath": "1.4.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "limitations": [
+    "Bounds are conditional on the stated Kerr and cap inequalities; archive audit does not independently prove these analytic inputs.",
+    "Large-order or low-order broad main covers remain broad; retained fallback and charged regions are not discarded.",
+    "A finite-parameter posterior interval is not a uniform full-shell asymptotic relative-error theorem."
+  ]
+}

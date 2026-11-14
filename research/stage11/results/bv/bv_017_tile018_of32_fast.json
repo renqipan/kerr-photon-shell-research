@@ -1,0 +1,29 @@
+{
+  "case_index": 17,
+  "chart_bins": 16384,
+  "tile": 18,
+  "tiles": 32,
+  "y_low_hex": "0x1.2000000000000p-1",
+  "y_high_hex": "0x1.3000000000000p-1",
+  "cells": 222,
+  "evaluations": 408,
+  "BV_lower": "[6.3237831533261499309994712117455328836967964888e-15 +/- 2.50e-62]",
+  "BV_upper": "[1.4779091780303655299406478994358119046672742640e-13 +/- 1.71e-60]",
+  "average_lower": "[2.0666985819029680730464690715164274847914782638e-15 +/- 4.31e-62]",
+  "average_upper": "[1.6937482011887957626151586995317914474679099613e-14 +/- 2.65e-61]",
+  "tolerance": "[9.3750000000000000000000000000000000000000000000e-13 +/- 2.10e-60]",
+  "tolerance_attained": true,
+  "all_leaf_cells_certified": true,
+  "radial_mapping": "tangent",
+  "radial_relative_tolerance": ".02",
+  "radial_evaluation_budget": 500,
+  "failed_trials_subdivided": {
+    "Direct event derivative not strictly negative": 100,
+    "Selected fold branch endpoints do not bracket all roots": 4,
+    "No relative sign-changing root bracket": 3,
+    "Radial jet integral not finite/real": 78,
+    "Global near-branch monotonicity hypotheses not certified": 1
+  },
+  "elapsed_seconds": 110.26057098000092,
+  "scope": "Original mid plus both signed-variation terms on the complete declared label tile; cap support outside [.25,.75] separately certified."
+}

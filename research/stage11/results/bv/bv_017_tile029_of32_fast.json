@@ -1,0 +1,31 @@
+{
+  "case_index": 17,
+  "chart_bins": 16384,
+  "tile": 29,
+  "tiles": 32,
+  "y_low_hex": "0x1.d000000000000p-1",
+  "y_high_hex": "0x1.e000000000000p-1",
+  "cells": 186,
+  "evaluations": 336,
+  "BV_lower": "[1.2472479014987736825296464574929118651613890733e-17 +/- 3.75e-64]",
+  "BV_upper": "[5.1068765437700252309138659111195991982507332439e-16 +/- 2.28e-63]",
+  "average_lower": "[1.2664844986646564919899168106074565948865329189e-18 +/- 2.33e-66]",
+  "average_upper": "[1.5662720101600793440559463698091699719648715179e-17 +/- 2.16e-64]",
+  "tolerance": "[9.3750000000000000000000000000000000000000000000e-13 +/- 2.10e-60]",
+  "tolerance_attained": true,
+  "all_leaf_cells_certified": true,
+  "radial_mapping": "tangent",
+  "radial_relative_tolerance": ".02",
+  "radial_evaluation_budget": 500,
+  "radial_second_absolute_tolerance": ".0001",
+  "failed_trials_subdivided": {
+    "No relative sign-changing root bracket": 7,
+    "Radial jet integral not finite/real": 8,
+    "Global near-branch monotonicity hypotheses not certified": 3,
+    "Direct event derivative not strictly negative": 64,
+    "Selected fold branch endpoints do not bracket all roots": 26,
+    "Event derivative not negative": 42
+  },
+  "elapsed_seconds": 125.66889701800028,
+  "scope": "Original mid plus both signed-variation terms on the complete declared label tile; cap support outside [.25,.75] separately certified."
+}

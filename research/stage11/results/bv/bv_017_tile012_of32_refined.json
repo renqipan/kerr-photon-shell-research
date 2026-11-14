@@ -1,0 +1,23 @@
+{
+  "case_index": 17,
+  "chart_bins": 16384,
+  "tile": 12,
+  "tiles": 32,
+  "y_low_hex": "0x1.8000000000000p-2",
+  "y_high_hex": "0x1.a000000000000p-2",
+  "cells": 1083,
+  "evaluations": 70,
+  "BV_lower": "[4.2255869575599087900907608206929610972224509166e-13 +/- 3.87e-60]",
+  "BV_upper": "[7.3391436829690457652771021101982658200826737466e-13 +/- 2.25e-60]",
+  "average_lower": "[4.2582732022438227502455665061335127186126214813e-13 +/- 3.82e-60]",
+  "average_upper": "[7.5759178871424987254605482110258324324192358307e-13 +/- 4.27e-60]",
+  "tolerance": "[3.1250000000000000000000000000000000000000000000e-13 +/- 3.88e-61]",
+  "tolerance_attained": true,
+  "all_leaf_cells_certified": true,
+  "radial_mapping": "tangent",
+  "radial_relative_tolerance": "0.0002",
+  "radial_evaluation_budget": 2000,
+  "failed_trials_subdivided": {},
+  "elapsed_seconds": 8.110600112999236,
+  "scope": "Original mid plus both signed-variation terms on the complete declared label tile; cap support outside [.25,.75] separately certified."
+}

@@ -1,0 +1,8 @@
+outside 96 1024 2048 seconds 34.0
+outside complete 96 1024 extra 0 charged 0 seconds 58.2
+outside 97 1024 2048 seconds 42.7
+outside complete 97 1024 extra 0 charged 0 seconds 76.3
+outside 98 1024 2048 seconds 11.0
+outside complete 98 1024 extra 0 charged 0 seconds 18.4
+outside 99 1024 2048 seconds 10.1
+outside complete 99 1024 extra 0 charged 0 seconds 17.5

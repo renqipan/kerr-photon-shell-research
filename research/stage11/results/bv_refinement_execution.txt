@@ -1,0 +1,40 @@
+BV progress 8 added 250 leaves 250 seconds 0.0
+BV progress 8 added 500 leaves 500 seconds 0.0
+BV progress 8 added 750 leaves 750 seconds 0.1
+BV progress 8 added 1000 leaves 1000 seconds 0.1
+BV progress 9 added 250 leaves 250 seconds 0.1
+BV progress 9 added 500 leaves 500 seconds 0.1
+BV progress 9 added 750 leaves 750 seconds 0.1
+BV progress 9 added 1000 leaves 1000 seconds 0.2
+BV progress 9 added 1250 leaves 1150 seconds 49.4
+BV progress 8 added 1250 leaves 1153 seconds 64.7
+BV progress 9 added 1500 leaves 1275 seconds 120.3
+BV progress 9 added 1750 leaves 1400 seconds 171.2
+BV progress 8 added 1500 leaves 1278 seconds 290.1
+BV progress 9 added 2000 leaves 1525 seconds 400.3
+BV progress 8 added 1750 leaves 1403 seconds 437.0
+BV tile 9 cells 1600 bounds [2.4613303318015974528872415428714548639985445890e-12 +/- 8.59e-60] [3.2623147224880012843944310266572794026204892199e-12 +/- 1.07e-59] seconds 521.6
+BV progress 10 added 250 leaves 250 seconds 0.0
+BV progress 10 added 500 leaves 500 seconds 0.0
+BV progress 10 added 750 leaves 750 seconds 0.1
+BV progress 10 added 1000 leaves 1000 seconds 0.1
+BV progress 8 added 2000 leaves 1528 seconds 574.9
+BV progress 10 added 1250 leaves 1149 seconds 66.6
+BV tile 8 cells 1600 bounds [3.9088125002677413884461836966547890557106412469e-12 +/- 4.29e-59] [5.2620970000986381052867303752475275074041155187e-12 +/- 2.84e-59] seconds 617.5
+BV progress 11 added 250 leaves 250 seconds 0.0
+BV progress 11 added 500 leaves 500 seconds 0.0
+BV progress 11 added 750 leaves 750 seconds 0.0
+BV progress 11 added 1000 leaves 1000 seconds 0.0
+BV progress 11 added 1250 leaves 1149 seconds 48.9
+BV progress 11 added 1500 leaves 1274 seconds 123.6
+BV progress 11 added 1750 leaves 1399 seconds 164.2
+BV progress 10 added 1500 leaves 1274 seconds 259.7
+BV tile 11 cells 1426 bounds [8.2752943603262840728495573294314396392387741380e-13 +/- 2.42e-60] [1.1399312449412301688465080221258468646604424051e-12 +/- 1.51e-59] seconds 172.6
+BV progress 12 added 250 leaves 250 seconds 0.0
+BV progress 12 added 500 leaves 500 seconds 0.0
+BV progress 12 added 750 leaves 750 seconds 0.0
+BV progress 12 added 1000 leaves 1000 seconds 0.0
+BV tile 12 cells 1083 bounds [4.2255869575599087900907608206929610972224509166e-13 +/- 3.87e-60] [7.3391436829690457652771021101982658200826737466e-13 +/- 2.25e-60] seconds 8.1
+BV progress 10 added 1750 leaves 1399 seconds 396.2
+BV progress 10 added 2000 leaves 1524 seconds 516.5
+BV tile 10 cells 1600 bounds [1.4659210565583298416415805478320487383854823410e-12 +/- 1.95e-59] [1.9248102544241510520130660384488645736300473711e-12 +/- 4.24e-60] seconds 556.7

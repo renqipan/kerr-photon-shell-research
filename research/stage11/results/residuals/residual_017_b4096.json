@@ -1,0 +1,99 @@
+{
+  "kappa": "[0.0010000000000000000000000000000000000000000000000 +/- 2.29e-51]",
+  "integer_order": 20,
+  "inclination_degree": "[47.058597135120089703003059345548390786683057074 +/- 9.69e-46]",
+  "observer_azimuth_offset": "0",
+  "precision_bits": 160,
+  "leaves": 16000,
+  "function_calls": 31999,
+  "w_censor_log": -80.0,
+  "censoring_solid_angle_bound": "[4.2483542552915889953292347828586580178795655542e-18 +/- 3.90e-65]",
+  "domain_logx": [
+    -6.907755278983137,
+    1.0986122886691099
+  ],
+  "domain_logw": [
+    -80.0,
+    -4.605170185987092
+  ],
+  "direct_cap_evaluated": false,
+  "geometry_lower": "0",
+  "geometry_upper": "[1.98248545866948466600118240965219041550301326e-9 +/- 6.94e-54]",
+  "azimuth_average_lower": "0",
+  "azimuth_average_upper": "[4.2483542552915889953292347828586580178795655542e-18 +/- 3.90e-65]",
+  "actual_cap_lower": "0",
+  "actual_cap_upper": "[4.2483542552915889953292347828586580178795655542e-18 +/- 3.90e-65]",
+  "enclosure_kind": "Outward ball arithmetic plus positive-cell coverage and analytic thin-strip bound",
+  "narrow_error_functional_certificate": false,
+  "scope": "Complete upper budget for possible main-domain single-order rays not accounted for by the verified event rectangles; complement added separately. No source BV claim.",
+  "status_counts": {
+    "outside_declared_main": 27,
+    "charted_both": 3676,
+    "residual:invisible:accounted=": 15,
+    "residual:reference_excluded:accounted=": 838,
+    "residual:unresolved:Outer root needs parameter subdivision:accounted=": 82,
+    "residual:event_excluded:accounted=": 929,
+    "residual:event_excluded:accounted=-1": 13,
+    "residual:event_boundary|excluded:accounted=-1": 386,
+    "residual:no_direct_cap|excluded:accounted=-1": 2567,
+    "residual:excluded|no_direct_cap:accounted=1": 1777,
+    "residual:excluded|event_boundary:accounted=1": 318,
+    "residual:event_excluded:accounted=1": 12,
+    "residual:excluded|excluded:accounted=": 558,
+    "residual:unresolved:Carlson RF endpoint not finite:accounted=": 14,
+    "residual:excluded|excluded:accounted=-1": 36,
+    "residual:excluded|excluded:accounted=1": 9,
+    "residual:event_boundary|event_boundary:accounted=1": 76,
+    "residual:excluded|event_boundary:accounted=": 159,
+    "residual:event_boundary|event_boundary:accounted=-1": 77,
+    "residual:event_boundary|excluded:accounted=": 183,
+    "residual:unresolved:Positive root-after coefficients not certified:accounted=": 10,
+    "residual:event_boundary|event_boundary:accounted=": 90,
+    "residual:event_boundary|no_direct_cap:accounted=1": 71,
+    "residual:no_direct_cap|event_boundary:accounted=-1": 81,
+    "residual:visibility_boundary:accounted=1": 1993,
+    "residual:visibility_boundary:accounted=-1": 2003
+  },
+  "region_budgets": {
+    "main": {
+      "geometry_lower": "0",
+      "geometry_upper": "[1.97795252008052622132148441821360996268000870e-9 +/- 8.69e-54]",
+      "leaves": 15913
+    },
+    "boundary": {
+      "geometry_lower": "0",
+      "geometry_upper": "[4.5329343406041893881089961093456699643465478319e-12 +/- 8.03e-59]",
+      "leaves": 60
+    },
+    "outside": {
+      "geometry_lower": "0",
+      "geometry_upper": "0",
+      "leaves": 27
+    }
+  },
+  "evaluation_failures": {
+    "Carlson RF endpoint not finite": 308,
+    "Outer root needs parameter subdivision": 206,
+    "Positive root-after coefficients not certified": 328
+  },
+  "case_index": 17,
+  "chart_bins": 4096,
+  "chart_file": "research/stage11/results/main_017_b4096.json",
+  "residual_main_upper": "[1.98248545866948466600118240965219041550301326e-9 +/- 6.94e-54]",
+  "history": [
+    {
+      "leaves": 2000,
+      "residual_main_upper": "[3.11024016958746276780930302967825516365208805e-8 +/- 5.09e-53]"
+    },
+    {
+      "leaves": 8000,
+      "residual_main_upper": "[4.41880773007561675568354007642113658366732049e-9 +/- 6.52e-54]"
+    },
+    {
+      "leaves": 16000,
+      "residual_main_upper": "[1.98248545866948466600118240965219041550301326e-9 +/- 6.94e-54]"
+    }
+  ],
+  "partition_split_logx_weight": 4,
+  "elapsed_seconds": 47.68995309099955
+}

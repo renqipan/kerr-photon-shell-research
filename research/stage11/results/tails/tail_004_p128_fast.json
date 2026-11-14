@@ -1,0 +1,19 @@
+{
+  "case_index": 4,
+  "parts": 128,
+  "accurate_reference": false,
+  "interval_boxes": 128,
+  "necessary_width_tube_upper": "[1.0145033386587347296832065055866677143267996893e-5 +/- 1.21e-52]",
+  "previous_complement_upper": "[1.7001595950650163537294283395135169e-5 +/- 5.19e-40]",
+  "chosen_complement_upper": "[1.0145033386587347296832065055866677143267996893e-5 +/- 1.21e-52]",
+  "improvement_factor": 1.675854115288355,
+  "elapsed_seconds": 5.943157253997924,
+  "ranges": [
+    {
+      "low": "[0.46553399096571709442349273899708350654691457748 +/- 9.95e-49]",
+      "high": "3.0000000000000000000000000000000000000000000000",
+      "region": "outer"
+    }
+  ],
+  "scope": "Whole old main-domain complement overcovered by radial-label tails; N>=n-1 necessary-width certificate, positive screen or fold rearrangement bound, no sampled cutoff."
+}

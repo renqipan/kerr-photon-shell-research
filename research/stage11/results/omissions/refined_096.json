@@ -1,0 +1,75 @@
+{
+  "kappa": "[1.0000000000000000000000000000000000000e-7 +/- 5.43e-46]",
+  "integer_order": 1293,
+  "inclination_degree": "[50.00000000000000000000000000000000000 +/- 1.40e-36]",
+  "observer_azimuth_offset": "0",
+  "precision_bits": 128,
+  "leaves": 64000,
+  "function_calls": 127999,
+  "w_censor_log": -146.90721686533715,
+  "censoring_solid_angle_bound": "[1.2574860671647189923772883826484523860e-32 +/- 5.31e-70]",
+  "domain_logx": [
+    -16.11809565095932,
+    1.0986122886691099
+  ],
+  "domain_logw": [
+    -146.90721686533715,
+    -4.605170185987092
+  ],
+  "direct_cap_evaluated": false,
+  "geometry_lower": "0",
+  "geometry_upper": "[1.934608405190666614705183452558859e-25 +/- 2.87e-59]",
+  "azimuth_average_lower": "0",
+  "azimuth_average_upper": "[2.463221022443751903330950392498952e-26 +/- 5.33e-60]",
+  "actual_cap_lower": "0",
+  "actual_cap_upper": "[1.934608405190666614705183452558859e-25 +/- 2.87e-59]",
+  "enclosure_kind": "Outward ball arithmetic plus positive-cell coverage and analytic thin-strip bound",
+  "narrow_error_functional_certificate": false,
+  "scope": "Refinement of the unchanged declared-domain complement; no omitted or unresolved leaf is dropped.",
+  "status_counts": {
+    "unresolved:max() iterable argument is empty": 40991,
+    "unresolved:Carlson RF endpoint not finite": 162,
+    "invisible": 16663,
+    "reference_excluded": 5555,
+    "unresolved:Positive root-after coefficients not certified": 88,
+    "unresolved:Outer root needs parameter subdivision": 335,
+    "inside_declared_main": 206
+  },
+  "region_budgets": {
+    "main": {
+      "geometry_lower": "0",
+      "geometry_upper": "0",
+      "leaves": 206
+    },
+    "boundary": {
+      "geometry_lower": "0",
+      "geometry_upper": "[4.898903064405586385570912911366455060e-29 +/- 5.98e-66]",
+      "leaves": 218
+    },
+    "outside": {
+      "geometry_lower": "0",
+      "geometry_upper": "[1.934118389135619339594727123538884e-25 +/- 3.77e-59]",
+      "leaves": 63576
+    }
+  },
+  "evaluation_failures": {
+    "max() iterable argument is empty": 95438,
+    "Carlson RF endpoint not finite": 360,
+    "Outer root needs parameter subdivision": 49,
+    "Positive root-after coefficients not certified": 112
+  },
+  "case_index": 96,
+  "old_upper": "[1.80872664035023805971838373596827718e-24 +/- 4.68e-60]",
+  "chosen_upper": "[1.9346084051906666147051834525588592870e-25 +/- 4.24e-64]",
+  "improvement_factor": 9.349316561932222,
+  "elapsed_seconds": 23.665555248997407,
+  "declared_main_chart": {
+    "kappa": "1e-07",
+    "n": "1293.0",
+    "observer": "50",
+    "nu": "0.0",
+    "coordinate_low": "0.08",
+    "coordinate_high": "72.0"
+  },
+  "partition_split_logx_weight": 4
+}

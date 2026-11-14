@@ -1,0 +1,18 @@
+{
+  "case_index": 3,
+  "chart_bins": 1024,
+  "main_area_lower": "[4.6055656736165258794744067150604445154676741787e-6 +/- 1.95e-53]",
+  "main_area_upper": "[2.5902986909397208973884044868883478808137322142e-5 +/- 4.62e-52]",
+  "outside_verified_rectangles_upper": "[1.2178189198859589781788761891995517359293512560e-6 +/- 2.33e-53]",
+  "omitted_domain_upper": "[1.7058782853503544537744471044578635e-5 +/- 4.40e-40]",
+  "full_area_lower": "[4.6055656736165258794744067150604445154676741787e-6 +/- 1.95e-53]",
+  "full_area_upper": "[4.2961769762900753511628515913462114247137324338e-5 +/- 2.03e-52]",
+  "excluded_boxes": 5684,
+  "charged_boxes": 1925,
+  "failures": {
+    "Carlson RF endpoint not finite": 9,
+    "Positive root-after coefficients not certified": 10
+  },
+  "elapsed_seconds": 48.24852072300018,
+  "scope": "Full declared-main interval: validated event strips plus all outside-rectangle regions excluded by finite-time monotonicity or explicitly charged. Old complement gives whole-shell bound."
+}

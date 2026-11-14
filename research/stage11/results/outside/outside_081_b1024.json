@@ -1,0 +1,17 @@
+{
+  "case_index": 81,
+  "chart_bins": 1024,
+  "main_area_lower": "[1.9386723928517512578739461622220401271627830209e-15 +/- 2.20e-62]",
+  "main_area_upper": "[9.8610704886998605966856298147456723558944107872e-14 +/- 2.78e-62]",
+  "outside_verified_rectangles_upper": "[8.9780676762343538225333402345264793630930406984e-14 +/- 4.12e-61]",
+  "omitted_domain_upper": "[3.6939010987295621222841221603292304e-21 +/- 6.94e-56]",
+  "full_area_lower": "[1.9386723928517512578739461622220401271627830209e-15 +/- 2.20e-62]",
+  "full_area_upper": "[9.8610708580899704696418420431578883888174577172e-14 +/- 7.72e-62]",
+  "excluded_boxes": 7448,
+  "charged_boxes": 720,
+  "failures": {
+    "Array must not contain infs or NaNs": 2048
+  },
+  "elapsed_seconds": 50.97389821999968,
+  "scope": "Full declared-main interval: validated event strips plus all outside-rectangle regions excluded by finite-time monotonicity or explicitly charged. Old complement gives whole-shell bound."
+}

@@ -1,0 +1,51 @@
+concurrent.futures.process._RemoteTraceback:
+"""
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 213, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/workspace/kerr-photon-shell-research/research/stage11/outside_strips.py", line 158, in worker
+    def worker(spec):return run_case(*spec)
+                            ^^^^^^^^^^^^^^^
+  File "/workspace/kerr-photon-shell-research/research/stage11/outside_strips.py", line 137, in run_case
+    if high<arb('.01'):certify(a,b,high,arb('.01'),sign,'high',0)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/kerr-photon-shell-research/research/stage11/outside_strips.py", line 113, in certify
+    ok,r=check(scene,a,b,wa,wb,sign,sense,mono)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/kerr-photon-shell-research/research/stage11/outside_strips.py", line 75, in check
+    cap,witness=practical_time_upper(scene,x,boundary,mono)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/kerr-photon-shell-research/research/stage11/outside_strips.py", line 27, in practical_time_upper
+    leaves=record['rho_intervals']
+           ~~~~~~^^^^^^^^^^^^^^^^^
+KeyError: 'rho_intervals'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/kerr-photon-shell-research/research/stage11/outside_strips.py", line 167, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/kerr-photon-shell-research/research/stage11/outside_strips.py", line 164, in main
+    with ProcessPoolExecutor(max_workers=args.workers) as pool:list(pool.map(worker,[(i,rows[i],args.bins,args.depth,args.variant) for i in args.indices]))
+                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+KeyError: 'rho_intervals'

@@ -1,0 +1,16 @@
+Running outside_strips.py --indices 89 90 91 92 --bins 1024 --depth 4 --workers 2 --variant _sharp
+outside 89 1024 2048 seconds 9.5
+outside 90 1024 2048 seconds 18.2
+outside complete 89 1024 extra 0 charged 0 seconds 25.1
+outside complete 90 1024 extra 0 charged 0 seconds 31.4
+outside 91 1024 2048 seconds 14.7
+outside 92 1024 2048 seconds 19.0
+outside complete 91 1024 extra 0 charged 0 seconds 26.2
+outside complete 92 1024 extra 0 charged 0 seconds 30.2
+Running project_grid.py --indices 89 90 91 92 --variant _sharp --workers 2
+projected 90 upper [1.3952596994062082456894153624758782986629366136e-21 +/- 3.88e-68] fallback [2.3461950217567068586652088068471829565626090925e-37 +/- 1.30e-84] seconds 3.3
+projected 91 upper [1.0387319917048995983149641500459354664860848126e-21 +/- 2.33e-68] fallback [1.7459245283759123216532135569948598185400117535e-37 +/- 3.47e-84] seconds 2.7
+projected 89 upper [2.8265838399509544585400474968624132263403906021e-21 +/- 4.05e-68] fallback [4.7678965910549610719828780249017378919356134399e-37 +/- 2.16e-84] seconds 6.9
+projected 92 upper [9.7323969055393464285488528510663384626452603456e-22 +/- 1.43e-69] fallback [1.6357414356480994201788381752796990370167460666e-37 +/- 2.31e-84] seconds 2.6
+Running refine_collars.py
+Additional main covers and collars complete
