@@ -6,7 +6,54 @@
 （[arXiv:2306.04253](https://arxiv.org/abs/2306.04253)）开展后续研究。
 目前保存的是研究笔记、可复现代码和阶段结果，尚未完成可投稿的新论文。
 
-## 当前阶段
+## Current status — Stage 13 (2026-11-14)
+
+The latest archived research is **Stage 13**. New research records and
+generated reports are primarily in English; the earlier Chinese records
+are preserved below. This remains a research archive, with no submission-ready
+manuscript.
+
+Stage 13 cancels the shared source-phase derivative before interval evaluation
+of the geometric midpoint density. For the exact critical observer with
+$\kappa=10^{-3}$, $n=20$, $R_o=30$, $R_s=10$, $w\le0.01$, and declared
+fold coordinate $Z\in[0,24]$, the retained certificates give:
+
+| Quantity | Certified result |
+|---|---|
+| Exact declared-main midpoint predictor $M_D$ | [1.5376531791E-8, 1.6523581704E-8] sr |
+| Complete geometric single-order area $\Omega$ | [1.5948455858E-8, 1.6095650373E-8] sr |
+| Error bound for the exact predictor $\lvert\Omega-M_D\rvert$ | 4.50902% of the positive geometric lower bound |
+| Error bound for the separately reported scalar center $\lvert\Omega-m\rvert$ | 0.912901% of the same lower bound |
+| Midpoint enclosure width reduction | 68.438% against the inherited $B\Phi_t$ product enclosure |
+
+The complete geometric interval includes the complement of the declared
+midpoint chart. The scalar center is selected from the midpoint enclosure
+without fitting it to the geometric interval. These two prediction-error
+bounds are distinct from the original absolute-deviation functional
+$E_{\mathrm{mid},D}$, whose Stage 12 bound remains unchanged.
+
+All 3072 midpoint leaves are retained: 3066 receive new time-derivative
+enclosures and six inconclusive leaves keep their inherited bounds.
+Validation includes complete label coverage, sixteen selected derivative
+replays, and twelve algebraic/scalar checks. Historical event-root
+certificates are reused rather than independently re-isolated.
+
+Stage 12 also retains complete budgets for 103 parameter cases, improving
+91 main upper bounds and 65 complement upper bounds. Only one complete
+interval has normalized half-width below 1%, and eleven are below 10%;
+many intervals remain broad. Its uniform relative $o(1)$ argument depends
+on earlier analytic inputs and supplies no explicit power-law remainder.
+The original full-shell BV and complementary midpoint functionals remain open.
+
+Start with [Stage 13 results](research/stage13/results_summary.md),
+[derivation and scope](research/stage13/methods.md),
+[validation](research/stage13/results/validation.json), and
+[reproduction instructions](research/stage13/README.md).
+For the 103-case grid and cap functionals, see
+[Stage 12 results](research/stage12/results_summary.md) and
+[the uniform remainder argument](research/stage12/uniform_remainder.md).
+
+## Historical progress (Stages 1–11)
 
 2026-11-11：完成临界光子壳辛测度的独立复现、不稳定性加权诊断量的联合极限分析，以及三个固定偏移族的真实散射光线连续极向时长计算。
 
@@ -60,10 +107,55 @@
 - [第10轮结果摘要](research/stage10/结果摘要.md) · [代码与复现说明](research/stage10/README.md)
 - [第11轮：解析界与认证范围](research/stage11/解析界与认证范围.md)
 - [第11轮结果摘要](research/stage11/结果摘要.md) · [代码与复现说明](research/stage11/README.md)
+- [Stage 12: adaptive budgets, midpoint certification, and scope](research/stage12/methods.md)
+- [Stage 12: uniform relative remainder argument](research/stage12/uniform_remainder.md)
+- [Stage 12 results](research/stage12/results_summary.md) · [Reproduction](research/stage12/README.md)
+- [Stage 13: phase cancellation and midpoint prediction](research/stage13/methods.md)
+- [Stage 13 results](research/stage13/results_summary.md) · [Reproduction](research/stage13/README.md)
 
 原稿和评审目录仅在本地保留，不纳入后续研究版本。
 
 ## 复现
+
+### Current workflow (Stages 12–13)
+
+Run from the repository root with Python 3.14 and the
+[Stage 12 dependency pins](research/stage12/requirements.txt), which are
+also used by Stage 13:
+
+```sh
+python3.14 -m venv .venv
+.venv/bin/python -m pip install -r research/stage12/requirements.txt
+.venv/bin/python research/stage12/reproduce.py --audit
+.venv/bin/python research/stage13/reproduce.py --audit
+```
+
+Audit mode checks retained certificates and replays the documented subset
+of kernels; it does not recompute every integral or independently prove
+all analytic inputs. It also regenerates summaries and hashes. Current
+scope and limitations are recorded in
+[Stage 12 validation](research/stage12/results/validation.json),
+[Stage 12 audit](research/stage12/results/audit.json),
+[Stage 13 validation](research/stage13/results/validation.json), and
+[Stage 13 audit](research/stage13/results/audit.json).
+
+To recompute the new stages, including their expensive interval kernels:
+
+```sh
+.venv/bin/python research/stage12/reproduce.py --full
+.venv/bin/python research/stage13/reproduce.py --full
+```
+
+Full mode writes the corresponding stage's `results/` directory. The
+Stage 12 and Stage 13 workflows use earlier archives as inputs. Their
+bootstrap loads the active environment's libraries before historical
+vendor directories can override them.
+
+<details>
+<summary>Archived workflow for Stages 1–11 (Python 3.12)</summary>
+
+Use a separate checkout and environment for this historical sequence rather
+than replacing the Python 3.14 environment used above.
 
 推荐 Python 3.12。以下命令在仓库根目录运行；第三方依赖不纳入版本记录。
 
@@ -87,31 +179,30 @@ python3.12 -m venv .venv
 .venv/bin/python research/stage11/reproduce.py --full
 ```
 
-原始数据和图表分别位于各阶段的 `results/` 目录。最新验证范围见 [第11轮验证结果](research/stage11/results/validation.json)，运行记录、复核模式及文件校验值随数据保存。第9–11轮均提供 `reproduce.py --audit`；第11轮检查全部入选泛函分块和事件根试验不等式。审计不冒充全部区间核或轨道重算。
+</details>
 
-## 下一研究里程碑
+Raw data, certificates, and figures are retained in each stage's `results/`
+directory. Stage 11 remains an input baseline; its
+[validation record](research/stage11/results/validation.json) describes that
+earlier scope.
 
-### Latest continuation: Stages 12–13 (English research records)
+## Next research milestones
 
-Stage 12 refines the complete 103-case geometric budgets, resumes broad
-low-order complement covers, and performs new interval evaluations of the
-original cap BV and azimuthal-average integrals. It also certifies the
-declared-main geometric midpoint functional and records a uniform relative
-$o(1)$ argument under the earlier analytic inputs. An explicit uniform
-power-law remainder and the original full-shell functionals remain open.
+1. Contract the six inconclusive midpoint derivative boxes and the dominant
+   remaining widths with narrower root and label rectangles.
+2. Tighten the original symmetric absolute-deviation functional using paired
+   $t$ and $1-t$ densities or validated second-event-derivative bounds. A
+   predictor-error certificate cannot substitute for this estimate.
+3. Continue narrowing the broad main-domain and low-order complement budgets
+   across all 103 parameter cases, and reduce cap-functional and
+   azimuthal-average interval inflation.
+4. Extend control of the original BV and midpoint functionals to the
+   complementary shell, and derive an explicit uniform relative asymptotic
+   rate with constants on growing label windows.
 
-See [Stage 12 results](research/stage12/results_summary.md),
-[methods and scope](research/stage12/methods.md),
-[uniform remainder argument](research/stage12/uniform_remainder.md), and
-[reproduction instructions](research/stage12/README.md).
-
-Stage 13 cancels the shared source-phase derivative analytically before
-interval evaluation of the geometric midpoint density. It supplies a tighter
-complete-shell posterior certificate for the midpoint prediction while
-retaining inconclusive derivative boxes. See [Stage 13 results](research/stage13/results_summary.md)
-and [derivation and scope](research/stage13/methods.md). The original
-absolute-deviation functional and a uniform power-law remainder remain open.
-
-先完善研究，再组织论文：继续收紧103个区间覆盖中的宽主域与低阶遗漏，降低原圆帽泛函和方位平均积分的区间膨胀；将泛函控制扩展到全壳，认证几何中点泛函，并证明统一单阶相对渐近余项。第11轮建立了新的有限参数后验预算，但没有完成这些进一步精度目标。现有有限扫描和求积加密不代替全域证明。缩小源、移动源与辐射转移尚未纳入，当前只计算几何面积。
+The current model computes geometric areas for fixed finite-distance
+observers and a static finite source. Shrinking sources, moving sources,
+and radiation transfer remain outside the present scope. Finite scans
+and quadrature refinement do not replace global proofs.
 
 阶段更新应同时提交推导说明、代码、原始数据、验证结果和适用范围；不要仅提交图像或在没有物理验证时升级结论。
