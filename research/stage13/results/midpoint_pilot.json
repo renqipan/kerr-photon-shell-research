@@ -1,0 +1,25 @@
+{
+  "case_index": 17,
+  "complete_declared_main": true,
+  "original_midpoint_deviation_functional_certified": false,
+  "original_leaves": 3072,
+  "new_time_derivative_leaves": 32,
+  "failures_retained": {},
+  "midpoint_lower": "[1.4100548671815092905165278224649538785229196910e-8 +/- 8.11e-56]",
+  "midpoint_upper": "[1.7560957801600480117508611246617141431192177261e-8 +/- 1.44e-55]",
+  "inherited_product_lower": "[1.3958549128080461212576926136692476165812593081e-8 +/- 2.28e-55]",
+  "inherited_product_upper": "[1.7592789951370684530735404834926745819279059191e-8 +/- 1.24e-55]",
+  "full_geometry_lower": "[1.5948455858265804786384751819098499326556316406e-8 +/- 2.03e-55]",
+  "full_geometry_upper": "[1.6095650372598364515846953106100479685374308372e-8 +/- 4.34e-55]",
+  "exact_predictor_error_upper": "[1.9951017007832716106816748814509409001451114624e-9 +/- 4.73e-56]",
+  "exact_predictor_relative_error_upper": "[0.12509685693171639634904246695747476717636364140 +/- 1.19e-48]",
+  "reported_center": "[1.5830753236707786511336944735633340108210687086e-8 +/- 3.88e-55]",
+  "reported_center_error_upper": "[2.6489713589057800451000837046713957716362128682e-10 +/- 1.58e-57]",
+  "reported_center_relative_error_upper": "[0.016609578898717424593124776233929450973080908834 +/- 4.14e-49]",
+  "elapsed_seconds": 1.2517430640000384,
+  "input_sha256": {
+    "stage12/results/cap_refined_s512_cells.jsonl.gz": "20198d98f569d25a7dd4f439b7cf8561dc007c4869f9d434ca370d86c926da4e",
+    "stage11/results/validation.json": "aa7ee81fd330f47413757ca5cecff9410248a7324d65d825713b3ebdb8c709f5"
+  },
+  "limitation": "Posterior error of the exact declared-main midpoint predictor using the complete geometric area enclosure. Does not certify the original absolute-deviation functional or an asymptotic rate."
+}

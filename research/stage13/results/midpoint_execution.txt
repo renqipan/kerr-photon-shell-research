@@ -1,0 +1,51 @@
+midpoint density 0 3072 seconds 0.5
+midpoint density 128 3072 seconds 3.2
+midpoint density 256 3072 seconds 6.0
+midpoint density 384 3072 seconds 9.2
+midpoint density 512 3072 seconds 12.4
+midpoint density 640 3072 seconds 15.7
+midpoint density 768 3072 seconds 18.9
+midpoint density 896 3072 seconds 22.1
+midpoint density 1024 3072 seconds 25.4
+midpoint density 1152 3072 seconds 28.8
+midpoint density 1280 3072 seconds 32.0
+midpoint density 1408 3072 seconds 35.7
+midpoint density 1536 3072 seconds 38.5
+midpoint density 1664 3072 seconds 41.1
+midpoint density 1792 3072 seconds 43.7
+midpoint density 1920 3072 seconds 46.3
+midpoint density 2048 3072 seconds 49.0
+midpoint density 2176 3072 seconds 51.7
+midpoint density 2304 3072 seconds 54.3
+midpoint density 2432 3072 seconds 56.9
+midpoint density 2560 3072 seconds 59.5
+midpoint density 2688 3072 seconds 62.2
+midpoint density 2816 3072 seconds 65.1
+midpoint density 2944 3072 seconds 68.3
+{
+  "case_index": 17,
+  "complete_declared_main": true,
+  "original_midpoint_deviation_functional_certified": false,
+  "original_leaves": 3072,
+  "new_time_derivative_leaves": 3066,
+  "failures_retained": {
+    "Time-derivative ball does not certify negative event slope": 6
+  },
+  "midpoint_lower": "[1.5376531791437451088343429160028505973435708428e-8 +/- 4.91e-55]",
+  "midpoint_upper": "[1.6523581703915922443977381203954244001576995315e-8 +/- 3.60e-55]",
+  "inherited_product_lower": "[1.3958549128080461212576926136692476165812593081e-8 +/- 2.28e-55]",
+  "inherited_product_upper": "[1.7592789951370684530735404834926745819279059191e-8 +/- 1.24e-55]",
+  "full_geometry_lower": "[1.5948455858265804786384751819098499326556316406e-8 +/- 2.03e-55]",
+  "full_geometry_upper": "[1.6095650372598364515846953106100479685374308372e-8 +/- 4.34e-55]",
+  "exact_predictor_error_upper": "[7.1911858116091342750352394607197371193859994492e-10 +/- 3.86e-57]",
+  "exact_predictor_relative_error_upper": "[0.045090169703683688408487182022579025936908841854 +/- 2.96e-49]",
+  "reported_center": "[1.5950056747676686766160405181991374987506351871e-8 +/- 4.35e-55]",
+  "reported_center_error_upper": "[1.4559362492167774968654792410910469786795650100e-10 +/- 8.66e-58]",
+  "reported_center_relative_error_upper": "[0.0091290107465933216953037499836138554782699275439 +/- 4.27e-50]",
+  "elapsed_seconds": 71.15343536599994,
+  "input_sha256": {
+    "stage12/results/cap_refined_s512_cells.jsonl.gz": "20198d98f569d25a7dd4f439b7cf8561dc007c4869f9d434ca370d86c926da4e",
+    "stage11/results/validation.json": "aa7ee81fd330f47413757ca5cecff9410248a7324d65d825713b3ebdb8c709f5"
+  },
+  "limitation": "Posterior error of the exact declared-main midpoint predictor using the complete geometric area enclosure. Does not certify the original absolute-deviation functional or an asymptotic rate."
+}

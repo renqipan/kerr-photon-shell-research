@@ -1,0 +1,116 @@
+{
+  "all_passed": true,
+  "cases": 12,
+  "records": [
+    {
+      "x": 0.008737499140297663,
+      "w": 4.9228976405881756e-05,
+      "sign": -1,
+      "A": "[2.38e-9 +/- 2.51e-12]",
+      "original_A": "[2.38e-9 +/- 2.39e-12]",
+      "independent_scalar": 2.379266160703283e-09,
+      "relative_midpoint_difference": 1.2975744877685713e-05
+    },
+    {
+      "x": 0.008735153525515417,
+      "w": 3.530443318956601e-05,
+      "sign": 1,
+      "A": "[1.72e-9 +/- 4.92e-12]",
+      "original_A": "[1.72e-9 +/- 5.00e-12]",
+      "independent_scalar": 1.7165918169852402e-09,
+      "relative_midpoint_difference": 2.1422630612999427e-05
+    },
+    {
+      "x": 0.008736949707384216,
+      "w": 4.596791444169044e-05,
+      "sign": -1,
+      "A": "[2.22e-9 +/- 6.24e-12]",
+      "original_A": "[2.22e-9 +/- 6.01e-12]",
+      "independent_scalar": 2.224288138457191e-09,
+      "relative_midpoint_difference": 1.870328930753118e-05
+    },
+    {
+      "x": 0.008734757362178438,
+      "w": 3.2951982617827685e-05,
+      "sign": 1,
+      "A": "[1.60e-9 +/- 5.68e-12]",
+      "original_A": "[1.60e-9 +/- 5.73e-12]",
+      "independent_scalar": 1.6043063221448505e-09,
+      "relative_midpoint_difference": 2.235288709506733e-05
+    },
+    {
+      "x": 0.008736436129830117,
+      "w": 4.291933381510461e-05,
+      "sign": -1,
+      "A": "[2.08e-9 +/- 2.59e-12]",
+      "original_A": "[2.08e-9 +/- 2.67e-12]",
+      "independent_scalar": 2.079312469085382e-09,
+      "relative_midpoint_difference": 1.933454881797303e-05
+    },
+    {
+      "x": 0.008734387156615684,
+      "w": 3.075349883914324e-05,
+      "sign": 1,
+      "A": "[1.50e-9 +/- 2.11e-12]",
+      "original_A": "[1.50e-9 +/- 2.12e-12]",
+      "independent_scalar": 1.4992429246805406e-09,
+      "relative_midpoint_difference": 2.1051371592029078e-05
+    },
+    {
+      "x": 0.020773644435428,
+      "w": 2.251461162143958e-05,
+      "sign": -1,
+      "A": "[1.18e-9 +/- 2.15e-12]",
+      "original_A": "[1.18e-9 +/- 2.19e-12]",
+      "independent_scalar": 1.1789158625258945e-09,
+      "relative_midpoint_difference": 2.0306856985730093e-05
+    },
+    {
+      "x": 0.020771300918006448,
+      "w": 1.6082826374606957e-05,
+      "sign": 1,
+      "A": "[8.4e-10 +/- 2.12e-12]",
+      "original_A": "[8.4e-10 +/- 2.12e-12]",
+      "independent_scalar": 8.38606826070381e-10,
+      "relative_midpoint_difference": 2.1663891348389086e-05
+    },
+    {
+      "x": 0.020773052484778155,
+      "w": 2.089001929024244e-05,
+      "sign": -1,
+      "A": "[1.09e-9 +/- 3.64e-12]",
+      "original_A": "[1.09e-9 +/- 3.67e-12]",
+      "independent_scalar": 1.0927262462000763e-09,
+      "relative_midpoint_difference": 2.1012313619950262e-05
+    },
+    {
+      "x": 0.02077087974088595,
+      "w": 1.492688676005756e-05,
+      "sign": 1,
+      "A": "[7.8e-10 +/- 2.94e-12]",
+      "original_A": "[7.8e-10 +/- 2.95e-12]",
+      "independent_scalar": 7.777135089621055e-10,
+      "relative_midpoint_difference": 2.2241197349281983e-05
+    },
+    {
+      "x": 0.020772503779325355,
+      "w": 1.9384102165584524e-05,
+      "sign": -1,
+      "A": "[1.013e-9 +/- 9.21e-13]",
+      "original_A": "[1.01e-9 +/- 3.86e-12]",
+      "independent_scalar": 1.0129703902910215e-09,
+      "relative_midpoint_difference": 2.1699658773965957e-05
+    },
+    {
+      "x": 0.020770489128614452,
+      "w": 1.3854828658004816e-05,
+      "sign": 1,
+      "A": "[7.21e-10 +/- 8.63e-13]",
+      "original_A": "[7.21e-10 +/- 8.66e-13]",
+      "independent_scalar": 7.213153408254202e-10,
+      "relative_midpoint_difference": 1.763791275799509e-05
+    }
+  ],
+  "max_independent_scalar_relative_difference": 2.235288709506733e-05,
+  "limitation": "Algebraic interval cross-checks and retained independent scalar diagnostics; no scalar value is used as an interval bound."
+}
