@@ -7,6 +7,7 @@
       "complete_prefix_partition": true,
       "exact_binary_coordinates": true,
       "positive_sums_overlap_metadata": true,
+      "meanvalue_exclusions_with_positive_Carter_domain": 2291,
       "geometry_lower_recomputed": "[3.5647100592489788501202812420693658362e-9 +/- 4.02e-47]",
       "geometry_upper_recomputed": "[6.2497293822404078034786073612590565822e-9 +/- 1.68e-47]"
     },
@@ -17,6 +18,7 @@
       "complete_prefix_partition": true,
       "exact_binary_coordinates": true,
       "positive_sums_overlap_metadata": true,
+      "meanvalue_exclusions_with_positive_Carter_domain": 2535,
       "geometry_lower_recomputed": "[4.0801978661455604616194799694380607621e-9 +/- 1.96e-47]",
       "geometry_upper_recomputed": "[5.6870028963180174025748466240649679880e-9 +/- 3.25e-47]"
     }

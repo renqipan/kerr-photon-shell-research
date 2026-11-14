@@ -14,7 +14,7 @@ OUT=B.HERE/'results'
 def tree_audit(meta_path):
     meta=json.loads(meta_path.read_text());leaf=meta_path.with_name(meta_path.stem+'_leaves.csv.gz')
     lowx,highx=meta['domain_logx'];loww,highw=meta['domain_logw'];n=meta['integer_order']
-    depth=Counter();last=None;count=0;sums=[arb(0) for _ in range(6)]
+    depth=Counter();last=None;count=0;sums=[arb(0) for _ in range(6)];positive_carter_exclusions=0
     keys=['geometry_lower_ball','geometry_upper_ball','average_lower_ball','average_upper_ball','source_lower_ball','source_upper_ball']
     with gzip.open(leaf,'rt') as f:
         for row in csv.DictReader(f):
@@ -33,6 +33,11 @@ def tree_audit(meta_path):
                     else:w1=mid
             actual=[float.fromhex(row[k]) for k in ['logx_low_hex','logx_high_hex','logw_low_hex','logw_high_hex']]
             assert actual==[x1,x2,w1,w2],path
+            if row['status']=='event_excluded':
+                x=B.interval(arb(x1).exp(),arb(x2).exp());w=B.interval(arb(w1).exp(),arb(w2).exp())
+                q=B.parameters(arb(meta['kappa']),x,w)[2]
+                assert q.lower()>=0,(path,'angular-period mean-value domain')
+                positive_carter_exclusions+=1
             balls=[arb(row[k]) for k in keys]
             assert all(b.is_finite() for b in balls)
             for j in [0,2,4]:assert balls[j].lower()>=0 and balls[j].lower()<=balls[j+1].upper()
@@ -50,6 +55,7 @@ def tree_audit(meta_path):
         assert arb(meta[key]).overlaps(recomputed),(key,meta_path)
     return dict(file=str(meta_path.name),leaves=count,max_binary_depth=deepest,complete_prefix_partition=True,
         exact_binary_coordinates=True,positive_sums_overlap_metadata=True,
+        meanvalue_exclusions_with_positive_Carter_domain=positive_carter_exclusions,
         geometry_lower_recomputed=str(sums[0].lower()),geometry_upper_recomputed=str((sums[1]+censor).upper()))
 
 

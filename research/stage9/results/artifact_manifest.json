@@ -1,7 +1,7 @@
 {
-  "created_utc": "2026-11-14T01:50:19.208360+00:00",
+  "created_utc": "2026-11-14T01:58:40.313721+00:00",
   "research_date": "2026-11-14",
-  "base_commit_before_stage_commit": "a6e373fd5c384a894ee044c381142add712ac728",
+  "base_commit_before_stage_commit": "f6ec6d34ae8878dc443ae5fa11816e32cb39f032",
   "environment": {
     "python": "3.12.14",
     "platform": "macOS-26.4.1-x86_64-i386-64bit",
@@ -34,8 +34,8 @@
     "research/stage8/tail_audit.py": "c2f4d26771a169b4e94469948c3db28365526009529d4b2de3c53d8cf8dfab54",
     "research/stage8/validate_stage8.py": "ce48b954d5f31868ded8e2e51268ae0b62976c1aa38aa7b046250812a6f857cf",
     "research/stage9/README.md": "b053d58fd944caf23ecb4f361468bd01eeef9fc8bf70dd4751d49c2e9456f47f",
-    "research/stage9/audit_coverage.py": "f3ad28b87329cb63d11f70bdc8644fae5ef6cd8c305605d6d0b03eb79a184be4",
-    "research/stage9/ball_kerr.py": "59155a118605203119d8f85e59f03473e0d1f31860cccb417e351fd7b4a1977d",
+    "research/stage9/audit_coverage.py": "0afc63f712f45ff8f665e501239b3a884ce8217e3abb48cbb631f35889babd98",
+    "research/stage9/ball_kerr.py": "2bd4cdf4cac6fb55cecf6ed22c0f316ea08b92a1a727a6a12da04d4f2a6b5fbe",
     "research/stage9/cap_quadrature_regression.py": "2e4a24111c0712998a1d098ba79218eccadde50bd3e5660ae95c59921403d4d0",
     "research/stage9/certified_chart.py": "26d3dfad88d85a1cb5ae2879e3b847ba49e73e65f7e859286658aecb810c8c8a",
     "research/stage9/certified_cover.py": "e86ac447030492022444b2330e931223eae58033316f4d0e847707217830b616",
@@ -66,8 +66,8 @@
     "research/stage9/results/cover_k0.001_n20_i60_verified_4000.json": "fcdfc35b99f756579ef6e61fd7ea4cf85c16fe8cf444d573b7aee547cd094287",
     "research/stage9/results/cover_k0.001_n20_i60_verified_4000_leaves.csv.gz": "272fe5f13ef7bbcd5d90e1c30111eff8cc1616026d0fecfc5c702e0a9455aebe",
     "research/stage9/results/cover_verified_execution.txt": "43ac851d3b786b906d3eb7a50ad44dd9b55d2e4c43c5fc6da95d19109c733a3f",
-    "research/stage9/results/coverage_audit.json": "4ee28e91f97fe067f66d296bfbffe3f9e077b7b34ad30a3084d5d3d29f21acd5",
-    "research/stage9/results/coverage_audit_execution.txt": "4ee28e91f97fe067f66d296bfbffe3f9e077b7b34ad30a3084d5d3d29f21acd5",
+    "research/stage9/results/coverage_audit.json": "04cc88a5f478822aefe61694de30441ccca702d4e0b7e91831f45f3dc13f4f4e",
+    "research/stage9/results/coverage_audit_execution.txt": "04cc88a5f478822aefe61694de30441ccca702d4e0b7e91831f45f3dc13f4f4e",
     "research/stage9/results/derivative_audit_execution.txt": "5e6f3de7612084dab706f3d791b769dc4c6191b9ea98890af4dc32f7f49c0b6e",
     "research/stage9/results/derivative_audit_validation.json": "5e6f3de7612084dab706f3d791b769dc4c6191b9ea98890af4dc32f7f49c0b6e",
     "research/stage9/results/direct_coefficient_MP90.csv": "923653422c49b03a8966382f7f45a5ef3e18699b236d5d0b1d89b9490cc7bd99",
@@ -89,11 +89,11 @@
     "research/stage9/results/physics_validation.json": "8443e10e2bb685dc40cf548b1cd0d5f491676bc742a3fdca2a1785c607738968",
     "research/stage9/results/preliminary_naive_cap_refinement.csv": "282d87175c7a4e0284e76d603f7cb484e96f249a7c049169ef0153c999b4eeb2",
     "research/stage9/results/stage9_certified_budgets.png": "892cf75c0ed3ab0e91ed7393ffc726456c5ca75c9975f6b6a1eb61de4fcca983",
-    "research/stage9/results/validation.json": "a46e1fcf4f23613f57e451ebda5bbb76b28866aa7d7f753750fc7ed41d6803b1",
+    "research/stage9/results/validation.json": "53107e9e06764f144a99719ad22cc92e43176c199b3b71620abe948d061c3022",
     "research/stage9/results/visible_main_windows.csv": "9ef41ff3e61b22364f54befe2f4dcbc3a0d711950a423b8c096e4c5ee1988520",
     "research/stage9/validate_physics.py": "0e73826ffc8a2a225098077c121aee66c92e2d1cbaf846dddb87fe5e3ce38cf1",
     "research/stage9/\u6574\u6570\u5355\u9636\u5168\u58f3\u7684\u76f4\u63a5\u5bfc\u6570\u4e0b\u754c.md": "ce31018bac15c1f263d830ed330ac76a58ed84b4d4da83e851f0e97358ef7a69",
-    "research/stage9/\u6709\u9650\u53c2\u6570\u5916\u5305\u3001\u8986\u76d6\u9884\u7b97\u4e0e\u7269\u7406\u9a8c\u8bc1.md": "061350727f0fdcc8e43472ec2f65556695e6bcce4d45061b6df844c7fd3cc3d4",
+    "research/stage9/\u6709\u9650\u53c2\u6570\u5916\u5305\u3001\u8986\u76d6\u9884\u7b97\u4e0e\u7269\u7406\u9a8c\u8bc1.md": "7046b080838a9ff502bae2d2145cf195593006dd512bcbaa61cd1fcc69141a69",
     "research/stage9/\u7ed3\u679c\u6458\u8981.md": "9a4ad6f292579b870859b3351fc0d49da95f68d74171cc51889cb7bdd112f05e"
   }
 }

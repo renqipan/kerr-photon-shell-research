@@ -162,6 +162,9 @@ def N_meanvalue(k,x,w,bounds_only=False):
     """
     rho,A,B,C=outer_data(k,x,w);r=1+x;z=k*k/(x*x);h=x+z
     lamhi=time_envelope(k,x,w).upper();ad=angular_base(k,x,w)
+    # The W lower bound below uses V>=0. A box crossing the q<0 extension
+    # outside this chosen tube must not be excluded by this mean value.
+    if ad['q'].lower()<0:raise ValueError('Mean-value time chart requires nonnegative Carter box')
     a,l,q=ad['a'],ad['l'],ad['q'];qc=r**3*(3-x-4*z)/(a*a)
     Ac=2*h/a;lc=(2-x*x+k*k+2*k*k/x)/a
     qp=2*(lc+a*(1+2/x))*Ac
