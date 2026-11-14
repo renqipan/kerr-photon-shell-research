@@ -1,0 +1,1974 @@
+{
+  "splits_requested": 128,
+  "successful_splits": 128,
+  "retained_failed_parents": [],
+  "cells": 27532,
+  "new_Kerr_cells": 256,
+  "BV_lower": "[8.3968357683100418535525032252762058187169667369e-11 +/- 2.20e-58]",
+  "BV_upper": "[1.0295860608197592360079089636279125777774178175e-10 +/- 7.59e-58]",
+  "average_lower": "[5.2965254084086437746385429237203575582093377281e-10 +/- 1.47e-57]",
+  "average_upper": "[7.1812654303125510454365750895601537411225129080e-10 +/- 3.47e-57]",
+  "source_lower": "[4.2669393475888845386306339600924449804319199106e-10 +/- 2.25e-58]",
+  "source_upper": "[8.2108544878318252019471213255642026048673783401e-10 +/- 3.87e-57]",
+  "fraction_lower": "[0.026509890863764214215078227252551636086926740307 +/- 2.98e-49]",
+  "fraction_upper": "[0.051483695730808217499139351169070274306928946839 +/- 4.12e-50]",
+  "elapsed_seconds": 73.44726952900237,
+  "input_sha256": {
+    "stage11/results/bv/bv_017_tile000_of32_cells.jsonl.gz": "ba0d89f53d432f79b2cd55bbd90bf18118325950028de318f84c005d3fcc0eb9",
+    "stage11/results/bv/bv_017_tile001_of32_cells.jsonl.gz": "c3b76de3d353c7c60179eda53c66ff7c5378eeca1990adde76f05eb390cf365e",
+    "stage11/results/bv/bv_017_tile002_of32_cells.jsonl.gz": "6e5f2fdf7d835c060f0a7cb7d7c095db5fc3b51e8ab075fa3d584c99e7da765f",
+    "stage11/results/bv/bv_017_tile003_of32_cells.jsonl.gz": "af858904057744abe526d53108a15b4f3e08393a8b8b9aa413f19253c96751a8",
+    "stage11/results/bv/bv_017_tile004_of32_cells.jsonl.gz": "52983d89f3e04c37bf4e793c32ff7b7549b53fc31bbb8c56b742120c10585c56",
+    "stage11/results/bv/bv_017_tile005_of32_cells.jsonl.gz": "4ce9943075ffcd1fa79d52d298cd1a864f111b1cf9ad0dea5f5ba63dfa257f35",
+    "stage11/results/bv/bv_017_tile006_of32_cells.jsonl.gz": "6f965fdf1e899788852d7fe126cfa54c78902466017ebac60bfb2a31803a5440",
+    "stage11/results/bv/bv_017_tile007_of32_cells.jsonl.gz": "538dfb293d9436841c63cc9116a4b3b515c279df98d567262ea2438302a73110",
+    "stage11/results/bv/bv_017_tile008_of32_refined_cells.jsonl.gz": "95047d7fb9ec7ebab8d8e4a766e2206a2155db67037359766099a6d1ea5f8f86",
+    "stage11/results/bv/bv_017_tile009_of32_refined_cells.jsonl.gz": "cc3e4b2429a76a8225367efb30d50d705f28dfc807e93c5edeb44df076da9739",
+    "stage11/results/bv/bv_017_tile010_of32_refined_cells.jsonl.gz": "9441b536548deb18aa40026531bfa010daadbf6d78d89f9b0e454cee46c1e6de",
+    "stage11/results/bv/bv_017_tile011_of32_refined_cells.jsonl.gz": "51719693591231f3910d0c0bf98833173cc12e91d26a8fba82e5c4d9f0f139d4",
+    "stage11/results/bv/bv_017_tile012_of32_refined_cells.jsonl.gz": "fd12c5ecca4914d8a4e530b233456831cc384ae7722f386925cba0a078c26ae8",
+    "stage11/results/bv/bv_017_tile013_of32_coarse_cells.jsonl.gz": "5cc716a9d21c392d024672a3cfbdc88269b5a075cfa06a9e2baf619c93700ecf",
+    "stage11/results/bv/bv_017_tile014_of32_fast_cells.jsonl.gz": "05632fc0f1314539e855451cb67f15a54d9ba1d2e80dd66e3e551e9d0b665cb3",
+    "stage11/results/bv/bv_017_tile015_of32_coarse_cells.jsonl.gz": "cd39d2cb4077029e0bb9eb397dda7a2a3224379e3e49c1658a1507ef592a750f",
+    "stage11/results/bv/bv_017_tile016_of32_fast_cells.jsonl.gz": "860b4a9d9615eda024f180d72be8b2d76c161b42e10fa458dc9ba4f0b963ad00",
+    "stage11/results/bv/bv_017_tile017_of32_fast_cells.jsonl.gz": "e450fc6fe932ed5db0043e04ec416f9aa7b5f37881da1c9e3c75454877c20d70",
+    "stage11/results/bv/bv_017_tile018_of32_fast_cells.jsonl.gz": "c7f6d5b6f5c7d5840cd6439092e815c0fab0465754fb8d74b5d7158f87adf5f6",
+    "stage11/results/bv/bv_017_tile019_of32_fast_cells.jsonl.gz": "64e453114f74db685bbbfadac870815379b32c88a48808d5e625bc785d2af30e",
+    "stage11/results/bv/bv_017_tile020_of32_fast_cells.jsonl.gz": "eb06c6eeecac6efa4bb7bf60d7b153b2f53ec3fc3303387898b7ebad7a1184b3",
+    "stage11/results/bv/bv_017_tile021_of32_fast_cells.jsonl.gz": "50bf1c01eb98cc3ae63e5e17e3b5ec8992c83de105c4271fe793ff31b76c8416",
+    "stage11/results/bv/bv_017_tile022_of32_fast_cells.jsonl.gz": "329fb3c8a90610463ad406e7d957c3693349339a3e4291b04481528364088a25",
+    "stage11/results/bv/bv_017_tile023_of32_fast_cells.jsonl.gz": "ee83f75410e939cdc63060b6f2d99725eafda499a5130ecd53d299ecc5b3d831",
+    "stage11/results/bv/bv_017_tile024_of32_fast_cells.jsonl.gz": "bb092cdfb87636596527a96570d6ef503c94a380086a87a064135dd686a81ebd",
+    "stage11/results/bv/bv_017_tile025_of32_fast_cells.jsonl.gz": "a9f98900e77d9bea0591980e9360a7c69b827b2d69c09f7ea1b6901e88c876b2",
+    "stage11/results/bv/bv_017_tile026_of32_fast_cells.jsonl.gz": "695f1126a3189799019d759f6f8175c280777bbdf89fba36bbf825d2da450071",
+    "stage11/results/bv/bv_017_tile027_of32_fast_cells.jsonl.gz": "1a647030f78b87e328781b29321bce52af570c1a157a143f994371a82fc496b6",
+    "stage11/results/bv/bv_017_tile028_of32_fast_cells.jsonl.gz": "cd7dc83d6fd79ef7e897ba7d4404fb5e35f6a609fa174a19e94909f2aa34d46d",
+    "stage11/results/bv/bv_017_tile029_of32_fast_cells.jsonl.gz": "db9c67f436a2b95bc498a2b1dfb33c3b79de77f1ad06bfd35843d4593dbb2c63",
+    "stage11/results/bv/bv_017_tile030_of32_fast_cells.jsonl.gz": "54e39b149cf1efe64132ea06644cb28248982a6d4f2ec491a25d9ea1217a50cd",
+    "stage11/results/bv/bv_017_tile031_of32_fast_cells.jsonl.gz": "e8c199f5ee5a888952481ea91145516880e27f2863eb4372374a2f17633229b9"
+  },
+  "history": [
+    {
+      "tile": 13,
+      "path": "-1:mid:y0y0y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "[1.1833632258892722325868684940530783933354541659e-14 +/- 2.55e-61]",
+        "upper": "[8.3875702211342668306384706689016184100182726979e-14 +/- 1.94e-61]",
+        "average_lower": "0",
+        "average_upper": "0"
+      },
+      "children": [
+        "-1:mid:y0y0y0y0",
+        "-1:mid:y0y0y0y1"
+      ]
+    },
+    {
+      "tile": 13,
+      "path": "-1:mid:y0y0y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "[1.1026095399177705943735694482654707826441153884e-14 +/- 1.68e-61]",
+        "upper": "[7.6910829595184913723762698545272087358171120286e-14 +/- 7.46e-62]",
+        "average_lower": "0",
+        "average_upper": "0"
+      },
+      "children": [
+        "-1:mid:y0y0y1y0",
+        "-1:mid:y0y0y1y1"
+      ]
+    },
+    {
+      "tile": 13,
+      "path": "-1:mid:y0y1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "[1.0269551256964290367537651071927484736079350114e-14 +/- 1.86e-61]",
+        "upper": "[7.0546749253470869686286071065239866584306582808e-14 +/- 4.80e-61]",
+        "average_lower": "0",
+        "average_upper": "0"
+      },
+      "children": [
+        "-1:mid:y0y1y0y0",
+        "-1:mid:y0y1y0y1"
+      ]
+    },
+    {
+      "tile": 13,
+      "path": "-1:mid:y0y1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "[9.5611906951285099932544286893687512929318472742e-15 +/- 4.13e-62]",
+        "upper": "[6.4731018830043224776722710078757927476544864476e-14 +/- 3.36e-61]",
+        "average_lower": "0",
+        "average_upper": "0"
+      },
+      "children": [
+        "-1:mid:y0y1y1y0",
+        "-1:mid:y0y1y1y1"
+      ]
+    },
+    {
+      "tile": 13,
+      "path": "-1:mid:y1y0y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "[8.8986081612759862892805817757846398308174684643e-15 +/- 4.55e-63]",
+        "upper": "[5.9407672549912106103701947557027551738428883254e-14 +/- 4.98e-61]",
+        "average_lower": "0",
+        "average_upper": "0"
+      },
+      "children": [
+        "-1:mid:y1y0y0y0",
+        "-1:mid:y1y0y0y1"
+      ]
+    },
+    {
+      "tile": 13,
+      "path": "-1:mid:y1y0y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "[8.2791767997730027770289518151969332393491640686e-15 +/- 4.45e-62]",
+        "upper": "[5.4534593346195584808409895227754304869449697435e-14 +/- 1.53e-61]",
+        "average_lower": "0",
+        "average_upper": "0"
+      },
+      "children": [
+        "-1:mid:y1y0y1y0",
+        "-1:mid:y1y0y1y1"
+      ]
+    },
+    {
+      "tile": 13,
+      "path": "-1:mid:y1y1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "[7.7003467026351451107588075295495855243643745779e-15 +/- 2.92e-62]",
+        "upper": "[5.0074141171124224238171696033106172762927599251e-14 +/- 2.01e-61]",
+        "average_lower": "0",
+        "average_upper": "0"
+      },
+      "children": [
+        "-1:mid:y1y1y0y0",
+        "-1:mid:y1y1y0y1"
+      ]
+    },
+    {
+      "tile": 13,
+      "path": "-1:mid:y1y1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "[7.1598386630200295784390296383037366467760875821e-15 +/- 2.76e-62]",
+        "upper": "[4.5988041517487358747322268026636038484866730869e-14 +/- 2.23e-61]",
+        "average_lower": "0",
+        "average_upper": "0"
+      },
+      "children": [
+        "-1:mid:y1y1y1y0",
+        "-1:mid:y1y1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y0y1y1t0y1t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.8169924844216538097887360374387300041006548727e-16 +/- 2.24e-63]",
+        "average_lower": "[7.3819766056818923900817441818844599765725433826e-14 +/- 4.47e-61]",
+        "average_upper": "[1.2764677692564407613523558282508929551113396883e-13 +/- 1.09e-61]"
+      },
+      "children": [
+        "1:right:y1y0y1y1t0y1t1y1t0",
+        "1:right:y1y0y1y1t0y1t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y0y1t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.7437753935926056407203110919957045176201370508e-15 +/- 3.10e-62]",
+        "average_lower": "[6.6177391702580093835878161101504701946396380663e-14 +/- 8.21e-62]",
+        "average_upper": "[1.1996841881186087047650445924773521255701780319e-13 +/- 2.14e-60]"
+      },
+      "children": [
+        "1:left:y0y1y0y1t0t1t1y0y0",
+        "1:left:y0y1y0y1t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "-1:right:y1y0y1y0t1t1t0t0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[1.0898966441417719251425569891043586071538279762e-15 +/- 2.88e-62]",
+        "average_lower": "0",
+        "average_upper": "[5.3686064467288028450361186960648751664848532528e-14 +/- 3.15e-61]"
+      },
+      "children": [
+        "-1:right:y1y0y1y0t1t1t0t0t0",
+        "-1:right:y1y0y1y0t1t1t0t0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y0y0t0y0t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.8088940439399680883100052966484203399963517551e-16 +/- 3.89e-63]",
+        "average_lower": "[7.3569767855857063384820981877254553182865493000e-14 +/- 4.47e-61]",
+        "average_upper": "[1.2722298323401515739421857587032604897103738040e-13 +/- 2.69e-60]"
+      },
+      "children": [
+        "1:right:y1y1y0y0t0y0t1y0t0",
+        "1:right:y1y1y0y0t0y0t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y0y1t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.7531791158518980902725380375134214025742811454e-15 +/- 2.18e-62]",
+        "average_lower": "[6.5782240827109273286280033410378109692828729749e-14 +/- 2.75e-61]",
+        "average_upper": "[1.1938810536944995739812303003901661213603802025e-13 +/- 3.19e-60]"
+      },
+      "children": [
+        "1:left:y0y1y0y1t0t1t1y1y0",
+        "1:left:y0y1y0y1t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y0y0t0y0t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.8004244159556959124840234818800785091771797575e-16 +/- 2.19e-63]",
+        "average_lower": "[7.3317465090003960731177001797220782464137300849e-14 +/- 3.93e-62]",
+        "average_upper": "[1.2679756016863307659971182861369243255467154086e-13 +/- 3.64e-60]"
+      },
+      "children": [
+        "1:right:y1y1y0y0t0y0t1y1t0",
+        "1:right:y1y1y0y0t0y0t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y1y0t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.7622524962800521443280162443873091894378966356e-15 +/- 3.46e-62]",
+        "average_lower": "[6.5383417507946733709077447027624430120340548456e-14 +/- 2.85e-61]",
+        "average_upper": "[1.1879744147559117238826392748407556609890889376e-13 +/- 4.02e-60]"
+      },
+      "children": [
+        "1:left:y0y1y1y0t0t1t1y0y0",
+        "1:left:y0y1y1y0t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y0y0t0y1t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.7913626644681952896046559449938834637167977873e-16 +/- 4.51e-63]",
+        "average_lower": "[7.3064080821895891946181345044664112720056436956e-14 +/- 7.13e-62]",
+        "average_upper": "[1.2636970553635722472590047216201014634862076491e-13 +/- 1.18e-60]"
+      },
+      "children": [
+        "1:right:y1y1y0y0t0y1t1y0t0",
+        "1:right:y1y1y0y0t0y1t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y1y0t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.7709727198591840151381532295177605969832009085e-15 +/- 2.30e-62]",
+        "average_lower": "[6.4981043929595116537094312558764386267284862697e-14 +/- 1.25e-61]",
+        "average_upper": "[1.1819639737825224313962774180808423807320650667e-13 +/- 4.79e-61]"
+      },
+      "children": [
+        "1:left:y0y1y1y0t0t1t1y1y0",
+        "1:left:y0y1y1y0t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y0y0t0y1t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.7816996437917294825811590553018341350864873184e-16 +/- 6.34e-64]",
+        "average_lower": "[7.2809630112837450395361915678194009160506539047e-14 +/- 2.36e-61]",
+        "average_upper": "[1.2593944191590960202022791980525084909459110349e-13 +/- 4.17e-60]"
+      },
+      "children": [
+        "1:right:y1y1y0y0t0y1t1y1t0",
+        "1:right:y1y1y0y0t0y1t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y1y1t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.7793256411359613942338050165142618488269651122e-15 +/- 6.80e-63]",
+        "average_lower": "[6.4575190501668162284046315058105847128899767995e-14 +/- 1.20e-61]",
+        "average_upper": "[1.1758502305237705765593447804207016815780662000e-13 +/- 1.80e-60]"
+      },
+      "children": [
+        "1:left:y0y1y1y1t0t1t1y0y0",
+        "1:left:y0y1y1y1t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y0y1t0y0t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.7714354198919509923686583263828123062121151623e-16 +/- 4.34e-64]",
+        "average_lower": "[7.2554125191866812062679858996716575347818434238e-14 +/- 4.34e-61]",
+        "average_upper": "[1.2550679170072375151825938566219065251061692834e-13 +/- 9.96e-61]"
+      },
+      "children": [
+        "1:right:y1y1y0y1t0y0t1y0t0",
+        "1:right:y1y1y0y1t0y0t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y1y1t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.7873143525556393785162453349564053612663065949e-15 +/- 4.38e-62]",
+        "average_lower": "[6.4165871438437517061161019515935777235426940024e-14 +/- 1.02e-61]",
+        "average_upper": "[1.1696345690844315321019891706910698303545359522e-13 +/- 1.05e-60]"
+      },
+      "children": [
+        "1:left:y0y1y1y1t0t1t1y1y0",
+        "1:left:y0y1y1y1t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y0y1t0y0t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.7605627467656840763170419650505426454270205831e-16 +/- 6.21e-64]",
+        "average_lower": "[7.2297580537953419076331595949369557274621911347e-14 +/- 8.78e-62]",
+        "average_upper": "[1.2507177741658211426404451183103105904592666775e-13 +/- 1.19e-61]"
+      },
+      "children": [
+        "1:right:y1y1y0y1t0y0t1y1t0",
+        "1:right:y1y1y0y1t0y0t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y0y1t0y1t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.7490485290203415341342244655876426637444630780e-16 +/- 2.61e-63]",
+        "average_lower": "[7.2040027756014115862398528022936261550057679415e-14 +/- 2.51e-61]",
+        "average_upper": "[1.2463439699884188132522622183273597329389303923e-13 +/- 3.47e-60]"
+      },
+      "children": [
+        "1:right:y1y1y0y1t0y1t1y0t0",
+        "1:right:y1y1y0y1t0y1t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y0y0y0t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.7949212169595742432858362845662602715806218644e-15 +/- 2.79e-62]",
+        "average_lower": "[6.3753185948637128028365639309527068689931184053e-14 +/- 4.22e-61]",
+        "average_upper": "[1.1633172901612015733008309581464345683343708515e-13 +/- 1.68e-60]"
+      },
+      "children": [
+        "1:left:y1y0y0y0t0t1t1y0y0",
+        "1:left:y1y0y0y0t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y0y1t0y1t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.7369756275557070864202479092836946440209937168e-16 +/- 3.19e-64]",
+        "average_lower": "[7.1781440376269300723995059332338541935314424336e-14 +/- 4.36e-62]",
+        "average_upper": "[1.2419472932744626575852359140483827104617375880e-13 +/- 4.80e-60]"
+      },
+      "children": [
+        "1:right:y1y1y0y1t0y1t1y1t0",
+        "1:right:y1y1y0y1t0y1t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y0y0y0t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8021316146232381859502574213797118787507399110e-15 +/- 4.15e-62]",
+        "average_lower": "[6.3337212965149767445773021368182753576547838748e-14 +/- 4.99e-61]",
+        "average_upper": "[1.1568991100263167220735943674370105327398050576e-13 +/- 4.49e-60]"
+      },
+      "children": [
+        "1:left:y1y0y0y0t0t1t1y1y0",
+        "1:left:y1y0y0y0t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y1y0t0y0t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.7242549446095119187651098506149106627807998541e-16 +/- 4.95e-63]",
+        "average_lower": "[7.1521873349981426783855686934998630022164434195e-14 +/- 4.36e-61]",
+        "average_upper": "[1.2375274645030800817202543129269542987458407879e-13 +/- 1.25e-60]"
+      },
+      "children": [
+        "1:right:y1y1y1y0t0y0t1y0t0",
+        "1:right:y1y1y1y0t0y0t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y0y0y1t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8089370510969077932997946390990254372006154278e-15 +/- 2.08e-62]",
+        "average_lower": "[6.2918029673852753861501563292790706327650696039e-14 +/- 2.00e-61]",
+        "average_upper": "[1.1503808259495385815304735466213514882838353515e-13 +/- 3.29e-60]"
+      },
+      "children": [
+        "1:left:y1y0y0y1t0t1t1y0y0",
+        "1:left:y1y0y0y1t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y1y0t0y0t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.7101195470093652319486478056946828883345931859e-16 +/- 2.62e-63]",
+        "average_lower": "[7.1261319795007797600790155900796207788516767323e-14 +/- 1.72e-62]",
+        "average_upper": "[1.2330849940116218063732717036273811572755221277e-13 +/- 4.76e-60]"
+      },
+      "children": [
+        "1:right:y1y1y1y0t0y0t1y1t0",
+        "1:right:y1y1y1y0t0y0t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y0y0y1t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8153268616156641468110746510176400862968117914e-15 +/- 3.05e-62]",
+        "average_lower": "[6.2495713260623405823669662684238801375613547862e-14 +/- 4.25e-61]",
+        "average_upper": "[1.1437633844901857083520974045498519444663543254e-13 +/- 1.38e-60]"
+      },
+      "children": [
+        "1:left:y1y0y0y1t0t1t1y1y0",
+        "1:left:y1y0y0y1t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y1y0t0y1t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.6962324314850130810888128768393984579029902082e-16 +/- 4.79e-63]",
+        "average_lower": "[7.0999771876293651072520329847748143947683274746e-14 +/- 5.90e-62]",
+        "average_upper": "[1.2286204270775476265001313613822730985702946782e-13 +/- 1.13e-60]"
+      },
+      "children": [
+        "1:right:y1y1y1y0t0y1t1y0t0",
+        "1:right:y1y1y1y0t0y1t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y1y0t0y1t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.6817444646515265931100070964520762794491878892e-16 +/- 4.01e-63]",
+        "average_lower": "[7.0737263713384893786331741871720169001491740346e-14 +/- 4.53e-62]",
+        "average_upper": "[1.2241337607891817859141758706442715265438891947e-13 +/- 2.70e-60]"
+      },
+      "children": [
+        "1:right:y1y1y1y0t0y1t1y1t0",
+        "1:right:y1y1y1y0t0y1t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y0y1y0t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8213299519827739865584402225784878585838954299e-15 +/- 2.52e-62]",
+        "average_lower": "[6.2070192098238121140504897077505574998212978244e-14 +/- 1.73e-61]",
+        "average_upper": "[1.1370498460841756507323785374552471694187261164e-13 +/- 1.89e-60]"
+      },
+      "children": [
+        "1:left:y1y0y1y0t0t1t1y0y0",
+        "1:left:y1y0y1y0t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y1y1t0y0t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.6666558781457752512390230358101817897131768346e-16 +/- 4.65e-63]",
+        "average_lower": "[7.0473808144124632565213905976975183875765651464e-14 +/- 4.63e-61]",
+        "average_upper": "[1.2196253003430830921804961519683274673298001289e-13 +/- 3.68e-60]"
+      },
+      "children": [
+        "1:right:y1y1y1y1t0y0t1y0t0",
+        "1:right:y1y1y1y1t0y0t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y0y1y0t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8273583643921403950936581928725830742368768359e-15 +/- 4.81e-62]",
+        "average_lower": "[6.1639952459410817572210694592627078236546367407e-14 +/- 1.56e-61]",
+        "average_upper": "[1.1302631793533621891098550626963969989446923137e-13 +/- 2.89e-60]"
+      },
+      "children": [
+        "1:left:y1y0y1y0t0t1t1y1y0",
+        "1:left:y1y0y1y0t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y1y1t0y0t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.6509679722700932828913196742515568321392829195e-16 +/- 1.52e-63]",
+        "average_lower": "[7.0209419435724072723788158345570309393224306405e-14 +/- 4.10e-61]",
+        "average_upper": "[1.2150952953492731893007233745507278399600181729e-13 +/- 3.99e-60]"
+      },
+      "children": [
+        "1:right:y1y1y1y1t0y0t1y1t0",
+        "1:right:y1y1y1y1t0y0t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y0y1y1t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8330017639504472821251560803216532675293425947e-15 +/- 4.68e-62]",
+        "average_lower": "[6.1206612547647665256191074067970703254104591906e-14 +/- 7.08e-62]",
+        "average_upper": "[1.1233835017874953048858804871557026672235224396e-13 +/- 9.64e-62]"
+      },
+      "children": [
+        "1:left:y1y0y1y1t0t1t1y0y0",
+        "1:left:y1y0y1y1t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y1y1t0y1t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.6346878306529914847981944307474845014431942079e-16 +/- 2.10e-63]",
+        "average_lower": "[6.9944111325998827542738123241861103451810777187e-14 +/- 3.48e-61]",
+        "average_upper": "[1.2105440356518387158557548133330783457495272160e-13 +/- 4.24e-60]"
+      },
+      "children": [
+        "1:right:y1y1y1y1t0y1t1y0t0",
+        "1:right:y1y1y1y1t0y1t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y1y1t0y1t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.6178056947239379018435679102107563712467079162e-16 +/- 1.40e-63]",
+        "average_lower": "[6.9677898214509000345169564827330077605438418686e-14 +/- 3.90e-61]",
+        "average_upper": "[1.2059718155947288427149582945574479708739090711e-13 +/- 1.22e-60]"
+      },
+      "children": [
+        "1:right:y1y1y1y1t0y1t1y1t0",
+        "1:right:y1y1y1y1t0y1t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y0y1y1t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8381989409674802593993471309133632236562356750e-15 +/- 3.11e-62]",
+        "average_lower": "[6.0770456489562908806816021733965271778288297355e-14 +/- 1.76e-61]",
+        "average_upper": "[1.1164092458462269855708898225188363539928104728e-13 +/- 4.61e-60]"
+      },
+      "children": [
+        "1:left:y1y0y1y1t0t1t1y1y0",
+        "1:left:y1y0y1y1t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y1y0y0t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8429402556504368773368981306229254057916712243e-15 +/- 4.04e-62]",
+        "average_lower": "[6.0331566791459566713277939964399365635472349823e-14 +/- 4.79e-61]",
+        "average_upper": "[1.1093418019870797083022834206289530811773147434e-13 +/- 3.81e-62]"
+      },
+      "children": [
+        "1:left:y1y1y0y0t0t1t1y0y0",
+        "1:left:y1y1y0y0t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y1y0y0t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8472171450691732830788812884979897546554224666e-15 +/- 4.92e-62]",
+        "average_lower": "[5.9890017356962286913281412470411169124417938292e-14 +/- 2.66e-62]",
+        "average_upper": "[1.1021826959281497148885470283019571979821193963e-13 +/- 2.90e-60]"
+      },
+      "children": [
+        "1:left:y1y1y0y0t0t1t1y1y0",
+        "1:left:y1y1y0y0t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y1y0y1t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8510126427357821180710753251515840709203141418e-15 +/- 3.59e-62]",
+        "average_lower": "[5.9445928438279799915777701357910700608044862747e-14 +/- 1.93e-61]",
+        "average_upper": "[1.0949329851371320931202602011467206466477364302e-13 +/- 3.19e-60]"
+      },
+      "children": [
+        "1:left:y1y1y0y1t0t1t1y0y0",
+        "1:left:y1y1y0y1t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y1y0y1t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8543380196160165513188328589355216860965468993e-15 +/- 2.57e-63]",
+        "average_lower": "[5.8999313614409041391269117315943049106863327324e-14 +/- 3.91e-61]",
+        "average_upper": "[1.0875952258006429788656649337852400094561744481e-13 +/- 3.26e-60]"
+      },
+      "children": [
+        "1:left:y1y1y0y1t0t1t1y1y0",
+        "1:left:y1y1y0y1t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y1y1y0t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8571775952906040566315612281655502057409726747e-15 +/- 4.37e-62]",
+        "average_lower": "[5.8550287711253923500845375293977213004836812615e-14 +/- 3.95e-61]",
+        "average_upper": "[1.0801706455870602988263151633674397089635021985e-13 +/- 4.23e-60]"
+      },
+      "children": [
+        "1:left:y1y1y1y0t0t1t1y0y0",
+        "1:left:y1y1y1y0t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y0y0t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[1.7273498637584679347937973132578304012199906866e-15 +/- 7.14e-63]",
+        "average_lower": "0",
+        "average_upper": "[4.9229339377474418690608382043194524158025160432e-14 +/- 1.39e-61]"
+      },
+      "children": [
+        "1:left:y0y0y0y0t0t0t1t1t0",
+        "1:left:y0y0y0y0t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y1y1y0t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8595251119579478136697207057341520390480575504e-15 +/- 3.68e-62]",
+        "average_lower": "[5.8098939958441483564707819020611623272998258471e-14 +/- 4.89e-61]",
+        "average_upper": "[1.0726610187657107547444523820701078875572420657e-13 +/- 3.19e-60]"
+      },
+      "children": [
+        "1:left:y1y1y1y0t0t1t1y1y0",
+        "1:left:y1y1y1y0t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y1y1y1t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8613747500915203119651869736477680129233122701e-15 +/- 3.23e-62]",
+        "average_lower": "[5.7645354132824160953499359472118612757185474038e-14 +/- 1.25e-61]",
+        "average_upper": "[1.0650681773100405800615286810995030464255250990e-13 +/- 3.91e-60]"
+      },
+      "children": [
+        "1:left:y1y1y1y1t0t1t1y0y0",
+        "1:left:y1y1y1y1t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y1y0y0t1t0t0y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[5.9717083825633772906914027816859435596345500307e-16 +/- 4.50e-63]",
+        "average_lower": "[6.0719408222581835879796963162391421064967289567e-14 +/- 6.4e-63]",
+        "average_upper": "[1.0954850436250654116716873875958526696194894612e-13 +/- 1.65e-60]"
+      },
+      "children": [
+        "1:right:y0y1y0y0t1t0t0y1y0",
+        "1:right:y0y1y0y0t1t0t0y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y0y1t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[1.7482691735006469853314535078416126202456700116e-15 +/- 4.94e-62]",
+        "average_lower": "0",
+        "average_upper": "[4.8817747605732281972277381010272279127093497664e-14 +/- 2.64e-61]"
+      },
+      "children": [
+        "1:left:y0y0y0y1t0t0t1t1t0",
+        "1:left:y0y0y0y1t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y1y0y1t1t0t0y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.0317260223117138189503375586297229089396366413e-16 +/- 2.92e-63]",
+        "average_lower": "[6.0358641881981195203253631742512652635923586786e-14 +/- 2.07e-61]",
+        "average_upper": "[1.0902708011812987487065135239205915240745525807e-13 +/- 1.43e-60]"
+      },
+      "children": [
+        "1:right:y0y1y0y1t1t0t0y0y0",
+        "1:right:y0y1y0y1t1t0t0y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y1y1y1t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[3.8652219453520057390126074992804618481723734807e-15 +/- 2.63e-62]",
+        "average_lower": "[5.7174937577256438182675413184341550731915049255e-14 +/- 1.06e-61]",
+        "average_upper": "[1.0576088348643025835362635467262748534267302603e-13 +/- 4.71e-60]"
+      },
+      "children": [
+        "1:left:y1y1y1y1t0t1t1y1y0",
+        "1:left:y1y1y1y1t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y1y0y1t1t0t0y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.0899254811607184340757144766863259138962927527e-16 +/- 1.76e-64]",
+        "average_lower": "[5.9994194389131346540830480584816086775390431285e-14 +/- 9.57e-62]",
+        "average_upper": "[1.0849597942230333465045422070005542991566471756e-13 +/- 4.96e-60]"
+      },
+      "children": [
+        "1:right:y0y1y0y1t1t0t0y1y0",
+        "1:right:y0y1y0y1t1t0t0y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y1y0t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[1.7688079193164839915988492538498816762940869365e-15 +/- 4.10e-62]",
+        "average_lower": "0",
+        "average_upper": "[4.8388462625976093203859079716622204614395741373e-14 +/- 3.01e-61]"
+      },
+      "children": [
+        "1:left:y0y0y1y0t0t0t1t1t0",
+        "1:left:y0y0y1y0t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y1y1y0t1t0t0y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.1462474542183964130574275859028899174004446308e-16 +/- 2.92e-63]",
+        "average_lower": "[5.9626025165860160491201891197476925299270078540e-14 +/- 1.52e-61]",
+        "average_upper": "[1.0795539420739881241069479944627573786419816315e-13 +/- 1.75e-60]"
+      },
+      "children": [
+        "1:right:y0y1y1y0t1t0t0y0y0",
+        "1:right:y0y1y1y0t1t0t0y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y1y1y0t1t0t0y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.2005090667162528877564558956544620501053819347e-16 +/- 1.06e-63]",
+        "average_lower": "[5.9254012027664995621543952974974445169209502637e-14 +/- 3.87e-61]",
+        "average_upper": "[1.0740566138077107854933295305599472158064600080e-13 +/- 2.52e-60]"
+      },
+      "children": [
+        "1:right:y0y1y1y0t1t0t0y1y0",
+        "1:right:y0y1y1y0t1t0t0y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y0y1y1t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.0023140877269604618255039093196337799788653030e-15 +/- 3.43e-62]",
+        "average_lower": "0",
+        "average_upper": "[4.8082926949587160973288713083917400581412948668e-14 +/- 3.09e-63]"
+      },
+      "children": [
+        "1:left:y1y0y1y1t0t0t1t1t0",
+        "1:left:y1y0y1y1t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y1y1y1t1t0t0y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.2663221486703560350723652091729035932883908696e-16 +/- 4.14e-63]",
+        "average_lower": "[5.8866019507040759969201948464956331008579581976e-14 +/- 6.33e-62]",
+        "average_upper": "[1.0686413407994075231571828865639872674364596605e-13 +/- 3.01e-60]"
+      },
+      "children": [
+        "1:right:y0y1y1y1t1t0t0y0y0",
+        "1:right:y0y1y1y1t1t0t0y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y1y1t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[1.7888422356517058975696968636383941011939086947e-15 +/- 2.60e-62]",
+        "average_lower": "0",
+        "average_upper": "[4.7940640634571709492034452537723154819104820490e-14 +/- 1.17e-61]"
+      },
+      "children": [
+        "1:left:y0y0y1y1t0t0t1t1t0",
+        "1:left:y0y0y1y1t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y1y1y1t1t0t0y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.3162254513829537753919949918305962984369317718e-16 +/- 4.29e-64]",
+        "average_lower": "[5.8488257185655665739386355195250644101179204881e-14 +/- 1.92e-61]",
+        "average_upper": "[1.0629360738855131343193888282527836963708978146e-13 +/- 3.15e-60]"
+      },
+      "children": [
+        "1:right:y0y1y1y1t1t0t0y1y0",
+        "1:right:y0y1y1y1t1t0t0y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y0y0t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[1.8743823721775955393436579228333443881132286594e-15 +/- 3.13e-62]",
+        "average_lower": "0",
+        "average_upper": "[4.7771300060751176056253464174972123146289959550e-14 +/- 9.62e-62]"
+      },
+      "children": [
+        "1:left:y0y1y0y0t0t0t1t1t0",
+        "1:left:y0y1y0y0t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y0y0y0t1t0t0y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.3637085148434984847757764320321511961352150453e-16 +/- 3.24e-63]",
+        "average_lower": "[5.8107181562548488305310068202658158043050207198e-14 +/- 3.34e-61]",
+        "average_upper": "[1.0571358987827634732473841561173344416602049023e-13 +/- 8.71e-61]"
+      },
+      "children": [
+        "1:right:y1y0y0y0t1t0t0y0y0",
+        "1:right:y1y0y0y0t1t0t0y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y1y0y0t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.0164268383061156768133500506364597706677900569e-15 +/- 4.48e-62]",
+        "average_lower": "0",
+        "average_upper": "[4.7409735709235103422003188011757401909562759101e-14 +/- 3.91e-61]"
+      },
+      "children": [
+        "1:left:y1y1y0y0t0t0t1t1t0",
+        "1:left:y1y1y0y0t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y0y0y0t1t0t0y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.4121003275917619082579381967702232031706098421e-16 +/- 3.19e-63]",
+        "average_lower": "[5.7722458324402858235308011458641885838005691767e-14 +/- 2.62e-61]",
+        "average_upper": "[1.0512469252456862036163021123513772181468084455e-13 +/- 4.64e-60]"
+      },
+      "children": [
+        "1:right:y1y0y0y0t1t0t0y1y0",
+        "1:right:y1y0y0y0t1t0t0y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y0y1t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[1.8945530759205783860211329413800131432990368829e-15 +/- 3.47e-62]",
+        "average_lower": "0",
+        "average_upper": "[4.7286591531499321276656860879583632595313247293e-14 +/- 2.34e-61]"
+      },
+      "children": [
+        "1:left:y0y1y0y1t0t0t1t1t0",
+        "1:left:y0y1y0y1t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y0y0y1t1t0t0y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.4548962786537804664105433329596792560152111917e-16 +/- 2.87e-64]",
+        "average_lower": "[5.7335145468309455353897452489775332651333883405e-14 +/- 2.69e-61]",
+        "average_upper": "[1.0452565436006746690637825292213847205857746303e-13 +/- 8.16e-61]"
+      },
+      "children": [
+        "1:right:y1y0y0y1t1t0t0y0y0",
+        "1:right:y1y0y0y1t1t0t0y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y0y0y1t1t0t0y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.4952355351157058941447381717592985437198281441e-16 +/- 2.62e-63]",
+        "average_lower": "[5.6944792743317254797054405290879230960854329169e-14 +/- 2.04e-61]",
+        "average_upper": "[1.0391728329538588995132469827709087439870927483e-13 +/- 1.57e-60]"
+      },
+      "children": [
+        "1:right:y1y0y0y1t1t0t0y1y0",
+        "1:right:y1y0y0y1t1t0t0y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y1y0t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[1.9138145609429358451222352239416012202120724467e-15 +/- 2.71e-62]",
+        "average_lower": "0",
+        "average_upper": "[4.6782519246738081953977672622357886211830191314e-14 +/- 2.21e-61]"
+      },
+      "children": [
+        "1:left:y0y1y1y0t0t0t1t1t0",
+        "1:left:y0y1y1y0t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y0y1y0t1t0t0y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.5333179095405747517295938956946627134893658351e-16 +/- 2.31e-63]",
+        "average_lower": "[5.6551351365622450637418716645754557248437777162e-14 +/- 4.02e-61]",
+        "average_upper": "[1.0329984394891056766023484936312115678447298706e-13 +/- 4.23e-60]"
+      },
+      "children": [
+        "1:right:y1y0y1y0t1t0t0y0y0",
+        "1:right:y1y0y1y0t1t0t0y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y0y0t1y0t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4335640608940644815005405694642777639719900599e-15 +/- 3.61e-62]",
+        "average_lower": "[1.1187558219834661604134146140054895113280508667e-13 +/- 2.31e-60]",
+        "average_upper": "[1.5859790220471840403119317963742673782689962536e-13 +/- 9.66e-61]"
+      },
+      "children": [
+        "1:left:y0y0y0y0t1y0t1y0t0",
+        "1:left:y0y0y0y0t1y0t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y1y0y1t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.0263251837058967775809632351785543713189759335e-15 +/- 2.40e-62]",
+        "average_lower": "0",
+        "average_upper": "[4.6717157896423644664919694324822785347350873053e-14 +/- 7.39e-62]"
+      },
+      "children": [
+        "1:left:y1y1y0y1t0t0t1t1t0",
+        "1:left:y1y1y0y1t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y0y0t1y0t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4370431189901667445922883765334561098481772337e-15 +/- 8.26e-63]",
+        "average_lower": "[1.1163025019601206105912538646407483611255884171e-13 +/- 4.68e-60]",
+        "average_upper": "[1.5827886393641262159637239648191098240204155445e-13 +/- 9.89e-61]"
+      },
+      "children": [
+        "1:left:y0y0y0y0t1y0t1y1t0",
+        "1:left:y0y0y0y0t1y0t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y0y0t1y1t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4404578346076856639811955506332597416525185536e-15 +/- 4.03e-62]",
+        "average_lower": "[1.1138300336982111932420530520104762217670213431e-13 +/- 1.20e-60]",
+        "average_upper": "[1.5795664050658780777191408928317173376854043454e-13 +/- 6.83e-61]"
+      },
+      "children": [
+        "1:left:y0y0y0y0t1y1t1y0t0",
+        "1:left:y0y0y0y0t1y1t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y0y1y0t1t0t0y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.5726299313069828940875407691745954431440685903e-16 +/- 3.37e-63]",
+        "average_lower": "[5.6152250510820787268370657407956514362012967467e-14 +/- 3.09e-61]",
+        "average_upper": "[1.0267727346212923602956912372263786892290227115e-13 +/- 1.55e-60]"
+      },
+      "children": [
+        "1:right:y1y0y1y0t1t0t0y1y0",
+        "1:right:y1y0y1y0t1t0t0y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y0y0t1y1t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4438072440407755087817423761055024266137395054e-15 +/- 4.88e-63]",
+        "average_lower": "[1.1113384383735615897233206528227356102433986962e-13 +/- 1.59e-60]",
+        "average_upper": "[1.5763123297403514662569368187661211777594871819e-13 +/- 1.94e-61]"
+      },
+      "children": [
+        "1:left:y0y0y0y0t1y1t1y1t0",
+        "1:left:y0y0y0y0t1y1t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y0y1t1y0t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4470896829941574452785079734180639263374916504e-15 +/- 2.33e-62]",
+        "average_lower": "[1.1088277583378191627500736204936515605368185788e-13 +/- 3.94e-60]",
+        "average_upper": "[1.5730263805650196754729736037248244429065380245e-13 +/- 4.48e-60]"
+      },
+      "children": [
+        "1:left:y0y0y0y1t1y0t1y0t0",
+        "1:left:y0y0y0y1t1y0t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y0y1t1y0t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4503045444434242546952733345999754470889188079e-15 +/- 1.63e-62]",
+        "average_lower": "[1.1062979972967530565598759384471350131207145751e-13 +/- 4.78e-60]",
+        "average_upper": "[1.5697085665396077699441923503087537028477527201e-13 +/- 1.76e-60]"
+      },
+      "children": [
+        "1:left:y0y0y0y1t1y0t1y1t0",
+        "1:left:y0y0y0y1t1y0t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y0y0t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[2.5833304761940711731072446346940189795009094542e-15 +/- 7.70e-63]",
+        "average_lower": "[7.3772447302374391259888186667126319662202149630e-14 +/- 4.08e-61]",
+        "average_upper": "[1.2009006671913021770115026498615407035686075687e-13 +/- 4.09e-60]"
+      },
+      "children": [
+        "1:left:y0y0y0y0t0t1t1y0y0",
+        "1:left:y0y0y0y0t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y0y1y1t1t0t0y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.6094357235560699187970594492815802998304182330e-16 +/- 1.27e-63]",
+        "average_lower": "[5.5751620020395501039697783163262556627159938216e-14 +/- 2.10e-61]",
+        "average_upper": "[1.0204367831214379764605271194710667259641923010e-13 +/- 3.50e-60]"
+      },
+      "children": [
+        "1:right:y1y0y1y1t1t0t0y0y0",
+        "1:right:y1y0y1y1t1t0t0y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y0y1t1y1t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4534500300559025386578413856679635037223761967e-15 +/- 4.79e-62]",
+        "average_lower": "[1.1037492118956916187840627818772532009461428970e-13 +/- 9.85e-61]",
+        "average_upper": "[1.5663588786643906850936519559169823878619354218e-13 +/- 2.45e-60]"
+      },
+      "children": [
+        "1:left:y0y0y0y1t1y1t1y0t0",
+        "1:left:y0y0y0y1t1y1t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y1y1t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[1.9320513310560912953124687884682050865950844774e-15 +/- 1.40e-62]",
+        "average_lower": "0",
+        "average_upper": "[4.6259216349458854623550446705237959577061701566e-14 +/- 1.91e-62]"
+      },
+      "children": [
+        "1:left:y0y1y1y1t0t0t1t1t0",
+        "1:left:y0y1y1y1t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y0y0t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[2.5926654335048986827556835940105859060626846671e-15 +/- 2.53e-62]",
+        "average_lower": "[7.3398932215945066905547766733519665649509988725e-14 +/- 1.86e-61]",
+        "average_upper": "[1.1963319755558132100655560625668272223265375942e-13 +/- 8.21e-62]"
+      },
+      "children": [
+        "1:left:y0y0y0y0t0t1t1y1y0",
+        "1:left:y0y0y0y0t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y0y1t1y1t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4565252213134371543513362643522408281217034500e-15 +/- 3.75e-62]",
+        "average_lower": "[1.1011814775735067142587580990564788407937157899e-13 +/- 1.42e-60]",
+        "average_upper": "[1.5629773034397808240559407666481206433672923595e-13 +/- 2.87e-60]"
+      },
+      "children": [
+        "1:left:y0y0y0y1t1y1t1y1t0",
+        "1:left:y0y0y0y1t1y1t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y0y1t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[2.6020821458917960286465658651173550436002032789e-15 +/- 3.30e-62]",
+        "average_lower": "[7.3020755986616340941532110608847006005817092955e-14 +/- 1.13e-61]",
+        "average_upper": "[1.1916662263853653130982884755795225828478578478e-13 +/- 9.80e-61]"
+      },
+      "children": [
+        "1:left:y0y0y0y1t0t1t1y0y0",
+        "1:left:y0y0y0y1t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y1y0t1y0t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4598359913151537094482625820595744861560569736e-15 +/- 4.19e-62]",
+        "average_lower": "[1.0985947914185225867973044744374533365771640092e-13 +/- 1.35e-60]",
+        "average_upper": "[1.5595639343041001808210649359764943255868274719e-13 +/- 4.77e-60]"
+      },
+      "children": [
+        "1:left:y0y0y1y0t1y0t1y0t0",
+        "1:left:y0y0y1y0t1y0t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y0y1y1t1t0t0y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.6436543210171882217079252180334215733811950532e-16 +/- 4.73e-63]",
+        "average_lower": "[5.5348155754775395947543670249757497003884054720e-14 +/- 4.02e-61]",
+        "average_upper": "[1.0140134048512349439988972088499963319918606430e-13 +/- 2.93e-60]"
+      },
+      "children": [
+        "1:right:y1y0y1y1t1t0t0y1y0",
+        "1:right:y1y0y1y1t1t0t0y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y0y1t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[2.6112323604080800210014244181558055390003104797e-15 +/- 3.46e-62]",
+        "average_lower": "[7.2637962765980588998246392229418688657460734248e-14 +/- 1.62e-61]",
+        "average_upper": "[1.1869032005101833840594871549711797342752106488e-13 +/- 2.50e-60]"
+      },
+      "children": [
+        "1:left:y0y0y0y1t0t1t1y1y0",
+        "1:left:y0y0y0y1t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y1y0t1y0t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4628069013780676044920966422805238404199969439e-15 +/- 2.90e-62]",
+        "average_lower": "[1.0959728123123021288273792883671831077663227916e-13 +/- 2.37e-60]",
+        "average_upper": "[1.5561306892756144194117640111585387785453349352e-13 +/- 1.18e-60]"
+      },
+      "children": [
+        "1:left:y0y0y1y0t1y0t1y1t0",
+        "1:left:y0y0y1y0t1y0t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y1y1y0t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.0318362565683723748824731871281742827210289096e-15 +/- 2.39e-62]",
+        "average_lower": "0",
+        "average_upper": "[4.6005443544690902330819570753561720266588963568e-14 +/- 2.11e-61]"
+      },
+      "children": [
+        "1:left:y1y1y1y0t0t0t1t1t0",
+        "1:left:y1y1y1y0t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y1y0t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[2.6202817995937845210117614915246922812195790300e-15 +/- 1.29e-62]",
+        "average_lower": "[7.2250599564366383689359429887133501324569806457e-14 +/- 4.35e-61]",
+        "average_upper": "[1.1820427835808195436186063265182610848569311202e-13 +/- 4.28e-60]"
+      },
+      "children": [
+        "1:left:y0y0y1y0t0t1t1y0y0",
+        "1:left:y0y0y1y0t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y1y0t1y1t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4656634266741017252002489379019867697354285422e-15 +/- 6.99e-63]",
+        "average_lower": "[1.0933483670167161807586231336841819938854314387e-13 +/- 1.56e-60]",
+        "average_upper": "[1.5526537084949905702553618613848129825782962143e-13 +/- 4.22e-60]"
+      },
+      "children": [
+        "1:left:y0y0y1y0t1y1t1y0t0",
+        "1:left:y0y0y1y0t1y1t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y1y0t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[2.6292235544915295814366155031228046270026617095e-15 +/- 4.50e-62]",
+        "average_lower": "[7.1858717733146152306829279599043047710438258946e-14 +/- 5.82e-62]",
+        "average_upper": "[1.1770848178373873656622078387457008830097038299e-13 +/- 1.55e-60]"
+      },
+      "children": [
+        "1:left:y0y0y1y0t0t1t1y1y0",
+        "1:left:y0y0y1y0t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y1y0t1y1t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4684448567772190284162877587973685900979652259e-15 +/- 4.44e-62]",
+        "average_lower": "[1.0907051924991774600245258985964369458088185638e-13 +/- 1.90e-60]",
+        "average_upper": "[1.5491449065394229491540029064466921226994600147e-13 +/- 8.90e-62]"
+      },
+      "children": [
+        "1:left:y0y0y1y0t1y1t1y1t0",
+        "1:left:y0y0y1y0t1y1t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y0y0t1t0t0y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.6751727689680217302175178031237271999807602717e-16 +/- 9.83e-64]",
+        "average_lower": "[5.4941986357089336238772314668921126212808303535e-14 +/- 1.55e-62]",
+        "average_upper": "[1.0075031874397904205816617340119023538136389107e-13 +/- 4.88e-60]"
+      },
+      "children": [
+        "1:right:y1y1y0y0t1t0t0y0y0",
+        "1:right:y1y1y0y0t1t0t0y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y1y1t1y0t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4711499501854962586886993245483056986632691774e-15 +/- 3.68e-62]",
+        "average_lower": "[1.0880433006710867873886861012522331293439492583e-13 +/- 2.75e-60]",
+        "average_upper": "[1.5456043016730594812785382075048801198136061430e-13 +/- 2.26e-61]"
+      },
+      "children": [
+        "1:left:y0y0y1y1t1y0t1y0t0",
+        "1:left:y0y0y1y1t1y0t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y1y1t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[2.6380473939967341462067074699866340564371450863e-15 +/- 1.43e-62]",
+        "average_lower": "[7.1462374526453173321019485264571358129614964128e-14 +/- 4.60e-61]",
+        "average_upper": "[1.1720292024300265677251575713313513915636576712e-13 +/- 1.32e-60]"
+      },
+      "children": [
+        "1:left:y0y0y1y1t0t1t1y0y0",
+        "1:left:y0y0y1y1t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y0y0y0t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[1.9493678737931623939375438331081504247763565201e-15 +/- 2.89e-62]",
+        "average_lower": "0",
+        "average_upper": "[4.5716892837658109347617058082491325876617338508e-14 +/- 3.68e-61]"
+      },
+      "children": [
+        "1:left:y1y0y0y0t0t0t1t1t0",
+        "1:left:y1y0y0y0t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y1y1t1y0t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4737775999335110010446273521942021576277990868e-15 +/- 1.57e-62]",
+        "average_lower": "[1.0853627497659592865842520525987424662162084132e-13 +/- 4.33e-60]",
+        "average_upper": "[1.5420319563645800266336177708481613990443293005e-13 +/- 2.29e-60]"
+      },
+      "children": [
+        "1:left:y0y0y1y1t1y0t1y1t0",
+        "1:left:y0y0y1y1t1y0t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y0y0y0t0y0t0y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[5.9389609471961215147504625101292349508401193579e-16 +/- 1.20e-63]",
+        "average_lower": "[1.0961389811183121093321468642045601882273331285e-13 +/- 4.77e-60]",
+        "average_upper": "[1.5526269173722645087695748422618180484278127551e-13 +/- 7.88e-61]"
+      },
+      "children": [
+        "1:right:y0y0y0y0t0y0t0y0t0",
+        "1:right:y0y0y0y0t0y0t0y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y1y1t0t1t1y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[2.6467464227606732484177346710615656778286298148e-15 +/- 3.50e-62]",
+        "average_lower": "[7.1061627463118521219262446741993244359036907554e-14 +/- 3.28e-61]",
+        "average_upper": "[1.1668759513877203387068048900943040280253626406e-13 +/- 1.93e-60]"
+      },
+      "children": [
+        "1:left:y0y0y1y1t0t1t1y1y0",
+        "1:left:y0y0y1y1t0t1t1y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y0y0y0t0y0t0y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[5.9495832418246495264058070264496312119008517917e-16 +/- 4.64e-63]",
+        "average_lower": "[1.0937329038282040760774599386095928821305278689e-13 +/- 3.31e-60]",
+        "average_upper": "[1.5495027075500241505335435876489214024331886321e-13 +/- 3.07e-60]"
+      },
+      "children": [
+        "1:right:y0y0y0y0t0y0t0y1t0",
+        "1:right:y0y0y0y0t0y0t0y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y1y1t1y1t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4763343163227337748922159912615304503289078917e-15 +/- 2.80e-62]",
+        "average_lower": "[1.0826632893796799255586860155631256930064409971e-13 +/- 2.38e-60]",
+        "average_upper": "[1.5384283274823805105074869814529847644735127687e-13 +/- 4.55e-60]"
+      },
+      "children": [
+        "1:left:y0y0y1y1t1y1t1y0t0",
+        "1:left:y0y0y1y1t1y1t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y0y0t1t0t0y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.7033205509255903055314650284693222857610216628e-16 +/- 4.44e-63]",
+        "average_lower": "[5.4533272313611047001601084271982244899845682085e-14 +/- 4.40e-61]",
+        "average_upper": "[1.0009062523833927779975255800692934826656710356e-13 +/- 4.74e-60]"
+      },
+      "children": [
+        "1:right:y1y1y0y0t1t0t0y1y0",
+        "1:right:y1y1y0y0t1t0t0y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y0y0t0t1t1y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[2.6553120439868491807152211072793495581445192877e-15 +/- 3.73e-62]",
+        "average_lower": "[7.0656537608923737116273233738183989771641790867e-14 +/- 1.49e-61]",
+        "average_upper": "[1.1616251067974182453051978924918330449145287275e-13 +/- 3.15e-60]"
+      },
+      "children": [
+        "1:left:y0y1y0y0t0t1t1y0y0",
+        "1:left:y0y1y0y0t0t1t1y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y0y0y0t0y1t0y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[5.9597948666612613719440071368921280678244611788e-16 +/- 6.10e-64]",
+        "average_lower": "[1.0913078887342800087859734370354658494761679322e-13 +/- 4.73e-60]",
+        "average_upper": "[1.5463470503061279963125801417689331174187827855e-13 +/- 3.49e-60]"
+      },
+      "children": [
+        "1:right:y0y0y0y0t0y1t0y0t0",
+        "1:right:y0y0y0y0t0y1t0y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y0y1y1t1y1t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4788035052481844030268836359647545545268967754e-15 +/- 2.30e-62]",
+        "average_lower": "[1.0799456969296756061495179412901279647485353053e-13 +/- 3.84e-60]",
+        "average_upper": "[1.5347925470823877932592671502476378009305335581e-13 +/- 3.03e-60]"
+      },
+      "children": [
+        "1:left:y0y0y1y1t1y1t1y1t0",
+        "1:left:y0y0y1y1t1y1t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y0y0y0t0y1t0y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[5.9695891629683531873139603386380987568107042139e-16 +/- 2.01e-63]",
+        "average_lower": "[1.0888639183664853703377428661980275137466378510e-13 +/- 1.69e-62]",
+        "average_upper": "[1.5431599726397512398375078124246329025481827557e-13 +/- 8.70e-61]"
+      },
+      "children": [
+        "1:right:y0y0y0y0t0y1t0y1t0",
+        "1:right:y0y0y0y0t0y1t0y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y0y0t1y0t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4811043061500720058978814843864700389628260948e-15 +/- 4.55e-62]",
+        "average_lower": "[1.0772096291029048943481416511502857247251085937e-13 +/- 2.32e-61]",
+        "average_upper": "[1.5311251538246167694205801534934607843752019107e-13 +/- 3.42e-60]"
+      },
+      "children": [
+        "1:left:y0y1y0y0t1y0t1y0t0",
+        "1:left:y0y1y0y0t1y0t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y0y0y1t0y0t0y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[5.9814179908237803048715636390311361387674961742e-16 +/- 4.97e-63]",
+        "average_lower": "[1.0864010440761925880247262821143294786452315748e-13 +/- 2.63e-60]",
+        "average_upper": "[1.5399414327286421104272473581175972867640666664e-13 +/- 3.54e-60]"
+      },
+      "children": [
+        "1:right:y0y0y0y1t0y0t0y0t0",
+        "1:right:y0y0y0y1t0y0t0y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y0y1t1t0t0y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.7291598654220710439189679003712278821746122447e-16 +/- 4.00e-63]",
+        "average_lower": "[5.4121982575289055445583175085744187526870518923e-14 +/- 1.95e-61]",
+        "average_upper": "[9.9422578320243471233091936412051836668979376554e-14 +/- 4.90e-61]"
+      },
+      "children": [
+        "1:right:y1y1y0y1t1t0t0y0y0",
+        "1:right:y1y1y0y1t1t0t0y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y0y0t1y0t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4834103387501965851593590735305614979264603528e-15 +/- 3.65e-62]",
+        "average_lower": "[1.0744552116308208982147637255977201675705146044e-13 +/- 4.93e-60]",
+        "average_upper": "[1.5274261760317316128070935787874873312830459327e-13 +/- 4.95e-60]"
+      },
+      "children": [
+        "1:left:y0y1y0y0t1y0t1y1t0",
+        "1:left:y0y1y0y0t1y0t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y0y0y1t0y0t0y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[5.9903252571074405806448838084249528143756764498e-16 +/- 1.51e-63]",
+        "average_lower": "[1.0839193100679335966807226299124522483907639980e-13 +/- 3.17e-60]",
+        "average_upper": "[1.5366914451311793890150858565846192504977807403e-13 +/- 3.90e-60]"
+      },
+      "children": [
+        "1:right:y0y0y0y1t0y0t0y1t0",
+        "1:right:y0y0y0y1t0y0t0y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y1y1y1t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.0327958297591415513828163960837141351243638175e-15 +/- 2.52e-62]",
+        "average_lower": "0",
+        "average_upper": "[4.5275289020998637861369073842610077917925082147e-14 +/- 1.22e-61]"
+      },
+      "children": [
+        "1:left:y1y1y1y1t0t0t1t1t0",
+        "1:left:y1y1y1y1t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y0y0t1y1t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4856312732921975383265642650377445757352616510e-15 +/- 3.18e-62]",
+        "average_lower": "[1.0716825691860855417417153212511493620695546269e-13 +/- 4.17e-60]",
+        "average_upper": "[1.5236955604994753240080673784007103677140548825e-13 +/- 2.64e-60]"
+      },
+      "children": [
+        "1:left:y0y1y0y0t1y1t1y0t0",
+        "1:left:y0y1y0y0t1y1t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y0y0y1t0y1t0y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[5.9987911417708874563640323614814160079434956413e-16 +/- 4.93e-63]",
+        "average_lower": "[1.0814187420173946099517109376009216248348820955e-13 +/- 4.39e-60]",
+        "average_upper": "[1.5334099857598636380568574155702776806720066816e-13 +/- 3.86e-60]"
+      },
+      "children": [
+        "1:right:y0y0y0y1t0y1t0y0t0",
+        "1:right:y0y0y0y1t0y1t0y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y1y0y0y1t0t0t1t1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[1.9652240404194773970936410275591325879638774222e-15 +/- 1.91e-62]",
+        "average_lower": "0",
+        "average_upper": "[4.5155573989975365746703250824367614768561907113e-14 +/- 4.02e-61]"
+      },
+      "children": [
+        "1:left:y1y0y0y1t0t0t1t1t0",
+        "1:left:y1y0y0y1t0t0t1t1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y0y0y1t0y1t0y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.0068128845796010282239074262727035688468029151e-16 +/- 3.93e-63]",
+        "average_lower": "[1.0788994013344643037744657876331189072516281158e-13 +/- 2.69e-60]",
+        "average_upper": "[1.5300970599086507778919391542515882065345067531e-13 +/- 1.30e-60]"
+      },
+      "children": [
+        "1:right:y0y0y0y1t0y1t0y1t0",
+        "1:right:y0y0y0y1t0y1t0y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y0y0t1y1t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4877723966002552260534536943803968781407439208e-15 +/- 2.51e-62]",
+        "average_lower": "[1.0688915040394452002532610368490395558183081448e-13 +/- 7.82e-61]",
+        "average_upper": "[1.5199337924189080021274145249066123142256401479e-13 +/- 2.45e-60]"
+      },
+      "children": [
+        "1:left:y0y1y0y0t1y1t1y1t0",
+        "1:left:y0y1y0y0t1y1t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y0y1t1t0t0y1",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.7529482266281350656075944005544887524853699086e-16 +/- 2.05e-63]",
+        "average_lower": "[5.3706323443978432182963067553771452367072924972e-14 +/- 4.20e-61]",
+        "average_upper": "[9.8749213014620752923086732799617948330705985427e-14 +/- 9.74e-62]"
+      },
+      "children": [
+        "1:right:y1y1y0y1t1t0t0y1y0",
+        "1:right:y1y1y0y1t1t0t0y1y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y0y1y0t0y0t0y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.0143778116227896047944488974191331262535687937e-16 +/- 3.40e-63]",
+        "average_lower": "[1.0763613883396073685801835884134902698860969394e-13 +/- 4.46e-60]",
+        "average_upper": "[1.5267525879035042074127054290144656079064588994e-13 +/- 2.13e-60]"
+      },
+      "children": [
+        "1:right:y0y0y1y0t0y0t0y0t0",
+        "1:right:y0y0y1y0t0y0t0y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y0y1t1y0t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4898244960055107437500136236175074023597570848e-15 +/- 2.84e-62]",
+        "average_lower": "[1.0660824831178120476824627838041692484694067389e-13 +/- 2.28e-60]",
+        "average_upper": "[1.5161404143922381298429519214110428038111422211e-13 +/- 6.83e-61]"
+      },
+      "children": [
+        "1:left:y0y1y0y1t1y0t1y0t0",
+        "1:left:y0y1y0y1t1y0t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y0y1y0t0y0t0y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.0214959747441445151216107105388732911764650147e-16 +/- 3.41e-63]",
+        "average_lower": "[1.0738046725925772624174459046741958445636555552e-13 +/- 4.83e-60]",
+        "average_upper": "[1.5233767383569199894283174856468576763290911913e-13 +/- 8.20e-61]"
+      },
+      "children": [
+        "1:right:y0y0y1y0t0y0t0y1t0",
+        "1:right:y0y0y1y0t0y0t0y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y0y1t1y0t1y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4917907017488494809883514543792204025074796976e-15 +/- 5.15e-63]",
+        "average_lower": "[1.0632553928658315927496813557695531926583498716e-13 +/- 3.55e-60]",
+        "average_upper": "[1.5123157639091556287899709154487482010154053569e-13 +/- 1.60e-60]"
+      },
+      "children": [
+        "1:left:y0y1y0y1t1y0t1y1t0",
+        "1:left:y0y1y0y1t1y0t1y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y0y1y0t0y1t0y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.0281635315857719250367589826785995181238873582e-16 +/- 1.14e-63]",
+        "average_lower": "[1.0712292008891169858755126886862285573442932218e-13 +/- 3.14e-60]",
+        "average_upper": "[1.5199695724140890038585810506432949296140577644e-13 +/- 1.10e-60]"
+      },
+      "children": [
+        "1:right:y0y0y1y0t0y1t0y0t0",
+        "1:right:y0y0y1y0t0y1t0y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:left:y0y1y0y1t1y1t1y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[4.4936697350719716211585078587529713031099074278e-15 +/- 8.61e-63]",
+        "average_lower": "[1.0604102864877608348656568004741984623251482844e-13 +/- 3.53e-60]",
+        "average_upper": "[1.5084599322904001248227268128232481103623285890e-13 +/- 3.75e-60]"
+      },
+      "children": [
+        "1:left:y0y1y0y1t1y1t1y0t0",
+        "1:left:y0y1y0y1t1y1t1y0t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y0y1y0t0y1t0y1",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.0335764557947375924444688969073096590670609659e-16 +/- 6.55e-64]",
+        "average_lower": "[1.0686351802229030242240293002708995118155144155e-13 +/- 2.55e-61]",
+        "average_upper": "[1.5165309720197942271353863663563288355362601578e-13 +/- 2.36e-60]"
+      },
+      "children": [
+        "1:right:y0y0y1y0t0y1t0y1t0",
+        "1:right:y0y0y1y0t0y1t0y1t1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y1y1y1y0t1t0t0y0",
+      "axis": "y",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.7721775691758903928886430123026849867861643038e-16 +/- 4.12e-63]",
+        "average_lower": "[5.3293441918990312983032964222473992776940576732e-14 +/- 1.59e-61]",
+        "average_upper": "[9.8059813348836731105966080246361116223852150142e-14 +/- 1.93e-61]"
+      },
+      "children": [
+        "1:right:y1y1y1y0t1t0t0y0y0",
+        "1:right:y1y1y1y0t1t0t0y0y1"
+      ]
+    },
+    {
+      "tile": 3,
+      "path": "1:right:y0y0y1y1t0y0t0y0",
+      "axis": "t",
+      "parent_bounds": {
+        "lower": "0",
+        "upper": "[6.0392875280560252477061783705136144941191158823e-16 +/- 2.43e-63]",
+        "average_lower": "[1.0660226129762155416157154430578657411388121545e-13 +/- 3.15e-60]",
+        "average_upper": "[1.5130609967310397630767260235273852231330238283e-13 +/- 3.20e-60]"
+      },
+      "children": [
+        "1:right:y0y0y1y1t0y0t0y0t0",
+        "1:right:y0y0y1y1t0y0t0y0t1"
+      ]
+    }
+  ],
+  "original_BV_whole_declared_main": true,
+  "whole_shell_original_BV": false
+}

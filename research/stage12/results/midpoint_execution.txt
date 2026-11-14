@@ -1,0 +1,59 @@
+midpoint 0 256 leaves 8 seconds 1.2
+midpoint 8 256 leaves 72 seconds 11.8
+midpoint 16 256 leaves 179 seconds 34.8
+midpoint 24 256 leaves 435 seconds 82.0
+midpoint 32 256 leaves 851 seconds 170.1
+midpoint 40 256 leaves 1875 seconds 385.2
+midpoint 48 256 leaves 2227 seconds 452.7
+midpoint 56 256 leaves 2483 seconds 502.5
+midpoint 64 256 leaves 2739 seconds 552.5
+midpoint 72 256 leaves 2995 seconds 598.7
+midpoint 80 256 leaves 3251 seconds 641.9
+midpoint 88 256 leaves 3450 seconds 681.5
+midpoint 96 256 leaves 3578 seconds 706.5
+midpoint 104 256 leaves 3706 seconds 731.7
+midpoint 112 256 leaves 3834 seconds 758.2
+midpoint 120 256 leaves 3962 seconds 787.2
+midpoint 128 256 leaves 4090 seconds 817.3
+midpoint 136 256 leaves 4218 seconds 844.7
+midpoint 144 256 leaves 4346 seconds 872.9
+midpoint 152 256 leaves 4474 seconds 902.5
+midpoint 160 256 leaves 4602 seconds 932.1
+midpoint 168 256 leaves 4730 seconds 961.8
+midpoint 176 256 leaves 4858 seconds 994.3
+midpoint 184 256 leaves 4986 seconds 1031.5
+midpoint 192 256 leaves 5114 seconds 1067.3
+midpoint 200 256 leaves 5242 seconds 1111.6
+midpoint 208 256 leaves 5370 seconds 1149.0
+midpoint 216 256 leaves 5498 seconds 1187.3
+midpoint 224 256 leaves 5626 seconds 1227.2
+midpoint 232 256 leaves 5746 seconds 1263.9
+midpoint 240 256 leaves 5810 seconds 1263.9
+midpoint 248 256 leaves 5874 seconds 1263.9
+{
+  "case_index": 17,
+  "labels": 256,
+  "phases_half": 8,
+  "complete_declared_main": true,
+  "geometric_midpoint_functional": true,
+  "functional_lower": "[-1.5981461991891994736180600385231451819612464877e-8 +/- 2.14e-56]",
+  "functional_upper": "[1.8885322819114733218965627452495309700740210800e-8 +/- 2.52e-55]",
+  "midpoint_lower": "[7.9920357375115766461006446596509453011644707353e-9 +/- 1.63e-56]",
+  "midpoint_upper": "[2.3847418530013271803175084318736434872764426907e-8 +/- 3.66e-56]",
+  "full_shell_midpoint_prediction_error_upper": "[1.8885323118784684711015891179732923329336955562e-8 +/- 2.86e-55]",
+  "geometric_complement_upper": "[2.9966995149205026372723761362859674476145865563e-16 +/- 1.56e-63]",
+  "error_over_positive_geometry_lower_upper": "[1.1841474363799773859361463328289638198169726810 +/- 4.29e-47]",
+  "leaves": 5930,
+  "failed_trials_subdivided": {
+    "No relative sign-changing root bracket": 1489,
+    "Array must not contain infs or NaNs": 10,
+    "Normalized finite derivative positivity not certified": 184,
+    "Positive relative root-after coefficients not certified": 1344,
+    "Carlson RF endpoint not finite": 24,
+    "Practical event lower derivative not positive": 258,
+    "Selected fold branch endpoints do not bracket all roots": 459,
+    "Global near-branch monotonicity hypotheses not certified": 114
+  },
+  "elapsed_seconds": 1263.9989072669996,
+  "limitation": "The midpoint predictor is integrated over the declared near branch. The remaining shell is charged geometrically; its original midpoint functional is not evaluated."
+}

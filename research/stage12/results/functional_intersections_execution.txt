@@ -1,0 +1,34 @@
+/Users/renqi/.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /var/folders/g1/qg1955t91tq2_jm2g94tgxy80000gn/T/matplotlib-o_j0sa00 because there was an issue with the default path (/Users/renqi/.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+overlay tile 0 covers 1 leaves 2397
+overlay tile 1 covers 1 leaves 2213
+overlay tile 2 covers 1 leaves 2405
+overlay tile 3 covers 1 leaves 2196
+overlay tile 4 covers 1 leaves 2282
+overlay tile 5 covers 1 leaves 2272
+overlay tile 6 covers 1 leaves 2233
+overlay tile 7 covers 1 leaves 2034
+overlay tile 8 covers 2 leaves 1600
+overlay tile 9 covers 2 leaves 1600
+overlay tile 10 covers 2 leaves 1600
+overlay tile 11 covers 2 leaves 1426
+overlay tile 12 covers 2 leaves 1083
+overlay tile 13 covers 1 leaves 1048
+overlay tile 14 covers 1 leaves 283
+overlay tile 15 covers 1 leaves 1040
+overlay tile 16 covers 1 leaves 144
+overlay tile 17 covers 1 leaves 201
+overlay tile 18 covers 1 leaves 238
+overlay tile 19 covers 1 leaves 256
+overlay tile 20 covers 1 leaves 202
+overlay tile 21 covers 1 leaves 147
+overlay tile 22 covers 1 leaves 190
+overlay tile 23 covers 1 leaves 218
+overlay tile 24 covers 1 leaves 226
+overlay tile 25 covers 1 leaves 437
+overlay tile 26 covers 1 leaves 197
+overlay tile 27 covers 1 leaves 194
+overlay tile 28 covers 1 leaves 183
+overlay tile 29 covers 1 leaves 186
+overlay tile 30 covers 1 leaves 206
+overlay tile 31 covers 1 leaves 224

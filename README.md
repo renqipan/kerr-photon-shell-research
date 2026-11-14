@@ -91,6 +91,20 @@ python3.12 -m venv .venv
 
 ## 下一研究里程碑
 
+### Latest continuation: Stage 12 (English research records)
+
+Stage 12 refines the complete 103-case geometric budgets, resumes broad
+low-order complement covers, and performs new interval evaluations of the
+original cap BV and azimuthal-average integrals. It also certifies the
+declared-main geometric midpoint functional and records a uniform relative
+$o(1)$ argument under the earlier analytic inputs. An explicit uniform
+power-law remainder and the original full-shell functionals remain open.
+
+See [Stage 12 results](research/stage12/results_summary.md),
+[methods and scope](research/stage12/methods.md),
+[uniform remainder argument](research/stage12/uniform_remainder.md), and
+[reproduction instructions](research/stage12/README.md).
+
 先完善研究，再组织论文：继续收紧103个区间覆盖中的宽主域与低阶遗漏，降低原圆帽泛函和方位平均积分的区间膨胀；将泛函控制扩展到全壳，认证几何中点泛函，并证明统一单阶相对渐近余项。第11轮建立了新的有限参数后验预算，但没有完成这些进一步精度目标。现有有限扫描和求积加密不代替全域证明。缩小源、移动源与辐射转移尚未纳入，当前只计算几何面积。
 
 阶段更新应同时提交推导说明、代码、原始数据、验证结果和适用范围；不要仅提交图像或在没有物理验证时升级结论。

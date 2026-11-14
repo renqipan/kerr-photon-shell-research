@@ -1,0 +1,29 @@
+{
+  "case_index": 17,
+  "labels": 256,
+  "phases_half": 8,
+  "complete_declared_main": true,
+  "geometric_midpoint_functional": true,
+  "functional_lower": "0",
+  "functional_upper": "[1.8885322819114733218965627452495309700740210800e-8 +/- 2.52e-55]",
+  "midpoint_lower": "[7.9920357375115766461006446596509453011644707353e-9 +/- 1.63e-56]",
+  "midpoint_upper": "[2.3847418530013271803175084318736434872764426907e-8 +/- 3.66e-56]",
+  "full_shell_midpoint_prediction_error_upper": "[1.8885323118784684711015891179732923329336955562e-8 +/- 2.86e-55]",
+  "geometric_complement_upper": "[2.9966995149205026372723761362859674476145865563e-16 +/- 1.56e-63]",
+  "error_over_positive_geometry_lower_upper": "[1.1841474363799773859361463328289638198169726810 +/- 4.29e-47]",
+  "leaves": 5930,
+  "failed_trials_subdivided": {
+    "No relative sign-changing root bracket": 1489,
+    "Array must not contain infs or NaNs": 10,
+    "Normalized finite derivative positivity not certified": 184,
+    "Positive relative root-after coefficients not certified": 1344,
+    "Carlson RF endpoint not finite": 24,
+    "Practical event lower derivative not positive": 258,
+    "Selected fold branch endpoints do not bracket all roots": 459,
+    "Global near-branch monotonicity hypotheses not certified": 114
+  },
+  "elapsed_seconds": 1263.9989072669996,
+  "limitation": "The midpoint predictor is integrated over the declared near branch. The remaining shell is charged geometrically; its original midpoint functional is not evaluated.",
+  "nonnegative_lower_projection_note": "Absolute deviations are nonnegative; negative endpoints of zero-containing Arb balls are replaced by zero.",
+  "projected_zero_containing_cells": 5738
+}

@@ -1,0 +1,15 @@
+low order 1 leaves 66000 seconds 17.0
+low order 0 leaves 66000 seconds 18.9
+low order 1 leaves 68000 seconds 32.8
+low order 0 leaves 68000 seconds 36.7
+low order 1 leaves 70000 seconds 49.5
+low order 0 leaves 70000 seconds 54.5
+low order 1 leaves 72000 seconds 66.3
+low order complete 1 factor 1.0458944195974487 seconds 68.7
+low order 0 leaves 72000 seconds 73.7
+low order complete 0 factor 1.039487840931005 seconds 76.6
+low order 4 leaves 66000 seconds 12.5
+low order 4 leaves 68000 seconds 22.9
+low order 4 leaves 70000 seconds 33.6
+low order 4 leaves 72000 seconds 46.0
+low order complete 4 factor 1.1253226413636241 seconds 48.2
