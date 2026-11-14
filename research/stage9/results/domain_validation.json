@@ -1,0 +1,10 @@
+{
+  "T0": "[1.2143253239437908059099708448904656243 +/- 5.12e-38]",
+  "global_duration_comparison_c": "[0.0011228774128601521419069075629909772733 +/- 4.69e-41]",
+  "explicit_constant_cases": 6,
+  "visible_ordinary_main_window_certificates": 12,
+  "sampled_event_boundary_batches": 412,
+  "boundary_max_w": 0.009731175032159785,
+  "boundary_min_Theta": -6.388623184888208e-16,
+  "scope": "Window visibility is an analytical derivative inequality plus a ball endpoint test. Event-boundary width checks are a finite audit, not a whole-domain maximum proof."
+}

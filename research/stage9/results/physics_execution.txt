@@ -1,0 +1,23 @@
+physics 1 elapsed 1.969911447999948
+physics 2 elapsed 3.5918529289999697
+physics 3 elapsed 5.583107555999959
+physics 4 elapsed 7.025009353000087
+physics 5 elapsed 7.342683441999952
+physics 6 elapsed 8.666343365000102
+physics 7 elapsed 10.036997153999891
+{
+  "independent_ODE_rays": 14,
+  "physical_azimuth_offset_checks": 56,
+  "max_ODE_theta_error": 3.409585946911875e-10,
+  "max_ODE_cap_dot_error": 3.5265770859105317e-10,
+  "original_potential_MP85_checks": 4,
+  "max_MP85_absolute_duration_difference": 1.930275789162294e-31,
+  "max_MP85_radial_phi_absolute_difference": 1.983206799464784e-28,
+  "MP85_positive_c0_outer_root_rays": 1,
+  "meanvalue_parameter_boxes": 28,
+  "all_corner_checks_passed": true,
+  "independent_full_Hamilton_rays": 6,
+  "max_Hamilton_cap_dot_error": 3.3377099872278215e-05,
+  "ball_azimuth_checks": 56,
+  "max_ball_azimuth_floating_difference": 5.068162584054292e-09
+}

@@ -1,0 +1,62 @@
+{
+  "kappa": "[0.0010000000000000000000000000000000000000 +/- 8.46e-42]",
+  "integer_order": 20,
+  "inclination_degree": "[60.00000000000000000000000000000000000 +/- 1.80e-36]",
+  "observer_azimuth_offset": "0",
+  "precision_bits": 128,
+  "leaves": 4000,
+  "function_calls": 7999,
+  "w_censor_log": -80,
+  "censoring_solid_angle_bound": "[4.2483542552915889953292347828586580179e-18 +/- 4.32e-56]",
+  "domain_logx": [
+    -6.907755278983137,
+    1.0986122886691099
+  ],
+  "domain_logw": [
+    -80.0,
+    -4.605170185987092
+  ],
+  "direct_cap_evaluated": true,
+  "geometry_lower": "0",
+  "geometry_upper": "[4.1220330786662476622027355333285954e-8 +/- 2.56e-43]",
+  "azimuth_average_lower": "0",
+  "azimuth_average_upper": "[5.2483355241717312036333945398440078e-9 +/- 4.79e-44]",
+  "actual_cap_lower": "0",
+  "actual_cap_upper": "[4.1220330786662476622027355333285954e-8 +/- 2.56e-43]",
+  "enclosure_kind": "Outward ball arithmetic plus positive-cell coverage and analytic thin-strip bound",
+  "narrow_error_functional_certificate": false,
+  "scope": "Full eta_c>=0 shell, w<=.01, Ro30, Rs10, both signs; unresolved cells explicitly charged",
+  "status_counts": {
+    "reference_excluded": 2967,
+    "unresolved:Carlson RF endpoint not finite": 20,
+    "invisible": 26,
+    "unresolved:Outer root needs parameter subdivision": 65,
+    "unresolved:Positive root-after coefficients not certified": 52,
+    "event_boundary|event_boundary": 815,
+    "event_boundary|excluded": 52,
+    "visibility_boundary": 2,
+    "excluded|excluded": 1
+  },
+  "region_budgets": {
+    "main": {
+      "geometry_lower": "0",
+      "geometry_upper": "[3.9877806977784448262872131503221745e-8 +/- 2.14e-43]",
+      "leaves": 3357
+    },
+    "boundary": {
+      "geometry_lower": "0",
+      "geometry_upper": "[1.8797837373899590935024802268611820392e-10 +/- 2.07e-48]",
+      "leaves": 35
+    },
+    "outside": {
+      "geometry_lower": "0",
+      "geometry_upper": "[1.154545430890678194513386812048855732e-9 +/- 2.36e-46]",
+      "leaves": 608
+    }
+  },
+  "evaluation_failures": {
+    "Carlson RF endpoint not finite": 257,
+    "Outer root needs parameter subdivision": 657,
+    "Positive root-after coefficients not certified": 2084
+  }
+}

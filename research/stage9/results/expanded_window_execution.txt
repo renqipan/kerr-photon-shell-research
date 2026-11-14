@@ -1,0 +1,17 @@
+not applicable 7 Common w<=.01 band clips this full event-chart window; max sampled w=0.010766565767401108
+recomputed visible 50-degree window 12 area 3.0951042825737243e-07 low 0.3661189130428354
+recomputed visible 50-degree window 20 area 9.432626593337202e-09 low 0.3661189130428354
+recomputed visible 50-degree window 40 area 3.862258794548557e-12 low 0.3661189130428354
+recomputed visible 50-degree window 60 area 3.2585760309406024e-15 low 0.3661189130428354
+{
+  "configurations_completed": 103,
+  "rejected": 2,
+  "stored_ray_samples": 2472,
+  "max_scaled_event_residual": 1.5993379735951242e-12,
+  "minimum_minus_event_derivative": 0.5374423398065634,
+  "q0_min": 0.030619347891370108,
+  "q0_max": 0.9693806521086299,
+  "max_area_refinement_change": 3.0670941284505204e-06,
+  "max_average_refinement_change": 3.063002972147899e-06,
+  "scope": "Finite visible main domains explicitly listed per row; 50-degree .001 window repaired before acceptance; polar phases follow physical observers. Cap endpoints solved and regularized. Quadrature changes are not interval certificates."
+}

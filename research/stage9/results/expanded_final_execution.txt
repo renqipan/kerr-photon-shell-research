@@ -1,0 +1,27 @@
+expanded 0.001 7 cases 5 elapsed 13.542604084000004
+expanded 0.001 12 cases 12 elapsed 31.929886624000005
+expanded 0.001 20 cases 19 elapsed 52.68038696699995
+expanded 0.001 40 cases 26 elapsed 86.99095145799998
+expanded 0.001 60 cases 33 elapsed 136.598531047
+expanded 1e-05 35 cases 40 elapsed 150.84504345299996
+expanded 1e-05 58 cases 47 elapsed 167.66246317600002
+expanded 1e-05 93 cases 54 elapsed 182.84471849200003
+expanded 1e-05 186 cases 61 elapsed 199.069694235
+expanded 1e-05 278 cases 68 elapsed 214.513288466
+expanded 1e-07 162 cases 75 elapsed 228.24037101799996
+expanded 1e-07 269 cases 82 elapsed 240.22751029299997
+expanded 1e-07 431 cases 89 elapsed 253.54868682800003
+expanded 1e-07 862 cases 96 elapsed 265.25480472299995
+expanded 1e-07 1293 cases 103 elapsed 278.80567965899996
+{
+  "configurations_completed": 103,
+  "rejected": 2,
+  "stored_ray_samples": 2472,
+  "max_scaled_event_residual": 1.5993379735951242e-12,
+  "minimum_minus_event_derivative": 0.5374579222446465,
+  "q0_min": 0.030619347891370108,
+  "q0_max": 0.9693806521086299,
+  "max_area_refinement_change": 3.0670941284505204e-06,
+  "max_average_refinement_change": 3.063002972147899e-06,
+  "scope": "Finite main domains; convergence changes are not numerical enclosures. Initial polar phases follow actual observers. Source endpoints are solved and square-root regularized."
+}
