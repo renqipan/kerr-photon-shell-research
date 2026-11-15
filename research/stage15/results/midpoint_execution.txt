@@ -1,0 +1,9 @@
+midpoint 0 seconds 1.3
+midpoint 128 seconds 35.4
+midpoint 256 seconds 64.5
+midpoint 384 seconds 94.0
+midpoint 512 seconds 122.9
+midpoint 640 seconds 152.9
+midpoint 768 seconds 184.6
+midpoint 896 seconds 209.1
+midpoint complete 6144 relative 0.017788564284937997 seconds 231.60100989999773

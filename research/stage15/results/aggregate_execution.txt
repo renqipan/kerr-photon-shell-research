@@ -1,0 +1,43 @@
+{
+  "grid": {
+    "cases": 103,
+    "main_bounds_improved": 90,
+    "complement_bounds_improved": 66,
+    "max_main_improvement_factor": 6.757616895057126,
+    "max_complement_improvement_factor": 1.3079569313965023,
+    "relative_enclosure_radius_min": 0.004593497265053426,
+    "relative_enclosure_radius_max": 0.9935465691330854,
+    "cases_below_one_percent": 1,
+    "cases_above_fifty_percent": 53,
+    "limitation": "These enclosure radii are not the critical midpoint-predictor error; no common grid precision is certified."
+  },
+  "functionals": {
+    "stage": 15,
+    "original_midpoint_deviation_upper": "[6.8383326385275521965653107761418846659600221202e-10 +/- 3.95e-57]",
+    "original_midpoint_deviation_over_geometry_lower_upper": "[0.042877709913109640631919389804015566701868824024 +/- 3.88e-49]",
+    "deviation_upper_reduction_fraction": "[0.25180873495356137362843806635549563420362667714 +/- 4.29e-48]",
+    "complete_predictor_relative_error_upper": "[0.017788564284937997853620111338170244237276512123 +/- 4.45e-49]",
+    "reported_scalar_relative_error_upper": "[0.010090799311012303180431975929798315715261339829 +/- 2.28e-49]",
+    "normalized_boxes": {
+      "boxes": 16384,
+      "sufficient_convex": 0,
+      "quadratic_convex": 50,
+      "certified_convex": 50,
+      "certified_concave": 0
+    },
+    "fresh_curvature_boxes": 8192,
+    "fresh_convexity_counts": {
+      "sufficient_convex": 96,
+      "quadratic_convex": 2048,
+      "certified_convex": 2048,
+      "certified_concave": 0
+    },
+    "whole_phase_convex_sign_groups": 32,
+    "convex_geometry_gap_candidates": 32,
+    "full_shell_midpoint_functional": false,
+    "uniform_full_shell_relative_power_remainder": false,
+    "full_shell_positive_phase_BV_extension": false,
+    "complementary_stationary_point_certified": true,
+    "all_103_midpoint_curvature_covers": false
+  }
+}

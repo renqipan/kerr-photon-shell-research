@@ -1,0 +1,13 @@
+{
+  "midpoint_deviation_upper": "[1.5285099818990855004379958887218728021098621271e-23 +/- 1.38e-70]",
+  "geometry_upper": "[5.1006605364870666652877637406839490890740223924e-24 +/- 4.78e-71]",
+  "cap_average_discrepancy_upper": "[5.1006605364870666652877637406839490890740223924e-24 +/- 4.78e-71]",
+  "annulus_x_low": "1.9",
+  "annulus_x_high": "2.1",
+  "polar_signs": 2,
+  "phases": "[0,1]",
+  "C3_boxes": 512,
+  "inconclusive_C3_boxes_retained": 0,
+  "whole_complement_covered": false,
+  "stationary_point_inside": true
+}

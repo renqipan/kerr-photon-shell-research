@@ -1,0 +1,52 @@
+{
+  "all_passed": true,
+  "midpoint": {
+    "new_children": 2048,
+    "new_splits": 1024,
+    "final_leaves": 6144,
+    "derivative_replays": 8
+  },
+  "curvature": {
+    "replayed_algebraic_boxes": 16384,
+    "new_C3_boxes": 8192,
+    "expensive_derivative_replays": 9
+  },
+  "low_orders": {
+    "complete_2D_leaves": 288000,
+    "cases": 3
+  },
+  "complement": {
+    "continuation_boxes": 64,
+    "glued_junctions": 63,
+    "phase_derivative_replays": 2,
+    "annulus": {
+      "midpoint_deviation_upper": "[1.5285099818990855004379958887218728021098621271e-23 +/- 1.38e-70]",
+      "geometry_upper": "[5.1006605364870666652877637406839490890740223924e-24 +/- 4.78e-71]",
+      "cap_average_discrepancy_upper": "[5.1006605364870666652877637406839490890740223924e-24 +/- 4.78e-71]",
+      "annulus_x_low": "1.9",
+      "annulus_x_high": "2.1",
+      "polar_signs": 2,
+      "phases": "[0,1]",
+      "C3_boxes": 512,
+      "inconclusive_C3_boxes_retained": 0,
+      "whole_complement_covered": false,
+      "stationary_point_inside": true
+    },
+    "annulus_derivative_replays": 4
+  },
+  "grid": {
+    "all_passed": true,
+    "cases": 103,
+    "replayed_necessary_width_exclusions": 104766,
+    "tube_certificates": 107538,
+    "geometry_charge_diagnostics": 943,
+    "geometry_diagnostic_relative_tolerance": "1e-6",
+    "adaptive_binary_splits": 53769,
+    "elapsed_seconds": 95.57139015899884
+  },
+  "independent_MP80_main_curvature_cases": 16,
+  "independent_MP80_complement_phase_and_curvature_cases": 2,
+  "unchanged_historical_artifacts": 1217,
+  "elapsed_seconds": 25.742653526998765,
+  "limitation": "All recorded necessary-width exclusions and complete partitions are audited; selected costly C3 integrals are replayed. Inherited analytic Kerr formulas and all historical quadratures are not independently re-proved."
+}

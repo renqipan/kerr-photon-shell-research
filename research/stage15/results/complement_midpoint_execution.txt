@@ -1,0 +1,8 @@
+annulus 1 upper 2.8041597544790267e-24 failures 0 seconds 13.9
+annulus 0 upper 3.4279142100205354e-24 failures 0 seconds 14.1
+annulus 2 upper 2.301826548976336e-24 failures 0 seconds 14.3
+annulus 3 upper 1.8960667832232215e-24 failures 0 seconds 14.6
+annulus 4 upper 1.5673478373466887e-24 failures 0 seconds 15.1
+annulus 5 upper 1.3002700784059773e-24 failures 0 seconds 15.1
+annulus 6 upper 1.0826576954218508e-24 failures 0 seconds 12.1
+annulus 7 upper 9.048569111172182e-25 failures 0 seconds 12.3

@@ -1,0 +1,17 @@
+normalized 0 {'boxes': 64, 'sufficient_convex': 0, 'quadratic_convex': 27, 'certified_convex': 27, 'certified_concave': 0}
+normalized 32 {'boxes': 2112, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized 64 {'boxes': 4160, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized 96 {'boxes': 6208, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized 128 {'boxes': 8256, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized 160 {'boxes': 10304, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized 192 {'boxes': 12352, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized 224 {'boxes': 14400, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized 256 {'boxes': 16384, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized 288 {'boxes': 16384, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized 320 {'boxes': 16384, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized 352 {'boxes': 16384, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized 384 {'boxes': 16384, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized 416 {'boxes': 16384, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized 448 {'boxes': 16384, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized 480 {'boxes': 16384, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0}
+normalized complete {'boxes': 16384, 'sufficient_convex': 0, 'quadratic_convex': 50, 'certified_convex': 50, 'certified_concave': 0} seconds 15.00282833899837
