@@ -4,56 +4,64 @@
 
 本项目基于原稿 *A general method for solving light-like geodesics*
 （[arXiv:2306.04253](https://arxiv.org/abs/2306.04253)）开展后续研究。
-目前保存的是研究笔记、可复现代码和阶段结果，尚未完成可投稿的新论文。
+目前保存研究笔记、可复现代码和阶段结果，尚未完成可投稿的新论文。
+README 使用中文；新增推导、研究记录及结果摘要主要使用英文，便于后续论文整理。
 
-## Current status — Stage 13 (2026-11-14)
+## 当前阶段：第14轮（2026-11-15）
 
-The latest archived research is **Stage 13**. New research records and
-generated reports are primarily in English; the earlier Chinese records
-are preserved below. This remains a research archive, with no submission-ready
-manuscript.
+本轮对中点积分的子标签重新认证根区间，并用三阶事件导数构造对称曲率界，
+直接控制原始中点绝对偏差泛函。所有数值结论限于以下基准：
+$\kappa=10^{-3}$、$n=20$、精确临界倾角、$R_o=30$、$R_s=10$、
+$w\le0.01$，声明主域为 $Z\in[0,24]$。
 
-Stage 13 cancels the shared source-phase derivative before interval evaluation
-of the geometric midpoint density. For the exact critical observer with
-$\kappa=10^{-3}$, $n=20$, $R_o=30$, $R_s=10$, $w\le0.01$, and declared
-fold coordinate $Z\in[0,24]$, the retained certificates give:
-
-| Quantity | Certified result |
+| 量 | 当前认证结果 |
 |---|---|
-| Exact declared-main midpoint predictor $M_D$ | [1.5376531791E-8, 1.6523581704E-8] sr |
-| Complete geometric single-order area $\Omega$ | [1.5948455858E-8, 1.6095650373E-8] sr |
-| Error bound for the exact predictor $\lvert\Omega-M_D\rvert$ | 4.50902% of the positive geometric lower bound |
-| Error bound for the separately reported scalar center $\lvert\Omega-m\rvert$ | 0.912901% of the same lower bound |
-| Midpoint enclosure width reduction | 68.438% against the inherited $B\Phi_t$ product enclosure |
+| 精确中点预测量 $M_D$ | [1.5787206776E-8, 1.6083265834E-8] sr |
+| 精确预测量与完整几何面积之差的上界 | 几何面积正下界的 1.93401% |
+| 另行报告的区间中心数值预测误差界 | 同一正下界的 1.00583% |
+| 原始主域绝对偏差泛函 $E_{\mathrm{mid},D}$ | 不超过 9.1398188646E-10 sr，即同一正下界的 5.73085% |
+| 中点预测量的包络宽度 | 比第13轮缩小 74.19% |
 
-The complete geometric interval includes the complement of the declared
-midpoint chart. The scalar center is selected from the midpoint enclosure
-without fitting it to the geometric interval. These two prediction-error
-bounds are distinct from the original absolute-deviation functional
-$E_{\mathrm{mid},D}$, whose Stage 12 bound remains unchanged.
+2048次完整二分将中点积分细化为5120个叶盒；原6个未判定标签区间均取得
+完整有效子盒覆盖。曲率核在 $0\le Z\le12$ 上覆盖全部事件宽度；
+$12\le Z\le24$ 的标签尾部采用原细条带密度上界保留，声明主域外再计入
+完整几何遗漏。没有丢弃失败盒，也没有通过拟合修正预测值。
 
-All 3072 midpoint leaves are retained: 3066 receive new time-derivative
-enclosures and six inconclusive leaves keep their inherited bounds.
-Validation includes complete label coverage, sixteen selected derivative
-replays, and twelve algebraic/scalar checks. Historical event-root
-certificates are reused rather than independently re-isolated.
+精确预测量误差、区间中心数值误差及原始绝对偏差泛函是三个不同的量。
+前两者可以利用完整几何面积与预测量的独立区间包围；第三者需要控制积分
+内部的绝对偏差，不能从前两者的精度倒推。完整屏幕预测误差还计入了声明
+主域外的几何遗漏。
 
-Stage 12 also retains complete budgets for 103 parameter cases, improving
-91 main upper bounds and 65 complement upper bounds. Only one complete
-interval has normalized half-width below 1%, and eleven are below 10%;
-many intervals remain broad. Its uniform relative $o(1)$ argument depends
-on earlier analytic inputs and supplies no explicit power-law remainder.
-The original full-shell BV and complementary midpoint functionals remain open.
+本轮还给出固定紧标签窗口上的中点近似相对 $O(\kappa^{2/3})$ 阶论证，
+其常数依赖窗口及已列出的解析输入。这不是完整单阶领先系数的全壳幂次余项。
+原始全壳 BV 泛函、主域外中点泛函及全域凸性仍未闭合。
 
-Start with [Stage 13 results](research/stage13/results_summary.md),
-[derivation and scope](research/stage13/methods.md),
-[validation](research/stage13/results/validation.json), and
-[reproduction instructions](research/stage13/README.md).
-For the 103-case grid and cap functionals, see
-[Stage 12 results](research/stage12/results_summary.md) and
-[the uniform remainder argument](research/stage12/uniform_remainder.md).
+验证包括16组独立 MP80 导数核对、完整分区与根证书审计、选定积分重放，
+以及12条极向 ODE 和4条完整 Hamilton 轨道核验。已有事件根和 Kerr 解析
+输入沿用前轮证明，归档审计不等于独立重证全部数学基础。
 
-## Historical progress (Stages 1–11)
+阅读入口：[第14轮结果摘要](research/stage14/results_summary.md)、
+[推导与适用范围](research/stage14/methods.md)、
+[验证结果](research/stage14/results/validation.json)、
+[审计结果](research/stage14/results/audit.json)、
+[复现说明](research/stage14/README.md)。
+
+### 第12–13轮的保留结果
+
+第12轮保留103组参数的完整几何预算，其中91组主域上界和65组补集上界
+得到收紧；完整区间的归一半宽低于1%的有1组，低于10%的有11组，
+其余宽区间仍需继续收紧。其统一相对 $o(1)$ 论证依赖前轮解析引理，
+没有给出统一全壳幂次率。
+
+第13轮通过解析消去共享相位导数，给出中点预测量的新包络；当时精确预测量
+的误差界为4.50902%，区间中心数值误差界为0.912901%。两者的区别仍需保留，
+不能因后续区间中心变化而选择性报告更小的数字。
+
+详见[第12轮结果](research/stage12/results_summary.md)、
+[统一余项论证](research/stage12/uniform_remainder.md)与
+[第13轮结果](research/stage13/results_summary.md)。
+
+## 历史进展（第1–11轮）
 
 2026-11-11：完成临界光子壳辛测度的独立复现、不稳定性加权诊断量的联合极限分析，以及三个固定偏移族的真实散射光线连续极向时长计算。
 
@@ -107,57 +115,53 @@ For the 103-case grid and cap functionals, see
 - [第10轮结果摘要](research/stage10/结果摘要.md) · [代码与复现说明](research/stage10/README.md)
 - [第11轮：解析界与认证范围](research/stage11/解析界与认证范围.md)
 - [第11轮结果摘要](research/stage11/结果摘要.md) · [代码与复现说明](research/stage11/README.md)
-- [Stage 12: adaptive budgets, midpoint certification, and scope](research/stage12/methods.md)
-- [Stage 12: uniform relative remainder argument](research/stage12/uniform_remainder.md)
-- [Stage 12 results](research/stage12/results_summary.md) · [Reproduction](research/stage12/README.md)
-- [Stage 13: phase cancellation and midpoint prediction](research/stage13/methods.md)
-- [Stage 13 results](research/stage13/results_summary.md) · [Reproduction](research/stage13/README.md)
+- [第12轮：自适应预算、中点认证与适用范围](research/stage12/methods.md)
+- [第12轮：统一相对余项论证](research/stage12/uniform_remainder.md)
+- [第12轮结果摘要](research/stage12/results_summary.md) · [复现说明](research/stage12/README.md)
+- [第13轮：相位消去与中点预测](research/stage13/methods.md)
+- [第13轮结果摘要](research/stage13/results_summary.md) · [复现说明](research/stage13/README.md)
+
+- [第14轮：根区间收缩、曲率界与局部误差阶](research/stage14/methods.md)
+- [第14轮结果摘要](research/stage14/results_summary.md) · [复现说明](research/stage14/README.md)
 
 原稿和评审目录仅在本地保留，不纳入后续研究版本。
 
 ## 复现
 
-### Current workflow (Stages 12–13)
+### 当前工作流：第14轮
 
-Run from the repository root with Python 3.14 and the
-[Stage 12 dependency pins](research/stage12/requirements.txt), which are
-also used by Stage 13:
+在仓库根目录使用 Python 3.14 和第12轮依赖清单：
 
 ```sh
 python3.14 -m venv .venv
 .venv/bin/python -m pip install -r research/stage12/requirements.txt
+.venv/bin/python research/stage14/reproduce.py --audit
+```
+
+完整重算本轮子标签根区间、曲率覆盖与独立核验：
+
+```sh
+.venv/bin/python research/stage14/reproduce.py --full
+```
+
+完整模式会更新本轮 `results/`，需要较长计算时间。审计模式检查保留证书、
+重放明确列出的积分子集，并重新生成摘要、图表、哈希和中文 README；
+它不等于重算全部核，也不独立证明全部解析输入。
+
+第12–13轮的复现入口继续保留：
+
+```sh
 .venv/bin/python research/stage12/reproduce.py --audit
 .venv/bin/python research/stage13/reproduce.py --audit
 ```
 
-Audit mode checks retained certificates and replays the documented subset
-of kernels; it does not recompute every integral or independently prove
-all analytic inputs. It also regenerates summaries and hashes. Current
-scope and limitations are recorded in
-[Stage 12 validation](research/stage12/results/validation.json),
-[Stage 12 audit](research/stage12/results/audit.json),
-[Stage 13 validation](research/stage13/results/validation.json), and
-[Stage 13 audit](research/stage13/results/audit.json).
-
-To recompute the new stages, including their expensive interval kernels:
-
-```sh
-.venv/bin/python research/stage12/reproduce.py --full
-.venv/bin/python research/stage13/reproduce.py --full
-```
-
-Full mode writes the corresponding stage's `results/` directory. The
-Stage 12 and Stage 13 workflows use earlier archives as inputs. Their
-bootstrap loads the active environment's libraries before historical
-vendor directories can override them.
+各轮原始数据、证书与图表位于对应 `results/` 目录。本轮把历史研究材料作为
+只读输入，并记录实际加载的运行库版本；不同轮次的适用范围与局限见其验证文件。
 
 <details>
-<summary>Archived workflow for Stages 1–11 (Python 3.12)</summary>
+<summary>第1–11轮历史复现命令（Python 3.12）</summary>
 
-Use a separate checkout and environment for this historical sequence rather
-than replacing the Python 3.14 environment used above.
-
-推荐 Python 3.12。以下命令在仓库根目录运行；第三方依赖不纳入版本记录。
+请在独立检出目录与环境中使用以下历史工作流，不要覆盖当前 Python 3.14 环境。
 
 ```sh
 python3.12 -m venv .venv
@@ -181,28 +185,17 @@ python3.12 -m venv .venv
 
 </details>
 
-Raw data, certificates, and figures are retained in each stage's `results/`
-directory. Stage 11 remains an input baseline; its
-[validation record](research/stage11/results/validation.json) describes that
-earlier scope.
+## 下一研究里程碑
 
-## Next research milestones
+1. 继续压缩主导区间宽度与三阶核的参数依赖膨胀，缩小原始中点泛函的上界。
+2. 利用本轮的充分凸性判据研究可认证的凸性区域，区分局部判据与完整全域证明。
+3. 将新方法扩展到103组参数中的宽主域和低阶遗漏；当前临界基准的数值精度
+   不能外推为整个参数网格的统一精度。
+4. 推进原始 BV 与中点泛函在补集上的控制，并在增长标签窗口中建立可计算常数，
+   最终证明统一的全壳单阶相对幂次余项。
 
-1. Contract the six inconclusive midpoint derivative boxes and the dominant
-   remaining widths with narrower root and label rectangles.
-2. Tighten the original symmetric absolute-deviation functional using paired
-   $t$ and $1-t$ densities or validated second-event-derivative bounds. A
-   predictor-error certificate cannot substitute for this estimate.
-3. Continue narrowing the broad main-domain and low-order complement budgets
-   across all 103 parameter cases, and reduce cap-functional and
-   azimuthal-average interval inflation.
-4. Extend control of the original BV and midpoint functionals to the
-   complementary shell, and derive an explicit uniform relative asymptotic
-   rate with constants on growing label windows.
+当前模型只计算固定有限距离观测者、静止有限源的几何面积，尚未纳入缩小源、
+移动源与辐射转移。有限扫描与求积加密不替代全域证明。
 
-The current model computes geometric areas for fixed finite-distance
-observers and a static finite source. Shrinking sources, moving sources,
-and radiation transfer remain outside the present scope. Finite scans
-and quadrature refinement do not replace global proofs.
-
-阶段更新应同时提交推导说明、代码、原始数据、验证结果和适用范围；不要仅提交图像或在没有物理验证时升级结论。
+阶段更新须同时保留推导说明、代码、原始数据、验证结果与适用范围；
+不要仅提交图像，也不要在缺少物理核验时升级结论。

@@ -1,0 +1,5 @@
+curvature group 0 chosen 2.9136349860366654e-12 seconds 8.0
+curvature group 32 chosen 8.608608498331027e-12 seconds 10.0
+curvature group 64 chosen 2.4872427265146705e-11 seconds 11.9
+curvature group 128 chosen 1.6282408605791081e-12 seconds 7.3
+curvature group 192 chosen 1.5937124867105785e-13 seconds 6.3

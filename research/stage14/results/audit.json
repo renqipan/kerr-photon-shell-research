@@ -1,0 +1,23 @@
+{
+  "all_passed": true,
+  "midpoint": {
+    "successful_splits": 2048,
+    "final_leaves": 5120,
+    "new_child_certificates": 4096,
+    "derivative_replays": 16,
+    "retained_inconclusive": 0
+  },
+  "curvature": {
+    "groups": 512,
+    "label_sign_groups": 1024,
+    "curvature_selected_sign_groups": 512,
+    "validated_boxes": 16384,
+    "inconclusive_width_boxes_retained": 0,
+    "derivative_replays": 17,
+    "original_midpoint_deviation_upper": "[9.1398188645026637182310837714365109696498333720e-10 +/- 3.62e-57]"
+  },
+  "MP80_curvature_cases": 16,
+  "independent_polar_ODE_rays": 12,
+  "independent_Hamilton_rays": 4,
+  "limitation": "Replays selected expensive kernels. Canonical root proofs and analytic Kerr inputs are inherited, not independently proved by this archive audit."
+}

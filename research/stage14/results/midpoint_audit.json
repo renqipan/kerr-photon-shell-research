@@ -1,0 +1,7 @@
+{
+  "successful_splits": 2048,
+  "final_leaves": 5120,
+  "new_child_certificates": 4096,
+  "derivative_replays": 16,
+  "retained_inconclusive": 0
+}

@@ -1,0 +1,31 @@
+{
+  "index": 485,
+  "group": 32,
+  "parts": 32,
+  "core_bins": 8192,
+  "signs": [
+    {
+      "sign": -1,
+      "label_low_hex": "0x1.6bc0000000000p+4",
+      "label_high_hex": "0x1.6c80000000000p+4",
+      "coarse_upper": "[1.6696296220825519733022090042577882487063022689e-17 +/- 2.37e-64]",
+      "curvature_upper": null,
+      "chosen_upper": "[1.6696296220825519733022090042577882487063022689e-17 +/- 2.37e-64]",
+      "used_curvature": false,
+      "failures_retained": [],
+      "successful_boxes": 0
+    },
+    {
+      "sign": 1,
+      "label_low_hex": "0x1.6bc0000000000p+4",
+      "label_high_hex": "0x1.6c80000000000p+4",
+      "coarse_upper": "[6.7950013600223448959451786699548997468968826024e-18 +/- 4.48e-65]",
+      "curvature_upper": null,
+      "chosen_upper": "[6.7950013600223448959451786699548997468968826024e-18 +/- 4.48e-65]",
+      "used_curvature": false,
+      "failures_retained": [],
+      "successful_boxes": 0
+    }
+  ],
+  "elapsed_seconds": 0.0010255400002279202
+}

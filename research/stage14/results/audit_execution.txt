@@ -1,0 +1,8 @@
+audit curvature 0 boxes 64
+audit curvature 64 boxes 4160
+audit curvature 128 boxes 8256
+audit curvature 192 boxes 12352
+audit curvature 256 boxes 16384
+audit curvature 320 boxes 16384
+audit curvature 384 boxes 16384
+audit curvature 448 boxes 16384
