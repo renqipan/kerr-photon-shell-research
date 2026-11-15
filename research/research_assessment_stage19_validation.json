@@ -1,0 +1,18 @@
+{
+  "reviewed_research_commit": "376d8add1ea886a7cbc2bc2dd04655a39dd4813c",
+  "stage19_manifest_sha256": "b8891dcc4ae7d17d9478e71c0066f7547bac28d2e62a7638d2390ac6276184b3",
+  "checked_stage19_artifact_hashes": 2445,
+  "all_hashes_match": true,
+  "recorded_audit_all_passed": true,
+  "recorded_uniform_effective_flags": {
+    "all_103_physical_main_C3": false,
+    "uniform_effective_exponent": false,
+    "uniform_effective_amplitude": false,
+    "uniform_effective_threshold": false
+  },
+  "recorded_full_shell_original_midpoint": true,
+  "recorded_complete_canonical_cases": 103,
+  "complement_share_of_total_cap_discrepancy_upper_ratio": "2.206668628585263350163609142E-7",
+  "research_assessment_sha256": "5b489a117e162ffbe320e15374651c732f59d72bc69840befd87db93f37a1eeb",
+  "limitation": "Documentation and artifact-integrity assessment. Reads recorded proof scopes and audit outcomes; does not independently re-prove Kerr formulas or rerun all numerical kernels."
+}
