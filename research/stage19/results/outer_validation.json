@@ -1,0 +1,31 @@
+{
+  "all_passed": true,
+  "cases": 4,
+  "records": [
+    {
+      "Z": "0",
+      "event_value": "19.9999999999999998026219363190311381307266822",
+      "negative_event_slope": "0.333403762980721746757286602645991561526744132",
+      "raw_ZAMO_event_density": "3.62811614853552540655355816525917926061991839e-28"
+    },
+    {
+      "Z": "1",
+      "event_value": "19.9999999999999985959972072157037155728335345",
+      "negative_event_slope": "0.333409454450720714666106564988556521574967165",
+      "raw_ZAMO_event_density": "3.57474387853730674614392136643083032345528273e-28"
+    },
+    {
+      "Z": "20",
+      "event_value": "19.9999999999999994781045044432962069856189501",
+      "negative_event_slope": "0.335844864460896744434127756073730057256884975",
+      "raw_ZAMO_event_density": "4.31869825158434211388264366141575555489036198e-28"
+    },
+    {
+      "Z": "40",
+      "event_value": "20.0000000000000001279563277762435090961165498",
+      "negative_event_slope": "0.346480289661812948568493618914586756575654678",
+      "raw_ZAMO_event_density": "2.64998422968283265169354245613054185750800065e-27"
+    }
+  ],
+  "scope": "Independent positive radial quadrature, analytic differentiated integrand, and raw ZAMO screen determinant. Point diagnostics do not replace interval coverage."
+}

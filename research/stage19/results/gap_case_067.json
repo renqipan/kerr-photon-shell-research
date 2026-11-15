@@ -1,0 +1,13 @@
+{
+  "case": 67,
+  "source": "research/stage11/results/main_067_b1024_strips.jsonl.gz",
+  "source_sha256": "2c87b8ce5ff5d245ee9687245add1f14bcb9f8b1c67efd0ecd068ac187360849",
+  "archived_gap_parents": 1199,
+  "adaptive_width_subdivision": true,
+  "pilot": false,
+  "new_certified_children": 1199,
+  "unresolved_leaves": [],
+  "complete_archived_gap_recovery": true,
+  "physical_outside_exclusions_reproved": false,
+  "elapsed_seconds": 59.45417412700044
+}

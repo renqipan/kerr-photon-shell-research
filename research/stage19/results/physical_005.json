@@ -1,0 +1,17 @@
+{
+  "case": 5,
+  "complete_declared_physical_main_C3": true,
+  "complete_single_order_components": true,
+  "canonical_strips": 2048,
+  "outside_excluded_boxes": 4096,
+  "outside_charged_boxes": 0,
+  "original_functional_upper": "[9.8783816942859536357710674067210346301598750111e-7 +/- 5.00e-54]",
+  "source": "research/stage11/results/main_005_b1024_strips.jsonl.gz",
+  "source_sha256": "37230928dea89073454c843b9c5390ee49f2f875947fd02656e9c5561406782a",
+  "monotonicity_source": "research/stage11/results/time_monotonicity_k0.001.json",
+  "monotonicity_sha256": "80c742059b2a14b7b016e10907d6a98199b254a67b514cb5a3a01c6812269de4",
+  "outside_partition_source": "research/stage11/results/outside/outside_005_b1024_boxes.jsonl.gz",
+  "outside_partition_sha256": "760291739fca4a805329c53aaef42aa6b2759802680c7c5be602b7976c055c44",
+  "elapsed_seconds": 7.722127251996426,
+  "scope": "Entire declared event-coordinate main domain. Does not cover the shell complement or change the declared-domain rounding collar."
+}

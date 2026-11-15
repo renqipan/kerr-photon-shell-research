@@ -1,0 +1,5567 @@
+{
+  "original_midpoint_deviation_upper": "[3.2447144608849733093522986795382566139414553263e-10 +/- 9.24e-58]",
+  "relative_over_geometry_lower": "[0.020345007000808136211438845431323804963593449256 +/- 4.76e-49]",
+  "reduction_from_stage18_fraction": "[0.17754659253605419004694126296008353459863899455 +/- 2.75e-48]",
+  "complete_phase_convex_prefix_by_sign": {
+    "-1": 2.27490234375,
+    "1": 2.42431640625
+  },
+  "convex_sign_intervals": [
+    {
+      "sign": -1,
+      "low_hex": "0x0.0p+0",
+      "high_hex": "0x1.8000000000000p-6",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x0.0p+0",
+      "high_hex": "0x1.8000000000000p-6",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8000000000000p-6",
+      "high_hex": "0x1.8000000000000p-5",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8000000000000p-6",
+      "high_hex": "0x1.8000000000000p-5",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8000000000000p-5",
+      "high_hex": "0x1.2000000000000p-4",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8000000000000p-5",
+      "high_hex": "0x1.2000000000000p-4",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2000000000000p-4",
+      "high_hex": "0x1.8000000000000p-4",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2000000000000p-4",
+      "high_hex": "0x1.8000000000000p-4",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8000000000000p-4",
+      "high_hex": "0x1.e000000000000p-4",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8000000000000p-4",
+      "high_hex": "0x1.e000000000000p-4",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e000000000000p-4",
+      "high_hex": "0x1.2000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e000000000000p-4",
+      "high_hex": "0x1.2000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2000000000000p-3",
+      "high_hex": "0x1.5000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2000000000000p-3",
+      "high_hex": "0x1.5000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.5000000000000p-3",
+      "high_hex": "0x1.8000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.5000000000000p-3",
+      "high_hex": "0x1.8000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8000000000000p-3",
+      "high_hex": "0x1.b000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8000000000000p-3",
+      "high_hex": "0x1.b000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b000000000000p-3",
+      "high_hex": "0x1.e000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b000000000000p-3",
+      "high_hex": "0x1.e000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e000000000000p-3",
+      "high_hex": "0x1.0800000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e000000000000p-3",
+      "high_hex": "0x1.0800000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0800000000000p-2",
+      "high_hex": "0x1.2000000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0800000000000p-2",
+      "high_hex": "0x1.2000000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2000000000000p-2",
+      "high_hex": "0x1.3800000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2000000000000p-2",
+      "high_hex": "0x1.3800000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3800000000000p-2",
+      "high_hex": "0x1.5000000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3800000000000p-2",
+      "high_hex": "0x1.5000000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.5000000000000p-2",
+      "high_hex": "0x1.6800000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.5000000000000p-2",
+      "high_hex": "0x1.6800000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.6800000000000p-2",
+      "high_hex": "0x1.8000000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.6800000000000p-2",
+      "high_hex": "0x1.8000000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8000000000000p-2",
+      "high_hex": "0x1.9800000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8000000000000p-2",
+      "high_hex": "0x1.9800000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9800000000000p-2",
+      "high_hex": "0x1.b000000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9800000000000p-2",
+      "high_hex": "0x1.b000000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b000000000000p-2",
+      "high_hex": "0x1.c800000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b000000000000p-2",
+      "high_hex": "0x1.c800000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.c800000000000p-2",
+      "high_hex": "0x1.e000000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.c800000000000p-2",
+      "high_hex": "0x1.e000000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e000000000000p-2",
+      "high_hex": "0x1.f800000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e000000000000p-2",
+      "high_hex": "0x1.f800000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f800000000000p-2",
+      "high_hex": "0x1.0800000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.f800000000000p-2",
+      "high_hex": "0x1.0800000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0800000000000p-1",
+      "high_hex": "0x1.1400000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0800000000000p-1",
+      "high_hex": "0x1.1400000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1400000000000p-1",
+      "high_hex": "0x1.2000000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1400000000000p-1",
+      "high_hex": "0x1.2000000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2000000000000p-1",
+      "high_hex": "0x1.2c00000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2000000000000p-1",
+      "high_hex": "0x1.2c00000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2c00000000000p-1",
+      "high_hex": "0x1.3800000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2c00000000000p-1",
+      "high_hex": "0x1.3800000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3800000000000p-1",
+      "high_hex": "0x1.4400000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3800000000000p-1",
+      "high_hex": "0x1.4400000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4400000000000p-1",
+      "high_hex": "0x1.5000000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4400000000000p-1",
+      "high_hex": "0x1.5000000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.5000000000000p-1",
+      "high_hex": "0x1.5c00000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.5000000000000p-1",
+      "high_hex": "0x1.5c00000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.5c00000000000p-1",
+      "high_hex": "0x1.6800000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.5c00000000000p-1",
+      "high_hex": "0x1.6800000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.6800000000000p-1",
+      "high_hex": "0x1.7400000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.6800000000000p-1",
+      "high_hex": "0x1.7400000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.7400000000000p-1",
+      "high_hex": "0x1.8000000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.7400000000000p-1",
+      "high_hex": "0x1.8000000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ef00000000000p+0",
+      "high_hex": "0x1.f200000000000p+0",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f200000000000p+0",
+      "high_hex": "0x1.f500000000000p+0",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.f200000000000p+0",
+      "high_hex": "0x1.f500000000000p+0",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f500000000000p+0",
+      "high_hex": "0x1.f800000000000p+0",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f800000000000p+0",
+      "high_hex": "0x1.fb00000000000p+0",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.fe00000000000p+0",
+      "high_hex": "0x1.0080000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0080000000000p+1",
+      "high_hex": "0x1.0200000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0800000000000p+1",
+      "high_hex": "0x1.0980000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0980000000000p+1",
+      "high_hex": "0x1.0b00000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0b00000000000p+1",
+      "high_hex": "0x1.0c80000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1580000000000p+1",
+      "high_hex": "0x1.1700000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1700000000000p+1",
+      "high_hex": "0x1.1880000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1880000000000p+1",
+      "high_hex": "0x1.1a00000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2000000000000p+1",
+      "high_hex": "0x1.2180000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2180000000000p+1",
+      "high_hex": "0x1.2300000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2480000000000p+1",
+      "high_hex": "0x1.2600000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2c00000000000p+1",
+      "high_hex": "0x1.2d80000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2d80000000000p+1",
+      "high_hex": "0x1.2f00000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3680000000000p+1",
+      "high_hex": "0x1.3800000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3200000000000p+0",
+      "high_hex": "0x1.3500000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3200000000000p+0",
+      "high_hex": "0x1.3500000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e000000000000p-1",
+      "high_hex": "0x1.ec00000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e000000000000p-1",
+      "high_hex": "0x1.ec00000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2c00000000000p+0",
+      "high_hex": "0x1.2f00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2c00000000000p+0",
+      "high_hex": "0x1.2f00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3500000000000p+0",
+      "high_hex": "0x1.3800000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3500000000000p+0",
+      "high_hex": "0x1.3800000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1a00000000000p+0",
+      "high_hex": "0x1.1d00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1a00000000000p+0",
+      "high_hex": "0x1.1d00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.7e80000000000p+0",
+      "high_hex": "0x1.8000000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.7e80000000000p+0",
+      "high_hex": "0x1.8000000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.5900000000000p+0",
+      "high_hex": "0x1.5c00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.5900000000000p+0",
+      "high_hex": "0x1.5c00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.6e00000000000p+0",
+      "high_hex": "0x1.7100000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.6e00000000000p+0",
+      "high_hex": "0x1.7100000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0e00000000000p+0",
+      "high_hex": "0x1.1400000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0e00000000000p+0",
+      "high_hex": "0x1.1400000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.d400000000000p-1",
+      "high_hex": "0x1.e000000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.d400000000000p-1",
+      "high_hex": "0x1.e000000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.fe00000000000p-1",
+      "high_hex": "0x1.0200000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.fe00000000000p-1",
+      "high_hex": "0x1.0200000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2600000000000p+0",
+      "high_hex": "0x1.2900000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2600000000000p+0",
+      "high_hex": "0x1.2900000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.6680000000000p+0",
+      "high_hex": "0x1.6800000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.6680000000000p+0",
+      "high_hex": "0x1.6800000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3b00000000000p+0",
+      "high_hex": "0x1.3e00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3b00000000000p+0",
+      "high_hex": "0x1.3e00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.5000000000000p+0",
+      "high_hex": "0x1.5300000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.5000000000000p+0",
+      "high_hex": "0x1.5300000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8000000000000p-1",
+      "high_hex": "0x1.8c00000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8000000000000p-1",
+      "high_hex": "0x1.8c00000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1d00000000000p+0",
+      "high_hex": "0x1.2000000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1d00000000000p+0",
+      "high_hex": "0x1.2000000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.7700000000000p+0",
+      "high_hex": "0x1.7a00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.7700000000000p+0",
+      "high_hex": "0x1.7a00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ec00000000000p-1",
+      "high_hex": "0x1.f200000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ec00000000000p-1",
+      "high_hex": "0x1.f200000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.6500000000000p+0",
+      "high_hex": "0x1.6680000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.6500000000000p+0",
+      "high_hex": "0x1.6680000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.bc00000000000p-1",
+      "high_hex": "0x1.c200000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.bc00000000000p-1",
+      "high_hex": "0x1.c200000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3e00000000000p+0",
+      "high_hex": "0x1.4100000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3e00000000000p+0",
+      "high_hex": "0x1.4100000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2600000000000p+0",
+      "high_hex": "0x1.2c00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.7d00000000000p+0",
+      "high_hex": "0x1.8000000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4700000000000p+0",
+      "high_hex": "0x1.4a00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4700000000000p+0",
+      "high_hex": "0x1.4a00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.5300000000000p+0",
+      "high_hex": "0x1.5600000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.5300000000000p+0",
+      "high_hex": "0x1.5600000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b600000000000p-1",
+      "high_hex": "0x1.bc00000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b600000000000p-1",
+      "high_hex": "0x1.bc00000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.a400000000000p-1",
+      "high_hex": "0x1.b000000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4a00000000000p+0",
+      "high_hex": "0x1.4d00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4a00000000000p+0",
+      "high_hex": "0x1.4d00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f800000000000p-1",
+      "high_hex": "0x1.fe00000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.f800000000000p-1",
+      "high_hex": "0x1.fe00000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.6b00000000000p+0",
+      "high_hex": "0x1.6e00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.6b00000000000p+0",
+      "high_hex": "0x1.6e00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.7400000000000p+0",
+      "high_hex": "0x1.7700000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.7400000000000p+0",
+      "high_hex": "0x1.7700000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.7100000000000p+0",
+      "high_hex": "0x1.7400000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.7100000000000p+0",
+      "high_hex": "0x1.7400000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2300000000000p+0",
+      "high_hex": "0x1.2600000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2300000000000p+0",
+      "high_hex": "0x1.2600000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.6200000000000p+0",
+      "high_hex": "0x1.6500000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.6200000000000p+0",
+      "high_hex": "0x1.6500000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.f800000000000p-1",
+      "high_hex": "0x1.0200000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.aa00000000000p-1",
+      "high_hex": "0x1.b000000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.aa00000000000p-1",
+      "high_hex": "0x1.b000000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.5f00000000000p+0",
+      "high_hex": "0x1.6200000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.5f00000000000p+0",
+      "high_hex": "0x1.6200000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.bc00000000000p-1",
+      "high_hex": "0x1.c800000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4d00000000000p+0",
+      "high_hex": "0x1.5000000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4d00000000000p+0",
+      "high_hex": "0x1.5000000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.7d00000000000p+0",
+      "high_hex": "0x1.7e80000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.7d00000000000p+0",
+      "high_hex": "0x1.7e80000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0500000000000p+0",
+      "high_hex": "0x1.0800000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0500000000000p+0",
+      "high_hex": "0x1.0800000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4400000000000p+0",
+      "high_hex": "0x1.4700000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4400000000000p+0",
+      "high_hex": "0x1.4700000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2000000000000p+0",
+      "high_hex": "0x1.2300000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2000000000000p+0",
+      "high_hex": "0x1.2300000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.c200000000000p-1",
+      "high_hex": "0x1.c800000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.c200000000000p-1",
+      "high_hex": "0x1.c800000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8c00000000000p-1",
+      "high_hex": "0x1.9200000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8c00000000000p-1",
+      "high_hex": "0x1.9200000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.6500000000000p+0",
+      "high_hex": "0x1.6800000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1a00000000000p+0",
+      "high_hex": "0x1.2000000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.5600000000000p+0",
+      "high_hex": "0x1.5900000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.5600000000000p+0",
+      "high_hex": "0x1.5900000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ec00000000000p-1",
+      "high_hex": "0x1.f800000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2900000000000p+0",
+      "high_hex": "0x1.2c00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2900000000000p+0",
+      "high_hex": "0x1.2c00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8c00000000000p-1",
+      "high_hex": "0x1.9800000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3800000000000p+0",
+      "high_hex": "0x1.3b00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3800000000000p+0",
+      "high_hex": "0x1.3b00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b000000000000p-1",
+      "high_hex": "0x1.bc00000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9800000000000p-1",
+      "high_hex": "0x1.a400000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9800000000000p-1",
+      "high_hex": "0x1.a400000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f200000000000p-1",
+      "high_hex": "0x1.f800000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.f200000000000p-1",
+      "high_hex": "0x1.f800000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4100000000000p+0",
+      "high_hex": "0x1.4400000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4100000000000p+0",
+      "high_hex": "0x1.4400000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.c800000000000p-1",
+      "high_hex": "0x1.d400000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.c800000000000p-1",
+      "high_hex": "0x1.d400000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.7a00000000000p+0",
+      "high_hex": "0x1.7d00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.7a00000000000p+0",
+      "high_hex": "0x1.7d00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1400000000000p+0",
+      "high_hex": "0x1.1700000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1400000000000p+0",
+      "high_hex": "0x1.1700000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0b00000000000p+0",
+      "high_hex": "0x1.0e00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0b00000000000p+0",
+      "high_hex": "0x1.0e00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9200000000000p-1",
+      "high_hex": "0x1.9800000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9200000000000p-1",
+      "high_hex": "0x1.9800000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1700000000000p+0",
+      "high_hex": "0x1.1a00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1700000000000p+0",
+      "high_hex": "0x1.1a00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0800000000000p+0",
+      "high_hex": "0x1.0b00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0800000000000p+0",
+      "high_hex": "0x1.0b00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b000000000000p-1",
+      "high_hex": "0x1.b600000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b000000000000p-1",
+      "high_hex": "0x1.b600000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.a400000000000p-1",
+      "high_hex": "0x1.aa00000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.a400000000000p-1",
+      "high_hex": "0x1.aa00000000000p-1",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0200000000000p+0",
+      "high_hex": "0x1.0500000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0200000000000p+0",
+      "high_hex": "0x1.0500000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.6800000000000p+0",
+      "high_hex": "0x1.6b00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.6800000000000p+0",
+      "high_hex": "0x1.6b00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2f00000000000p+0",
+      "high_hex": "0x1.3200000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2f00000000000p+0",
+      "high_hex": "0x1.3200000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.5c00000000000p+0",
+      "high_hex": "0x1.5f00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.5c00000000000p+0",
+      "high_hex": "0x1.5f00000000000p+0",
+      "origin": "stage17 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.08c0000000000p+1",
+      "high_hex": "0x1.0980000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.08c0000000000p+1",
+      "high_hex": "0x1.0980000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0800000000000p+1",
+      "high_hex": "0x1.08c0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0800000000000p+1",
+      "high_hex": "0x1.08c0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ea80000000000p+0",
+      "high_hex": "0x1.ec00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ea80000000000p+0",
+      "high_hex": "0x1.ec00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.a280000000000p+0",
+      "high_hex": "0x1.a400000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.a280000000000p+0",
+      "high_hex": "0x1.a400000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0980000000000p+1",
+      "high_hex": "0x1.0a40000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0980000000000p+1",
+      "high_hex": "0x1.0a40000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f500000000000p+0",
+      "high_hex": "0x1.f680000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.f500000000000p+0",
+      "high_hex": "0x1.f680000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1ac0000000000p+1",
+      "high_hex": "0x1.1b20000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1ac0000000000p+1",
+      "high_hex": "0x1.1b20000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8c00000000000p+0",
+      "high_hex": "0x1.8d80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8c00000000000p+0",
+      "high_hex": "0x1.8d80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9b00000000000p+0",
+      "high_hex": "0x1.9c80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9b00000000000p+0",
+      "high_hex": "0x1.9c80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9f80000000000p+0",
+      "high_hex": "0x1.a100000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9f80000000000p+0",
+      "high_hex": "0x1.a100000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e780000000000p+0",
+      "high_hex": "0x1.e900000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e780000000000p+0",
+      "high_hex": "0x1.e900000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1100000000000p+1",
+      "high_hex": "0x1.11c0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1100000000000p+1",
+      "high_hex": "0x1.11c0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0b00000000000p+1",
+      "high_hex": "0x1.0bc0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0b00000000000p+1",
+      "high_hex": "0x1.0bc0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ba80000000000p+0",
+      "high_hex": "0x1.bc00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ba80000000000p+0",
+      "high_hex": "0x1.bc00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1940000000000p+1",
+      "high_hex": "0x1.1a00000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1940000000000p+1",
+      "high_hex": "0x1.1a00000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b480000000000p+0",
+      "high_hex": "0x1.b600000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b480000000000p+0",
+      "high_hex": "0x1.b600000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0140000000000p+1",
+      "high_hex": "0x1.0200000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0140000000000p+1",
+      "high_hex": "0x1.0200000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9980000000000p+0",
+      "high_hex": "0x1.9b00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9980000000000p+0",
+      "high_hex": "0x1.9b00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1400000000000p+1",
+      "high_hex": "0x1.14c0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1400000000000p+1",
+      "high_hex": "0x1.14c0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.a580000000000p+0",
+      "high_hex": "0x1.a700000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.a580000000000p+0",
+      "high_hex": "0x1.a700000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1880000000000p+1",
+      "high_hex": "0x1.1940000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1880000000000p+1",
+      "high_hex": "0x1.1940000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1580000000000p+1",
+      "high_hex": "0x1.1640000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ed80000000000p+0",
+      "high_hex": "0x1.ef00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ed80000000000p+0",
+      "high_hex": "0x1.ef00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ae80000000000p+0",
+      "high_hex": "0x1.b000000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ae80000000000p+0",
+      "high_hex": "0x1.b000000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0d40000000000p+1",
+      "high_hex": "0x1.0e00000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0d40000000000p+1",
+      "high_hex": "0x1.0e00000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ec00000000000p+0",
+      "high_hex": "0x1.ed80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ec00000000000p+0",
+      "high_hex": "0x1.ed80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e480000000000p+0",
+      "high_hex": "0x1.e600000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e480000000000p+0",
+      "high_hex": "0x1.e600000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.d280000000000p+0",
+      "high_hex": "0x1.d400000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.d280000000000p+0",
+      "high_hex": "0x1.d400000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.bc00000000000p+0",
+      "high_hex": "0x1.bd80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.bc00000000000p+0",
+      "high_hex": "0x1.bd80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.fc80000000000p+0",
+      "high_hex": "0x1.fe00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.fc80000000000p+0",
+      "high_hex": "0x1.fe00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2180000000000p+2",
+      "high_hex": "0x1.2240000000000p+2",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2180000000000p+2",
+      "high_hex": "0x1.2240000000000p+2",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9200000000000p+0",
+      "high_hex": "0x1.9380000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9200000000000p+0",
+      "high_hex": "0x1.9380000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9380000000000p+0",
+      "high_hex": "0x1.9500000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9380000000000p+0",
+      "high_hex": "0x1.9500000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f380000000000p+0",
+      "high_hex": "0x1.f500000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.f380000000000p+0",
+      "high_hex": "0x1.f500000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.a700000000000p+0",
+      "high_hex": "0x1.a880000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.a700000000000p+0",
+      "high_hex": "0x1.a880000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8300000000000p+0",
+      "high_hex": "0x1.8480000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8300000000000p+0",
+      "high_hex": "0x1.8480000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.d100000000000p+0",
+      "high_hex": "0x1.d280000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.d100000000000p+0",
+      "high_hex": "0x1.d280000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9800000000000p+0",
+      "high_hex": "0x1.9980000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9800000000000p+0",
+      "high_hex": "0x1.9980000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1a00000000000p+1",
+      "high_hex": "0x1.1ac0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1a00000000000p+1",
+      "high_hex": "0x1.1ac0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.20c0000000000p+2",
+      "high_hex": "0x1.2180000000000p+2",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.20c0000000000p+2",
+      "high_hex": "0x1.2180000000000p+2",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ce00000000000p+0",
+      "high_hex": "0x1.cf80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ce00000000000p+0",
+      "high_hex": "0x1.cf80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0a40000000000p+1",
+      "high_hex": "0x1.0b00000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0a40000000000p+1",
+      "high_hex": "0x1.0b00000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1700000000000p+1",
+      "high_hex": "0x1.17c0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1700000000000p+1",
+      "high_hex": "0x1.17c0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.a880000000000p+0",
+      "high_hex": "0x1.aa00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.a880000000000p+0",
+      "high_hex": "0x1.aa00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0bc0000000000p+1",
+      "high_hex": "0x1.0c80000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f800000000000p+0",
+      "high_hex": "0x1.f980000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.f800000000000p+0",
+      "high_hex": "0x1.f980000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ad00000000000p+0",
+      "high_hex": "0x1.ae80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ad00000000000p+0",
+      "high_hex": "0x1.ae80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.d400000000000p+0",
+      "high_hex": "0x1.d580000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.d400000000000p+0",
+      "high_hex": "0x1.d580000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0200000000000p+1",
+      "high_hex": "0x1.02c0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0200000000000p+1",
+      "high_hex": "0x1.02c0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.cb00000000000p+0",
+      "high_hex": "0x1.cc80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.cb00000000000p+0",
+      "high_hex": "0x1.cc80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.fe00000000000p+0",
+      "high_hex": "0x1.ff80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.fe00000000000p+0",
+      "high_hex": "0x1.ff80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1b80000000000p+1",
+      "high_hex": "0x1.1c40000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1b80000000000p+1",
+      "high_hex": "0x1.1c40000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1340000000000p+1",
+      "high_hex": "0x1.1400000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0440000000000p+1",
+      "high_hex": "0x1.0500000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0440000000000p+1",
+      "high_hex": "0x1.0500000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b180000000000p+0",
+      "high_hex": "0x1.b300000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b180000000000p+0",
+      "high_hex": "0x1.b300000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1d00000000000p+1",
+      "high_hex": "0x1.1dc0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1d00000000000p+1",
+      "high_hex": "0x1.1dc0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9500000000000p+0",
+      "high_hex": "0x1.9680000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9500000000000p+0",
+      "high_hex": "0x1.9680000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2000000000000p+2",
+      "high_hex": "0x1.20c0000000000p+2",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2000000000000p+2",
+      "high_hex": "0x1.20c0000000000p+2",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e600000000000p+0",
+      "high_hex": "0x1.e780000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e600000000000p+0",
+      "high_hex": "0x1.e780000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b300000000000p+0",
+      "high_hex": "0x1.b480000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b300000000000p+0",
+      "high_hex": "0x1.b480000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ff80000000000p+0",
+      "high_hex": "0x1.0080000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ff80000000000p+0",
+      "high_hex": "0x1.0080000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.14c0000000000p+1",
+      "high_hex": "0x1.1580000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.14c0000000000p+1",
+      "high_hex": "0x1.1580000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0380000000000p+1",
+      "high_hex": "0x1.0440000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0380000000000p+1",
+      "high_hex": "0x1.0440000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1b20000000000p+1",
+      "high_hex": "0x1.1b80000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1b20000000000p+1",
+      "high_hex": "0x1.1b80000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.02c0000000000p+1",
+      "high_hex": "0x1.0380000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.02c0000000000p+1",
+      "high_hex": "0x1.0380000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0bc0000000000p+1",
+      "high_hex": "0x1.0c20000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0bc0000000000p+1",
+      "high_hex": "0x1.0c20000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1ac0000000000p+1",
+      "high_hex": "0x1.1b80000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.11c0000000000p+1",
+      "high_hex": "0x1.1280000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.11c0000000000p+1",
+      "high_hex": "0x1.1280000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8780000000000p+0",
+      "high_hex": "0x1.8900000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8780000000000p+0",
+      "high_hex": "0x1.8900000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0500000000000p+1",
+      "high_hex": "0x1.05c0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0500000000000p+1",
+      "high_hex": "0x1.05c0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1340000000000p+1",
+      "high_hex": "0x1.13a0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1340000000000p+1",
+      "high_hex": "0x1.13a0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.aa00000000000p+0",
+      "high_hex": "0x1.ab80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.aa00000000000p+0",
+      "high_hex": "0x1.ab80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.da00000000000p+0",
+      "high_hex": "0x1.db80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.da00000000000p+0",
+      "high_hex": "0x1.db80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0c80000000000p+1",
+      "high_hex": "0x1.0d40000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0c80000000000p+1",
+      "high_hex": "0x1.0d40000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.bd80000000000p+0",
+      "high_hex": "0x1.bf00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.bd80000000000p+0",
+      "high_hex": "0x1.bf00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8900000000000p+0",
+      "high_hex": "0x1.8a80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8900000000000p+0",
+      "high_hex": "0x1.8a80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.c800000000000p+0",
+      "high_hex": "0x1.c980000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.c800000000000p+0",
+      "high_hex": "0x1.c980000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f680000000000p+0",
+      "high_hex": "0x1.f800000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.f680000000000p+0",
+      "high_hex": "0x1.f800000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9c80000000000p+0",
+      "high_hex": "0x1.9e00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9c80000000000p+0",
+      "high_hex": "0x1.9e00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0c20000000000p+1",
+      "high_hex": "0x1.0c80000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0c20000000000p+1",
+      "high_hex": "0x1.0c80000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e180000000000p+0",
+      "high_hex": "0x1.e300000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e180000000000p+0",
+      "high_hex": "0x1.e300000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ef00000000000p+0",
+      "high_hex": "0x1.f080000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ef00000000000p+0",
+      "high_hex": "0x1.f080000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.a100000000000p+0",
+      "high_hex": "0x1.a280000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.a100000000000p+0",
+      "high_hex": "0x1.a280000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2240000000000p+2",
+      "high_hex": "0x1.2300000000000p+2",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1e80000000000p+1",
+      "high_hex": "0x1.1f40000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1e80000000000p+1",
+      "high_hex": "0x1.1f40000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.fb00000000000p+0",
+      "high_hex": "0x1.fc80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.fb00000000000p+0",
+      "high_hex": "0x1.fc80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f980000000000p+0",
+      "high_hex": "0x1.fb00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.f980000000000p+0",
+      "high_hex": "0x1.fb00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.cc80000000000p+0",
+      "high_hex": "0x1.ce00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.cc80000000000p+0",
+      "high_hex": "0x1.ce00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0740000000000p+1",
+      "high_hex": "0x1.0800000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0740000000000p+1",
+      "high_hex": "0x1.0800000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0080000000000p+1",
+      "high_hex": "0x1.0140000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0080000000000p+1",
+      "high_hex": "0x1.0140000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b000000000000p+0",
+      "high_hex": "0x1.b180000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b000000000000p+0",
+      "high_hex": "0x1.b180000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.13a0000000000p+1",
+      "high_hex": "0x1.1400000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.13a0000000000p+1",
+      "high_hex": "0x1.1400000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.c080000000000p+0",
+      "high_hex": "0x1.c200000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.c080000000000p+0",
+      "high_hex": "0x1.c200000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.d580000000000p+0",
+      "high_hex": "0x1.d700000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.d580000000000p+0",
+      "high_hex": "0x1.d700000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b600000000000p+0",
+      "high_hex": "0x1.b780000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b600000000000p+0",
+      "high_hex": "0x1.b780000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.15e0000000000p+1",
+      "high_hex": "0x1.1640000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.15e0000000000p+1",
+      "high_hex": "0x1.1640000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b780000000000p+0",
+      "high_hex": "0x1.b900000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b780000000000p+0",
+      "high_hex": "0x1.b900000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.c500000000000p+0",
+      "high_hex": "0x1.c680000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.c500000000000p+0",
+      "high_hex": "0x1.c680000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e300000000000p+0",
+      "high_hex": "0x1.e480000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e300000000000p+0",
+      "high_hex": "0x1.e480000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1c40000000000p+1",
+      "high_hex": "0x1.1d00000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1c40000000000p+1",
+      "high_hex": "0x1.1d00000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.d700000000000p+0",
+      "high_hex": "0x1.d880000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.d700000000000p+0",
+      "high_hex": "0x1.d880000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1580000000000p+1",
+      "high_hex": "0x1.15e0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1580000000000p+1",
+      "high_hex": "0x1.15e0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0e00000000000p+1",
+      "high_hex": "0x1.0ec0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0e00000000000p+1",
+      "high_hex": "0x1.0ec0000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8600000000000p+0",
+      "high_hex": "0x1.8780000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8600000000000p+0",
+      "high_hex": "0x1.8780000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.cf80000000000p+0",
+      "high_hex": "0x1.d100000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.cf80000000000p+0",
+      "high_hex": "0x1.d100000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.05c0000000000p+1",
+      "high_hex": "0x1.0680000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.05c0000000000p+1",
+      "high_hex": "0x1.0680000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.bf00000000000p+0",
+      "high_hex": "0x1.c080000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.bf00000000000p+0",
+      "high_hex": "0x1.c080000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1640000000000p+1",
+      "high_hex": "0x1.1700000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1640000000000p+1",
+      "high_hex": "0x1.1700000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1820000000000p+1",
+      "high_hex": "0x1.1880000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1820000000000p+1",
+      "high_hex": "0x1.1880000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0f80000000000p+1",
+      "high_hex": "0x1.1040000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0f80000000000p+1",
+      "high_hex": "0x1.1040000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f200000000000p+0",
+      "high_hex": "0x1.f380000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.f200000000000p+0",
+      "high_hex": "0x1.f380000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9080000000000p+0",
+      "high_hex": "0x1.9200000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9080000000000p+0",
+      "high_hex": "0x1.9200000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8180000000000p+0",
+      "high_hex": "0x1.8300000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8180000000000p+0",
+      "high_hex": "0x1.8300000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1dc0000000000p+1",
+      "high_hex": "0x1.1e80000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1dc0000000000p+1",
+      "high_hex": "0x1.1e80000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8f00000000000p+0",
+      "high_hex": "0x1.9080000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8f00000000000p+0",
+      "high_hex": "0x1.9080000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ab80000000000p+0",
+      "high_hex": "0x1.ad00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ab80000000000p+0",
+      "high_hex": "0x1.ad00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8a80000000000p+0",
+      "high_hex": "0x1.8c00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8a80000000000p+0",
+      "high_hex": "0x1.8c00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.dd00000000000p+0",
+      "high_hex": "0x1.de80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.dd00000000000p+0",
+      "high_hex": "0x1.de80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.c380000000000p+0",
+      "high_hex": "0x1.c500000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.c380000000000p+0",
+      "high_hex": "0x1.c500000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.db80000000000p+0",
+      "high_hex": "0x1.dd00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.db80000000000p+0",
+      "high_hex": "0x1.dd00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.c200000000000p+0",
+      "high_hex": "0x1.c380000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.c200000000000p+0",
+      "high_hex": "0x1.c380000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8480000000000p+0",
+      "high_hex": "0x1.8600000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8480000000000p+0",
+      "high_hex": "0x1.8600000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b900000000000p+0",
+      "high_hex": "0x1.ba80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b900000000000p+0",
+      "high_hex": "0x1.ba80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.de80000000000p+0",
+      "high_hex": "0x1.e000000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.de80000000000p+0",
+      "high_hex": "0x1.e000000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f080000000000p+0",
+      "high_hex": "0x1.f200000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.f080000000000p+0",
+      "high_hex": "0x1.f200000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.17c0000000000p+1",
+      "high_hex": "0x1.1880000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.a400000000000p+0",
+      "high_hex": "0x1.a580000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.a400000000000p+0",
+      "high_hex": "0x1.a580000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8d80000000000p+0",
+      "high_hex": "0x1.8f00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8d80000000000p+0",
+      "high_hex": "0x1.8f00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.17c0000000000p+1",
+      "high_hex": "0x1.1820000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.17c0000000000p+1",
+      "high_hex": "0x1.1820000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e000000000000p+0",
+      "high_hex": "0x1.e180000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e000000000000p+0",
+      "high_hex": "0x1.e180000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.d880000000000p+0",
+      "high_hex": "0x1.da00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.d880000000000p+0",
+      "high_hex": "0x1.da00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1f40000000000p+1",
+      "high_hex": "0x1.2000000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1f40000000000p+1",
+      "high_hex": "0x1.2000000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.c980000000000p+0",
+      "high_hex": "0x1.cb00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.c980000000000p+0",
+      "high_hex": "0x1.cb00000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1040000000000p+1",
+      "high_hex": "0x1.1100000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1040000000000p+1",
+      "high_hex": "0x1.1100000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.c680000000000p+0",
+      "high_hex": "0x1.c800000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.c680000000000p+0",
+      "high_hex": "0x1.c800000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0ec0000000000p+1",
+      "high_hex": "0x1.0f80000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0ec0000000000p+1",
+      "high_hex": "0x1.0f80000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1280000000000p+1",
+      "high_hex": "0x1.1340000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1280000000000p+1",
+      "high_hex": "0x1.1340000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0680000000000p+1",
+      "high_hex": "0x1.0740000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0680000000000p+1",
+      "high_hex": "0x1.0740000000000p+1",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8000000000000p+0",
+      "high_hex": "0x1.8180000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8000000000000p+0",
+      "high_hex": "0x1.8180000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e900000000000p+0",
+      "high_hex": "0x1.ea80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e900000000000p+0",
+      "high_hex": "0x1.ea80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9680000000000p+0",
+      "high_hex": "0x1.9800000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9680000000000p+0",
+      "high_hex": "0x1.9800000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9e00000000000p+0",
+      "high_hex": "0x1.9f80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9e00000000000p+0",
+      "high_hex": "0x1.9f80000000000p+0",
+      "origin": "stage18 fresh C3"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.a580000000000p+1",
+      "high_hex": "0x1.a640000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.a100000000000p+1",
+      "high_hex": "0x1.a1c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3830000000000p+1",
+      "high_hex": "0x1.3860000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2420000000000p+1",
+      "high_hex": "0x1.2480000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2420000000000p+1",
+      "high_hex": "0x1.2480000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2840000000000p+1",
+      "high_hex": "0x1.2870000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2840000000000p+1",
+      "high_hex": "0x1.2870000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4c40000000000p+1",
+      "high_hex": "0x1.4ca0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.aa00000000000p+1",
+      "high_hex": "0x1.aac0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e0c0000000000p+1",
+      "high_hex": "0x1.e180000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e0c0000000000p+1",
+      "high_hex": "0x1.e180000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.48b0000000000p+1",
+      "high_hex": "0x1.48e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4220000000000p+1",
+      "high_hex": "0x1.4250000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4220000000000p+1",
+      "high_hex": "0x1.4250000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2a20000000000p+1",
+      "high_hex": "0x1.2a80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2a20000000000p+1",
+      "high_hex": "0x1.2a80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2060000000000p+1",
+      "high_hex": "0x1.20c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2060000000000p+1",
+      "high_hex": "0x1.20c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e780000000000p+1",
+      "high_hex": "0x1.e840000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e780000000000p+1",
+      "high_hex": "0x1.e840000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4d60000000000p+1",
+      "high_hex": "0x1.4dc0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4d60000000000p+1",
+      "high_hex": "0x1.4dc0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4d00000000000p+1",
+      "high_hex": "0x1.4d60000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4d00000000000p+1",
+      "high_hex": "0x1.4d60000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4e20000000000p+1",
+      "high_hex": "0x1.4e80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4e20000000000p+1",
+      "high_hex": "0x1.4e80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2ea0000000000p+1",
+      "high_hex": "0x1.2f00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2ea0000000000p+1",
+      "high_hex": "0x1.2f00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4ac0000000000p+1",
+      "high_hex": "0x1.4b20000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4ac0000000000p+1",
+      "high_hex": "0x1.4b20000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.c800000000000p+1",
+      "high_hex": "0x1.c8c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.37d0000000000p+1",
+      "high_hex": "0x1.3800000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.cc80000000000p+1",
+      "high_hex": "0x1.cd40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.cc80000000000p+1",
+      "high_hex": "0x1.cd40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4040000000000p+1",
+      "high_hex": "0x1.40a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4040000000000p+1",
+      "high_hex": "0x1.40a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.cbc0000000000p+1",
+      "high_hex": "0x1.cc80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4520000000000p+1",
+      "high_hex": "0x1.4580000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3560000000000p+1",
+      "high_hex": "0x1.35c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3560000000000p+1",
+      "high_hex": "0x1.35c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.41f0000000000p+1",
+      "high_hex": "0x1.4220000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.28a0000000000p+1",
+      "high_hex": "0x1.2900000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.28a0000000000p+1",
+      "high_hex": "0x1.2900000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3920000000000p+1",
+      "high_hex": "0x1.3980000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3920000000000p+1",
+      "high_hex": "0x1.3980000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.cb00000000000p+1",
+      "high_hex": "0x1.cbc0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.cb00000000000p+1",
+      "high_hex": "0x1.cbc0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.32c0000000000p+1",
+      "high_hex": "0x1.3320000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.32c0000000000p+1",
+      "high_hex": "0x1.3320000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.33e0000000000p+1",
+      "high_hex": "0x1.3440000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.33e0000000000p+1",
+      "high_hex": "0x1.3440000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3140000000000p+1",
+      "high_hex": "0x1.31a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3140000000000p+1",
+      "high_hex": "0x1.31a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4640000000000p+1",
+      "high_hex": "0x1.46a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4640000000000p+1",
+      "high_hex": "0x1.46a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3ec0000000000p+1",
+      "high_hex": "0x1.3f20000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3ec0000000000p+1",
+      "high_hex": "0x1.3f20000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2180000000000p+1",
+      "high_hex": "0x1.21e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2180000000000p+1",
+      "high_hex": "0x1.21e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9f80000000000p+1",
+      "high_hex": "0x1.a040000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4dc0000000000p+1",
+      "high_hex": "0x1.4e20000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4dc0000000000p+1",
+      "high_hex": "0x1.4e20000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4700000000000p+1",
+      "high_hex": "0x1.4760000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4700000000000p+1",
+      "high_hex": "0x1.4760000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b6c0000000000p+1",
+      "high_hex": "0x1.b780000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b6c0000000000p+1",
+      "high_hex": "0x1.b780000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3c20000000000p+1",
+      "high_hex": "0x1.3c80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3c20000000000p+1",
+      "high_hex": "0x1.3c80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.d400000000000p+1",
+      "high_hex": "0x1.d4c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ca40000000000p+1",
+      "high_hex": "0x1.cb00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4160000000000p+1",
+      "high_hex": "0x1.4190000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4160000000000p+1",
+      "high_hex": "0x1.4190000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.86c0000000000p+1",
+      "high_hex": "0x1.8780000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.86c0000000000p+1",
+      "high_hex": "0x1.8780000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8840000000000p+1",
+      "high_hex": "0x1.8900000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8840000000000p+1",
+      "high_hex": "0x1.8900000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.21e0000000000p+1",
+      "high_hex": "0x1.2240000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.21e0000000000p+1",
+      "high_hex": "0x1.2240000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.45e0000000000p+1",
+      "high_hex": "0x1.4610000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.27e0000000000p+1",
+      "high_hex": "0x1.2810000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.27e0000000000p+1",
+      "high_hex": "0x1.2810000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.39e0000000000p+1",
+      "high_hex": "0x1.3a40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.39e0000000000p+1",
+      "high_hex": "0x1.3a40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4ca0000000000p+1",
+      "high_hex": "0x1.4cd0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4ca0000000000p+1",
+      "high_hex": "0x1.4cd0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3a40000000000p+1",
+      "high_hex": "0x1.3aa0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3a40000000000p+1",
+      "high_hex": "0x1.3aa0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3320000000000p+1",
+      "high_hex": "0x1.3380000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3320000000000p+1",
+      "high_hex": "0x1.3380000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.41c0000000000p+1",
+      "high_hex": "0x1.4220000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4340000000000p+1",
+      "high_hex": "0x1.43a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4340000000000p+1",
+      "high_hex": "0x1.43a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2cc0000000000p+1",
+      "high_hex": "0x1.2d20000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2cc0000000000p+1",
+      "high_hex": "0x1.2d20000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.a340000000000p+1",
+      "high_hex": "0x1.a400000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2780000000000p+1",
+      "high_hex": "0x1.27e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2a80000000000p+1",
+      "high_hex": "0x1.2ae0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2a80000000000p+1",
+      "high_hex": "0x1.2ae0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3aa0000000000p+1",
+      "high_hex": "0x1.3b00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3aa0000000000p+1",
+      "high_hex": "0x1.3b00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3b00000000000p+1",
+      "high_hex": "0x1.3b60000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3b00000000000p+1",
+      "high_hex": "0x1.3b60000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4490000000000p+1",
+      "high_hex": "0x1.44c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.37a0000000000p+1",
+      "high_hex": "0x1.3800000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.a280000000000p+1",
+      "high_hex": "0x1.a340000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.a280000000000p+1",
+      "high_hex": "0x1.a340000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2c60000000000p+1",
+      "high_hex": "0x1.2cc0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2c60000000000p+1",
+      "high_hex": "0x1.2cc0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9c80000000000p+1",
+      "high_hex": "0x1.9d40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9c80000000000p+1",
+      "high_hex": "0x1.9d40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.27b0000000000p+1",
+      "high_hex": "0x1.27e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.d940000000000p+1",
+      "high_hex": "0x1.da00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b840000000000p+1",
+      "high_hex": "0x1.b900000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b840000000000p+1",
+      "high_hex": "0x1.b900000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.18e0000000000p+2",
+      "high_hex": "0x1.1940000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.18e0000000000p+2",
+      "high_hex": "0x1.1940000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.a040000000000p+1",
+      "high_hex": "0x1.a100000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4f10000000000p+1",
+      "high_hex": "0x1.4f40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2960000000000p+1",
+      "high_hex": "0x1.29c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2960000000000p+1",
+      "high_hex": "0x1.29c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2840000000000p+1",
+      "high_hex": "0x1.28a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4f40000000000p+1",
+      "high_hex": "0x1.4f70000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4f40000000000p+1",
+      "high_hex": "0x1.4f70000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4820000000000p+1",
+      "high_hex": "0x1.4880000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4220000000000p+1",
+      "high_hex": "0x1.4280000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b9c0000000000p+1",
+      "high_hex": "0x1.ba80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.47c0000000000p+1",
+      "high_hex": "0x1.4820000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.27e0000000000p+1",
+      "high_hex": "0x1.2840000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.40a0000000000p+1",
+      "high_hex": "0x1.4100000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2360000000000p+1",
+      "high_hex": "0x1.23c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4eb0000000000p+1",
+      "high_hex": "0x1.4ee0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2000000000000p+1",
+      "high_hex": "0x1.2060000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2000000000000p+1",
+      "high_hex": "0x1.2060000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2240000000000p+1",
+      "high_hex": "0x1.22a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2240000000000p+1",
+      "high_hex": "0x1.22a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9d40000000000p+1",
+      "high_hex": "0x1.9e00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2780000000000p+1",
+      "high_hex": "0x1.27b0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2780000000000p+1",
+      "high_hex": "0x1.27b0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1760000000000p+2",
+      "high_hex": "0x1.17c0000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1760000000000p+2",
+      "high_hex": "0x1.17c0000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.40d0000000000p+1",
+      "high_hex": "0x1.4100000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4250000000000p+1",
+      "high_hex": "0x1.4280000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4280000000000p+1",
+      "high_hex": "0x1.42b0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4280000000000p+1",
+      "high_hex": "0x1.42b0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2810000000000p+1",
+      "high_hex": "0x1.2840000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4100000000000p+1",
+      "high_hex": "0x1.4130000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3980000000000p+1",
+      "high_hex": "0x1.39e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3980000000000p+1",
+      "high_hex": "0x1.39e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2900000000000p+1",
+      "high_hex": "0x1.2960000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2900000000000p+1",
+      "high_hex": "0x1.2960000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3e00000000000p+1",
+      "high_hex": "0x1.3e30000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3e00000000000p+1",
+      "high_hex": "0x1.3e30000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.36b0000000000p+1",
+      "high_hex": "0x1.36e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.26c0000000000p+1",
+      "high_hex": "0x1.2720000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.26c0000000000p+1",
+      "high_hex": "0x1.2720000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2600000000000p+1",
+      "high_hex": "0x1.2660000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2600000000000p+1",
+      "high_hex": "0x1.2660000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3b60000000000p+1",
+      "high_hex": "0x1.3b90000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3d40000000000p+1",
+      "high_hex": "0x1.3da0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.36e0000000000p+1",
+      "high_hex": "0x1.3710000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.36e0000000000p+1",
+      "high_hex": "0x1.3710000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4850000000000p+1",
+      "high_hex": "0x1.4880000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e240000000000p+1",
+      "high_hex": "0x1.e300000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e240000000000p+1",
+      "high_hex": "0x1.e300000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3020000000000p+1",
+      "high_hex": "0x1.3080000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3020000000000p+1",
+      "high_hex": "0x1.3080000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3f20000000000p+1",
+      "high_hex": "0x1.3f80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3f20000000000p+1",
+      "high_hex": "0x1.3f80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.89c0000000000p+1",
+      "high_hex": "0x1.8a80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3800000000000p+1",
+      "high_hex": "0x1.3860000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3620000000000p+1",
+      "high_hex": "0x1.3680000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.44c0000000000p+1",
+      "high_hex": "0x1.44f0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.44c0000000000p+1",
+      "high_hex": "0x1.44f0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b900000000000p+1",
+      "high_hex": "0x1.b9c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9ec0000000000p+1",
+      "high_hex": "0x1.9f80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9ec0000000000p+1",
+      "high_hex": "0x1.9f80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.37a0000000000p+1",
+      "high_hex": "0x1.37d0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3740000000000p+1",
+      "high_hex": "0x1.37a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2fc0000000000p+1",
+      "high_hex": "0x1.3020000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2fc0000000000p+1",
+      "high_hex": "0x1.3020000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4790000000000p+1",
+      "high_hex": "0x1.47c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.23c0000000000p+1",
+      "high_hex": "0x1.2420000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.23c0000000000p+1",
+      "high_hex": "0x1.2420000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.d580000000000p+1",
+      "high_hex": "0x1.d640000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4c40000000000p+1",
+      "high_hex": "0x1.4c70000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.36e0000000000p+1",
+      "high_hex": "0x1.3740000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2300000000000p+1",
+      "high_hex": "0x1.2360000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.49a0000000000p+1",
+      "high_hex": "0x1.4a00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.49a0000000000p+1",
+      "high_hex": "0x1.4a00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e540000000000p+1",
+      "high_hex": "0x1.e600000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4880000000000p+1",
+      "high_hex": "0x1.48e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2720000000000p+1",
+      "high_hex": "0x1.2780000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2720000000000p+1",
+      "high_hex": "0x1.2780000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2300000000000p+1",
+      "high_hex": "0x1.2330000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2300000000000p+1",
+      "high_hex": "0x1.2330000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.a700000000000p+1",
+      "high_hex": "0x1.a7c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.a700000000000p+1",
+      "high_hex": "0x1.a7c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.45e0000000000p+1",
+      "high_hex": "0x1.4640000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.47f0000000000p+1",
+      "high_hex": "0x1.4820000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4100000000000p+1",
+      "high_hex": "0x1.4160000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4ee0000000000p+1",
+      "high_hex": "0x1.4f40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.a940000000000p+1",
+      "high_hex": "0x1.aa00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4820000000000p+1",
+      "high_hex": "0x1.4850000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4820000000000p+1",
+      "high_hex": "0x1.4850000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.d700000000000p+1",
+      "high_hex": "0x1.d7c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.d700000000000p+1",
+      "high_hex": "0x1.d7c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3c80000000000p+1",
+      "high_hex": "0x1.3ce0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3c80000000000p+1",
+      "high_hex": "0x1.3ce0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3440000000000p+1",
+      "high_hex": "0x1.34a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3440000000000p+1",
+      "high_hex": "0x1.34a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b480000000000p+1",
+      "high_hex": "0x1.b540000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b480000000000p+1",
+      "high_hex": "0x1.b540000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e180000000000p+1",
+      "high_hex": "0x1.e240000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1880000000000p+2",
+      "high_hex": "0x1.18e0000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1880000000000p+2",
+      "high_hex": "0x1.18e0000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.cd40000000000p+1",
+      "high_hex": "0x1.ce00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3680000000000p+1",
+      "high_hex": "0x1.36e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9bc0000000000p+1",
+      "high_hex": "0x1.9c80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9bc0000000000p+1",
+      "high_hex": "0x1.9c80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2390000000000p+1",
+      "high_hex": "0x1.23c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2870000000000p+1",
+      "high_hex": "0x1.28a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4cd0000000000p+1",
+      "high_hex": "0x1.4d00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4cd0000000000p+1",
+      "high_hex": "0x1.4d00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b0c0000000000p+1",
+      "high_hex": "0x1.b180000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b0c0000000000p+1",
+      "high_hex": "0x1.b180000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ea80000000000p+1",
+      "high_hex": "0x1.eb40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ea80000000000p+1",
+      "high_hex": "0x1.eb40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4400000000000p+1",
+      "high_hex": "0x1.4460000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4400000000000p+1",
+      "high_hex": "0x1.4460000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.45b0000000000p+1",
+      "high_hex": "0x1.45e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3860000000000p+1",
+      "high_hex": "0x1.38c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3860000000000p+1",
+      "high_hex": "0x1.38c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3bc0000000000p+1",
+      "high_hex": "0x1.3bf0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.29c0000000000p+1",
+      "high_hex": "0x1.2a20000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.29c0000000000p+1",
+      "high_hex": "0x1.2a20000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4550000000000p+1",
+      "high_hex": "0x1.4580000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.d880000000000p+1",
+      "high_hex": "0x1.d940000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.d880000000000p+1",
+      "high_hex": "0x1.d940000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4c70000000000p+1",
+      "high_hex": "0x1.4ca0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4a60000000000p+1",
+      "high_hex": "0x1.4ac0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4a60000000000p+1",
+      "high_hex": "0x1.4ac0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e6c0000000000p+1",
+      "high_hex": "0x1.e780000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4190000000000p+1",
+      "high_hex": "0x1.41c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4e80000000000p+1",
+      "high_hex": "0x1.4ee0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.19a0000000000p+2",
+      "high_hex": "0x1.1a00000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.19a0000000000p+2",
+      "high_hex": "0x1.1a00000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.aac0000000000p+1",
+      "high_hex": "0x1.ab80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.aac0000000000p+1",
+      "high_hex": "0x1.ab80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.22d0000000000p+1",
+      "high_hex": "0x1.2300000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4940000000000p+1",
+      "high_hex": "0x1.49a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4940000000000p+1",
+      "high_hex": "0x1.49a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4a00000000000p+1",
+      "high_hex": "0x1.4a60000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4a00000000000p+1",
+      "high_hex": "0x1.4a60000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4be0000000000p+1",
+      "high_hex": "0x1.4c40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4be0000000000p+1",
+      "high_hex": "0x1.4c40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4280000000000p+1",
+      "high_hex": "0x1.42e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.20c0000000000p+1",
+      "high_hex": "0x1.2120000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.20c0000000000p+1",
+      "high_hex": "0x1.2120000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3b60000000000p+1",
+      "high_hex": "0x1.3bc0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2660000000000p+1",
+      "high_hex": "0x1.26c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2660000000000p+1",
+      "high_hex": "0x1.26c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2360000000000p+1",
+      "high_hex": "0x1.2390000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2360000000000p+1",
+      "high_hex": "0x1.2390000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4580000000000p+1",
+      "high_hex": "0x1.45e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4460000000000p+1",
+      "high_hex": "0x1.44c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3fe0000000000p+1",
+      "high_hex": "0x1.4040000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3fe0000000000p+1",
+      "high_hex": "0x1.4040000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.41c0000000000p+1",
+      "high_hex": "0x1.41f0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.41c0000000000p+1",
+      "high_hex": "0x1.41f0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3bc0000000000p+1",
+      "high_hex": "0x1.3c20000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e900000000000p+1",
+      "high_hex": "0x1.e9c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e900000000000p+1",
+      "high_hex": "0x1.e9c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3e30000000000p+1",
+      "high_hex": "0x1.3e60000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1940000000000p+2",
+      "high_hex": "0x1.19a0000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1940000000000p+2",
+      "high_hex": "0x1.19a0000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4130000000000p+1",
+      "high_hex": "0x1.4160000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2ba0000000000p+1",
+      "high_hex": "0x1.2c00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2ba0000000000p+1",
+      "high_hex": "0x1.2c00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2480000000000p+1",
+      "high_hex": "0x1.24e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2480000000000p+1",
+      "high_hex": "0x1.24e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4fa0000000000p+1",
+      "high_hex": "0x1.5000000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4fa0000000000p+1",
+      "high_hex": "0x1.5000000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.24e0000000000p+1",
+      "high_hex": "0x1.2540000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.24e0000000000p+1",
+      "high_hex": "0x1.2540000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.22a0000000000p+1",
+      "high_hex": "0x1.2300000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4f40000000000p+1",
+      "high_hex": "0x1.4fa0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4f70000000000p+1",
+      "high_hex": "0x1.4fa0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b780000000000p+1",
+      "high_hex": "0x1.b840000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3770000000000p+1",
+      "high_hex": "0x1.37a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.43a0000000000p+1",
+      "high_hex": "0x1.4400000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.43a0000000000p+1",
+      "high_hex": "0x1.4400000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3d40000000000p+1",
+      "high_hex": "0x1.3d70000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3d40000000000p+1",
+      "high_hex": "0x1.3d70000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e3c0000000000p+1",
+      "high_hex": "0x1.e480000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4160000000000p+1",
+      "high_hex": "0x1.41c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3da0000000000p+1",
+      "high_hex": "0x1.3e00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3da0000000000p+1",
+      "high_hex": "0x1.3e00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ac40000000000p+1",
+      "high_hex": "0x1.ad00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2d20000000000p+1",
+      "high_hex": "0x1.2d80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2d20000000000p+1",
+      "high_hex": "0x1.2d80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3620000000000p+1",
+      "high_hex": "0x1.3650000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3620000000000p+1",
+      "high_hex": "0x1.3650000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b300000000000p+1",
+      "high_hex": "0x1.b3c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b300000000000p+1",
+      "high_hex": "0x1.b3c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.38c0000000000p+1",
+      "high_hex": "0x1.3920000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.38c0000000000p+1",
+      "high_hex": "0x1.3920000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4460000000000p+1",
+      "high_hex": "0x1.4490000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8a80000000000p+1",
+      "high_hex": "0x1.8b40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2540000000000p+1",
+      "high_hex": "0x1.25a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2540000000000p+1",
+      "high_hex": "0x1.25a0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8b40000000000p+1",
+      "high_hex": "0x1.8c00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4ca0000000000p+1",
+      "high_hex": "0x1.4d00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4610000000000p+1",
+      "high_hex": "0x1.4640000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.42e0000000000p+1",
+      "high_hex": "0x1.4340000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.42e0000000000p+1",
+      "high_hex": "0x1.4340000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4580000000000p+1",
+      "high_hex": "0x1.45b0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4580000000000p+1",
+      "high_hex": "0x1.45b0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3e90000000000p+1",
+      "high_hex": "0x1.3ec0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9800000000000p+1",
+      "high_hex": "0x1.98c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9800000000000p+1",
+      "high_hex": "0x1.98c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8780000000000p+1",
+      "high_hex": "0x1.8840000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3bf0000000000p+1",
+      "high_hex": "0x1.3c20000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3bf0000000000p+1",
+      "high_hex": "0x1.3c20000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.47c0000000000p+1",
+      "high_hex": "0x1.47f0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.47c0000000000p+1",
+      "high_hex": "0x1.47f0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ba80000000000p+1",
+      "high_hex": "0x1.bb40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ba80000000000p+1",
+      "high_hex": "0x1.bb40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.25a0000000000p+1",
+      "high_hex": "0x1.2600000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.25a0000000000p+1",
+      "high_hex": "0x1.2600000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.17c0000000000p+2",
+      "high_hex": "0x1.1820000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.17c0000000000p+2",
+      "high_hex": "0x1.1820000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e600000000000p+1",
+      "high_hex": "0x1.e6c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3740000000000p+1",
+      "high_hex": "0x1.3770000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3740000000000p+1",
+      "high_hex": "0x1.3770000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3f80000000000p+1",
+      "high_hex": "0x1.3fe0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3f80000000000p+1",
+      "high_hex": "0x1.3fe0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4520000000000p+1",
+      "high_hex": "0x1.4550000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4520000000000p+1",
+      "high_hex": "0x1.4550000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2de0000000000p+1",
+      "high_hex": "0x1.2e40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2de0000000000p+1",
+      "high_hex": "0x1.2e40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2330000000000p+1",
+      "high_hex": "0x1.2360000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3500000000000p+1",
+      "high_hex": "0x1.3560000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3500000000000p+1",
+      "high_hex": "0x1.3560000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4e80000000000p+1",
+      "high_hex": "0x1.4eb0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.98c0000000000p+1",
+      "high_hex": "0x1.9980000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.98c0000000000p+1",
+      "high_hex": "0x1.9980000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3680000000000p+1",
+      "high_hex": "0x1.36b0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3680000000000p+1",
+      "high_hex": "0x1.36b0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4760000000000p+1",
+      "high_hex": "0x1.4790000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4760000000000p+1",
+      "high_hex": "0x1.4790000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.bb40000000000p+1",
+      "high_hex": "0x1.bc00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.42b0000000000p+1",
+      "high_hex": "0x1.42e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4b20000000000p+1",
+      "high_hex": "0x1.4b50000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4b20000000000p+1",
+      "high_hex": "0x1.4b50000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2e40000000000p+1",
+      "high_hex": "0x1.2ea0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2e40000000000p+1",
+      "high_hex": "0x1.2ea0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.46a0000000000p+1",
+      "high_hex": "0x1.4700000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.46a0000000000p+1",
+      "high_hex": "0x1.4700000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3650000000000p+1",
+      "high_hex": "0x1.3680000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3d70000000000p+1",
+      "high_hex": "0x1.3da0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.d640000000000p+1",
+      "high_hex": "0x1.d700000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8600000000000p+1",
+      "high_hex": "0x1.86c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8600000000000p+1",
+      "high_hex": "0x1.86c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1700000000000p+2",
+      "high_hex": "0x1.1760000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1700000000000p+2",
+      "high_hex": "0x1.1760000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4760000000000p+1",
+      "high_hex": "0x1.47c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3ce0000000000p+1",
+      "high_hex": "0x1.3d40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3ce0000000000p+1",
+      "high_hex": "0x1.3d40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3080000000000p+1",
+      "high_hex": "0x1.30e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3080000000000p+1",
+      "high_hex": "0x1.30e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.c8c0000000000p+1",
+      "high_hex": "0x1.c980000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.c8c0000000000p+1",
+      "high_hex": "0x1.c980000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.35c0000000000p+1",
+      "high_hex": "0x1.3620000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.35c0000000000p+1",
+      "high_hex": "0x1.3620000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4ee0000000000p+1",
+      "high_hex": "0x1.4f10000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4ee0000000000p+1",
+      "high_hex": "0x1.4f10000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4b50000000000p+1",
+      "high_hex": "0x1.4b80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3e60000000000p+1",
+      "high_hex": "0x1.3ec0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9a40000000000p+1",
+      "high_hex": "0x1.9b00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9a40000000000p+1",
+      "high_hex": "0x1.9b00000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.30e0000000000p+1",
+      "high_hex": "0x1.3140000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.30e0000000000p+1",
+      "high_hex": "0x1.3140000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.48e0000000000p+1",
+      "high_hex": "0x1.4940000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.48e0000000000p+1",
+      "high_hex": "0x1.4940000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.a7c0000000000p+1",
+      "high_hex": "0x1.a880000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4880000000000p+1",
+      "high_hex": "0x1.48b0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4880000000000p+1",
+      "high_hex": "0x1.48b0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3e00000000000p+1",
+      "high_hex": "0x1.3e60000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3380000000000p+1",
+      "high_hex": "0x1.33e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3380000000000p+1",
+      "high_hex": "0x1.33e0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2b40000000000p+1",
+      "high_hex": "0x1.2ba0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2b40000000000p+1",
+      "high_hex": "0x1.2ba0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3e60000000000p+1",
+      "high_hex": "0x1.3e90000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2f60000000000p+1",
+      "high_hex": "0x1.2fc0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2f60000000000p+1",
+      "high_hex": "0x1.2fc0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3200000000000p+1",
+      "high_hex": "0x1.3260000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3200000000000p+1",
+      "high_hex": "0x1.3260000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.44f0000000000p+1",
+      "high_hex": "0x1.4520000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2ae0000000000p+1",
+      "high_hex": "0x1.2b40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2ae0000000000p+1",
+      "high_hex": "0x1.2b40000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3260000000000p+1",
+      "high_hex": "0x1.32c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3260000000000p+1",
+      "high_hex": "0x1.32c0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.adc0000000000p+1",
+      "high_hex": "0x1.ae80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2120000000000p+1",
+      "high_hex": "0x1.2180000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2120000000000p+1",
+      "high_hex": "0x1.2180000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3710000000000p+1",
+      "high_hex": "0x1.3740000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2f00000000000p+1",
+      "high_hex": "0x1.2f60000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2f00000000000p+1",
+      "high_hex": "0x1.2f60000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2d80000000000p+1",
+      "high_hex": "0x1.2de0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2d80000000000p+1",
+      "high_hex": "0x1.2de0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1820000000000p+2",
+      "high_hex": "0x1.1880000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1820000000000p+2",
+      "high_hex": "0x1.1880000000000p+2",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4b80000000000p+1",
+      "high_hex": "0x1.4be0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4b80000000000p+1",
+      "high_hex": "0x1.4be0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.22a0000000000p+1",
+      "high_hex": "0x1.22d0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.22a0000000000p+1",
+      "high_hex": "0x1.22d0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.31a0000000000p+1",
+      "high_hex": "0x1.3200000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.31a0000000000p+1",
+      "high_hex": "0x1.3200000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3800000000000p+1",
+      "high_hex": "0x1.3830000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.a4c0000000000p+1",
+      "high_hex": "0x1.a580000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.a4c0000000000p+1",
+      "high_hex": "0x1.a580000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.44c0000000000p+1",
+      "high_hex": "0x1.4520000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2c00000000000p+1",
+      "high_hex": "0x1.2c60000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2c00000000000p+1",
+      "high_hex": "0x1.2c60000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.ad00000000000p+1",
+      "high_hex": "0x1.adc0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ad00000000000p+1",
+      "high_hex": "0x1.adc0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3b90000000000p+1",
+      "high_hex": "0x1.3bc0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.40a0000000000p+1",
+      "high_hex": "0x1.40d0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.40a0000000000p+1",
+      "high_hex": "0x1.40d0000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4b20000000000p+1",
+      "high_hex": "0x1.4b80000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.34a0000000000p+1",
+      "high_hex": "0x1.3500000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.34a0000000000p+1",
+      "high_hex": "0x1.3500000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b180000000000p+1",
+      "high_hex": "0x1.b240000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.d7c0000000000p+1",
+      "high_hex": "0x1.d880000000000p+1",
+      "origin": "stage19 C3 on every event-compatible width box"
+    }
+  ],
+  "complete_phase_weighted_sign_groups": 600,
+  "main_label_domain": [
+    0,
+    24
+  ],
+  "full_shell_original_midpoint": false
+}

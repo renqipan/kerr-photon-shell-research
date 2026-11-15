@@ -1,0 +1,60 @@
+inputs passed {'stage16': 665, 'stage17': 1516, 'stage18': 1733}
+curvature passed {'complete_new_C3_boxes': 38400, 'individually_convex_boxes': 28372, 'costly_jet_replays': 39}
+Peano passed {'replayed_phase_curvature_boxes': 38400, 'exact_rational_Peano_slabs': 70704, 'complete_sign_groups': 600}
+assembly passed {'disjoint_main_parents': 512, 'complete_convex_prefix_by_sign': {'-1': 2.27490234375, '1': 2.42431640625}}
+ordinary root replay bridge 0
+ordinary root replay bridge 48
+ordinary root replay bridge 96
+ordinary root replay outer 0
+ordinary root replay outer 48
+ordinary root replay outer 96
+ordinary root replay turning 0
+ordinary_roots passed {'replayed_uniform_roots': 51224, 'radial_tiles': 268}
+ordinary_slabs passed {'period_aware_charts': 192, 'negative_slope_boxes': 24576, 'no_N_monotonicity_assumed': True}
+outer root replay 0
+outer root replay 48
+outer root replay 96
+outer root replay 144
+outer_roots passed {'visible_edge_fold_tiles': 192, 'replayed_roots': 12672, 'Z_zero_regular': True}
+outer slab replay 0
+outer slab replay 48
+outer slab replay 96
+outer slab replay 144
+outer_slabs passed {'period_aware_charts': 192, 'negative_slope_boxes': 49152, 'applies_to_both_polar_signs': True}
+transport_and_budgets passed {'common_label_tiles': 228, 'whole_shell_original_midpoint': True, 'turning_bound': 'coarea area plus midpoint mass', 'whole_shell_inverse_phase_BV': False}
+constants passed {'critical_log_drift_orders': [1, 2, 3], 'MP80_cases': 6, 'explicit_critical_leading_minimum': True, 'full_effective_power': False}
+{
+  "case": 5,
+  "complete_declared_physical_main_C3": true,
+  "complete_single_order_components": true,
+  "canonical_strips": 2048,
+  "outside_excluded_boxes": 4096,
+  "outside_charged_boxes": 0,
+  "original_functional_upper": "[9.8783816942859536357710674067210346301598750111e-7 +/- 5.00e-54]",
+  "source": "research/stage11/results/main_005_b1024_strips.jsonl.gz",
+  "source_sha256": "37230928dea89073454c843b9c5390ee49f2f875947fd02656e9c5561406782a",
+  "monotonicity_source": "research/stage11/results/time_monotonicity_k0.001.json",
+  "monotonicity_sha256": "80c742059b2a14b7b016e10907d6a98199b254a67b514cb5a3a01c6812269de4",
+  "outside_partition_source": "research/stage11/results/outside/outside_005_b1024_boxes.jsonl.gz",
+  "outside_partition_sha256": "760291739fca4a805329c53aaef42aa6b2759802680c7c5be602b7976c055c44",
+  "elapsed_seconds": 10.097117622004589,
+  "scope": "Entire declared event-coordinate main domain. Does not cover the shell complement or change the declared-domain rounding collar."
+}
+{
+  "case": 38,
+  "complete_declared_physical_main_C3": true,
+  "complete_single_order_components": true,
+  "canonical_strips": 2048,
+  "outside_excluded_boxes": 8548,
+  "outside_charged_boxes": 0,
+  "original_functional_upper": "[1.4755023647695557463188257090976216033383055338e-9 +/- 4.03e-56]",
+  "source": "research/stage11/results/main_038_b1024_strips.jsonl.gz",
+  "source_sha256": "9ff51330c0a8cc80ea375697a3ca3536a37b7a6cd4b58e5a3c589c8448cd8181",
+  "monotonicity_source": "research/stage11/results/time_monotonicity_k1e-05.json",
+  "monotonicity_sha256": "09914b25973cef21b55d3d9c5edb377ad6621949352f481aaa3997d0b46e18a1",
+  "outside_partition_source": "research/stage11/results/outside/outside_038_b1024_boxes.jsonl.gz",
+  "outside_partition_sha256": "b5eb8ac7d52e3e5b37fd4acf6f0e77bd37b0bf5dabc73056b6ed063b8dd7b564",
+  "elapsed_seconds": 24.57504942000378,
+  "scope": "Entire declared event-coordinate main domain. Does not cover the shell complement or change the declared-domain rounding collar."
+}
+physical passed {'complete_physical_main_cases': [5, 38], 'new_gap_parents_recovered': 2, 'remaining_archived_gap_parents': 42164}

@@ -1,0 +1,13 @@
+{
+  "case": 95,
+  "all_replayed": true,
+  "parent_gaps": 626,
+  "recovered_parent_gaps": 626,
+  "remaining_parent_gaps": 0,
+  "new_C3_children": 626,
+  "complete_canonical_C3": true,
+  "complete_canonical_original_functional_upper": "[2.0945015446082945438815069843618168220321089380e-19 +/- 1.36e-66]",
+  "checked_new_functional_upper": "[1.6796782016432160253138455314773903336858670918e-35 +/- 3.74e-82]",
+  "physical_outside_exclusion_inferred": false,
+  "child_source_sha256": "f5d5d29d7b8f995d116a597eb4c2a36baae8fdd6154142ee7679fc20e54a97b9"
+}

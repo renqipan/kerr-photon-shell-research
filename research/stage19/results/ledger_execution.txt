@@ -1,0 +1,41 @@
+{
+  "all_passed": true,
+  "physical_main_x_upper_exact": [
+    [
+      "1373903085919084609333096162026200658371166601215",
+      -161
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "direct_cover_cut_exact": [
+    [
+      "171737885740250951575969745982826003504574895907",
+      -158
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "reference_anchor_exact": [
+    [
+      "686951542959434462096449602964836517835351755377",
+      -160
+    ],
+    [
+      "822083585",
+      -185
+    ]
+  ],
+  "remaining_geometry_upper": "[8.3750972743808516349200641355961304664118555819e-25 +/- 1.51e-72]",
+  "previous_remaining_geometry_upper": "[4.3275711977783077754128857232715123399390403286e-17 +/- 4.97e-64]",
+  "improvement_factor": 51671891.752424255,
+  "source_sha256": {
+    "research/stage11/results/main_017_b16384_strips.jsonl.gz": "eac6645fdef79e2c1f71c4265a6d4379d489239531cf836ae60bc09f915bcde7",
+    "research/stage11/results/tails/tail_017_p256_boxes.jsonl.gz": "516a8c375fb48af62782070ca96d64123c2ead6b2d23c114b9c6676766275c28",
+    "research/stage18/results/full_cap_budget.json": "9fa278f53cf639f200f11bce375e4c154aef82ef0099ddda602f31b46f80d073"
+  }
+}

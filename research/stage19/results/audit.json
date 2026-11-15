@@ -1,0 +1,92 @@
+{
+  "inputs": {
+    "stage16": 665,
+    "stage17": 1516,
+    "stage18": 1733
+  },
+  "all_passed": true,
+  "curvature": {
+    "complete_new_C3_boxes": 38400,
+    "individually_convex_boxes": 28372,
+    "costly_jet_replays": 39
+  },
+  "Peano": {
+    "replayed_phase_curvature_boxes": 38400,
+    "exact_rational_Peano_slabs": 70704,
+    "complete_sign_groups": 600
+  },
+  "assembly": {
+    "disjoint_main_parents": 512,
+    "complete_convex_prefix_by_sign": {
+      "-1": 2.27490234375,
+      "1": 2.42431640625
+    }
+  },
+  "ordinary_roots": {
+    "replayed_uniform_roots": 51224,
+    "radial_tiles": 268
+  },
+  "ordinary_slabs": {
+    "period_aware_charts": 192,
+    "negative_slope_boxes": 24576,
+    "no_N_monotonicity_assumed": true
+  },
+  "outer_roots": {
+    "visible_edge_fold_tiles": 192,
+    "replayed_roots": 12672,
+    "Z_zero_regular": true
+  },
+  "outer_slabs": {
+    "period_aware_charts": 192,
+    "negative_slope_boxes": 49152,
+    "applies_to_both_polar_signs": true
+  },
+  "transport_and_budgets": {
+    "common_label_tiles": 228,
+    "whole_shell_original_midpoint": true,
+    "turning_bound": "coarea area plus midpoint mass",
+    "whole_shell_inverse_phase_BV": false
+  },
+  "constants": {
+    "critical_log_drift_orders": [
+      1,
+      2,
+      3
+    ],
+    "fresh_MP80_cases": 10,
+    "replayed_MP80_reference_cases": 22,
+    "explicit_critical_leading_minimum": true,
+    "full_effective_power": false
+  },
+  "physical": {
+    "complete_physical_main_cases": [
+      5,
+      38
+    ],
+    "case5_gap_parents_recovered": 2,
+    "physical_exclusions_not_inferred_for_other_cases": true
+  },
+  "last_audited_sections": [
+    "inputs",
+    "transport_and_budgets",
+    "constants",
+    "physical",
+    "grid_recovery"
+  ],
+  "last_audit_elapsed_seconds": 31.526565266001853,
+  "scope": "All new roots, phase covers, rational Peano envelopes, necessary-width slopes, interval transports and physical exclusions replayed. Expensive sharp C3 jets receive spot replays. Coarea and inherited analytic Kerr identities are analytic inputs, not proved by a numerical grid.",
+  "grid_recovery": {
+    "cases": 103,
+    "archived_parent_gaps": 42166,
+    "recovered_parent_gaps": 42166,
+    "remaining_parent_gaps": 0,
+    "new_C3_child_strips": 53835,
+    "complete_canonical_cases": 103,
+    "fresh_complete_declared_physical_main_cases": [
+      5,
+      38
+    ],
+    "all_103_complete_physical_main_C3": false,
+    "scope": "Complete archived gap coverage is distinct from physical outside-strip exclusion and shell-complement control."
+  }
+}

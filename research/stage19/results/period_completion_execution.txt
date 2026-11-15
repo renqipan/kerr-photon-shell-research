@@ -1,0 +1,1 @@
+inherited period diagnostic [('research/stage18/results/inner_completeness.json', False), ('research/stage16/results/annulus_completeness.json', False)]

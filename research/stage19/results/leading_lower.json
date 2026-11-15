@@ -1,0 +1,77 @@
+{
+  "all_passed": true,
+  "scaled_order": [
+    "1",
+    "6"
+  ],
+  "critical_nu": [
+    "-1",
+    "1"
+  ],
+  "common_X_interval": [
+    "1.8",
+    "2"
+  ],
+  "theta_inclination_derivative_exact": [
+    [
+      "294466071522499356903688256985230006984278232477",
+      -154
+    ],
+    [
+      "666434557",
+      -180
+    ]
+  ],
+  "limiting_single_sign_fold_density_exact": [
+    [
+      "531895785551184049948233893593881127834836001435",
+      -168
+    ],
+    [
+      "92108935",
+      -191
+    ]
+  ],
+  "common_Z_length_lower_exact": [
+    [
+      "516291043217274235847482395277679569319992881519",
+      -161
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "model_root_lower_exact": [
+    [
+      "742319449399572929068422221934954788168973812107",
+      -198
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "model_width_lower_exact": [
+    [
+      "754071224939890956563347972627973698040294338543",
+      -237
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "critical_leading_coefficient_lower_exact": [
+    [
+      "517051287766492705684857478987571022233728137145",
+      -250
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "theorem": "C(s,nu)>=cmin>0 for 1<=s<=6 and |nu|<=1. A phase-independent model coefficient bound, not a finite-spin area error.",
+  "practical_uniform_relative_amplitude": false
+}

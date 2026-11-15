@@ -1,0 +1,191 @@
+gap proof replay 0 recovered 200 of 200
+gap proof replay 1 recovered 199 of 199
+gap proof replay 2 recovered 584 of 584
+gap proof replay 5 recovered 2 of 2
+gap proof replay 3 recovered 626 of 626
+gap proof replay 6 recovered 164 of 164
+gap proof replay 7 recovered 163 of 163
+gap proof replay 8 recovered 162 of 162
+gap proof replay 4 recovered 663 of 663
+gap proof replay 13 recovered 328 of 328
+gap proof replay 12 recovered 228 of 228
+gap proof replay 14 recovered 329 of 329
+gap proof replay 15 recovered 328 of 328
+gap proof replay 19 recovered 718 of 718
+gap proof replay 20 recovered 887 of 887
+gap proof replay 21 recovered 886 of 886
+gap proof replay 22 recovered 886 of 886
+gap proof replay 23 recovered 356 of 356
+gap proof replay 24 recovered 309 of 309
+gap proof replay 25 recovered 319 of 319
+gap proof replay 26 recovered 935 of 935
+gap proof replay 29 recovered 1118 of 1118
+gap proof replay 27 recovered 1118 of 1118
+gap proof replay 28 recovered 1117 of 1117
+gap proof replay 33 recovered 255 of 255
+gap proof replay 34 recovered 255 of 255
+gap proof replay 35 recovered 255 of 255
+gap proof replay 36 recovered 255 of 255
+gap proof replay 30 recovered 1320 of 1320
+gap proof replay 40 recovered 231 of 231
+gap proof replay 41 recovered 231 of 231
+gap proof replay 42 recovered 232 of 232
+gap proof replay 31 recovered 1426 of 1426
+gap proof replay 48 recovered 264 of 264
+gap proof replay 49 recovered 264 of 264
+gap proof replay 43 recovered 230 of 230
+gap proof replay 47 recovered 264 of 264
+gap proof replay 50 recovered 264 of 264
+gap proof replay 54 recovered 864 of 864
+gap proof replay 57 recovered 862 of 862
+gap proof replay 32 recovered 1670 of 1670
+gap proof replay 56 recovered 862 of 862
+gap proof replay 59 recovered 660 of 660
+gap proof replay 58 recovered 678 of 678
+gap proof replay 55 recovered 863 of 863
+gap proof replay 63 recovered 1204 of 1204
+gap proof replay 61 recovered 1205 of 1205
+gap proof replay 64 recovered 1204 of 1204
+gap proof replay 65 recovered 1148 of 1148
+gap proof replay 69 recovered 250 of 250
+gap proof replay 68 recovered 250 of 250
+gap proof replay 70 recovered 250 of 250
+gap proof replay 67 recovered 1199 of 1199
+gap proof replay 76 recovered 219 of 219
+gap proof replay 71 recovered 250 of 250
+gap proof replay 77 recovered 218 of 218
+gap proof replay 75 recovered 220 of 220
+gap proof replay 83 recovered 256 of 256
+gap proof replay 78 recovered 218 of 218
+gap proof replay 84 recovered 256 of 256
+gap proof replay 85 recovered 256 of 256
+gap proof replay 82 recovered 256 of 256
+gap proof replay 90 recovered 224 of 224
+gap proof replay 89 recovered 224 of 224
+gap proof replay 92 recovered 224 of 224
+gap proof replay 91 recovered 224 of 224
+gap proof replay 93 recovered 638 of 638
+gap proof replay 95 recovered 626 of 626
+gap proof replay 94 recovered 626 of 626
+gap proof replay 99 recovered 672 of 672
+gap proof replay 96 recovered 672 of 672
+gap proof replay 98 recovered 672 of 672
+{
+  "cases": 103,
+  "archived_parent_gaps": 42166,
+  "recovered_parent_gaps": 42166,
+  "remaining_parent_gaps": 0,
+  "new_C3_child_strips": 53835,
+  "complete_canonical_C3_cases": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102
+  ],
+  "complete_canonical_cases": 103,
+  "fresh_complete_declared_physical_main_cases": [
+    5,
+    38
+  ],
+  "all_103_complete_physical_main_C3": false,
+  "scope": "Complete archived gap coverage is distinct from physical outside-strip exclusion and shell-complement control."
+}

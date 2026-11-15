@@ -1,0 +1,72 @@
+{
+  "whole_shell_original_midpoint": true,
+  "whole_shell_inverse_phase_BV": false,
+  "original_main_upper": "[3.2447144608849733093522986795382566139414553263e-10 +/- 9.90e-58]",
+  "common_inner_complement_upper": "[3.8558049848634276034008064809165080519175994883e-17 +/- 1.69e-64]",
+  "common_outer_monotone_upper": "[1.2785603612643486936554694902379831990950782501e-24 +/- 3.11e-71]",
+  "outer_visible_edge_chart_upper": "[2.0410604378722103004201758015927249541675895058e-26 +/- 4.15e-73]",
+  "outer_edge_geometry_upper": "[4.9405587524722365883878976827170074430765671104e-26 +/- 4.52e-73]",
+  "outer_edge_midpoint_mass_upper": "[3.3698353918744563915299461495636545442714858430e-26 +/- 4.43e-73]",
+  "turning_area_upper": "[1.5742292998170421968386784079113055785767368953e-24 +/- 3.04e-71]",
+  "turning_midpoint_mass_upper": "[1.1762568678468100865461305053648944699588009322e-24 +/- 2.25e-71]",
+  "turning_original_functional_upper": "[2.7504861676638522833848089132762000485355378276e-24 +/- 4.61e-71]",
+  "whole_shell_original_functional_upper": "[3.2447148464655122902663920888497051503938758192e-10 +/- 1.89e-57]",
+  "relative_over_geometry_lower": "[0.020345009418475040189948255428002423355899516116 +/- 1.57e-49]",
+  "outer_interfaces": [
+    {
+      "sign": -1,
+      "w_exact": [
+        [
+          "371744869655689237881362740691932153197720386177",
+          -234
+        ],
+        [
+          "999862777",
+          -106
+        ]
+      ],
+      "x_exact": [
+        [
+          "840363441465269177967119793198927560720080961535",
+          -158
+        ],
+        [
+          "570394071",
+          -107
+        ]
+      ],
+      "inside_outer_halo": true
+    },
+    {
+      "sign": 1,
+      "w_exact": [
+        [
+          "130239870485052201470776530829929171659141659001",
+          -235
+        ],
+        [
+          "701014297",
+          -108
+        ]
+      ],
+      "x_exact": [
+        [
+          "840363441465269177967118956505828215992533123071",
+          -158
+        ],
+        [
+          "799818551",
+          -110
+        ]
+      ],
+      "inside_outer_halo": true
+    }
+  ],
+  "turning_physical_cover": [
+    "1.699999",
+    "1.800001"
+  ],
+  "definition": "Sum over polar signs and physical fold sheets. Each fold-label density sums all physical event roots, and is extended by zero outside its phase-dependent support. The turning charge uses coarea and midpoint mass, not an inverse-phase velocity.",
+  "uniform_asymptotic_functional_tail_certified": false,
+  "full_shell_effective_power_remainder": false
+}

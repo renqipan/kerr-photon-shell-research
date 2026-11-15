@@ -1,0 +1,9 @@
+period-aware completeness 0
+period-aware completeness 24
+period-aware completeness 48
+period-aware completeness 72
+period-aware completeness 96
+period-aware completeness 120
+period-aware completeness 144
+period-aware completeness 168
+complete ordinary physical atlas 24576

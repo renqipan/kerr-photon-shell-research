@@ -1,0 +1,13 @@
+{
+  "base_commit": "c158955",
+  "immutable_artifacts": {
+    "stage16": 665,
+    "stage17": 1516,
+    "stage18": 1733
+  },
+  "manifest_sha256": {
+    "stage16": "f8d73a9ac1df0390fde4ea69a9a9e2861f3bbbb1413d967124adda929ca37da5",
+    "stage17": "59e3f56f54cc20ac375b736e981cefc305c74b805335f650b8a0f4ccce8692aa",
+    "stage18": "f5409136614d1bb511fd3c985b910d3b982218355a01e77553e2de1983c53e1d"
+  }
+}
