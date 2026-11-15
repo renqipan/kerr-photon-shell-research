@@ -1,0 +1,1 @@
+normal form MP80 diagnostics passed 16

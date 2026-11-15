@@ -1,0 +1,530 @@
+{
+  "original_midpoint_deviation_upper": "[6.1045738627064925632461026746250594787462545589e-10 +/- 2.06e-57]",
+  "original_midpoint_deviation_over_geometry_lower_upper": "[0.038276896001455834117497040660552263781582161543 +/- 3.33e-49]",
+  "reduction_from_stage15_fraction": "[0.10730083115393089542051439578789154563794095546 +/- 3.55e-48]",
+  "complete_phase_convex_prefix_by_sign": {
+    "-1": 0.75,
+    "1": 0.75
+  },
+  "convex_sign_intervals": [
+    {
+      "sign": -1,
+      "low_hex": "0x0.0p+0",
+      "high_hex": "0x1.8000000000000p-6",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x0.0p+0",
+      "high_hex": "0x1.8000000000000p-6",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8000000000000p-6",
+      "high_hex": "0x1.8000000000000p-5",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8000000000000p-6",
+      "high_hex": "0x1.8000000000000p-5",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8000000000000p-5",
+      "high_hex": "0x1.2000000000000p-4",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8000000000000p-5",
+      "high_hex": "0x1.2000000000000p-4",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2000000000000p-4",
+      "high_hex": "0x1.8000000000000p-4",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2000000000000p-4",
+      "high_hex": "0x1.8000000000000p-4",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8000000000000p-4",
+      "high_hex": "0x1.e000000000000p-4",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8000000000000p-4",
+      "high_hex": "0x1.e000000000000p-4",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e000000000000p-4",
+      "high_hex": "0x1.2000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e000000000000p-4",
+      "high_hex": "0x1.2000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2000000000000p-3",
+      "high_hex": "0x1.5000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2000000000000p-3",
+      "high_hex": "0x1.5000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.5000000000000p-3",
+      "high_hex": "0x1.8000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.5000000000000p-3",
+      "high_hex": "0x1.8000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8000000000000p-3",
+      "high_hex": "0x1.b000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8000000000000p-3",
+      "high_hex": "0x1.b000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b000000000000p-3",
+      "high_hex": "0x1.e000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b000000000000p-3",
+      "high_hex": "0x1.e000000000000p-3",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e000000000000p-3",
+      "high_hex": "0x1.0800000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e000000000000p-3",
+      "high_hex": "0x1.0800000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0800000000000p-2",
+      "high_hex": "0x1.2000000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0800000000000p-2",
+      "high_hex": "0x1.2000000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2000000000000p-2",
+      "high_hex": "0x1.3800000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2000000000000p-2",
+      "high_hex": "0x1.3800000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3800000000000p-2",
+      "high_hex": "0x1.5000000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3800000000000p-2",
+      "high_hex": "0x1.5000000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.5000000000000p-2",
+      "high_hex": "0x1.6800000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.5000000000000p-2",
+      "high_hex": "0x1.6800000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.6800000000000p-2",
+      "high_hex": "0x1.8000000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.6800000000000p-2",
+      "high_hex": "0x1.8000000000000p-2",
+      "origin": "Bernstein_stage15_children"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.8000000000000p-2",
+      "high_hex": "0x1.9800000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.8000000000000p-2",
+      "high_hex": "0x1.9800000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.9800000000000p-2",
+      "high_hex": "0x1.b000000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.9800000000000p-2",
+      "high_hex": "0x1.b000000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.b000000000000p-2",
+      "high_hex": "0x1.c800000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.b000000000000p-2",
+      "high_hex": "0x1.c800000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.c800000000000p-2",
+      "high_hex": "0x1.e000000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.c800000000000p-2",
+      "high_hex": "0x1.e000000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.e000000000000p-2",
+      "high_hex": "0x1.f800000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.e000000000000p-2",
+      "high_hex": "0x1.f800000000000p-2",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f800000000000p-2",
+      "high_hex": "0x1.0800000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.f800000000000p-2",
+      "high_hex": "0x1.0800000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.0800000000000p-1",
+      "high_hex": "0x1.1400000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0800000000000p-1",
+      "high_hex": "0x1.1400000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1400000000000p-1",
+      "high_hex": "0x1.2000000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1400000000000p-1",
+      "high_hex": "0x1.2000000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2000000000000p-1",
+      "high_hex": "0x1.2c00000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2000000000000p-1",
+      "high_hex": "0x1.2c00000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2c00000000000p-1",
+      "high_hex": "0x1.3800000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2c00000000000p-1",
+      "high_hex": "0x1.3800000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3800000000000p-1",
+      "high_hex": "0x1.4400000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.3800000000000p-1",
+      "high_hex": "0x1.4400000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.4400000000000p-1",
+      "high_hex": "0x1.5000000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.4400000000000p-1",
+      "high_hex": "0x1.5000000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.5000000000000p-1",
+      "high_hex": "0x1.5c00000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.5000000000000p-1",
+      "high_hex": "0x1.5c00000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.5c00000000000p-1",
+      "high_hex": "0x1.6800000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.5c00000000000p-1",
+      "high_hex": "0x1.6800000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.6800000000000p-1",
+      "high_hex": "0x1.7400000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.6800000000000p-1",
+      "high_hex": "0x1.7400000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.7400000000000p-1",
+      "high_hex": "0x1.8000000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.7400000000000p-1",
+      "high_hex": "0x1.8000000000000p-1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.ef00000000000p+0",
+      "high_hex": "0x1.f200000000000p+0",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f200000000000p+0",
+      "high_hex": "0x1.f500000000000p+0",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.f200000000000p+0",
+      "high_hex": "0x1.f500000000000p+0",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f500000000000p+0",
+      "high_hex": "0x1.f800000000000p+0",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.f800000000000p+0",
+      "high_hex": "0x1.fb00000000000p+0",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.fe00000000000p+0",
+      "high_hex": "0x1.0080000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0080000000000p+1",
+      "high_hex": "0x1.0200000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0800000000000p+1",
+      "high_hex": "0x1.0980000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0980000000000p+1",
+      "high_hex": "0x1.0b00000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.0b00000000000p+1",
+      "high_hex": "0x1.0c80000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1580000000000p+1",
+      "high_hex": "0x1.1700000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.1700000000000p+1",
+      "high_hex": "0x1.1880000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.1880000000000p+1",
+      "high_hex": "0x1.1a00000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2000000000000p+1",
+      "high_hex": "0x1.2180000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2180000000000p+1",
+      "high_hex": "0x1.2300000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": 1,
+      "low_hex": "0x1.2480000000000p+1",
+      "high_hex": "0x1.2600000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2c00000000000p+1",
+      "high_hex": "0x1.2d80000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.2d80000000000p+1",
+      "high_hex": "0x1.2f00000000000p+1",
+      "origin": "fresh_stage16"
+    },
+    {
+      "sign": -1,
+      "low_hex": "0x1.3680000000000p+1",
+      "high_hex": "0x1.3800000000000p+1",
+      "origin": "fresh_stage16"
+    }
+  ],
+  "boxes_assessed": 30720,
+  "new_C3_boxes": 6144,
+  "midpoint": {
+    "new_requested_splits": 1024,
+    "new_successful_splits": 1024,
+    "leaves": 7168,
+    "midpoint_lower": "[1.5830350047071903552686735633332881637881650491e-8 +/- 2.73e-56]",
+    "midpoint_upper": "[1.6038302010011830474018335897005081128099263123e-8 +/- 1.52e-55]",
+    "exact_predictor_error_upper": "[2.6530032552646096316021747276759804749265788148e-10 +/- 1.38e-57]",
+    "exact_predictor_relative_error_upper": "[0.016634859693263687361105852845981328690812134134 +/- 4.72e-49]",
+    "reported_center": "[1.5934717705212065802523605702531061032280537664e-8 +/- 4.52e-55]",
+    "reported_center_error_upper": "[1.6093266738629871332334740356941865309377070891e-10 +/- 4.64e-57]",
+    "inherited_history": "stage15/results/midpoint.json",
+    "failed_replacements": [],
+    "elapsed_seconds": 161.374802842,
+    "new_interval_center": "[1.5934326028541867013352535765168981382990456807e-8 +/- 8.94e-56]",
+    "new_interval_center_error_upper": "[1.6132434405649750249441734093149830238385156554e-10 +/- 3.56e-57]",
+    "reported_center_source": "stage15 retained stronger scalar bound"
+  },
+  "full_shell_midpoint_functional": false,
+  "all_103_complete_main_curvature": false
+}

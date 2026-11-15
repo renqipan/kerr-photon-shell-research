@@ -1,0 +1,36 @@
+{
+  "case_index": 4,
+  "bin": 404,
+  "parameters": {
+    "kappa": "0.001",
+    "n": "7.0",
+    "observer": "critical",
+    "nu": "0.5"
+  },
+  "label_low_hex": "0x1.2f00000000000p+3",
+  "label_high_hex": "0x1.2fc0000000000p+3",
+  "label_coordinate": "Z",
+  "signs": [
+    {
+      "sign": -1,
+      "coarse_upper": "[7.1784831217588451063258398302630780405148950585e-8 +/- 3.98e-55]",
+      "curvature_upper": "[100543954.49862581145096290653701487952247566525 +/- 4.80e-39]",
+      "chosen_upper": "[7.1784831217588451063258398302630780405148950585e-8 +/- 3.98e-55]",
+      "full_phase_convex": false,
+      "failures_retained": []
+    },
+    {
+      "sign": 1,
+      "coarse_upper": "[1.2613164136290827184079517984175313432130655638e-8 +/- 3.01e-55]",
+      "curvature_upper": "[2.3750923480234838651942397011703376987091749900e-9 +/- 3.24e-56]",
+      "chosen_upper": "[2.3750923480234838651942397011703376987091749900e-9 +/- 3.24e-56]",
+      "full_phase_convex": false,
+      "failures_retained": []
+    }
+  ],
+  "parts": 32,
+  "kernel": "stable_amplitude_Bernstein_v1",
+  "all_event_phases": true,
+  "elapsed_seconds": 6.100823511000044,
+  "source_sha256": "29d5547ac2d66cc23bcd22482fe472458d1e94caf2f74c6872ef8ff0e170dd39"
+}

@@ -1,0 +1,2 @@
+curvature group 16 chosen 1.0909344951916171e-12 seconds 9.1
+curvature group 164 chosen 6.395012660999299e-13 seconds 12.6

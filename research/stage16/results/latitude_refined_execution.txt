@@ -1,0 +1,47 @@
+latitude parent 0 error upper 3.951664717655201e-26 seconds 8.9
+latitude parent 1 error upper 7.159810899363882e-26 seconds 18.1
+latitude parent 2 error upper 9.773426368437327e-26 seconds 29.0
+latitude parent 3 error upper 1.1930663210475658e-25 seconds 38.2
+latitude parent 4 error upper 1.371175566413947e-25 seconds 46.6
+latitude parent 5 error upper 1.5187519669494898e-25 seconds 55.9
+latitude parent 6 error upper 1.64150906523278e-25 seconds 71.3
+latitude parent 7 error upper 1.7437362365740588e-25 seconds 80.1
+{
+  "kappa": ".001",
+  "n": 20,
+  "cap_radius": ".4",
+  "annulus": [
+    "1.9",
+    "2.1"
+  ],
+  "both_signs": true,
+  "all_event_phases": true,
+  "xparts_per_parent": 8,
+  "wparts": 256,
+  "cells": 32768,
+  "counts": {
+    "event_excluded": 18624,
+    "latitude_excluded": 7509,
+    "active_latitude": 6635
+  },
+  "latitude_area_lower": "[1.4361436994518958313319657438745598989739009319e-26 +/- 5.35e-74]",
+  "latitude_area_upper": "[1.7510313087743062973355615112093822150256078312e-25 +/- 2.38e-72]",
+  "average_lower": "[7.2213041117705321288126959534661022582697472288e-28 +/- 1.04e-75]",
+  "average_upper": "[2.0801183355251110044681492657080754771937336312e-26 +/- 4.08e-73]",
+  "new_cap_discrepancy_upper": "[1.7437362365740587549008066382836803620769741689e-25 +/- 4.79e-72]",
+  "chosen_cap_discrepancy_upper": "[1.7437362365740587549008066382836803620769741689e-25 +/- 4.79e-72]",
+  "old_geometry_only_upper": "[5.1006605364870666652877637406839490890740223925e-24 +/- 4.37e-71]",
+  "improvement_factor": 29.251330731695987,
+  "elapsed_seconds": 81.25901437900006,
+  "source_sha256": {
+    "research/stage15/results/complement_midpoint/annulus_000.json": "f663484f2f4a4aed52e55340710e44ae87de34cf260a57da2679a58f7a3e28ba",
+    "research/stage15/results/complement_midpoint/annulus_001.json": "65ea65240411b0f6df8632a8b213043eaf374d1e0dd6ef069782d0a663530cbb",
+    "research/stage15/results/complement_midpoint/annulus_002.json": "46077f3f4b6e35f848717ac546002951761ca14414164001834b33f0b70ce7ab",
+    "research/stage15/results/complement_midpoint/annulus_003.json": "bad2c037ce31ff87fe7a549a99539110894250339ca96795847bbdedba487b8e",
+    "research/stage15/results/complement_midpoint/annulus_004.json": "d5edfc29145e1e9a4746863f2fc1605fa4d34608fc1bafd640a69624cc101a71",
+    "research/stage15/results/complement_midpoint/annulus_005.json": "299ab08a831d2d3f1cad332aacaacacfc4dade10632af61d0dc6b2c9cffe3773",
+    "research/stage15/results/complement_midpoint/annulus_006.json": "b8033513acee7aabca578d9c706b19a926b65a301c714799ab86c82a914c6f41",
+    "research/stage15/results/complement_midpoint/annulus_007.json": "9154b1381e000f51be64117239d9980bd315f2d8ecba50f4b72293caf6dd461e"
+  },
+  "scope": "Complete annulus cap-minus-azimuthal-average discrepancy, uniformly in source azimuth. Uses latitude support and positive geometric area, not inverse phase speed. Not the original full-shell BV functional."
+}

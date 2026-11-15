@@ -1,0 +1,79 @@
+{
+  "all_passed": true,
+  "cases": 6,
+  "records": [
+    {
+      "b": ".05",
+      "kappa": "0.000125",
+      "n": 40,
+      "X": "1.0",
+      "scaled_exact_phase_v": "-0.587182149393140536027984679864139665729616050789522348671618",
+      "model_phase_v": "-0.585365883225142630899546866276487579560038592044490656404311",
+      "certified_analytic_model_lower_formula": "0.00905935661674061738947395604575849478575397407355884825490903",
+      "absolute_difference": "0.001816266167997905128437813587652086169577",
+      "difference_over_b": "0.03632532335995810256875627175304172339155",
+      "scope": "Independent scalar diagnostic at one finite ray; not an interval or uniform remainder certificate."
+    },
+    {
+      "b": ".05",
+      "kappa": "0.000125",
+      "n": 40,
+      "X": "4.0",
+      "scaled_exact_phase_v": "-0.123504067094265353353334106549248683772340905431684076235295",
+      "model_phase_v": "-0.122277116937349473213225024660768528177443903039409093257032",
+      "certified_analytic_model_lower_formula": "0.00149280230675346749141521580198679963709316009436389482429545",
+      "absolute_difference": "0.001226950156915880140109081888480155594897",
+      "difference_over_b": "0.02453900313831760280218163776960311189794",
+      "scope": "Independent scalar diagnostic at one finite ray; not an interval or uniform remainder certificate."
+    },
+    {
+      "b": ".025",
+      "kappa": "0.000015625",
+      "n": 80,
+      "X": "1.0",
+      "scaled_exact_phase_v": "-0.581415390436628049366570096254467760040849863393068853006523",
+      "model_phase_v": "-0.580961586148717818614558556241708300692880644623808978404268",
+      "certified_analytic_model_lower_formula": "0.00891481866703017765808498870692997233599234667591021242348588",
+      "absolute_difference": "0.0004538042879102307520115400127594593479692",
+      "difference_over_b": "0.01815217151640923008046160051037837391877",
+      "scope": "Independent scalar diagnostic at one finite ray; not an interval or uniform remainder certificate."
+    },
+    {
+      "b": ".025",
+      "kappa": "0.000015625",
+      "n": 80,
+      "X": "4.0",
+      "scaled_exact_phase_v": "-0.122488487281293192284631355094103808574145786050249363228795",
+      "model_phase_v": "-0.122180999748967328257311781939893139771626227407652141043663",
+      "certified_analytic_model_lower_formula": "0.00151921366754789818843967823778293124800822601654771463407216",
+      "absolute_difference": "0.0003074875323258640273195731542106688025196",
+      "difference_over_b": "0.01229950129303456109278292616842675210078",
+      "scope": "Independent scalar diagnostic at one finite ray; not an interval or uniform remainder certificate."
+    },
+    {
+      "b": ".0125",
+      "kappa": "0.000001953125",
+      "n": 160,
+      "X": "1.0",
+      "scaled_exact_phase_v": "-0.578783411225610710466388924754230133338358405503508436594261",
+      "model_phase_v": "-0.578670014312369778420958679021274759695773011944951550494626",
+      "certified_analytic_model_lower_formula": "0.00884058130385945228017446594149356788417095171608220223658251",
+      "absolute_difference": "0.0001133969132409320454302457329553736425854",
+      "difference_over_b": "0.009071753059274563634419658636429891406831",
+      "scope": "Independent scalar diagnostic at one finite ray; not an interval or uniform remainder certificate."
+    },
+    {
+      "b": ".0125",
+      "kappa": "0.000001953125",
+      "n": 160,
+      "X": "4.0",
+      "scaled_exact_phase_v": "-0.122202262990719434164933732278317463538985999234230925652261",
+      "model_phase_v": "-0.122125354591989885967467321228601851219178948367607615866273",
+      "certified_analytic_model_lower_formula": "0.00153384425654196411018422778958736773684409758652637136173655",
+      "absolute_difference": "0.00007690839872954819746641104971561231980705",
+      "difference_over_b": "0.006152671898363855797312883977248985584564",
+      "scope": "Independent scalar diagnostic at one finite ray; not an interval or uniform remainder certificate."
+    }
+  ],
+  "limitation": "Point comparisons audit phase conventions, sign, factors of two, and the model lower-bound formula. Uniform estimates are the analytic proof draft, not inferred from these samples."
+}

@@ -1,0 +1,62 @@
+{
+  "inputs": {
+    "historical_manifest_entries": 1217,
+    "verified_line_ending_discrepancies": 1,
+    "stage15_git_files": 1084,
+    "historical_tracked_files_unchanged": true
+  },
+  "midpoint": {
+    "new_children": 2048,
+    "new_splits": 1024,
+    "final_leaves": 7168,
+    "derivative_replays": 8
+  },
+  "Bernstein": {
+    "replayed_Bernstein_boxes": 24576
+  },
+  "main_curvature": {
+    "new_complete_main_C3_boxes": 6144,
+    "costly_kernel_replays": 9
+  },
+  "low_orders": {
+    "complete_2D_leaves": 336000,
+    "cases": 3
+  },
+  "complement_curvature": {
+    "annulus_C3_boxes": 2176,
+    "grid_patches": 14,
+    "grid_C3_boxes": 896,
+    "costly_kernel_replays": 32
+  },
+  "stationary_safe_cap": {
+    "replayed_stationary_safe_cells": 32768,
+    "counts": {
+      "event_excluded": 18624,
+      "latitude_excluded": 7509,
+      "active_latitude": 6635
+    }
+  },
+  "all_passed": true,
+  "elapsed_seconds": 119.18141054699981,
+  "scope": "Full new partitions and all Bernstein/cap-support boxes replayed; selected costly C3 kernels. Independent point checks are diagnostic. Inherited analytic Kerr formulas and stage9 domination are not re-proved by this audit.",
+  "annulus_completeness": {
+    "full_N_slab_charts": 64,
+    "replayed_strict_negative_event_slope_boxes": 8192,
+    "extra_root_branches_excluded": true
+  },
+  "last_audited_sections": [
+    "independent_points"
+  ],
+  "last_audit_elapsed_seconds": 0.000554566000118939,
+  "independent_points": {
+    "independent_critical_derivative_points": 16,
+    "independent_ordinary_derivative_points": 6,
+    "independent_phase_limit_points": 6,
+    "sha256": {
+      "normal_form_validation.json": "c234d125692de61cb85152740b9184d39acec594bd76630e62c75d508511f67c",
+      "ordinary_validation.json": "c9db73243979074924b9da2f31663eed81453e9c4086e610fbaf3ce6ccdfbc89",
+      "phase_limit_validation.json": "693c44204781a583aa386e3e2a0b6fd94ca09f9b7d15b7f02e3fb7ffaed7fcbc"
+    },
+    "scope": "Point diagnostics, not interval coverage or a numerical proof of the uniform asymptotic theorem."
+  }
+}

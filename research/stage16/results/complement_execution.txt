@@ -1,0 +1,16 @@
+annulus 0 upper 3.4472662779852007e-22 failures 0 seconds 21.0
+annulus 1 upper 2.4492659125396955e-22 failures 0 seconds 21.6
+annulus 2 upper 1.7540772267051239e-22 failures 0 seconds 21.1
+annulus 3 upper 1.266117197123487e-22 failures 0 seconds 33.1
+annulus 4 upper 9.210581781627554e-23 failures 0 seconds 26.7
+annulus 6 upper 4.9895861643328047e-23 failures 0 seconds 20.5
+annulus 5 upper 6.752743800527884e-23 failures 0 seconds 35.3
+annulus 7 upper 3.7159738995223394e-23 failures 0 seconds 20.7
+annulus 8 upper 2.789741351347242e-23 failures 0 seconds 21.5
+annulus 9 upper 2.1116864988759825e-23 failures 0 seconds 20.6
+annulus 10 upper 1.6121330608548718e-23 failures 0 seconds 20.9
+annulus 11 upper 1.2418285216821394e-23 failures 0 seconds 22.3
+annulus 12 upper 9.657472698723063e-24 failures 0 seconds 22.6
+annulus 13 upper 7.588426185093473e-24 failures 0 seconds 22.1
+annulus 14 upper 6.031185998647646e-24 failures 0 seconds 21.4
+annulus 15 upper 4.85608030000221e-24 failures 128 seconds 15.0

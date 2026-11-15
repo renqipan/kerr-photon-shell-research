@@ -1,0 +1,21 @@
+{
+  "stage": 16,
+  "grid": {
+    "cases": 103,
+    "comparison": "stage15",
+    "main_bounds_improved": 90,
+    "complement_bounds_improved": 66,
+    "max_main_improvement_factor": 1.1369107904112048,
+    "max_complement_improvement_factor": 1.1892995166662537,
+    "relative_enclosure_radius_min": 0.004593497265053422,
+    "relative_enclosure_radius_max": 0.9935429535508574,
+    "cases_below_one_percent": 1,
+    "cases_above_fifty_percent": 53
+  },
+  "midpoint_upper": "[6.1045738627064925632461026746250594787462545589e-10 +/- 2.06e-57]",
+  "convex_prefix": {
+    "-1": 0.75,
+    "1": 0.75
+  },
+  "annulus_C3": 2176
+}

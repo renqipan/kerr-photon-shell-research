@@ -1,0 +1,77 @@
+{
+  "cases": [
+    0,
+    1,
+    4,
+    6,
+    89
+  ],
+  "patches": [
+    [
+      0,
+      101
+    ],
+    [
+      0,
+      102
+    ],
+    [
+      0,
+      103
+    ],
+    [
+      1,
+      100
+    ],
+    [
+      1,
+      101
+    ],
+    [
+      1,
+      102
+    ],
+    [
+      4,
+      404
+    ],
+    [
+      4,
+      405
+    ],
+    [
+      4,
+      406
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      89,
+      382
+    ],
+    [
+      89,
+      383
+    ],
+    [
+      89,
+      384
+    ],
+    [
+      89,
+      385
+    ]
+  ],
+  "source_sha256": {
+    "research/stage11/results/main_000_b1024_sharp_strips.jsonl.gz": "b4ee85744bd15bc80b04537e9f9f5fb614d64379fa745ba376de196b5441d125",
+    "research/stage11/results/main_001_b1024_sharp_strips.jsonl.gz": "971ef8588bd2e800977e899f84ec9fe35846a105d0a770df4c9137480088fa07",
+    "research/stage11/results/main_004_b1024_sharp_strips.jsonl.gz": "29d5547ac2d66cc23bcd22482fe472458d1e94caf2f74c6872ef8ff0e170dd39",
+    "research/stage11/results/main_006_b1024_sharp_strips.jsonl.gz": "da0f4650580c5c3cd28f0f3522b8036a03a82c24192c0962a50163a2b143f243",
+    "research/stage11/results/main_089_b1024_sharp_strips.jsonl.gz": "8a7e15651696c7d30c2d7cbcb92dbc5b5808693a06e43135c26a39ded03578bc"
+  },
+  "rule": "Up to four adjacent certified label strips with a retained strictly positive width lower endpoint, around the largest paired geometric strip. Historical human-readable balls crossing zero cannot initialize a log-width patch; their geometric charges remain in the complete grid.",
+  "all_103_main_domains": false,
+  "all_event_phases_on_selected_patches": true
+}

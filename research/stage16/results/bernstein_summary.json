@@ -1,0 +1,2569 @@
+{
+  "parts": 2,
+  "sources": [
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0000_boxes.jsonl.gz",
+      "sha256": "8b2d26293b71295a60536f04ab697822323d4e31e17333197c6d53ab513cd15c",
+      "output": "bernstein/normalized_curvature_g32_p32_0000_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 27,
+      "new_convex": 27
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0001_boxes.jsonl.gz",
+      "sha256": "230c9e5d06f39127f69c3bf41d2dde932818559d9c3d8c6f580264fd6810cc64",
+      "output": "bernstein/normalized_curvature_g32_p32_0001_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 23,
+      "new_convex": 23
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0002_boxes.jsonl.gz",
+      "sha256": "c1a8ec1714ccd06d8313777fd6c97815b1b1ab830455cf0936be9b803cdb776a",
+      "output": "bernstein/normalized_curvature_g32_p32_0002_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0003_boxes.jsonl.gz",
+      "sha256": "82218d9e00010be61897a8c3b005dcee5350aa1069098d58354fd01fbe3f3b0d",
+      "output": "bernstein/normalized_curvature_g32_p32_0003_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0004_boxes.jsonl.gz",
+      "sha256": "7d4240f02716c9331d4929827d0f4cfe7122587f1080156b6a5d2e726014497e",
+      "output": "bernstein/normalized_curvature_g32_p32_0004_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0005_boxes.jsonl.gz",
+      "sha256": "95db34088f1a933d291f7132f1b36d8a05d92aaefee3663c78d29e3cfbe74944",
+      "output": "bernstein/normalized_curvature_g32_p32_0005_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0006_boxes.jsonl.gz",
+      "sha256": "6658bb9fc8457431f8d2358d96d056be62aadef542d8ca85ee78cd4e52f114b1",
+      "output": "bernstein/normalized_curvature_g32_p32_0006_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0007_boxes.jsonl.gz",
+      "sha256": "ca1870a20dd74b5a33c569760d2302df37bd115bf13e95e5be8d9e4df54bdaf3",
+      "output": "bernstein/normalized_curvature_g32_p32_0007_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0008_boxes.jsonl.gz",
+      "sha256": "ae52dbd92f3090fcb447c7e04423439ac333ceb18405ad25c825f33c7cca1e6f",
+      "output": "bernstein/normalized_curvature_g32_p32_0008_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0009_boxes.jsonl.gz",
+      "sha256": "c9a83e578e037c82bafaa3a01a5f6a5eda37cf9c3f2aa3d8b98944e70a17c22d",
+      "output": "bernstein/normalized_curvature_g32_p32_0009_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0010_boxes.jsonl.gz",
+      "sha256": "000f5a2388cf692a05d7ad6de4ab044628beb977ce3ffd18e03dc0ab11026ecf",
+      "output": "bernstein/normalized_curvature_g32_p32_0010_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0011_boxes.jsonl.gz",
+      "sha256": "d08d47cb7e558b67a4c55c19e6f2f130f5e6deee3ef2e388e2b18d5d15958a8d",
+      "output": "bernstein/normalized_curvature_g32_p32_0011_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0012_boxes.jsonl.gz",
+      "sha256": "b90601ce5a7a82614b87a1a8c1d91ff6388ceece2b8052fa623342d94a9fa597",
+      "output": "bernstein/normalized_curvature_g32_p32_0012_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0013_boxes.jsonl.gz",
+      "sha256": "a0006cc4c6153d4d9d552e7aeec0b24b2529cf0abf72e0b08b4c51e528105475",
+      "output": "bernstein/normalized_curvature_g32_p32_0013_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0014_boxes.jsonl.gz",
+      "sha256": "a3c8d6e2d509c60f600132402f676a1012b5f14c937828d67ab01421865ef8cb",
+      "output": "bernstein/normalized_curvature_g32_p32_0014_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0015_boxes.jsonl.gz",
+      "sha256": "1dbe08ff8e64da0ced7d007240b5caa27dc710f52b0c3674bf0439d13d793f87",
+      "output": "bernstein/normalized_curvature_g32_p32_0015_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0016_boxes.jsonl.gz",
+      "sha256": "cdbacdf04c73e3eac15c8f1aa12b821e1c00a8d418545811ac91eb6deeab7bfb",
+      "output": "bernstein/normalized_curvature_g32_p32_0016_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0017_boxes.jsonl.gz",
+      "sha256": "585492def277bf1955b7c8e7788c00e1c7405edcd4cf0d3cbb2d625635137fb4",
+      "output": "bernstein/normalized_curvature_g32_p32_0017_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0018_boxes.jsonl.gz",
+      "sha256": "574a6519d2c8b58780228b46fe41830eec4ea94d5b212376b11c488738679809",
+      "output": "bernstein/normalized_curvature_g32_p32_0018_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0019_boxes.jsonl.gz",
+      "sha256": "63d488c20e065c1c3a6135203dba0d5d786f8ee067a74e7b7a01e1457a34c295",
+      "output": "bernstein/normalized_curvature_g32_p32_0019_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0020_boxes.jsonl.gz",
+      "sha256": "3a194b358a733cb314cfd05c3d48102265926a3c2ca087987179f6302b58da32",
+      "output": "bernstein/normalized_curvature_g32_p32_0020_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0021_boxes.jsonl.gz",
+      "sha256": "4f12e943a615034679716a4657fa208f086ad6a85e976b2d08c87c974faa0ce6",
+      "output": "bernstein/normalized_curvature_g32_p32_0021_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0022_boxes.jsonl.gz",
+      "sha256": "bdff77e445792192ceb4e05e414762c64ed883f342d7115816cafe1db7f27729",
+      "output": "bernstein/normalized_curvature_g32_p32_0022_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0023_boxes.jsonl.gz",
+      "sha256": "dd75dc3ed189b75d9560432a3e6b4eda82ff98ca3b1e5571794bafd843eff66e",
+      "output": "bernstein/normalized_curvature_g32_p32_0023_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0024_boxes.jsonl.gz",
+      "sha256": "e9ff8fb351c77c98afc0c284b5e5c9c068a82d49cab19a9601b41f7139f7829b",
+      "output": "bernstein/normalized_curvature_g32_p32_0024_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0025_boxes.jsonl.gz",
+      "sha256": "cd2fa5b9941356b7b0eeb07177dcd1d9631abe2377d8f49facdd3d77c4c055ca",
+      "output": "bernstein/normalized_curvature_g32_p32_0025_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0026_boxes.jsonl.gz",
+      "sha256": "f8af785419d83f1115978aa328862e04242fcd69bd56c3093fb9a638bcb6c178",
+      "output": "bernstein/normalized_curvature_g32_p32_0026_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0027_boxes.jsonl.gz",
+      "sha256": "d99f21747383fa4800fc611cf05cb7cd7d1f435da154c4d0c103921e98c926d3",
+      "output": "bernstein/normalized_curvature_g32_p32_0027_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0028_boxes.jsonl.gz",
+      "sha256": "1c8cb431e0adf56832d41955069a6fd673ae440772e6ba5d37c83e1c97a3bd5a",
+      "output": "bernstein/normalized_curvature_g32_p32_0028_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0029_boxes.jsonl.gz",
+      "sha256": "167ece3b8bfdff4046ec60294fb986ef49ad5a8e9f1c49f14aeff6fa2e4509d0",
+      "output": "bernstein/normalized_curvature_g32_p32_0029_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0030_boxes.jsonl.gz",
+      "sha256": "51dc9a077e637498de7ead1856c3739350f5b46ed38bdcb3c1fc97bacd8a5986",
+      "output": "bernstein/normalized_curvature_g32_p32_0030_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0031_boxes.jsonl.gz",
+      "sha256": "312ce53a3ce50e368119707c200bb82d3de5c46644ad6edb67fa28ef72c3f830",
+      "output": "bernstein/normalized_curvature_g32_p32_0031_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0032_boxes.jsonl.gz",
+      "sha256": "b9b86996e2d8d9fa8f459e0a01ee7a5b47b0df406fcb4615526c4fb844f295b8",
+      "output": "bernstein/normalized_curvature_g32_p32_0032_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0033_boxes.jsonl.gz",
+      "sha256": "df925e0e37438fc378be41a3bf26650fddf7a6665d83f04fae3f7d0e93a4371a",
+      "output": "bernstein/normalized_curvature_g32_p32_0033_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0034_boxes.jsonl.gz",
+      "sha256": "dac0697ade7286941c9af75e4e058c3363ea30eaded86e8d3ca092f5e5882746",
+      "output": "bernstein/normalized_curvature_g32_p32_0034_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0035_boxes.jsonl.gz",
+      "sha256": "32eb1b121736b2669723c73a2136474a750910907bc67e165d87e07286807128",
+      "output": "bernstein/normalized_curvature_g32_p32_0035_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0036_boxes.jsonl.gz",
+      "sha256": "4c93e76e8edfd6f604d58c3426dfa8dda4f7181e6827347ce0851801d7708b6c",
+      "output": "bernstein/normalized_curvature_g32_p32_0036_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0037_boxes.jsonl.gz",
+      "sha256": "59b74606d075a373b530394e7238539db1a89fb80d85bf64c0f7058f272070fe",
+      "output": "bernstein/normalized_curvature_g32_p32_0037_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0038_boxes.jsonl.gz",
+      "sha256": "57ee2e731c9f614c5676be29c98c9ff0e7f0db6d1697bca7569d699c47820dc3",
+      "output": "bernstein/normalized_curvature_g32_p32_0038_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0039_boxes.jsonl.gz",
+      "sha256": "bca2ffd7043d11e322cc18e84ae436726d432c8aa8729a179e849a2be01b1776",
+      "output": "bernstein/normalized_curvature_g32_p32_0039_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0040_boxes.jsonl.gz",
+      "sha256": "919d9438791b47c1a22096d4aa2fbd7fc3c329b86ad26b601b70dbe8ec0b3d39",
+      "output": "bernstein/normalized_curvature_g32_p32_0040_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0041_boxes.jsonl.gz",
+      "sha256": "2f5653fb163785d8a7136adddb238ebec82db6620b335f20236d30f2f5357ef2",
+      "output": "bernstein/normalized_curvature_g32_p32_0041_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0042_boxes.jsonl.gz",
+      "sha256": "bd718972e710a51b6ee492035ba401f34c48fddd57c0b5773e6b8ff4ab1cfca3",
+      "output": "bernstein/normalized_curvature_g32_p32_0042_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0043_boxes.jsonl.gz",
+      "sha256": "50a2ef00873d4b149601ea9c4bbf8d770eaebeb91fa82b13b54de016501b74a1",
+      "output": "bernstein/normalized_curvature_g32_p32_0043_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0044_boxes.jsonl.gz",
+      "sha256": "ead2503110e0a5a4092fb221d5f2d2cd1ff3eaa03d5c33e09d1874d3cc0f5ec6",
+      "output": "bernstein/normalized_curvature_g32_p32_0044_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0045_boxes.jsonl.gz",
+      "sha256": "4f2358c42902344014fb1e591222990fa6a901f41690830dbab8e7522f7ebaf0",
+      "output": "bernstein/normalized_curvature_g32_p32_0045_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0046_boxes.jsonl.gz",
+      "sha256": "034d4cb491dba393d1c0ffbb6ba197780423009884aae0ccddeab260bd06e003",
+      "output": "bernstein/normalized_curvature_g32_p32_0046_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0047_boxes.jsonl.gz",
+      "sha256": "bbe7c056271acc0e95447f90b6c48e42518c6449b1ffff375891b1c387bb19d2",
+      "output": "bernstein/normalized_curvature_g32_p32_0047_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0048_boxes.jsonl.gz",
+      "sha256": "57416890dc3082b6f3ad971ee0c84e7a715dcd10e3b57f9baa192c9937bb1b87",
+      "output": "bernstein/normalized_curvature_g32_p32_0048_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0049_boxes.jsonl.gz",
+      "sha256": "1e49f49dff6f8ae8ca9a7ead07bd48a0d856acc540311e3b218044edfe8a5a33",
+      "output": "bernstein/normalized_curvature_g32_p32_0049_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0050_boxes.jsonl.gz",
+      "sha256": "0c3001b1f29b94c4452c93e24fde808f83128b6cdf8791714c4b72a1bb28236c",
+      "output": "bernstein/normalized_curvature_g32_p32_0050_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0051_boxes.jsonl.gz",
+      "sha256": "eda227b76d56eebf3bfb2d9891d976f8a6b839e7866d0a68f8f05c6dc8a28221",
+      "output": "bernstein/normalized_curvature_g32_p32_0051_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0052_boxes.jsonl.gz",
+      "sha256": "38684177b69b8958fe5c0e56a8e6112883cb8d57c4419b2025827f33a968be73",
+      "output": "bernstein/normalized_curvature_g32_p32_0052_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0053_boxes.jsonl.gz",
+      "sha256": "3cde21b7de3e6280372fd326b66db46199dbc7958c3af1f5622faadb40788738",
+      "output": "bernstein/normalized_curvature_g32_p32_0053_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0054_boxes.jsonl.gz",
+      "sha256": "7ec5a0a96f2c90772ac8bf802e8a080c4bbf30610de5c540b3878e62b91e3163",
+      "output": "bernstein/normalized_curvature_g32_p32_0054_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0055_boxes.jsonl.gz",
+      "sha256": "4bcecb7b14c9a6a5819ba01d107b3c66f472b483f724bf1b09fe175ebc525939",
+      "output": "bernstein/normalized_curvature_g32_p32_0055_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0056_boxes.jsonl.gz",
+      "sha256": "b5c3537cdb0e8c51dd2a319a630a93aa8618c201c83a3b1e34383240105acd1c",
+      "output": "bernstein/normalized_curvature_g32_p32_0056_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0057_boxes.jsonl.gz",
+      "sha256": "73f94fea5c0c5dedc65de8cb8967d145d98be3e8247bd140d723c9d1924b55a8",
+      "output": "bernstein/normalized_curvature_g32_p32_0057_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0058_boxes.jsonl.gz",
+      "sha256": "01977b9c41a03470b34a651b2d372ca27b29cfe8eec174ccf6c277b1574f9eed",
+      "output": "bernstein/normalized_curvature_g32_p32_0058_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0059_boxes.jsonl.gz",
+      "sha256": "10a19aa94794534156e38a041a719c8210a99fbe48542b19f4f721b73df28899",
+      "output": "bernstein/normalized_curvature_g32_p32_0059_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0060_boxes.jsonl.gz",
+      "sha256": "fa62b7dbf1a24a3aa1147d798c24857ec5400c1d371abb0f3fc307d5683d89b6",
+      "output": "bernstein/normalized_curvature_g32_p32_0060_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0061_boxes.jsonl.gz",
+      "sha256": "65a9c58e56c45b0b051a6a5aba039c21a471fa20febef4e0e0a2b5c23bef3df8",
+      "output": "bernstein/normalized_curvature_g32_p32_0061_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0062_boxes.jsonl.gz",
+      "sha256": "d3779249e6c0c79b3f30cd7e85951b41d146e568b4cbda6889a2f78c3bc0de59",
+      "output": "bernstein/normalized_curvature_g32_p32_0062_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0063_boxes.jsonl.gz",
+      "sha256": "aff49c5106a2d90d84d80251392167b0a6b127a289472a97b74e50aa406ec459",
+      "output": "bernstein/normalized_curvature_g32_p32_0063_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0064_boxes.jsonl.gz",
+      "sha256": "e3809de3450daa2124b446f606db884c27009cf71bb482869b9559f9f7461676",
+      "output": "bernstein/normalized_curvature_g32_p32_0064_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0065_boxes.jsonl.gz",
+      "sha256": "38a47a529bc3f67eaf31927814ff9d667b1374f2f2b01d45893fed3a15de279c",
+      "output": "bernstein/normalized_curvature_g32_p32_0065_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0066_boxes.jsonl.gz",
+      "sha256": "17f03f4d9e24b856e8094b1f1c1b9b2be24bed3cabf1c5c79034d6453a3ef313",
+      "output": "bernstein/normalized_curvature_g32_p32_0066_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0067_boxes.jsonl.gz",
+      "sha256": "38e64bc6ecb680b921a1788c713009a5ef0a0f0bcd49a5a35a92fcb36b6b1312",
+      "output": "bernstein/normalized_curvature_g32_p32_0067_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0068_boxes.jsonl.gz",
+      "sha256": "acc67afc04734a8bf02c3d1a235a926382d8d2e0c21ba432e40c5994f058db23",
+      "output": "bernstein/normalized_curvature_g32_p32_0068_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0069_boxes.jsonl.gz",
+      "sha256": "3c9f875155e8b8b899be3c847021d8bb129e39b76c3d72a0ee2303aa8bb7af97",
+      "output": "bernstein/normalized_curvature_g32_p32_0069_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0070_boxes.jsonl.gz",
+      "sha256": "9d6bf92c4d1b816b3435f89e154a747853baf33631ac546512fdbcf758e90f34",
+      "output": "bernstein/normalized_curvature_g32_p32_0070_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0071_boxes.jsonl.gz",
+      "sha256": "2139e300524f031fd81555f87fb79d0304f1e8a4ed05e35646e9a9b54d1d591c",
+      "output": "bernstein/normalized_curvature_g32_p32_0071_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0072_boxes.jsonl.gz",
+      "sha256": "976692e803db61fddfc2eecb5ff0ff272238de4e0ff90caa820fcb3542fcb500",
+      "output": "bernstein/normalized_curvature_g32_p32_0072_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0073_boxes.jsonl.gz",
+      "sha256": "6c047b73919aea6ff42d19e74e2552bf6aa82d819b09f3d4796826d937b5aae4",
+      "output": "bernstein/normalized_curvature_g32_p32_0073_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0074_boxes.jsonl.gz",
+      "sha256": "581a81a0c58ba1ad7291bb221cce796ed570365967597326bd29c7262365efbd",
+      "output": "bernstein/normalized_curvature_g32_p32_0074_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0075_boxes.jsonl.gz",
+      "sha256": "8e8029a3491dece38116c8b6438930baa80e961b072842683474deef69f4147c",
+      "output": "bernstein/normalized_curvature_g32_p32_0075_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0076_boxes.jsonl.gz",
+      "sha256": "34b8f2047c7e68876a8b6de61367bf92ec3c21f55dbc93dde23c83985d7bb5ee",
+      "output": "bernstein/normalized_curvature_g32_p32_0076_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0077_boxes.jsonl.gz",
+      "sha256": "7ee9cb8d5a88e5ea9e1fcb023662a16bb3a29184feb35ab18b855d23fee164c8",
+      "output": "bernstein/normalized_curvature_g32_p32_0077_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0078_boxes.jsonl.gz",
+      "sha256": "2c6806799605f2f50184ed27d77efbcaef72730b00bdf628711376db915a443f",
+      "output": "bernstein/normalized_curvature_g32_p32_0078_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0079_boxes.jsonl.gz",
+      "sha256": "48c4f3701c2fd48e683d1d95bfb431fa0a89d163c66d9f7e2e7fb8ac873cee43",
+      "output": "bernstein/normalized_curvature_g32_p32_0079_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0080_boxes.jsonl.gz",
+      "sha256": "e5be1ab8384c0f3345dc7e14f6f75cbc2e7242e6450376a28bb48b02c2277571",
+      "output": "bernstein/normalized_curvature_g32_p32_0080_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0081_boxes.jsonl.gz",
+      "sha256": "35817cd27351f3c43e78e8b5c7d9c4eb9511c68878653bd6738154a3705a0820",
+      "output": "bernstein/normalized_curvature_g32_p32_0081_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0082_boxes.jsonl.gz",
+      "sha256": "51ee8bfd43804c3bbaf7cdeef1a6efe25a79d9a9f0972e290765a5523cbeaa1b",
+      "output": "bernstein/normalized_curvature_g32_p32_0082_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0083_boxes.jsonl.gz",
+      "sha256": "5090e31c509b925a153cbab3e4f78ce3761d01cb3e07fce316bd2c0068d12d3d",
+      "output": "bernstein/normalized_curvature_g32_p32_0083_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0084_boxes.jsonl.gz",
+      "sha256": "ea5cc518a80344bf3c2ad7f4571f321940784abe9d8979c3520d78102638aaba",
+      "output": "bernstein/normalized_curvature_g32_p32_0084_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0085_boxes.jsonl.gz",
+      "sha256": "7b58b039d3f8e421e949d9748b80eb42ba0e2f705a9a4607234c24b90af848f1",
+      "output": "bernstein/normalized_curvature_g32_p32_0085_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0086_boxes.jsonl.gz",
+      "sha256": "375751cecca9dfe3f00994400fa930f844047e74d9af4541ac74ad04154f126c",
+      "output": "bernstein/normalized_curvature_g32_p32_0086_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0087_boxes.jsonl.gz",
+      "sha256": "65c3e2a954e7a5d94ec2cf6c5283be4d5bc2104325f279b581d41cd9ea5d5550",
+      "output": "bernstein/normalized_curvature_g32_p32_0087_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0088_boxes.jsonl.gz",
+      "sha256": "5271a4f78dc4647157b361fdc9a3c923a8adec6f61ff3155b521cf028ca509ee",
+      "output": "bernstein/normalized_curvature_g32_p32_0088_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0089_boxes.jsonl.gz",
+      "sha256": "739a82f8b2d5d7168e11ead35d4474da5f5d05fd0def2bf61cb2937a23ccdd3a",
+      "output": "bernstein/normalized_curvature_g32_p32_0089_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0090_boxes.jsonl.gz",
+      "sha256": "e5a9f7981d4cf4102354680b3a6525940fd31c3b83eb37e584fec33abf017b7a",
+      "output": "bernstein/normalized_curvature_g32_p32_0090_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0091_boxes.jsonl.gz",
+      "sha256": "edfaeba6205a6c9c46d95427bd898f66eb479b8418d92590b5dcc570762e7861",
+      "output": "bernstein/normalized_curvature_g32_p32_0091_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0092_boxes.jsonl.gz",
+      "sha256": "a96d8cf0412df74ff1a9ee3ff0e81d92854a5ee3b41ebc68bf8814cae6f48091",
+      "output": "bernstein/normalized_curvature_g32_p32_0092_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0093_boxes.jsonl.gz",
+      "sha256": "956f04ae223278a6fc5128ae30061d8cd3370d810d48b8b4c49e5db13b218180",
+      "output": "bernstein/normalized_curvature_g32_p32_0093_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0094_boxes.jsonl.gz",
+      "sha256": "92d7dc47e613c2bf2bbc902a26f04154571f4e19ead5465399ab10c99cbe9fce",
+      "output": "bernstein/normalized_curvature_g32_p32_0094_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0095_boxes.jsonl.gz",
+      "sha256": "3de79311af7a54bb6224af7122336d72128b350b49aca6fe7310ebbcf18556e2",
+      "output": "bernstein/normalized_curvature_g32_p32_0095_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0096_boxes.jsonl.gz",
+      "sha256": "fa02447c964aebc7a3b41010a037475b20b69cfc7c31fdaed221f0672fc0b89f",
+      "output": "bernstein/normalized_curvature_g32_p32_0096_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0097_boxes.jsonl.gz",
+      "sha256": "99c5b556ff82d6082ab5bda64fa6a2b87ef5bca72c8217f4394e9387db56fc89",
+      "output": "bernstein/normalized_curvature_g32_p32_0097_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0098_boxes.jsonl.gz",
+      "sha256": "2649f2fa99476b676013ea9e8e7923edaf9f3486943b363f44cbaf486e9c3f81",
+      "output": "bernstein/normalized_curvature_g32_p32_0098_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0099_boxes.jsonl.gz",
+      "sha256": "e51169496b08ec5948556e24f9cddb4af2f0e981d477ada67d96a6e0e9207860",
+      "output": "bernstein/normalized_curvature_g32_p32_0099_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0100_boxes.jsonl.gz",
+      "sha256": "84caf482c81ef171771563a99ff92ad851e50a78108268b747b60c9cc98a02d9",
+      "output": "bernstein/normalized_curvature_g32_p32_0100_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0101_boxes.jsonl.gz",
+      "sha256": "eb8d1eb407af65f3b47ef913cd6375a47f9f24050626eda172483fb806525726",
+      "output": "bernstein/normalized_curvature_g32_p32_0101_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0102_boxes.jsonl.gz",
+      "sha256": "41f3f4d549081cf8390d64b3aadc25e72cec3428aacb8a58300b090b26d69811",
+      "output": "bernstein/normalized_curvature_g32_p32_0102_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0103_boxes.jsonl.gz",
+      "sha256": "b9c8bd867f45622374adb98ff7baa28a04413af89e4686afca4c9c44bde26010",
+      "output": "bernstein/normalized_curvature_g32_p32_0103_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0104_boxes.jsonl.gz",
+      "sha256": "c52ef169b2a753a5550a8f2462e06a1d08d5214eea686e9cf63cb697a22d89e9",
+      "output": "bernstein/normalized_curvature_g32_p32_0104_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0105_boxes.jsonl.gz",
+      "sha256": "33953ceb6fa9aa77c421585ee27b0679dc49cb8f2800cf07a666839054eaab8c",
+      "output": "bernstein/normalized_curvature_g32_p32_0105_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0106_boxes.jsonl.gz",
+      "sha256": "491fa291ce23e25cabc10276137abfd23c85ea3893e3f84e771a0a603e816c98",
+      "output": "bernstein/normalized_curvature_g32_p32_0106_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0107_boxes.jsonl.gz",
+      "sha256": "4842b0540d73cf29a1f24f5faedae69594fefb430f9c935cbc58caa5952345d7",
+      "output": "bernstein/normalized_curvature_g32_p32_0107_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0108_boxes.jsonl.gz",
+      "sha256": "47f31c26e702b554b25dfc16e14327d5f7c86fe6929bf473773f542313fbdef1",
+      "output": "bernstein/normalized_curvature_g32_p32_0108_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0109_boxes.jsonl.gz",
+      "sha256": "a7999213770595110ed7681589fab1b1ef35f5a8f93505d407af83124cf4d580",
+      "output": "bernstein/normalized_curvature_g32_p32_0109_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0110_boxes.jsonl.gz",
+      "sha256": "cdde0cd74091406e5b9d84d8444cf79d3f64ff0c8d2179ff978679c76f9a15f1",
+      "output": "bernstein/normalized_curvature_g32_p32_0110_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0111_boxes.jsonl.gz",
+      "sha256": "2716223dedb7d85f3791619857fe3cf15f0b76fb1e6511bce5327ab059f06607",
+      "output": "bernstein/normalized_curvature_g32_p32_0111_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0112_boxes.jsonl.gz",
+      "sha256": "10b9dca8d383ef6c2015022d4d4266901323b8351b25ef1ad5940f535a53cfac",
+      "output": "bernstein/normalized_curvature_g32_p32_0112_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0113_boxes.jsonl.gz",
+      "sha256": "c0970a13b0bb7676711a3429e1f3f760b3aee19f1ca6cf7a5f379bc17444325f",
+      "output": "bernstein/normalized_curvature_g32_p32_0113_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0114_boxes.jsonl.gz",
+      "sha256": "39ecd172c678b57812c88ddf3efc162dd31ef8a1eb3e1e73575971b986b98c5f",
+      "output": "bernstein/normalized_curvature_g32_p32_0114_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0115_boxes.jsonl.gz",
+      "sha256": "23abddabb58aef39bdd299420c632f7fcd940c2e533159e568cc6e068b7d1af5",
+      "output": "bernstein/normalized_curvature_g32_p32_0115_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0116_boxes.jsonl.gz",
+      "sha256": "0e9837a2db9cb72f29a0bc351252f4818007d08a9df6efcf2d1cb5fbfa5ef357",
+      "output": "bernstein/normalized_curvature_g32_p32_0116_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0117_boxes.jsonl.gz",
+      "sha256": "a36b1cf655f6c7134628af3c1f87018c0ccf42f9e6fe805bd10df8ee6128ee72",
+      "output": "bernstein/normalized_curvature_g32_p32_0117_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0118_boxes.jsonl.gz",
+      "sha256": "97a1da5120d70ce53610e89a327af6985f9b5dc96c05f0390379647c236fe190",
+      "output": "bernstein/normalized_curvature_g32_p32_0118_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0119_boxes.jsonl.gz",
+      "sha256": "1f45c2d994b14dfd9295d8e623fd1e1c4c536db36ac19cd6c8e4189ec91a42bd",
+      "output": "bernstein/normalized_curvature_g32_p32_0119_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0120_boxes.jsonl.gz",
+      "sha256": "7f85d1bbbd0ff4a0c2f2bfd7271b6d3f910c68abbe0c2deebf9221bf4865fc3c",
+      "output": "bernstein/normalized_curvature_g32_p32_0120_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0121_boxes.jsonl.gz",
+      "sha256": "919e508d3e1e24f16f16f59e18ea13ce287649741c32dab3b69c1357f4efdc78",
+      "output": "bernstein/normalized_curvature_g32_p32_0121_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0122_boxes.jsonl.gz",
+      "sha256": "84e0a46cae33b1cae3203610a0ed97a32f06936e202f01da1e724a929bb0d2d6",
+      "output": "bernstein/normalized_curvature_g32_p32_0122_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0123_boxes.jsonl.gz",
+      "sha256": "bcc4aa1202290507892a5ecfef25b8d1ac0e6b9536525710ad2399f0c365b9a1",
+      "output": "bernstein/normalized_curvature_g32_p32_0123_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0124_boxes.jsonl.gz",
+      "sha256": "a075b3f2cb32156b00691e328b1dca94c54ad0c46c09cd22d0c911410b5133af",
+      "output": "bernstein/normalized_curvature_g32_p32_0124_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0125_boxes.jsonl.gz",
+      "sha256": "3faba735cf02ce7db03f407f7cc77c314607c9a0fee5996e2538dde54648b470",
+      "output": "bernstein/normalized_curvature_g32_p32_0125_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0126_boxes.jsonl.gz",
+      "sha256": "8ea1bbffcb0e3ff94c42417618465c699501e98986814f4db60ec3b18e7f5f17",
+      "output": "bernstein/normalized_curvature_g32_p32_0126_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0127_boxes.jsonl.gz",
+      "sha256": "c3707667fdc3121a040f3a9c9ef96a9c13c4f821db44d49f9f1682717828d09d",
+      "output": "bernstein/normalized_curvature_g32_p32_0127_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0128_boxes.jsonl.gz",
+      "sha256": "00bdeb9228a1537093c52505361c2f4f2c3492bb66bb0c5d7ee8183c563f3038",
+      "output": "bernstein/normalized_curvature_g32_p32_0128_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0129_boxes.jsonl.gz",
+      "sha256": "64882b7f52a61b8b2a08d3003138673cf9cb58f11b6435931f828b6482a9e411",
+      "output": "bernstein/normalized_curvature_g32_p32_0129_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0130_boxes.jsonl.gz",
+      "sha256": "0d8e018ece3aad370346b15de1f7936ddb6e849bde67eae50d51646453421a20",
+      "output": "bernstein/normalized_curvature_g32_p32_0130_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0131_boxes.jsonl.gz",
+      "sha256": "32f739a661d7720a8282a17b807b5fb1ca0b47e82a2667b6ee2b506bd9573688",
+      "output": "bernstein/normalized_curvature_g32_p32_0131_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0132_boxes.jsonl.gz",
+      "sha256": "00d49c3b97a446d7690610c55200fb5a45f78de5b97e843626c0bed459c3379a",
+      "output": "bernstein/normalized_curvature_g32_p32_0132_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0133_boxes.jsonl.gz",
+      "sha256": "0f4377f93bb302b35d964053761fe33456c8ffeaf72445e370e2aeb13dca3d67",
+      "output": "bernstein/normalized_curvature_g32_p32_0133_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0134_boxes.jsonl.gz",
+      "sha256": "f8cb61f0de8107b89e47f60eb0d8d2e982403c95a02252af05df2a8bfe4295fb",
+      "output": "bernstein/normalized_curvature_g32_p32_0134_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0135_boxes.jsonl.gz",
+      "sha256": "d4cef1c91035aa398781062d80f082038f68f494cdf2053b6c6b67c1749e91c3",
+      "output": "bernstein/normalized_curvature_g32_p32_0135_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0136_boxes.jsonl.gz",
+      "sha256": "aecc23a6f6a4f27a6e2f503bcb42778c5b21bcfb44519f1cafd12fc7d40edfb6",
+      "output": "bernstein/normalized_curvature_g32_p32_0136_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0137_boxes.jsonl.gz",
+      "sha256": "844d081ac6ebed3dc6a8ce89514cfc7e84f5ce389e62a18fe8ea0e968473a36b",
+      "output": "bernstein/normalized_curvature_g32_p32_0137_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0138_boxes.jsonl.gz",
+      "sha256": "7c69e5fdc3fc8a66226c5131ed0a4472595f1beb2400b1aa4a107a8ad9ef4bf7",
+      "output": "bernstein/normalized_curvature_g32_p32_0138_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0139_boxes.jsonl.gz",
+      "sha256": "ce80efc926a26bc2672d6a8c684de6b557002ac6e1272cb1f790455e1af69927",
+      "output": "bernstein/normalized_curvature_g32_p32_0139_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0140_boxes.jsonl.gz",
+      "sha256": "1abf39fe1756e344f2015e77543a0662a1744e46d11a9a3ce429a232bbba5600",
+      "output": "bernstein/normalized_curvature_g32_p32_0140_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0141_boxes.jsonl.gz",
+      "sha256": "c0b23405615fe32052584b33d9827d00f52b950b21fdbb9081c5b7af58a89866",
+      "output": "bernstein/normalized_curvature_g32_p32_0141_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0142_boxes.jsonl.gz",
+      "sha256": "0e66ac2bdb969af3042fbc221abbcde74634cfd4c9825b21d332ee9a0313ddef",
+      "output": "bernstein/normalized_curvature_g32_p32_0142_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0143_boxes.jsonl.gz",
+      "sha256": "8dbaf8608226a4fbcecacc2bb40557899e8b425984ae32201efdee9bd1ebc12a",
+      "output": "bernstein/normalized_curvature_g32_p32_0143_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0144_boxes.jsonl.gz",
+      "sha256": "924a13468da982695d325d71f826159eaf422f06197fcab2c8fe62ba55653643",
+      "output": "bernstein/normalized_curvature_g32_p32_0144_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0145_boxes.jsonl.gz",
+      "sha256": "4253963f642e24a2d965d93fa64f0b5a90d64046898d06f57986a80c4dd05267",
+      "output": "bernstein/normalized_curvature_g32_p32_0145_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0146_boxes.jsonl.gz",
+      "sha256": "8c55517d1a12297e72bf4a18328507c5e2437d1941c8e88549f63b732889a9bc",
+      "output": "bernstein/normalized_curvature_g32_p32_0146_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0147_boxes.jsonl.gz",
+      "sha256": "06cadec2f8acd6f3206cdc4e9c07d406111c0207132d435efdc141a56286348e",
+      "output": "bernstein/normalized_curvature_g32_p32_0147_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0148_boxes.jsonl.gz",
+      "sha256": "ba403f23631884d4eb51b85358630901feba6eb60d53a45b73bb5f7a1682c266",
+      "output": "bernstein/normalized_curvature_g32_p32_0148_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0149_boxes.jsonl.gz",
+      "sha256": "0e04da9d79df3fb74bba12bfc0ad42b3aea88d4ffe1ff46870d4c084d517dfa9",
+      "output": "bernstein/normalized_curvature_g32_p32_0149_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0150_boxes.jsonl.gz",
+      "sha256": "75d9e1657a6d7d5f006342556e8a1c375061f365a6d6898f22b9d982f1282c6d",
+      "output": "bernstein/normalized_curvature_g32_p32_0150_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0151_boxes.jsonl.gz",
+      "sha256": "a0b1d82b5d98d025a5642ac6a57c394fa11a27277825c8346549ba23ce6f18a7",
+      "output": "bernstein/normalized_curvature_g32_p32_0151_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0152_boxes.jsonl.gz",
+      "sha256": "baa638dff7b24fcabddd142940501fd96b5692eabcd09e62a8e903cc99f1a07a",
+      "output": "bernstein/normalized_curvature_g32_p32_0152_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0153_boxes.jsonl.gz",
+      "sha256": "f0de2d7cc00344804541b61794aaf399a8889327bd4f3a9213aa43b5d5e2cd81",
+      "output": "bernstein/normalized_curvature_g32_p32_0153_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0154_boxes.jsonl.gz",
+      "sha256": "420758e9429b152799b21927d0b31479237b3955706b441d01883c06620866a4",
+      "output": "bernstein/normalized_curvature_g32_p32_0154_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0155_boxes.jsonl.gz",
+      "sha256": "50ed8d3d17ead66627404a771b9df5380a28c21f546c9d70ce02d413c458a946",
+      "output": "bernstein/normalized_curvature_g32_p32_0155_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0156_boxes.jsonl.gz",
+      "sha256": "a195419eb82ca4fee194d1f81fec4bcf16d26cb1f3a158cd6ece1a9295b2f487",
+      "output": "bernstein/normalized_curvature_g32_p32_0156_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0157_boxes.jsonl.gz",
+      "sha256": "7cd751f905197ce1ab39d10387f4eb2064faa57e8c974ef70a570b1c74ae3ff2",
+      "output": "bernstein/normalized_curvature_g32_p32_0157_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0158_boxes.jsonl.gz",
+      "sha256": "99ea5583a3cfefbae077fc5b2c7281afd1e683379b7c47c7dc7f37e2d1c0a5aa",
+      "output": "bernstein/normalized_curvature_g32_p32_0158_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0159_boxes.jsonl.gz",
+      "sha256": "41283c186924825f46a58a659509257960d1131a21d744912374ffbd1a4fc9e3",
+      "output": "bernstein/normalized_curvature_g32_p32_0159_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0160_boxes.jsonl.gz",
+      "sha256": "4acfb8cb4e9296b6aa082de14647e06273d03db233598f1cb9b33be18ed686f3",
+      "output": "bernstein/normalized_curvature_g32_p32_0160_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0161_boxes.jsonl.gz",
+      "sha256": "aee26896f02bad795d59ea15be1c255e1758f0368b3e890ad795b587f2e59921",
+      "output": "bernstein/normalized_curvature_g32_p32_0161_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0162_boxes.jsonl.gz",
+      "sha256": "fe75276c0c9bc77e5b660f488a773cf6ecd124cd9e4db1b2b0e84dd1048ad09d",
+      "output": "bernstein/normalized_curvature_g32_p32_0162_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0163_boxes.jsonl.gz",
+      "sha256": "a1b6ee09a9e4bf395d2e255468061ebcf73cfd5585ee23e26a1b719172bfafd2",
+      "output": "bernstein/normalized_curvature_g32_p32_0163_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0164_boxes.jsonl.gz",
+      "sha256": "21f3b977fb925f7f351fcedd3423d94fec83802a12b8364b9894ddb8ea91b6ad",
+      "output": "bernstein/normalized_curvature_g32_p32_0164_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0165_boxes.jsonl.gz",
+      "sha256": "0e5ab0e90072170b51c60278ca7c8d2bfe780952127fb18898c1d9a456526a6c",
+      "output": "bernstein/normalized_curvature_g32_p32_0165_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0166_boxes.jsonl.gz",
+      "sha256": "d50507f83527859fc4fb2e13799b49e823df17aafcc407c4f787562cccdccdd9",
+      "output": "bernstein/normalized_curvature_g32_p32_0166_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0167_boxes.jsonl.gz",
+      "sha256": "ff09245058683516d8707ce0ffe0952f7d3e083b45970b8119ab8546b75566e7",
+      "output": "bernstein/normalized_curvature_g32_p32_0167_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0168_boxes.jsonl.gz",
+      "sha256": "6733f826854854391e23f7327e8516de7a54bd90cb5719d42c0f62595aaa8aed",
+      "output": "bernstein/normalized_curvature_g32_p32_0168_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0169_boxes.jsonl.gz",
+      "sha256": "a514a63ffec154c2b2e1618f9a54817da76c321db4023741723e4ec0c202fe4b",
+      "output": "bernstein/normalized_curvature_g32_p32_0169_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0170_boxes.jsonl.gz",
+      "sha256": "e92ba756febb2f4845db6dc4f58bcb1ee2e6fd1aa983e7c0caa8d9595a6689a5",
+      "output": "bernstein/normalized_curvature_g32_p32_0170_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0171_boxes.jsonl.gz",
+      "sha256": "c11efeac6c45ef40a6fc2452b03744e2c963230534e9777d8bb10c207e58c3fe",
+      "output": "bernstein/normalized_curvature_g32_p32_0171_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0172_boxes.jsonl.gz",
+      "sha256": "4aae1164427674ee700617edfa60ffc2b6865ebf32e80143912f7b56c8133c75",
+      "output": "bernstein/normalized_curvature_g32_p32_0172_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0173_boxes.jsonl.gz",
+      "sha256": "8f24a993681ffe3f6085f5abf901ec0fa7565aebfd585a765cba4c2db13ac02d",
+      "output": "bernstein/normalized_curvature_g32_p32_0173_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0174_boxes.jsonl.gz",
+      "sha256": "a7f23d562d644194cfda001f2547f4b8f455c4ac16fabb60e1bcf1d7f57a420b",
+      "output": "bernstein/normalized_curvature_g32_p32_0174_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0175_boxes.jsonl.gz",
+      "sha256": "391da9a28b29af77a431760adf0267551a2f0793376fc75b0aa25bf550748edb",
+      "output": "bernstein/normalized_curvature_g32_p32_0175_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0176_boxes.jsonl.gz",
+      "sha256": "c5da4d417a6d31ecbbcf79d1db0c3b9eb2e14b556e85b3ecc288f0e773de75c9",
+      "output": "bernstein/normalized_curvature_g32_p32_0176_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0177_boxes.jsonl.gz",
+      "sha256": "ca75f529a87ac39572c2b833987e33436be80f401b0419c0a3983b6426483511",
+      "output": "bernstein/normalized_curvature_g32_p32_0177_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0178_boxes.jsonl.gz",
+      "sha256": "4f49c5fd8b7cf2f3f051d5c659de5c079713c3a77bae9d2b03a28c1e686938d3",
+      "output": "bernstein/normalized_curvature_g32_p32_0178_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0179_boxes.jsonl.gz",
+      "sha256": "11f15c0371ea69a8970b8eba4347f8dac7cc26a1de6fc7c15a7db134e69f8132",
+      "output": "bernstein/normalized_curvature_g32_p32_0179_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0180_boxes.jsonl.gz",
+      "sha256": "1e6dbce9b021d40fa9641af5ae95e60476e8500e44c205f318ea6ff1b310a68a",
+      "output": "bernstein/normalized_curvature_g32_p32_0180_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0181_boxes.jsonl.gz",
+      "sha256": "ed6510abb82db23868edf349a88390a934059ec3bcb2e56c93c10b841cae45fd",
+      "output": "bernstein/normalized_curvature_g32_p32_0181_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0182_boxes.jsonl.gz",
+      "sha256": "d3608ce72b4ddb45c61a051ca4867e39fa105c43e9ea4ae9c9c716b67dc70025",
+      "output": "bernstein/normalized_curvature_g32_p32_0182_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0183_boxes.jsonl.gz",
+      "sha256": "cf2500f13303071f46c61cd1973583ef185a33f0e48a7d60f48d0d7f2d115913",
+      "output": "bernstein/normalized_curvature_g32_p32_0183_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0184_boxes.jsonl.gz",
+      "sha256": "e80e2d79503be0bd11fd62c9182653f6ad4b693164d199520d398d0dabf778a1",
+      "output": "bernstein/normalized_curvature_g32_p32_0184_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0185_boxes.jsonl.gz",
+      "sha256": "475426ef30241bde82ad5475fd90d544bdb0d150b872b693356c4c745af37bd0",
+      "output": "bernstein/normalized_curvature_g32_p32_0185_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0186_boxes.jsonl.gz",
+      "sha256": "3f86d1e3f9e6a9212e8a6d806902b6822d79d1bd654ec6ee9113b71f0e5b84e2",
+      "output": "bernstein/normalized_curvature_g32_p32_0186_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0187_boxes.jsonl.gz",
+      "sha256": "b5fef4bb851c0b60766360f317253d93cd925adb7a65cfc8c5d5034507a9aff9",
+      "output": "bernstein/normalized_curvature_g32_p32_0187_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0188_boxes.jsonl.gz",
+      "sha256": "8f713b29681ad8735dca73f99b2cc20abf7f4e2a42c78712b1b1835965e5c3c8",
+      "output": "bernstein/normalized_curvature_g32_p32_0188_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0189_boxes.jsonl.gz",
+      "sha256": "fe1c9126c84b5342af07aaafa5a40fc76867ad9b3c7d6847ec73cd64c28a318f",
+      "output": "bernstein/normalized_curvature_g32_p32_0189_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0190_boxes.jsonl.gz",
+      "sha256": "bcb038e2f8caac868f734292ea37027f5766378406520cb3f9e1f1877a399a47",
+      "output": "bernstein/normalized_curvature_g32_p32_0190_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0191_boxes.jsonl.gz",
+      "sha256": "050fceacd1f9d8c7c46631c411865be5ae04b44dc27f57887c888a1ff1dc2ae9",
+      "output": "bernstein/normalized_curvature_g32_p32_0191_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0192_boxes.jsonl.gz",
+      "sha256": "73778e5ec03665d9801b2f9aa861b0edc9c8ffbc5567151b44a2d5ee9da9101a",
+      "output": "bernstein/normalized_curvature_g32_p32_0192_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0193_boxes.jsonl.gz",
+      "sha256": "d32b0a89b35519f01b12cda7491242d76f7d9087cf6bbd710aaf2b9f8ed0e43f",
+      "output": "bernstein/normalized_curvature_g32_p32_0193_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0194_boxes.jsonl.gz",
+      "sha256": "56f60f8f4e6b62b702b31347c610429222af971c13cbae01d9e98646d1bea502",
+      "output": "bernstein/normalized_curvature_g32_p32_0194_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0195_boxes.jsonl.gz",
+      "sha256": "3e157e2c7fc1832269a8d423673d455ea26e3b02cbd7327641e6f3e6ee24cc2a",
+      "output": "bernstein/normalized_curvature_g32_p32_0195_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0196_boxes.jsonl.gz",
+      "sha256": "52eb154d4a3327a6d5c417911a7e58dbdbf6120328a35150dad259e2c95359d6",
+      "output": "bernstein/normalized_curvature_g32_p32_0196_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0197_boxes.jsonl.gz",
+      "sha256": "134e6f688e4ac826f9ea2ed2018064afa302a2e74180a12f54328caaee5db859",
+      "output": "bernstein/normalized_curvature_g32_p32_0197_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0198_boxes.jsonl.gz",
+      "sha256": "59cfcd2feb02ef0136c48289fa683d667ac8f3ee90b2f019c9c16aa99d09458a",
+      "output": "bernstein/normalized_curvature_g32_p32_0198_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0199_boxes.jsonl.gz",
+      "sha256": "576341118cb76e29a281f8af205869594d25c3ebe389fa7478445930e3043c45",
+      "output": "bernstein/normalized_curvature_g32_p32_0199_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0200_boxes.jsonl.gz",
+      "sha256": "3315cd3b6cd50f39cc5b46c9b9fca2dc4eb09fee5083fb653973f504b60b0b6a",
+      "output": "bernstein/normalized_curvature_g32_p32_0200_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0201_boxes.jsonl.gz",
+      "sha256": "7ca3590b153bf47834a3ab1080e4b0c270675ae8bc18de7577714f5cdf9b55b7",
+      "output": "bernstein/normalized_curvature_g32_p32_0201_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0202_boxes.jsonl.gz",
+      "sha256": "2df6bf7c99f4d2ae481f444f6e3f1fbbad7c8ac11643a3746996d58ee294452b",
+      "output": "bernstein/normalized_curvature_g32_p32_0202_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0203_boxes.jsonl.gz",
+      "sha256": "1d579c9eed9b9fb20cdd9528861e683ccdab4cde3316f14dd337ccd93263c2c8",
+      "output": "bernstein/normalized_curvature_g32_p32_0203_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0204_boxes.jsonl.gz",
+      "sha256": "1ada59fa2617eb17e242dc7e07e7d20f88c97db894cbc7a903c794752b4e32d1",
+      "output": "bernstein/normalized_curvature_g32_p32_0204_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0205_boxes.jsonl.gz",
+      "sha256": "816bfa5e6fc1b33946dcc67cdaf6ea5d71751198e50154493863b959c512a65c",
+      "output": "bernstein/normalized_curvature_g32_p32_0205_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0206_boxes.jsonl.gz",
+      "sha256": "9ba302e4a3d0fb1d38b9acfcd51e8d36a6fb3228d7a676c1bf9f4209918d68eb",
+      "output": "bernstein/normalized_curvature_g32_p32_0206_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0207_boxes.jsonl.gz",
+      "sha256": "6f66d2b155c2b82a692b4e17f7987e33cf15bb91d94d2fb102013f8ce3b73abf",
+      "output": "bernstein/normalized_curvature_g32_p32_0207_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0208_boxes.jsonl.gz",
+      "sha256": "0620ae3fb1a74427f8025bc1739ac48c57b6b568dda48da685604433ddfde98b",
+      "output": "bernstein/normalized_curvature_g32_p32_0208_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0209_boxes.jsonl.gz",
+      "sha256": "815ae33c4b748960219c30184c7a1b2593b7d3dca5d83996bf4483ac332f852f",
+      "output": "bernstein/normalized_curvature_g32_p32_0209_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0210_boxes.jsonl.gz",
+      "sha256": "05a0fbea91f641bdc542d1dddd458505784f0da0eb9f7f1776bf8dbb7a9da2b1",
+      "output": "bernstein/normalized_curvature_g32_p32_0210_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0211_boxes.jsonl.gz",
+      "sha256": "38562812c09797871f18afb84c058413e7d6017b3a9fa4f60959e61055ca8edf",
+      "output": "bernstein/normalized_curvature_g32_p32_0211_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0212_boxes.jsonl.gz",
+      "sha256": "5a576dc8357bfd537a953e0f18047be9d79595facb766ec08d3ecf50e73d9fcc",
+      "output": "bernstein/normalized_curvature_g32_p32_0212_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0213_boxes.jsonl.gz",
+      "sha256": "6d9c0d8858ccf0f502ee38768402d1ba2c3f387223588a92d8790d254fe8a053",
+      "output": "bernstein/normalized_curvature_g32_p32_0213_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0214_boxes.jsonl.gz",
+      "sha256": "aa98f6b8730909aa9f4305a013946a93acbb5d93625e61adddf0f0a7ad5a9b8e",
+      "output": "bernstein/normalized_curvature_g32_p32_0214_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0215_boxes.jsonl.gz",
+      "sha256": "0d7ddcfb3d81a19afa8ff907ceb757938bedea96fc6f241423abcc756b4addeb",
+      "output": "bernstein/normalized_curvature_g32_p32_0215_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0216_boxes.jsonl.gz",
+      "sha256": "e8a544487c5159912781f54bcec7a74fb91888e02142e9f68d22a32b3d1f4e50",
+      "output": "bernstein/normalized_curvature_g32_p32_0216_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0217_boxes.jsonl.gz",
+      "sha256": "c020c78f9c2a5142d137b57cd0ccc756b084b538f76791fe0e22092cac60b630",
+      "output": "bernstein/normalized_curvature_g32_p32_0217_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0218_boxes.jsonl.gz",
+      "sha256": "3280a846eb3a2321ea4ebe9f8fecb9ae028fbf3ae76d113970ab0cca44fc9dc2",
+      "output": "bernstein/normalized_curvature_g32_p32_0218_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0219_boxes.jsonl.gz",
+      "sha256": "abde9cc19aa7297fe81312a565f9f5d37f814ca69fb36d6e40193a5ed14f0a86",
+      "output": "bernstein/normalized_curvature_g32_p32_0219_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0220_boxes.jsonl.gz",
+      "sha256": "317239f42e6942da908983d353b8939f2d9aea38d288c9e2534e2058278e4347",
+      "output": "bernstein/normalized_curvature_g32_p32_0220_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0221_boxes.jsonl.gz",
+      "sha256": "645f54f94aeda045d4f8d6088137f6fcc0437ae31617d3fe080be64f84b7dc7a",
+      "output": "bernstein/normalized_curvature_g32_p32_0221_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0222_boxes.jsonl.gz",
+      "sha256": "0760114197de7240d411cd3c933034a62024d4697e5602c8882c47d1427bfc5b",
+      "output": "bernstein/normalized_curvature_g32_p32_0222_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0223_boxes.jsonl.gz",
+      "sha256": "47f2aac7f05573acec18d67ddea78e5c73e251447394a9ac10d2ee6a0a3c7611",
+      "output": "bernstein/normalized_curvature_g32_p32_0223_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0224_boxes.jsonl.gz",
+      "sha256": "696d4583237e5ad98cb302958b6071e7b9a5ae4ea9b5ca47fc561c33a5bd314d",
+      "output": "bernstein/normalized_curvature_g32_p32_0224_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0225_boxes.jsonl.gz",
+      "sha256": "79f66542860a81c2d1c4caaa64fe69c9826c6b8f08cfe8cd9ed5bfaef89c1743",
+      "output": "bernstein/normalized_curvature_g32_p32_0225_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0226_boxes.jsonl.gz",
+      "sha256": "4f3e556ad5538efad3ecc664d6a1d8c96a0238ea4c97182e8ae1daf23fd8e650",
+      "output": "bernstein/normalized_curvature_g32_p32_0226_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0227_boxes.jsonl.gz",
+      "sha256": "99c550ffc512ba99d086e9d34ef428d17e2658ef30cd5a3dc510da1c8cdf5f7c",
+      "output": "bernstein/normalized_curvature_g32_p32_0227_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0228_boxes.jsonl.gz",
+      "sha256": "d548e5870b24217d92f05c032905c6c1edeaf0b001ec2dafdb838e22556ae553",
+      "output": "bernstein/normalized_curvature_g32_p32_0228_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0229_boxes.jsonl.gz",
+      "sha256": "f5079125b773a3689441c6a914b80633f02b0b649d31361a26a6980e388c60a0",
+      "output": "bernstein/normalized_curvature_g32_p32_0229_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0230_boxes.jsonl.gz",
+      "sha256": "08edae9408a3a03d8d061c5b24d0250c8a72cf65ca5ce82ee5357643e9e75505",
+      "output": "bernstein/normalized_curvature_g32_p32_0230_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0231_boxes.jsonl.gz",
+      "sha256": "8aceed4d888ae8d8cbd89db6460800be93c987e88e03979c5867a4c18bf9e526",
+      "output": "bernstein/normalized_curvature_g32_p32_0231_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0232_boxes.jsonl.gz",
+      "sha256": "fad7cf4b39d28b3b3fb853458a220c2a60038875588c3fdb0713e1f78c8ab868",
+      "output": "bernstein/normalized_curvature_g32_p32_0232_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0233_boxes.jsonl.gz",
+      "sha256": "7dc6cbf45c060cd2c3e5ad1cb6d858d2cba73435873689adf41c069ab4e97af7",
+      "output": "bernstein/normalized_curvature_g32_p32_0233_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0234_boxes.jsonl.gz",
+      "sha256": "5d99739b0ec5beb33c07d8af7cd728fd84dc6f4f930772c095bfe816b5a23d68",
+      "output": "bernstein/normalized_curvature_g32_p32_0234_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0235_boxes.jsonl.gz",
+      "sha256": "fd3f5bcd07c5ddd3db369f764d039656946cda34ef51de1ba4b9f64c141bd47f",
+      "output": "bernstein/normalized_curvature_g32_p32_0235_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0236_boxes.jsonl.gz",
+      "sha256": "85eac4e2cef8fb4b108c093cc5b95d8467ffd4a5f5b31f70ba4632b25c078293",
+      "output": "bernstein/normalized_curvature_g32_p32_0236_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0237_boxes.jsonl.gz",
+      "sha256": "5139163590f68525a01eb117cd3ed1249f3d72ecebdf9797203b8ee4dd4c1a2e",
+      "output": "bernstein/normalized_curvature_g32_p32_0237_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0238_boxes.jsonl.gz",
+      "sha256": "2acce190464a2dbf22d89c9471a3b73262d80091e481f6bc60bfd1ed2532fafd",
+      "output": "bernstein/normalized_curvature_g32_p32_0238_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0239_boxes.jsonl.gz",
+      "sha256": "e3ca2c50c0324ba32c317006a7b53bca4e925b5854d90ab92c4c1928787e4599",
+      "output": "bernstein/normalized_curvature_g32_p32_0239_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0240_boxes.jsonl.gz",
+      "sha256": "9395420433e0345ecab0c8f28aaa300d8ab91b1b453ecbd62e97752936784983",
+      "output": "bernstein/normalized_curvature_g32_p32_0240_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0241_boxes.jsonl.gz",
+      "sha256": "a9e540e5f64858f28312f889aecc0d07ac261fb07fb467fe5b80f3bd0a845282",
+      "output": "bernstein/normalized_curvature_g32_p32_0241_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0242_boxes.jsonl.gz",
+      "sha256": "5ca7074b25a7f606a4c684033c974962c6b07440666d64fe7e12784b7a98a7bb",
+      "output": "bernstein/normalized_curvature_g32_p32_0242_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0243_boxes.jsonl.gz",
+      "sha256": "2c23b7905f3afe7d6ae95456b3afa0ef29ba2a26a339aa33a0c7547d13ed3d22",
+      "output": "bernstein/normalized_curvature_g32_p32_0243_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0244_boxes.jsonl.gz",
+      "sha256": "3ce7de8b026b7ceaaf31b5659bedcf71b2236121453f09f7da436a4f01292cc2",
+      "output": "bernstein/normalized_curvature_g32_p32_0244_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0245_boxes.jsonl.gz",
+      "sha256": "675ec99286743080799168afbff5daa7f7d859ebea95ddd8ddf316127105e197",
+      "output": "bernstein/normalized_curvature_g32_p32_0245_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0246_boxes.jsonl.gz",
+      "sha256": "24bbc31cf2e756830e1cd12a33ff4862b9972be10ad876318ceb45c2d7064e4a",
+      "output": "bernstein/normalized_curvature_g32_p32_0246_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0247_boxes.jsonl.gz",
+      "sha256": "a75a279510c806daa8ba71560174528863fd755678a41c2fbd7cc804a0e3c958",
+      "output": "bernstein/normalized_curvature_g32_p32_0247_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0248_boxes.jsonl.gz",
+      "sha256": "8dd3a9b3d50114ac7bee311e063942c1cec0b729a2e902c87edcb077c488c92f",
+      "output": "bernstein/normalized_curvature_g32_p32_0248_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0249_boxes.jsonl.gz",
+      "sha256": "43ecea9a2c67ad1e439412b59db4db5c7506727dc6e148d5bf963dfe91acbf4b",
+      "output": "bernstein/normalized_curvature_g32_p32_0249_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0250_boxes.jsonl.gz",
+      "sha256": "8d10c43835dee994d15b7387bc7c5dd55c367ae04c8b6637c8cfd09835b785c3",
+      "output": "bernstein/normalized_curvature_g32_p32_0250_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0251_boxes.jsonl.gz",
+      "sha256": "409fac5d0a80f042d9b4098ed52cc89405855c81a3ffcdf425660acf223582c5",
+      "output": "bernstein/normalized_curvature_g32_p32_0251_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0252_boxes.jsonl.gz",
+      "sha256": "02846c53c79fb202ab1432a926a25885d78196c6934bd4f87ec31963b9e0d65e",
+      "output": "bernstein/normalized_curvature_g32_p32_0252_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0253_boxes.jsonl.gz",
+      "sha256": "ef914f54a3bb75749b50c1b46c2c2b4c3775b5efcc37eded60c2b709fd8064c5",
+      "output": "bernstein/normalized_curvature_g32_p32_0253_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0254_boxes.jsonl.gz",
+      "sha256": "1bcb45ad8fc0c349e16719f2540443d461dad5d97b0f3a95ae0e4454c3ec8e64",
+      "output": "bernstein/normalized_curvature_g32_p32_0254_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/normalized/curvature_g32_p32_0255_boxes.jsonl.gz",
+      "sha256": "f9a5a1ef01aa5690dd2d4f2af5462a2d9de88ee6836319103a1eee26b1746810",
+      "output": "bernstein/normalized_curvature_g32_p32_0255_boxes.jsonl.gz",
+      "boxes": 64,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0000_boxes.jsonl.gz",
+      "sha256": "b875d2172ebba67ddeee3d2a6c35338f387bc4fe0f104a035813fdfb11ed9f97",
+      "output": "bernstein/curvature_curvature_g16_p64_0000_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0001_boxes.jsonl.gz",
+      "sha256": "41d87425658543abe9f6f4150fd16c2fca9bfbf6355320c2da484698057bc52f",
+      "output": "bernstein/curvature_curvature_g16_p64_0001_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0002_boxes.jsonl.gz",
+      "sha256": "10d7fb1872aa8af65480d080cbb79ba5dddf10d5f8d5748c718e73b0e786c623",
+      "output": "bernstein/curvature_curvature_g16_p64_0002_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0003_boxes.jsonl.gz",
+      "sha256": "c5d48a41b79dfa55c4efc6b48e2c37686a200866dc4163bd07f4a12e518e6add",
+      "output": "bernstein/curvature_curvature_g16_p64_0003_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0004_boxes.jsonl.gz",
+      "sha256": "78121c9c8cd9b59b84a9514322cad077bf0e54170a0ca38c38cd5bf8d5f4fd49",
+      "output": "bernstein/curvature_curvature_g16_p64_0004_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0005_boxes.jsonl.gz",
+      "sha256": "8ea0566bd3757b728b4beef16f3f845da766c2ae9f5e8639b07c2af0d1bc6afa",
+      "output": "bernstein/curvature_curvature_g16_p64_0005_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0006_boxes.jsonl.gz",
+      "sha256": "cfbf4008d33de29ac1ec0090783b22fbaad47e384cceaf9b5867163662215902",
+      "output": "bernstein/curvature_curvature_g16_p64_0006_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0007_boxes.jsonl.gz",
+      "sha256": "ba897ac6a09110f475343fcc174979a213d688cce82f1c56351914ff71fed95f",
+      "output": "bernstein/curvature_curvature_g16_p64_0007_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0008_boxes.jsonl.gz",
+      "sha256": "dea14a7f2f33dd78984aab8cc26871ac94b2e3b496f4dbd4a655debf61ec0d12",
+      "output": "bernstein/curvature_curvature_g16_p64_0008_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0009_boxes.jsonl.gz",
+      "sha256": "62d116016bd46b255a25cd28f8720ea45d408a4db138d8bac2938d2afd303f09",
+      "output": "bernstein/curvature_curvature_g16_p64_0009_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0010_boxes.jsonl.gz",
+      "sha256": "a010537d930be1613f676d96278c2b7aab9cbbb9ef314d8ebcb74b58a873d536",
+      "output": "bernstein/curvature_curvature_g16_p64_0010_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0011_boxes.jsonl.gz",
+      "sha256": "d341cc99e42a40b76e4940895c13de7f83cd53f705638316562d25ff1fe0afb0",
+      "output": "bernstein/curvature_curvature_g16_p64_0011_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0012_boxes.jsonl.gz",
+      "sha256": "b39bf19c7f5c71477f37ebaff0c08014bcea1a64b74d07f4163b95a1b27a9bad",
+      "output": "bernstein/curvature_curvature_g16_p64_0012_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0013_boxes.jsonl.gz",
+      "sha256": "20eb2cc0cffd399204ba6581c99e1089f1c1190a7aef59c54da6b0cfadbc18cb",
+      "output": "bernstein/curvature_curvature_g16_p64_0013_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0014_boxes.jsonl.gz",
+      "sha256": "3c1c56e556406ef2e9265434e402177985812ca984201e1b38aacf4e6e34e7a8",
+      "output": "bernstein/curvature_curvature_g16_p64_0014_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0015_boxes.jsonl.gz",
+      "sha256": "fa1b7e7e22716c6c4d5e36fa79997e8ddb0ae96b3515d48305f360ef9431328f",
+      "output": "bernstein/curvature_curvature_g16_p64_0015_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 128,
+      "new_convex": 128
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0076_boxes.jsonl.gz",
+      "sha256": "4117d1466d279c37bcf6bac2ec7d0d57c7c18d02e2ed140242542d26567c0eda",
+      "output": "bernstein/curvature_curvature_g16_p64_0076_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0077_boxes.jsonl.gz",
+      "sha256": "2fc2aae93cb1fdd05bc2ac66be23cc08b8e7004c21d99f117b8f2ea5b7a601e5",
+      "output": "bernstein/curvature_curvature_g16_p64_0077_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0078_boxes.jsonl.gz",
+      "sha256": "e3a1bbf256d1304f3b1f5063ab506830490ef6d8d6be6e5129eaab235698e429",
+      "output": "bernstein/curvature_curvature_g16_p64_0078_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0079_boxes.jsonl.gz",
+      "sha256": "69d63f696e8045827fde0b1e15bd0e970c308eaa626044971c16931713927032",
+      "output": "bernstein/curvature_curvature_g16_p64_0079_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0086_boxes.jsonl.gz",
+      "sha256": "160f26ad0fb1bb82b2a012abd9b88ac882fd257a3861a97e8efd2c3293c87eaa",
+      "output": "bernstein/curvature_curvature_g16_p64_0086_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0087_boxes.jsonl.gz",
+      "sha256": "3f31eaf8ff7f0b77e49920a03c75cb07e09848f09f594fca5e17975e9e61d9f7",
+      "output": "bernstein/curvature_curvature_g16_p64_0087_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0090_boxes.jsonl.gz",
+      "sha256": "bb1ce54a3e1baa8898482492ea2baa923ef1d1a245fc37ddd00098954a7a2e3b",
+      "output": "bernstein/curvature_curvature_g16_p64_0090_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0091_boxes.jsonl.gz",
+      "sha256": "835b701beff048625a09f13a905f053d816235bab24ef5e0fb9deb6d7c5dce31",
+      "output": "bernstein/curvature_curvature_g16_p64_0091_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0094_boxes.jsonl.gz",
+      "sha256": "d90a17cff0b2b200aba8768049544e0053f965ce3686cb5c828494f495cbd099",
+      "output": "bernstein/curvature_curvature_g16_p64_0094_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0095_boxes.jsonl.gz",
+      "sha256": "e2bef27f26c44d8d07166c5e463c9ab486fe25f074555f6332aa41307a52b458",
+      "output": "bernstein/curvature_curvature_g16_p64_0095_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0098_boxes.jsonl.gz",
+      "sha256": "08c7bd652784e4099df3820eb3ed135fc2e189fb120666bed7f84696f2c06e8e",
+      "output": "bernstein/curvature_curvature_g16_p64_0098_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0099_boxes.jsonl.gz",
+      "sha256": "862d56dcb0e90a9ac492e695b221b5eec3ced4f2490763cd42311611141924ce",
+      "output": "bernstein/curvature_curvature_g16_p64_0099_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0104_boxes.jsonl.gz",
+      "sha256": "946b29ed39a7ce1edee1254fb6d546b9835ae9cf9c66962b61a0f40fead6b284",
+      "output": "bernstein/curvature_curvature_g16_p64_0104_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0105_boxes.jsonl.gz",
+      "sha256": "374be44c6c3b19b7df23b60c474344c1eab4d23ce9c3856a7032df4f29b6f9f3",
+      "output": "bernstein/curvature_curvature_g16_p64_0105_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0106_boxes.jsonl.gz",
+      "sha256": "f8ec2d0a44e1290ab24caf9ce0912ab625838a81afe3db36a17c2c2905e1b952",
+      "output": "bernstein/curvature_curvature_g16_p64_0106_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0107_boxes.jsonl.gz",
+      "sha256": "73bc20d33856ea742f54be15b72e5d414dfdbe1256103bf0438495fc5ae7a206",
+      "output": "bernstein/curvature_curvature_g16_p64_0107_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0116_boxes.jsonl.gz",
+      "sha256": "34dfaea7505af53b2dd8ac3a88077bd213bfec1ae82751ff13b6d084ec35acec",
+      "output": "bernstein/curvature_curvature_g16_p64_0116_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0117_boxes.jsonl.gz",
+      "sha256": "3bfbe36808bba2fcfdd17d801110e65d6666f48499097500a48a9a3fd1818a92",
+      "output": "bernstein/curvature_curvature_g16_p64_0117_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0122_boxes.jsonl.gz",
+      "sha256": "493cd9d122ba27ab8164ed99ba7539b29956aeb81c9e7237fb90416ef209bf33",
+      "output": "bernstein/curvature_curvature_g16_p64_0122_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0123_boxes.jsonl.gz",
+      "sha256": "fce0411258dfe44da335f8c269ed41f47a42c127adcf867913eb35f7970e41ea",
+      "output": "bernstein/curvature_curvature_g16_p64_0123_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0128_boxes.jsonl.gz",
+      "sha256": "c924ad02e989d1897cbed5a7de65398d627e8a892e6d4dc1d8bfbe40207979f2",
+      "output": "bernstein/curvature_curvature_g16_p64_0128_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0129_boxes.jsonl.gz",
+      "sha256": "72704b0ebaa6a5ec77c67cc9e3f2de33c5f4c7d775a5fc6ef6b4715080632dd8",
+      "output": "bernstein/curvature_curvature_g16_p64_0129_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0132_boxes.jsonl.gz",
+      "sha256": "d0f5970b5c7d83467869937e5f39e8331d550e70c15e936a6fe9f5176b39676c",
+      "output": "bernstein/curvature_curvature_g16_p64_0132_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0133_boxes.jsonl.gz",
+      "sha256": "0af750b06e5483d0a91ec5e23e7587bd7fd77f47abfe64c09c163e992ebc7b38",
+      "output": "bernstein/curvature_curvature_g16_p64_0133_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0134_boxes.jsonl.gz",
+      "sha256": "65acb67d443e2ed0d4225d7bacb1eb333f97079845d28ad94d8711fb332e0bf6",
+      "output": "bernstein/curvature_curvature_g16_p64_0134_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0135_boxes.jsonl.gz",
+      "sha256": "f3f768aab35d271fe82202699dc281fa21752497cca7d13bb3e850d39f865452",
+      "output": "bernstein/curvature_curvature_g16_p64_0135_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0148_boxes.jsonl.gz",
+      "sha256": "c26ac30e255999c8a7aaa1b850854ad6d58fbc345d58f4e96c6eea672f5a31ba",
+      "output": "bernstein/curvature_curvature_g16_p64_0148_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0149_boxes.jsonl.gz",
+      "sha256": "e96c820da191842969d248e35fdcf30ee0e4f2002464f0511dc770544172b01e",
+      "output": "bernstein/curvature_curvature_g16_p64_0149_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0150_boxes.jsonl.gz",
+      "sha256": "15fc66326f7400cff06d2eedca3e4916df725a1a1922ca9b5f42ab6206015ddb",
+      "output": "bernstein/curvature_curvature_g16_p64_0150_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0151_boxes.jsonl.gz",
+      "sha256": "6e6429b9e73785c440a0742dcbe48eb276aaf7a0e3ec50dc5e5c538185899d1f",
+      "output": "bernstein/curvature_curvature_g16_p64_0151_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0154_boxes.jsonl.gz",
+      "sha256": "f015e5732e134232ed3ba631b8cc23463066e8a25d99850b386cd39a57be93b7",
+      "output": "bernstein/curvature_curvature_g16_p64_0154_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0155_boxes.jsonl.gz",
+      "sha256": "394f5216c2da88318d7a13d1b4f3f2266a4df549d6f869984e2242bade4607fd",
+      "output": "bernstein/curvature_curvature_g16_p64_0155_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0158_boxes.jsonl.gz",
+      "sha256": "0c91578ff613bd52f1954cd00e947396163abfd793a2a4a4a9f78ae261eca225",
+      "output": "bernstein/curvature_curvature_g16_p64_0158_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0159_boxes.jsonl.gz",
+      "sha256": "a804f29788b8eb71d9ac0826af8416622cd3203786ff0127abe90a6ba391d25b",
+      "output": "bernstein/curvature_curvature_g16_p64_0159_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0164_boxes.jsonl.gz",
+      "sha256": "60d3a784a37f8aa30b8e6ac62afefbae7d84f57a58fb9e928cb35a0ea6913c46",
+      "output": "bernstein/curvature_curvature_g16_p64_0164_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0165_boxes.jsonl.gz",
+      "sha256": "a2c07202a678ca570a9780d074293505c1ef0b9dcc316b028ccc6d2d3db77f93",
+      "output": "bernstein/curvature_curvature_g16_p64_0165_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0166_boxes.jsonl.gz",
+      "sha256": "eedf07d026da5a50523d30ccb74de03b79d3d87e0e30f3eb1cbdd000369f802a",
+      "output": "bernstein/curvature_curvature_g16_p64_0166_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0167_boxes.jsonl.gz",
+      "sha256": "3e9b845d13c64d22db357fea73532d4eda5d8f1a573638dce7b143ef1dfe84d5",
+      "output": "bernstein/curvature_curvature_g16_p64_0167_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0168_boxes.jsonl.gz",
+      "sha256": "58152726de402baca218ca5e4da40c194063d5f12d24fcdc5d7eb0cc4a42d466",
+      "output": "bernstein/curvature_curvature_g16_p64_0168_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0169_boxes.jsonl.gz",
+      "sha256": "e5317406cc9a8c164d13609d9c2a1011dcb185270fba84e6560a47d90f8521bb",
+      "output": "bernstein/curvature_curvature_g16_p64_0169_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0170_boxes.jsonl.gz",
+      "sha256": "baf042831c4d3d3a2649df34bb9462424ef27947e5c3a8dd90192391763b0698",
+      "output": "bernstein/curvature_curvature_g16_p64_0170_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0171_boxes.jsonl.gz",
+      "sha256": "5026131d81dd92d93084623ac22e22f6e883e8206a9d5484874d3bb91d324027",
+      "output": "bernstein/curvature_curvature_g16_p64_0171_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0172_boxes.jsonl.gz",
+      "sha256": "fd69668986cc7f2128b8fac4abbf2672ace2831fbbd96288c6582a596816af73",
+      "output": "bernstein/curvature_curvature_g16_p64_0172_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0173_boxes.jsonl.gz",
+      "sha256": "9e7345e45222125189745ef857cfc2c049fc0a1aba1a4ae44f9e96183ae0938b",
+      "output": "bernstein/curvature_curvature_g16_p64_0173_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0174_boxes.jsonl.gz",
+      "sha256": "821ecc4f499fdc16828641041b2f0892fb15349c4bbf93e10c3b46e4e436969c",
+      "output": "bernstein/curvature_curvature_g16_p64_0174_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0175_boxes.jsonl.gz",
+      "sha256": "20032d1c0c5a2b468ef373d33d05d5551808c759aacb6f6994410e047e490b3f",
+      "output": "bernstein/curvature_curvature_g16_p64_0175_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0180_boxes.jsonl.gz",
+      "sha256": "864a410e78d7a5358934a72e88087b158f0466759ff74c0841efba93e30fa0b0",
+      "output": "bernstein/curvature_curvature_g16_p64_0180_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    },
+    {
+      "source": "research/stage15/results/curvature/curvature_g16_p64_0181_boxes.jsonl.gz",
+      "sha256": "f25eed7da458a225e9461ddb9a04d5c03bdf5d8f9a70d5404eda2d031ad33c1e",
+      "output": "bernstein/curvature_curvature_g16_p64_0181_boxes.jsonl.gz",
+      "boxes": 128,
+      "old_convex": 0,
+      "new_convex": 0
+    }
+  ],
+  "boxes": 24576,
+  "old_convex_boxes": 2098,
+  "new_convex_boxes": 2098,
+  "elapsed_seconds": 52.75118492799993
+}

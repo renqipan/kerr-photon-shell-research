@@ -1,0 +1,5 @@
+complete annulus 0 slope boxes 128 seconds 0.4
+complete annulus 16 slope boxes 2176 seconds 4.2
+complete annulus 32 slope boxes 4224 seconds 7.7
+complete annulus 48 slope boxes 6272 seconds 11.3
+annulus completeness passed 8192

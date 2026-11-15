@@ -1,0 +1,6 @@
+independent ordinary MP80 case_000 passed
+independent ordinary MP80 case_001 passed
+independent ordinary MP80 case_006 passed
+independent ordinary MP80 case_089 passed
+independent ordinary MP80 annulus_1.7 passed
+independent ordinary MP80 annulus_2.3 passed
