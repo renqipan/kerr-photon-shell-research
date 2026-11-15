@@ -1,0 +1,9 @@
+root replay bridge 0
+root replay bridge 64
+root replay bridge 128
+root replay bridge 192
+root replay inner 0
+root replay inner 64
+root replay inner 128
+complement passed {'uniform_event_root_boxes': 50960, 'phase_cells': 50176, 'midpoint_roots': 784, 'radial_tiles': 392, 'halo': '1e-6'}
+all stage18 audit sections passed

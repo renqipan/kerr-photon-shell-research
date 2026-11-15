@@ -1,0 +1,21 @@
+{
+  "case": 14,
+  "kernel": "positive_scalar_majorant_v2",
+  "source": "research/stage11/results/main_014_b1024_strips.jsonl.gz",
+  "source_sha256": "b299d0c92aa5d31c3f2ccea7fc363e648e96ec5d22ab418f5a0f442e15011ae6",
+  "counts": {
+    "strips": 2048,
+    "archived_gaps": 329,
+    "finite_C3": 1719
+  },
+  "complete_canonical_C3": false,
+  "complete_canonical_original_functional": false,
+  "original_functional_upper": null,
+  "checked_part_upper": "[8.1078375288523478364996104241295622224448347778e-9 +/- 4.42e-56]",
+  "whole_physical_main_exclusions_reproved": false,
+  "conditional_event_phase": [
+    0,
+    1
+  ],
+  "elapsed_seconds": 0.8873371440004121
+}

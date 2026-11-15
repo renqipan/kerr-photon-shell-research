@@ -1,0 +1,6 @@
+normalized MP80 1e-12 X 0.25 passed
+normalized MP80 1e-12 X 1.0 passed
+normalized MP80 1e-12 X 8.0 passed
+normalized MP80 1e-18 X 0.25 passed
+normalized MP80 1e-18 X 1.0 passed
+normalized MP80 1e-18 X 8.0 passed

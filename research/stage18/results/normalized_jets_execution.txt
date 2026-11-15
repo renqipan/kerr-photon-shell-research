@@ -1,0 +1,1 @@
+{'normalized_jet_bound_exact': 14.862693708389997, 'state_Lipschitz_bound_exact': 6039.806471824646, 'relative_coefficient_error_over_S_exact': 13649.505650520325, 'relative_error_half_S_threshold_exact': 9.5367431640625e-07, 'relative_radial_perturbation_prefactor_exact': 8972105.15879221}

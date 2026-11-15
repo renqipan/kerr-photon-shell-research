@@ -1,0 +1,10 @@
+curvature group 715 chosen 1.1641916963599187e-13 seconds 6.6
+curvature group 714 chosen 1.1375757892783425e-13 seconds 6.7
+curvature group 734 chosen 1.1214752532101434e-13 seconds 6.7
+curvature group 735 chosen 1.1437524979723914e-13 seconds 6.7
+curvature group 740 chosen 1.1244315764423991e-13 seconds 6.8
+curvature group 741 chosen 1.1473006612632726e-13 seconds 6.9
+curvature group 746 chosen 1.1144907615918487e-13 seconds 6.5
+curvature group 747 chosen 1.1349646714007627e-13 seconds 6.7
+curvature group 754 chosen 1.1314335777557765e-13 seconds 6.8
+curvature group 755 chosen 1.149724266391372e-13 seconds 6.4

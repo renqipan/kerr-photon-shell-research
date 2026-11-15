@@ -1,0 +1,16 @@
+{
+  "base_commit": "4eb4ad0c9a04a4aff6d7bd7999c18f7d3cb7e9b5",
+  "stage16_files_unchanged": 665,
+  "stage17_files_unchanged": 1516,
+  "source_sha256": {
+    "research/stage16/results/artifact_manifest.json": "f8d73a9ac1df0390fde4ea69a9a9e2861f3bbbb1413d967124adda929ca37da5",
+    "research/stage17/results/artifact_manifest.json": "59e3f56f54cc20ac375b736e981cefc305c74b805335f650b8a0f4ccce8692aa",
+    "research/stage11/results/main_017_b16384_strips.jsonl.gz": "eac6645fdef79e2c1f71c4265a6d4379d489239531cf836ae60bc09f915bcde7",
+    "research/stage11/results/time_monotonicity_wide_k0.001.json": "1f842b5bb8acfedec85d25924764fecac52fa94294e76405efdb652f8aac2e27",
+    "research/stage6/\u5168\u57df\u663e\u5f0f\u5e38\u6570\u4e0e\u6709\u9650\u53c2\u6570\u8bef\u5dee.md": "6c6397d9022ca8190395ed4e221967dbb21d5b79b31091e22134c483d26c7a1b",
+    "research/stage9/\u6574\u6570\u5355\u9636\u5168\u58f3\u7684\u76f4\u63a5\u5bfc\u6570\u4e0b\u754c.md": "ce31018bac15c1f263d830ed330ac76a58ed84b4d4da83e851f0e97358ef7a69",
+    "research/stage9/results/expanded_areas.csv": "1140b6a0b0ef67eaa740aa709a7ade34b23c9570a67267720fe133bfcfebc485",
+    "research/stage14/results/curvature_validation.json": "32155094df601698191f65ba4f43061ad05efa0310e15cc2868b4999f7efd776",
+    "research/stage16/results/ordinary_validation.json": "c9db73243979074924b9da2f31663eed81453e9c4086e610fbaf3ce6ccdfbc89"
+  }
+}

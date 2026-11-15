@@ -1,0 +1,162 @@
+{
+  "stage": 18,
+  "functionals": {
+    "original_midpoint_deviation_upper": "[3.9451650773630152913167917820824800668025687320e-10 +/- 3.93e-57]",
+    "relative_over_geometry_lower": "[0.024736972108295396301847303050158073747114318111 +/- 3.83e-49]",
+    "reduction_from_stage17_fraction": "[0.19540331224224381578987881672204818217952590512 +/- 2.56e-48]",
+    "complete_phase_convex_prefix_by_sign": {
+      "-1": 2.25,
+      "1": 2.26171875
+    },
+    "complete_phase_weighted_sign_groups": 340,
+    "main_label_domain": [
+      0,
+      24
+    ],
+    "full_shell_original_midpoint": false
+  },
+  "complement": {
+    "bands": {
+      "bridge": {
+        "geometry_lower": "[6.5743775634300179341153604146699632852493196009e-17 +/- 3.04e-64]",
+        "geometry_upper": "[1.0298973256721942059125885483236803304157177853e-16 +/- 2.22e-63]",
+        "average_lower": "[1.6413322255883441857138421870538800350909437278e-18 +/- 4.53e-66]",
+        "average_upper": "[3.0313068290535462699609397452134584096937813265e-18 +/- 2.19e-65]",
+        "cap_error_upper": "[2.6641972362908950797325520442848275633867046679e-17 +/- 1.63e-65]",
+        "midpoint_deviation_upper": "[4.0559776694142639854073621049003226871757274480e-17 +/- 2.17e-64]"
+      },
+      "inner": {
+        "geometry_lower": "[1.2850223594983641243544612965402066362197087705e-21 +/- 1.73e-68]",
+        "geometry_upper": "[1.7210154432668467525538762392165005772884211213e-21 +/- 1.43e-68]",
+        "average_lower": "[2.5612893979523608773357186118856227906725873378e-23 +/- 4.92e-70]",
+        "average_upper": "[4.0765991110414730558874045268402950446632443496e-23 +/- 4.47e-70]",
+        "cap_error_upper": "[3.6655288497252452987474289705970291674346666817e-22 +/- 4.35e-69]",
+        "midpoint_deviation_upper": "[6.5734785612907637092971463817453487699187600860e-22 +/- 1.18e-69]"
+      }
+    },
+    "root_phase_cells": 50176,
+    "midpoint_root_boxes": 784,
+    "common_fold_label_lower": 24,
+    "common_fold_label_upper_exact": [
+      [
+        "1150126279864786637997976407165737278604549635891",
+        -154
+      ],
+      [
+        "114559401",
+        -177
+      ]
+    ],
+    "transported_original_functional_upper": "[1.0398346235384773425577142977577831401653183632e-16 +/- 3.85e-64]",
+    "contiguous_inner_fold_sheet_original_upper": "[3.9451661171976388297941343397967778245857088974e-10 +/- 3.92e-57]",
+    "moving_boundary_area_upper": "[9.2152594359803071837849270485490673465585397608e-28 +/- 2.92e-75]",
+    "full_shell_original_functional": false,
+    "outer_turning_fold_sheet_covered": false
+  },
+  "cap_budget": {
+    "whole_shell_hybrid_cap_budget": true,
+    "whole_shell_original_BV": false,
+    "covered_physical_x_low_exact": [
+      [
+        "1373975256504880045419101012184955527452387780829",
+        -161
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "covered_physical_x_high": "2.3",
+    "declared_main_x_upper_exact": [
+      [
+        "1373975227274847298801042648111258873126727387709",
+        -161
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "covered": {
+      "geometry_lower": "[6.5707402316763262228914481823380806788428932207e-17 +/- 4.22e-64]",
+      "geometry_upper": "[1.0278884146007243633321173831349450893086259769e-16 +/- 4.28e-63]",
+      "average_lower": "[1.6412151821820078185812408280999876413561725672e-18 +/- 1.44e-65]",
+      "average_upper": "[3.0252828551361301122154768609223096548075760914e-18 +/- 2.29e-65]",
+      "cap_error_upper": "[2.6589624911559588336055846839232055304511031855e-17 +/- 2.04e-64]"
+    },
+    "old_complement_geometry_upper": "[2.9966995149205026372723761362859674476145865563e-16 +/- 1.25e-63]",
+    "ledger_remaining_geometry_upper": "[4.3275711977783077754128857232715123399390403286e-17 +/- 4.97e-64]",
+    "positive_subtraction_remaining_upper": "[2.3396254917528700149832313180521593797302972342e-16 +/- 3.91e-63]",
+    "remaining_geometry_upper": "[4.3275711977783077754128857232715123399390403286e-17 +/- 4.97e-64]",
+    "complete_complement_geometry_upper": "[1.4606455343785551408734059554620963233025300098e-16 +/- 8.08e-64]",
+    "complete_complement_cap_discrepancy_upper": "[6.9865336889342666090184704071947178703901435141e-17 +/- 2.94e-64]",
+    "complete_complement_cap_error_improvement_factor": 4.289250790655848,
+    "complete_complement_average_lower": "[1.6412151821820078185812408280999876413561725672e-18 +/- 1.44e-65]",
+    "complete_complement_average_upper": "[8.5353176368043853835425385114642949578016134659e-18 +/- 3.45e-65]",
+    "complete_complement_source_lower": "0",
+    "complete_complement_source_upper": "[7.2890619744478796202400180932869488358709011233e-17 +/- 2.01e-64]",
+    "whole_shell_cap_discrepancy_upper": "[1.0268669314082330919776662305756773720676780983e-10 +/- 4.09e-57]",
+    "whole_shell_source_lower": "[4.2903892615801642241727796968331543708614346788e-10 +/- 2.13e-57]",
+    "whole_shell_source_upper": "[8.1783710303069066534065845005924294115841462834e-10 +/- 4.50e-58]",
+    "whole_shell_geometry_lower": "[1.5948455858265804786384751819098499326556316406e-8 +/- 2.03e-55]",
+    "whole_shell_geometry_upper": "[1.6095650218992966461652203466203461602987195940e-8 +/- 4.14e-55]",
+    "source_fraction_lower": "[0.026655582118189164252009836293542119999953137400 +/- 1.32e-49]",
+    "source_fraction_upper": "[0.051280017971571840125534400360697480993800982059 +/- 1.80e-49]",
+    "removed_ledger_boxes": 215,
+    "scope": "Exact critical benchmark, entire physical single-order shell. A composed main-BV/covered-latitude/geometric-residual bound, not a full-shell inverse-phase BV functional."
+  },
+  "grid": {
+    "cases": 103,
+    "canonical_strip_records": 241664,
+    "finite_C3_strips": 199498,
+    "archived_gaps": 42166,
+    "C3_inconclusive": 0,
+    "complete_canonical_C3_cases": [
+      9,
+      10,
+      11,
+      16,
+      17,
+      18,
+      37,
+      38,
+      39,
+      44,
+      45,
+      46,
+      51,
+      52,
+      53,
+      72,
+      73,
+      74,
+      79,
+      80,
+      81,
+      86,
+      87,
+      88,
+      100,
+      101,
+      102
+    ],
+    "all_103_complete_physical_main_curvature": false,
+    "physical_outside_strip_exclusions_reproved": false,
+    "limitation": "Finite curvature on every archived certified canonical strip. Geometric fallbacks remain explicit original-functional gaps; physical outside-strip exclusions are not inferred from canonical C3 coverage."
+  },
+  "quantitative_asymptotics": {
+    "relative_coefficient_constants": [
+      [
+        "14312544037",
+        -20
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "full_shell_explicit_exponent_certified": false,
+    "full_shell_explicit_amplitude_certified": false,
+    "full_shell_effective_threshold_certified": false
+  }
+}
