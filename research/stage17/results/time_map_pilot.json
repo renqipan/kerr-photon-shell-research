@@ -1,0 +1,101 @@
+{
+  "records": [
+    {
+      "source": "research/stage16/results/curvature/curvature_g8_p64_0192_boxes.jsonl.gz",
+      "index": 0,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/curvature/curvature_g8_p64_0192_boxes.jsonl.gz",
+      "index": 16,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/curvature/curvature_g8_p64_0192_boxes.jsonl.gz",
+      "index": 32,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/curvature/curvature_g8_p64_0192_boxes.jsonl.gz",
+      "index": 48,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/curvature/curvature_g8_p64_0192_boxes.jsonl.gz",
+      "index": 64,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/curvature/curvature_g8_p64_0192_boxes.jsonl.gz",
+      "index": 80,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/curvature/curvature_g8_p64_0192_boxes.jsonl.gz",
+      "index": 96,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/curvature/curvature_g8_p64_0192_boxes.jsonl.gz",
+      "index": 112,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/complement_midpoint/annulus_008_boxes.jsonl.gz",
+      "index": 0,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/complement_midpoint/annulus_008_boxes.jsonl.gz",
+      "index": 16,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/complement_midpoint/annulus_008_boxes.jsonl.gz",
+      "index": 32,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/complement_midpoint/annulus_008_boxes.jsonl.gz",
+      "index": 48,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/complement_midpoint/annulus_008_boxes.jsonl.gz",
+      "index": 64,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/complement_midpoint/annulus_008_boxes.jsonl.gz",
+      "index": 80,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/complement_midpoint/annulus_008_boxes.jsonl.gz",
+      "index": 96,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    },
+    {
+      "source": "research/stage16/results/complement_midpoint/annulus_008_boxes.jsonl.gz",
+      "index": 112,
+      "passed": false,
+      "failure_retained": "Following-scale C3 time not finite and real"
+    }
+  ],
+  "elapsed_seconds": 0.40548553100006757
+}

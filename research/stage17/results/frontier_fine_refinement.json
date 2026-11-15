@@ -1,0 +1,33 @@
+{
+  "label_window": [
+    0.75,
+    1.5
+  ],
+  "specifications": [
+    [
+      238,
+      4,
+      64,
+      8192
+    ],
+    [
+      239,
+      4,
+      64,
+      8192
+    ],
+    [
+      254,
+      4,
+      64,
+      8192
+    ],
+    [
+      255,
+      4,
+      64,
+      8192
+    ]
+  ],
+  "time_map": "stage15 fixed-scale hyperbolic; experimental following-scale map not used"
+}

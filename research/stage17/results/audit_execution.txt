@@ -1,0 +1,33 @@
+inputs passed {'stage16_files_unchanged': 665}
+curvature passed {'complete_new_C3_boxes': 10752, 'individually_convex_boxes': 8369, 'costly_jet_replays': 11}
+Peano passed {'replayed_phase_curvature_boxes': 41472, 'exact_rational_Peano_slabs': 69973, 'complete_sign_groups': 904}
+annulus passed {'replayed_uniform_event_root_boxes': 24960, 'positive_phase_cells': 24576, 'radial_tiles': 192, 'extra_branches_excluded_by': 'stage16 full necessary-N-slab certificate'}
+assembly passed {'complete_main_parents': 512, 'disjoint_selected_covers_checked': True}
+{
+  "inputs": {
+    "stage16_files_unchanged": 665
+  },
+  "curvature": {
+    "complete_new_C3_boxes": 10752,
+    "individually_convex_boxes": 8369,
+    "costly_jet_replays": 11
+  },
+  "Peano": {
+    "replayed_phase_curvature_boxes": 41472,
+    "exact_rational_Peano_slabs": 69973,
+    "complete_sign_groups": 904
+  },
+  "annulus": {
+    "replayed_uniform_event_root_boxes": 24960,
+    "positive_phase_cells": 24576,
+    "radial_tiles": 192,
+    "extra_branches_excluded_by": "stage16 full necessary-N-slab certificate"
+  },
+  "assembly": {
+    "complete_main_parents": 512,
+    "disjoint_selected_covers_checked": true
+  },
+  "all_passed": true,
+  "elapsed_seconds": 159.76069919899965,
+  "scope": "Complete new root/phase covers and rational Peano envelopes; selected costly C3 replay. Analytic Kerr inputs and the stage16 uniform power proof draft are not independently re-proved."
+}

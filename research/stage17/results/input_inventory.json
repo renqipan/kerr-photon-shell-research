@@ -1,0 +1,11 @@
+{
+  "stage16_manifest_sha256": "f8d73a9ac1df0390fde4ea69a9a9e2861f3bbbb1413d967124adda929ca37da5",
+  "stage16_files_checked": 665,
+  "stage16_base_commit": "946250d",
+  "source_sha256": {
+    "research/stage16/results/validation.json": "d7c65497a29db2e144869f5c355d354d8a02572cd5b854dadd42a12f5266199a",
+    "research/stage16/results/annulus_completeness.json": "e49439eda5100171dd30f157d19bf7b4af29da28098ebfb04b5b1c4636693e65",
+    "research/stage16/results/annulus_completeness_boxes.jsonl.gz": "7eca21196c405eef7b496bfabb15831c670461ab3119116f696a12ff2050cda7",
+    "research/stage11/results/main_017_b16384_strips.jsonl.gz": "eac6645fdef79e2c1f71c4265a6d4379d489239531cf836ae60bc09f915bcde7"
+  }
+}
