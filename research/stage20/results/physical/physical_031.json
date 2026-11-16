@@ -1,0 +1,21 @@
+{
+  "case": 31,
+  "canonical_strips": 2048,
+  "outside_leaves": 6144,
+  "excluded_leaves": 6144,
+  "unresolved_leaves": 0,
+  "complete_declared_physical_main_C3": true,
+  "curvature_source": "stage18 certified rectangles plus stage19 complete recovered C3 children",
+  "source_sha256": {
+    "research/stage11/results/main_031_b1024_strips.jsonl.gz": "12f2bc924095765b2f9066c9c196cfb78adb559a9a1af14c759e220a464c7220",
+    "research/stage19/results/gap_case_031_strips.jsonl.gz": "722ba1290edc38c5992ff8601457870bfc531fdab8fb4d6dd67f4d6873a6557a",
+    "research/stage11/results/time_monotonicity_wide_k0.001.json": "1f842b5bb8acfedec85d25924764fecac52fa94294e76405efdb652f8aac2e27"
+  },
+  "maxdepth": 10,
+  "trial_nodes": 8192,
+  "failed_trials_subdivided": {
+    "Strict exterior event comparison inconclusive": 2048
+  },
+  "elapsed_seconds": 50.31929961399874,
+  "scope": "Complete declared main only; physical shell complement and declaration-rounding collars are separate. No monotonicity of N is assumed."
+}

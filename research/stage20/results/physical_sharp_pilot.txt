@@ -1,0 +1,49 @@
+physical atlas 0 strips 1024 leaves 1949
+physical main 0 complete True unresolved 0 seconds 10.5
+physical atlas 18 strips 1024 leaves 3075
+physical main 18 complete True unresolved 0 seconds 20.7
+concurrent.futures.process._RemoteTraceback:
+"""
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 213, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/workspace/kerr-photon-shell-research/research/stage20/physical_atlas.py", line 70, in run
+    if hi<arb('.01'):prove(r,a,b,hi,arb('.01').upper(),'high','high:',0)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/kerr-photon-shell-research/research/stage20/physical_atlas.py", line 50, in prove
+    ok,witness=check(sc,a,b,wa,wb,r['sign'],sense,mono)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/kerr-photon-shell-research/research/stage11/outside_strips.py", line 67, in check
+    x=x_from_fold(scene.k,u,w,scene.angle,scene._outside_guess) if scene.fold else scene.eps*u.exp()
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/kerr-photon-shell-research/research/stage20/physical_atlas.py", line 20, in sharp_inverse
+    center=x.mid();slope=parameter_derivatives(k,x,w,angle)['tx'];assert slope>0
+                                                                         ^^^^^^^
+AssertionError
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/kerr-photon-shell-research/research/stage20/physical_atlas.py", line 84, in <module>
+    with ProcessPoolExecutor(max_workers=a.workers) as pool:list(pool.map(run,[(i,a.depth) for i in a.cases]))
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+AssertionError

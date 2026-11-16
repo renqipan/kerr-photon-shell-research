@@ -1,0 +1,2 @@
+physical atlas 18 strips 1024 leaves 3075
+physical main 18 complete True unresolved 0 seconds 18.0

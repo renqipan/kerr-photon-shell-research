@@ -1,0 +1,37 @@
+{
+  "all_passed": true,
+  "cases": 5,
+  "records": [
+    {
+      "tile": 0,
+      "X": "1.8171875",
+      "positive_integral": "6.031780377144236325574515278293746222092062231083536431",
+      "RF_relative_error": "0.0"
+    },
+    {
+      "tile": 15,
+      "X": "2.3328125",
+      "positive_integral": "6.023467310411432134394528299945141720351240484541322603",
+      "RF_relative_error": "0.0"
+    },
+    {
+      "tile": 31,
+      "X": "2.8828125",
+      "positive_integral": "6.0184952374106283892349868517732139079545506828629116",
+      "RF_relative_error": "0.0"
+    },
+    {
+      "tile": 47,
+      "X": "3.4328125",
+      "positive_integral": "6.015328924613947000785502609532585820699118958601514598",
+      "RF_relative_error": "0.0"
+    },
+    {
+      "tile": 63,
+      "X": "3.9828125",
+      "positive_integral": "6.013117536721064518111093266201039423182465922198567039",
+      "RF_relative_error": "0.0"
+    }
+  ],
+  "scope": "Independent MP80 positive quartic quadrature; the uniform coefficient uses all 64 interval tiles, not these point checks."
+}

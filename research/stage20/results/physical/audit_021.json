@@ -1,0 +1,10 @@
+{
+  "case": 21,
+  "all_replayed": true,
+  "canonical_strips": 2339,
+  "outside_leaves": 6635,
+  "boxes_sha256": "de77fc6aa3e84cad2e8527fea3054ad5a28ae0e6fe79259b10b7229c089d36be",
+  "exact_binary_partitions": true,
+  "full_declared_physical_main_C3": true,
+  "elapsed_seconds": 13.465116963001492
+}
