@@ -1,0 +1,11 @@
+{
+  "all_passed": true,
+  "fresh_functional_evaluations": 1022,
+  "successful_splits": 511,
+  "complete_cells": 28938,
+  "retained_failed_parents": 1,
+  "exact_parent_child_partitions": true,
+  "elapsed_seconds": 111.06745614899955,
+  "final_cells_sha256": "e521b5c088bc2bdd3a22b9f0145f1be0c84b3d04a119d76f7a4f809c5e6c2dd5",
+  "new_cells_sha256": "3bfcb01f9684656b8f450a76ea6d40328b6adbf8eafc8b1378c011bb1b6b40b1"
+}

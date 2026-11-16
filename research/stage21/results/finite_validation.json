@@ -1,0 +1,39 @@
+{
+  "all_passed": true,
+  "cases": 4,
+  "records": [
+    {
+      "case": 3,
+      "n": 7,
+      "chart": "ordinary",
+      "event_value": "6.99999999999999911558930538742391956158722725",
+      "negative_event_slope": "0.64651838620290461946661119994569437524522132",
+      "event_density": "0.000000776530428446266747361024992600129642748280287"
+    },
+    {
+      "case": 3,
+      "n": 7,
+      "chart": "outer",
+      "event_value": "6.99999999999999993316560195562071710358095735",
+      "negative_event_slope": "0.333404302451246126953211315411176555231794965",
+      "event_density": "0.000000000310034400744728782105606177416548415238565806"
+    },
+    {
+      "case": 10,
+      "n": 12,
+      "chart": "ordinary",
+      "event_value": "11.9999999999988125399569573963766742470795112",
+      "negative_event_slope": "0.647088899072002230798454549090549251438772467",
+      "event_density": "0.000000000341635785560186582456849634894020917410671006"
+    },
+    {
+      "case": 10,
+      "n": 12,
+      "chart": "outer",
+      "event_value": "12.0000000000000005602003292866887050670863587",
+      "negative_event_slope": "0.333404336072587265300445350543825711817701823",
+      "event_density": "9.51436690614497217283321760222460455047658506e-17"
+    }
+  ],
+  "scope": "Independent MP80 positive radial quadrature, analytic differentiated integrand and exact ZAMO screen determinant for new finite midpoint boxes."
+}

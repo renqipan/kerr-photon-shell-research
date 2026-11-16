@@ -1,0 +1,18 @@
+finite complement 3 ordinary 0
+finite complement 10 ordinary 0
+finite complement 10 ordinary 16
+finite complement 3 ordinary 16
+finite complement 10 ordinary 32
+finite complement 3 ordinary 32
+finite complement 10 ordinary 48
+finite complement 3 ordinary 48
+finite complement 3 outer 0
+finite complement 10 outer 0
+finite complement 10 outer 16
+finite complement 3 outer 16
+finite complement 10 outer 32
+finite complement 3 outer 32
+finite complement 10 outer 48
+finite complement 3 outer 48
+finite complement case 10 complete True failures 0
+finite complement case 3 complete True failures 0

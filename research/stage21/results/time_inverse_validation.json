@@ -1,0 +1,47 @@
+{
+  "all_passed": true,
+  "cases": 4,
+  "records": [
+    {
+      "kappa": "1e-21",
+      "nu": -1,
+      "n": 15457199,
+      "scaled_order": "1.5457199",
+      "scaled_negative_event_slope": "0.145168513693352102856394309671678271822359806",
+      "inverse_phase_over_b": "-6.88854610795532548043627385837741914734619172",
+      "inverse_label": "-0.73761675874326754504593286614011152058240296",
+      "critical_minus_frozen_time_first": "-0.000000000315233404396392024699963564386549041081615659"
+    },
+    {
+      "kappa": "1e-21",
+      "nu": 1,
+      "n": 15457199,
+      "scaled_order": "1.5457199",
+      "scaled_negative_event_slope": "0.145168513693352102856394309669596134315088401",
+      "inverse_phase_over_b": "-6.88854610795532548043627385847622087684684352",
+      "inverse_label": "-0.90497410052530851540909670564433391350171768",
+      "critical_minus_frozen_time_first": "-0.000000000315233404396366740776933432857242298223607067"
+    },
+    {
+      "kappa": "1e-24",
+      "nu": -1,
+      "n": 154571999,
+      "scaled_order": "1.54571999",
+      "scaled_negative_event_slope": "0.145168513693350171989513890317115951257341721",
+      "inverse_phase_over_b": "-6.88854610795541710406178117020904288007641891",
+      "inverse_label": "-0.737616758743391780823803192739054372724076017",
+      "critical_minus_frozen_time_first": "-0.0000000000315233404396434355142743177254707166540281162"
+    },
+    {
+      "kappa": "1e-24",
+      "nu": 1,
+      "n": 154571999,
+      "scaled_order": "1.54571999",
+      "scaled_negative_event_slope": "0.145168513693350171989513890317115743043590993",
+      "inverse_phase_over_b": "-6.88854610795541710406178117020905276024936898",
+      "inverse_label": "-0.904974100525479889387973409925152536605304275",
+      "critical_minus_frozen_time_first": "-0.0000000000315233404396434102303512875895423784766553757"
+    }
+  ],
+  "scope": "Independent positive radial quadrature and analytic derivative integrands; finite-time first-drift and first inverse slopes. Higher inverse orders follow the recorded implicit Taylor proof."
+}

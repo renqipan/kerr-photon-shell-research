@@ -1,0 +1,5028 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "case": 0,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "584600654932361284201604919558746664157159634493",
+          -161
+        ],
+        [
+          "360710145",
+          -194
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "292300327466180610766446138716418515819301721075",
+          -160
+        ],
+        [
+          "538968067",
+          -191
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_000_b1024_sharp_strips.jsonl.gz": "b4ee85744bd15bc80b04537e9f9f5fb614d64379fa745ba376de196b5441d125",
+        "research/stage19/results/gap_case_000_strips.jsonl.gz": "ea3d4beb85cf4627e44503e3498293c1292c68671a468ba4d618fffc8d623841"
+      }
+    },
+    {
+      "case": 1,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "584600654932361284201604919558746664157159634493",
+          -161
+        ],
+        [
+          "360710145",
+          -194
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "292300327466180610766446138716418515819301721075",
+          -160
+        ],
+        [
+          "538968067",
+          -191
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_001_b1024_sharp_strips.jsonl.gz": "971ef8588bd2e800977e899f84ec9fe35846a105d0a770df4c9137480088fa07",
+        "research/stage19/results/gap_case_001_strips.jsonl.gz": "6859bb1d5e8057df8d5fa2da8d0d339b022d44ab9e1521c0cda2ed0fb4827750"
+      }
+    },
+    {
+      "case": 2,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_002_b1024_sharp_strips.jsonl.gz": "4af2dca35f737900d44eb5084a5264e783c0d414216ccbd3242a5073cd4a34e3",
+        "research/stage19/results/gap_case_002_strips.jsonl.gz": "05f9c61edde5708ca61fce8e06a9a05a6d3d48273e2748b27c440689f0ec586a"
+      }
+    },
+    {
+      "case": 3,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_003_b1024_sharp_strips.jsonl.gz": "ac4f65f4cbd1a97c320d670bc32a0e0309f194bb3c75b91c5f137e46a2e89ebd",
+        "research/stage19/results/gap_case_003_strips.jsonl.gz": "bebf436cb1d6243c5a1da85cf71d6df189091111f9f9153613e2cf077b582a3d"
+      }
+    },
+    {
+      "case": 4,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_004_b1024_sharp_strips.jsonl.gz": "29d5547ac2d66cc23bcd22482fe472458d1e94caf2f74c6872ef8ff0e170dd39",
+        "research/stage19/results/gap_case_004_strips.jsonl.gz": "06201a8d9526ea7c919becd227b9453b2dabd8504e421845e4cbfb3f95c6c8a3"
+      }
+    },
+    {
+      "case": 5,
+      "observer": "50",
+      "declared_low_exact": [
+        [
+          "66885423858739300619623145301386812230015340787",
+          -157
+        ],
+        [
+          "284164097",
+          -191
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "267541695434957177184036975468421271148883256123",
+          -159
+        ],
+        [
+          "538968067",
+          -190
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_005_b1024_sharp_strips.jsonl.gz": "183b79343615292d3b05fdf29b66595fe9beaba8134753965981673d87e44ceb",
+        "research/stage19/results/gap_case_005_strips.jsonl.gz": "8a52124c62361316ff31b97a0c931ee1d6b6785c68671f2032d4b7ad090bead8"
+      }
+    },
+    {
+      "case": 6,
+      "observer": "60",
+      "declared_low_exact": [
+        [
+          "584600654932361284201604919558746664157159634493",
+          -161
+        ],
+        [
+          "360710145",
+          -194
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "292300327466180610766446138716418515819301721075",
+          -160
+        ],
+        [
+          "538968067",
+          -191
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_006_b1024_sharp_strips.jsonl.gz": "da0f4650580c5c3cd28f0f3522b8036a03a82c24192c0962a50163a2b143f243",
+        "research/stage19/results/gap_case_006_strips.jsonl.gz": "5463b0be7119c805125e7f377e09c185bcc903754ee6554377cbac7cd10197cb"
+      }
+    },
+    {
+      "case": 7,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "584600654932361284201604919558746664157159634493",
+          -161
+        ],
+        [
+          "360710145",
+          -194
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "292300327466180610766446138716418515819301721075",
+          -160
+        ],
+        [
+          "538968067",
+          -191
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_007_b1024_sharp_strips.jsonl.gz": "8eb4fc61d5ffc9474225476b0125dd1ae0df9c1301ac239f8fe1fde5b206e770",
+        "research/stage19/results/gap_case_007_strips.jsonl.gz": "ce5ff259863b13afa6753e409fe649406418c14dd83848a4a514b39b82f24a6a"
+      }
+    },
+    {
+      "case": 8,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "584600654932361284201604919558746664157159634493",
+          -161
+        ],
+        [
+          "360710145",
+          -194
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "292300327466180610766446138716418515819301721075",
+          -160
+        ],
+        [
+          "538968067",
+          -191
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_008_b1024_sharp_strips.jsonl.gz": "c45b937de9931a267ecb62fb533a297961df83080a7803ceb37ae5e1b8929409",
+        "research/stage19/results/gap_case_008_strips.jsonl.gz": "58d388b166a7148fea1aa913dadc07f8d20f06a41671218223c947c585b207d6"
+      }
+    },
+    {
+      "case": 9,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_009_b1024_strips.jsonl.gz": "19e8b96ba1a181124c048cf1d74707c0e609554c07c0d039e3e0094f0a26a481"
+      }
+    },
+    {
+      "case": 10,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_010_b1024_strips.jsonl.gz": "f84b02c07f401bbaa7b155be588f5dd873d08dc589f33d25cee7cb1e0c24c9a9"
+      }
+    },
+    {
+      "case": 11,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_011_b1024_strips.jsonl.gz": "50dcfd3be13657394859c5f7629ac04a578f8a61159197a026347573eec10fbd"
+      }
+    },
+    {
+      "case": 12,
+      "observer": "50",
+      "declared_low_exact": [
+        [
+          "66885423858739300619623145301386812230015340787",
+          -157
+        ],
+        [
+          "284164097",
+          -191
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "267541695434957177184036975468421271148883256123",
+          -159
+        ],
+        [
+          "538968067",
+          -190
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_012_b1024_strips.jsonl.gz": "4a153af9b9771da325f56223104f264d373e59e9d214fa6f963d5350d16a848f",
+        "research/stage19/results/gap_case_012_strips.jsonl.gz": "4441a3265065def8951f50b004bd2507b3a53d6975c6b9303de732019971f112"
+      }
+    },
+    {
+      "case": 13,
+      "observer": "60",
+      "declared_low_exact": [
+        [
+          "584600654932361284201604919558746664157159634493",
+          -161
+        ],
+        [
+          "360710145",
+          -194
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "292300327466180610766446138716418515819301721075",
+          -160
+        ],
+        [
+          "538968067",
+          -191
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_013_b1024_strips.jsonl.gz": "8f8c5eb2dd7a8f437725644e1b72e3bfa007b754d5df865e9a4535a4486c05c9",
+        "research/stage19/results/gap_case_013_strips.jsonl.gz": "91939493dd0286bebc2777d5b956ecc502b963f4f5af29398e095e29a1257849"
+      }
+    },
+    {
+      "case": 14,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "584600654932361284201604919558746664157159634493",
+          -161
+        ],
+        [
+          "360710145",
+          -194
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "292300327466180610766446138716418515819301721075",
+          -160
+        ],
+        [
+          "538968067",
+          -191
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_014_b1024_strips.jsonl.gz": "b299d0c92aa5d31c3f2ccea7fc363e648e96ec5d22ab418f5a0f442e15011ae6",
+        "research/stage19/results/gap_case_014_strips.jsonl.gz": "ff1cd54e0ae72fcb594bdc684ee9bf1680d221f06d3d813b0e6de28178dcbe56"
+      }
+    },
+    {
+      "case": 15,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "584600654932361284201604919558746664157159634493",
+          -161
+        ],
+        [
+          "360710145",
+          -194
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "292300327466180610766446138716418515819301721075",
+          -160
+        ],
+        [
+          "538968067",
+          -191
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_015_b1024_strips.jsonl.gz": "d5a994aa94afccc551c778a183a917546d6f2b3eb5ae26695f2c97c1ef1cdf79",
+        "research/stage19/results/gap_case_015_strips.jsonl.gz": "de6209ee8f826ff0c3196612d4ee3c692f2fee454a33f98ef93a8821c1a2a722"
+      }
+    },
+    {
+      "case": 16,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_016_b1024_strips.jsonl.gz": "48eacd25548c2ee5a2c8b5c50d3c9df15f8a56d558901508f1618e1f94ec435c"
+      }
+    },
+    {
+      "case": 17,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_017_b16384_strips.jsonl.gz": "eac6645fdef79e2c1f71c4265a6d4379d489239531cf836ae60bc09f915bcde7"
+      }
+    },
+    {
+      "case": 18,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_018_b1024_strips.jsonl.gz": "3ba4fdbfe8a819d802077bf96bfd711765437049d7ea80c90a7a466ee99651e2"
+      }
+    },
+    {
+      "case": 19,
+      "observer": "50",
+      "declared_low_exact": [
+        [
+          "66885423858739300619623145301386812230015340787",
+          -157
+        ],
+        [
+          "284164097",
+          -191
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "267541695434957177184036975468421271148883256123",
+          -159
+        ],
+        [
+          "538968067",
+          -190
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_019_b1024_strips.jsonl.gz": "7a6d5690d51204e65a2ff6df7e3c5173692f8f74a4b8c5853af468a51e83f38c",
+        "research/stage19/results/gap_case_019_strips.jsonl.gz": "49086daa80a340da1208fec41a28a68e8c031cd428cfb513757e56759fdfada0"
+      }
+    },
+    {
+      "case": 20,
+      "observer": "60",
+      "declared_low_exact": [
+        [
+          "584600654932361284201604919558746664157159634493",
+          -161
+        ],
+        [
+          "360710145",
+          -194
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "292300327466180610766446138716418515819301721075",
+          -160
+        ],
+        [
+          "538968067",
+          -191
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_020_b1024_strips.jsonl.gz": "7fb83383e77c079226010edd642e836f9f3c6c552fa31a94dfb81955794bab04",
+        "research/stage19/results/gap_case_020_strips.jsonl.gz": "46ece106dc58fc4715a0066318d6bcdbd2c25a7cfa7703ae85e721204149461e"
+      }
+    },
+    {
+      "case": 21,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "584600654932361284201604919558746664157159634493",
+          -161
+        ],
+        [
+          "360710145",
+          -194
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "292300327466180610766446138716418515819301721075",
+          -160
+        ],
+        [
+          "538968067",
+          -191
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_021_b1024_strips.jsonl.gz": "89bee4f465b563290d9002c2279c3032fa149c048845a918a1de9160c1358c71",
+        "research/stage19/results/gap_case_021_strips.jsonl.gz": "57f5a227cd6a0c6b691f2027ffafd0a8a54bb6471b388e467d4f2b82f2ad9762"
+      }
+    },
+    {
+      "case": 22,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "584600654932361284201604919558746664157159634493",
+          -161
+        ],
+        [
+          "360710145",
+          -194
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "292300327466180610766446138716418515819301721075",
+          -160
+        ],
+        [
+          "538968067",
+          -191
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_022_b1024_strips.jsonl.gz": "fcc2acdab9db68bd83db08e7c55c1c1d59d0ab7c523b3f91d09993545f5bbc65",
+        "research/stage19/results/gap_case_022_strips.jsonl.gz": "c6a02572ce3a9e183b4820604436d84731871cb9f579a154bdd6385d8f2001c7"
+      }
+    },
+    {
+      "case": 23,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_023_b1024_strips.jsonl.gz": "3ad3c3d8c852e4fed891f63234a5ef66b663cf6bd3beca3a2493fe4a67e756ca",
+        "research/stage19/results/gap_case_023_strips.jsonl.gz": "0beaa8a319dc0afcad7291ba92fd4762fb874609c31414011dc6e2e1d7acd855"
+      }
+    },
+    {
+      "case": 24,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_024_b1024_strips.jsonl.gz": "86befb7449471c0ef5933da779bc1b0e60fee1cc5cea480eeba4941ed62e7426",
+        "research/stage19/results/gap_case_024_strips.jsonl.gz": "98d2029ec442fd9ae556100b10f73d0acb32514a28ff04bafa887583b85090dd"
+      }
+    },
+    {
+      "case": 25,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_025_b1024_strips.jsonl.gz": "ac6f7bc5ef5635b2bf634db9fdc2807873f705eab7b4097cbe436ffb61a49622",
+        "research/stage19/results/gap_case_025_strips.jsonl.gz": "c4eaa1952be8acc1de63f229617e4a862ae3766a06f650c885c6473bce0e01da"
+      }
+    },
+    {
+      "case": 26,
+      "observer": "50",
+      "declared_low_exact": [
+        [
+          "66885423858739300619623145301386812230015340787",
+          -157
+        ],
+        [
+          "284164097",
+          -191
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "267541695434957177184036975468421271148883256123",
+          -159
+        ],
+        [
+          "538968067",
+          -190
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_026_b1024_strips.jsonl.gz": "5af629308f3e7e6a4a832d86344e5814a5a1a31aef24462904fc46f51dc1f8de",
+        "research/stage19/results/gap_case_026_strips.jsonl.gz": "c4013cd5792d792155987e601dcba5eae93bf4740bf532254259414b3963998f"
+      }
+    },
+    {
+      "case": 27,
+      "observer": "60",
+      "declared_low_exact": [
+        [
+          "584600654932361284201604919558746664157159634493",
+          -161
+        ],
+        [
+          "360710145",
+          -194
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "292300327466180610766446138716418515819301721075",
+          -160
+        ],
+        [
+          "538968067",
+          -191
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_027_b1024_strips.jsonl.gz": "cc634ecde7bb7fb98901b135e8f79b8fcebafe88ff6f6af15ceb88417ce880e4",
+        "research/stage19/results/gap_case_027_strips.jsonl.gz": "dbba9236ad8752c863ed91ab8e50f75074ae3f3a2c14d67151856e4c61bb0b4d"
+      }
+    },
+    {
+      "case": 28,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "584600654932361284201604919558746664157159634493",
+          -161
+        ],
+        [
+          "360710145",
+          -194
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "292300327466180610766446138716418515819301721075",
+          -160
+        ],
+        [
+          "538968067",
+          -191
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_028_b1024_strips.jsonl.gz": "dfbf24dbd1ab0440e4b8dcff27db0ca09704cc6f9c42faacb32e8f5dcdc6eb7c",
+        "research/stage19/results/gap_case_028_strips.jsonl.gz": "6dbad77a429712bbafdcc7e6a1029d3ec528aceec6cbeced5cdf57a889f661cc"
+      }
+    },
+    {
+      "case": 29,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "584600654932361284201604919558746664157159634493",
+          -161
+        ],
+        [
+          "360710145",
+          -194
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "292300327466180610766446138716418515819301721075",
+          -160
+        ],
+        [
+          "538968067",
+          -191
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_029_b1024_strips.jsonl.gz": "42a0dc05ccf8bb2427ec53012d141b24acc1b0f43e5fbb345042961576ff9566",
+        "research/stage19/results/gap_case_029_strips.jsonl.gz": "4940f611adf4ad6389d066d422579f39a9ca933abd8ea868a6fca2351fb4943a"
+      }
+    },
+    {
+      "case": 30,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_030_b1024_strips.jsonl.gz": "fff69141f2a645d4a52ec8742ca77b39e9bf5525d87f13e6166958027e1384a2",
+        "research/stage19/results/gap_case_030_strips.jsonl.gz": "ea3d7dad5b08331f9342e7498b405313ab8aeb9215e5fe4a3259dc4ff1ddc7d3"
+      }
+    },
+    {
+      "case": 31,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_031_b1024_strips.jsonl.gz": "12f2bc924095765b2f9066c9c196cfb78adb559a9a1af14c759e220a464c7220",
+        "research/stage19/results/gap_case_031_strips.jsonl.gz": "722ba1290edc38c5992ff8601457870bfc531fdab8fb4d6dd67f4d6873a6557a"
+      }
+    },
+    {
+      "case": 32,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_032_b1024_strips.jsonl.gz": "045b2c2b8148e8ceb7079e85f5dcf7584a193b804bf372ea5b48e43488c07f01",
+        "research/stage19/results/gap_case_032_strips.jsonl.gz": "b41d47c652d39811e6992c48dcbe13c665aee38c87bdb6ad5c76d4210b52a71f"
+      }
+    },
+    {
+      "case": 33,
+      "observer": "50",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_033_b1024_strips.jsonl.gz": "463e53654e4934453e49366078fb260e6d23810e2960007883684409f11824ae",
+        "research/stage19/results/gap_case_033_strips.jsonl.gz": "e4e27a1ce70b2c2b1f47b63a5418de4a53d9dcda76913bc5e9ff2d98356c8e40"
+      }
+    },
+    {
+      "case": 34,
+      "observer": "60",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_034_b1024_strips.jsonl.gz": "1c640990ff99856fd818353cd01bd3946203fcfc09783ca686939b9d3f19d435",
+        "research/stage19/results/gap_case_034_strips.jsonl.gz": "1a373d953161d80010df143a97f9c27801711e6a6275573e75069358743fc4dd"
+      }
+    },
+    {
+      "case": 35,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_035_b1024_strips.jsonl.gz": "fa560654ce4c1be1f12ff72bb744106f181ce26d571ee6134131ca220c903b11",
+        "research/stage19/results/gap_case_035_strips.jsonl.gz": "5776f8ec374c1a76cfac0a9f7fd02d14642bd6738e2a8052b4d65c20aad1348c"
+      }
+    },
+    {
+      "case": 36,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_036_b1024_strips.jsonl.gz": "d01ac4efc36b5d7aaa5100b225b5855a3f2b548c682d0dc266fd8313bf526b0b",
+        "research/stage19/results/gap_case_036_strips.jsonl.gz": "79fe2b577d077059de06f130a90831ee53a504fd7d192798a37f4717fdc5e383"
+      }
+    },
+    {
+      "case": 37,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_037_b1024_strips.jsonl.gz": "e51326648829c9825ac730a4e4175ca5929e1b65603151dc5eb3dbacc0d66877"
+      }
+    },
+    {
+      "case": 38,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_038_b1024_strips.jsonl.gz": "9ff51330c0a8cc80ea375697a3ca3536a37b7a6cd4b58e5a3c589c8448cd8181"
+      }
+    },
+    {
+      "case": 39,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_039_b1024_strips.jsonl.gz": "61320fb663b590ff961032c878718468d09bfe61d55222caa6fcedc6bcd7a27a"
+      }
+    },
+    {
+      "case": 40,
+      "observer": "50",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_040_b1024_strips.jsonl.gz": "e5fa2e2ef8647d0bfe30a2889cfd11b38f175f6d43feef13d519496c3e296ce6",
+        "research/stage19/results/gap_case_040_strips.jsonl.gz": "0d8682c1277648ec51e9ab9e62905f9ce86b062a11ee9663496595bd11eca795"
+      }
+    },
+    {
+      "case": 41,
+      "observer": "60",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_041_b1024_strips.jsonl.gz": "72d5a4d23c5d989dae3bc3445e8f9aeaeed663200e1665d0d3f8cfa978497a03",
+        "research/stage19/results/gap_case_041_strips.jsonl.gz": "39465e64af0f55da0afd058bf530c4ee74b2fb7e2108990420c0e86089564fe3"
+      }
+    },
+    {
+      "case": 42,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_042_b1024_strips.jsonl.gz": "7ef30ea495770efa003d45a5ee2c490244c2ee9c0fe810da4a133497e6267a25",
+        "research/stage19/results/gap_case_042_strips.jsonl.gz": "4df91c7ce3607964508bb673fd4e9207d28e493e8d19f7618801d2547c715ffa"
+      }
+    },
+    {
+      "case": 43,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_043_b1024_strips.jsonl.gz": "33d776276c4569882abbdbef570fdc6d58739805684d3051046ad92a12e58ceb",
+        "research/stage19/results/gap_case_043_strips.jsonl.gz": "662a78861edbf74b450b6aa59ba1a038ed5bbc4509b752dc5d3d5065924bb4f2"
+      }
+    },
+    {
+      "case": 44,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_044_b1024_strips.jsonl.gz": "fe4cbbd32c5d1646d6b97968e73fa72f036c91314ecef762166d5e70e43f87c2"
+      }
+    },
+    {
+      "case": 45,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_045_b1024_strips.jsonl.gz": "76af69d49fe59c9c320e028b0f00b54a63720737c83a3a45c81bc790fe4fcf4e"
+      }
+    },
+    {
+      "case": 46,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_046_b1024_strips.jsonl.gz": "fe814dff6e4b3c98170179b2b7f38fac1a9cbbb20fcf5f43f8e0fb740e526067"
+      }
+    },
+    {
+      "case": 47,
+      "observer": "50",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_047_b1024_strips.jsonl.gz": "91cd1b29a9494a8eacfcc2abb3d1d9283cf4b3401d89b87662e44555d4d68198",
+        "research/stage19/results/gap_case_047_strips.jsonl.gz": "872b37715a6af270523fa6d4626fcf82083fffa62323276635ec87aa437cda2d"
+      }
+    },
+    {
+      "case": 48,
+      "observer": "60",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_048_b1024_strips.jsonl.gz": "1332a873c915ecaeb994dda375ae44a4e8627ad935ee420c2773ee1c7dcc4249",
+        "research/stage19/results/gap_case_048_strips.jsonl.gz": "54ac833f05ace5961fe41bac05a29e196a72ee7c98147053b41ae65af4175f26"
+      }
+    },
+    {
+      "case": 49,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_049_b1024_strips.jsonl.gz": "81a2928f8225a49d10d20501f18043ab89d838a58a3698895798c8a055e9f752",
+        "research/stage19/results/gap_case_049_strips.jsonl.gz": "9df21e7db0f020e3aa263e56ffc239993c8e51f4bf5a3cd4f5f9d00578eb01f7"
+      }
+    },
+    {
+      "case": 50,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_050_b1024_strips.jsonl.gz": "1d03bb48c0e852bc8ece93cff503bdaf4b25ceba196dad1f148be199d3d76a4a",
+        "research/stage19/results/gap_case_050_strips.jsonl.gz": "334ac2161e2fdebf30b51bd6ee8c76d0412da2ac2b2633a9f0a6e2d7131d76f9"
+      }
+    },
+    {
+      "case": 51,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_051_b1024_strips.jsonl.gz": "cc9b2a2eabe3edfd7f56ac60a9c817609b0d598741f65912210719778a4eb5dc"
+      }
+    },
+    {
+      "case": 52,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_052_b1024_strips.jsonl.gz": "a58dd05cd434232e7d44d45330b39deaed0ebbf52ebf6007e1f19ffeaa3793d6"
+      }
+    },
+    {
+      "case": 53,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_053_b1024_strips.jsonl.gz": "d34bedd6df255d7ed327dc307367baf2a214d9014ad7b48f076b6cf7cb4b9d6b"
+      }
+    },
+    {
+      "case": 54,
+      "observer": "50",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_054_b1024_strips.jsonl.gz": "2025037e89ccc81f5c6f616c11e0202645fc9677927a6d03171918f073458641",
+        "research/stage19/results/gap_case_054_strips.jsonl.gz": "d2432b43155099f8747c951ce7810b070da1b83d4413651623f4b505a74567af"
+      }
+    },
+    {
+      "case": 55,
+      "observer": "60",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_055_b1024_strips.jsonl.gz": "bafe90715b61f2025772a0f28fd8eea22d45ada7e17b2fb6e0aa4d0198f6f301",
+        "research/stage19/results/gap_case_055_strips.jsonl.gz": "023735e2e2b835f4ca4974c882ffba486230909e405d4c4e70b8e5c77d2a4da2"
+      }
+    },
+    {
+      "case": 56,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_056_b1024_strips.jsonl.gz": "8b16354273c969abc75ae71b4d790c9dfd1fa370a1dcf24fa23d1e2e9b74c0a4",
+        "research/stage19/results/gap_case_056_strips.jsonl.gz": "ffa04161ccc118b9204544cd1c54a47c5c486988d3042f6800591c43b57c706d"
+      }
+    },
+    {
+      "case": 57,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_057_b1024_strips.jsonl.gz": "3054d8693abfe244acc27c04b8e28c0584aa5fcd81ca1b1ce37fa4c8d5c2448c",
+        "research/stage19/results/gap_case_057_strips.jsonl.gz": "828e55a3b257c95262b1c3c235d34672d2d96f2d2883a76f1ba578a18d17fd2b"
+      }
+    },
+    {
+      "case": 58,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_058_b1024_strips.jsonl.gz": "4104b2b1a47f21ab04d6cddcade8becb23ae1501a232f28e0cde331d116f60e9",
+        "research/stage19/results/gap_case_058_strips.jsonl.gz": "cc5d227e0bf0d0974d39dd13fdd69943e2e3df9f3036be60a1be2ad66ebeec59"
+      }
+    },
+    {
+      "case": 59,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_059_b1024_strips.jsonl.gz": "1f517f7ef570c92003d84c4c29d60a0140d3b5044179188fbc3b9cadb8df3122",
+        "research/stage19/results/gap_case_059_strips.jsonl.gz": "717f6c220e22f05165226f8064b0548b6b80ddac0b96e52deb9e4abe4c1ff7ae"
+      }
+    },
+    {
+      "case": 60,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_060_b1024_strips.jsonl.gz": "2b2a04cfa24b4c241430c41bd3f093d0970ad6b986d2756ff78122d545b5f780",
+        "research/stage19/results/gap_case_060_strips.jsonl.gz": "72a78907f292ba9f2316e870bfa1949cfff33abaa7453dc224ac6aca1f36094a"
+      }
+    },
+    {
+      "case": 61,
+      "observer": "50",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_061_b1024_strips.jsonl.gz": "6eaf2ae37f86366994841435a5b02cd1d94e02031cdc04ade3046a439877c313",
+        "research/stage19/results/gap_case_061_strips.jsonl.gz": "9dbc77a5b93c49152e85e51c76d25b37786770ec3cdf03913cf7fa2374f5a9af"
+      }
+    },
+    {
+      "case": 62,
+      "observer": "60",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_062_b1024_strips.jsonl.gz": "cb8c826560f64286636370c7bbb25179171dc47e82d10fcfac92e773d64f0668",
+        "research/stage19/results/gap_case_062_strips.jsonl.gz": "4effb22e086107c8b6f77b4992943609887f9839990089b169969ebd50f1912d"
+      }
+    },
+    {
+      "case": 63,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_063_b1024_strips.jsonl.gz": "deb04adb7e25b7eabc9e6b3e8ae584a9642f8871de752e5f23a13864f9e7b357",
+        "research/stage19/results/gap_case_063_strips.jsonl.gz": "ed3e608f68c31d2fa8958e8c7ff68862f9663b53967b72d900519550827b63f1"
+      }
+    },
+    {
+      "case": 64,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_064_b1024_strips.jsonl.gz": "1d9871ba5b61bdf2a8ff085edb3759f4ae4b5b8ec5c8068d112f1e73d7cf8f25",
+        "research/stage19/results/gap_case_064_strips.jsonl.gz": "1732ab56aa14671e9e4bcef9338899e2f6d2e106f3c77e7f235c603efed107d1"
+      }
+    },
+    {
+      "case": 65,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_065_b1024_strips.jsonl.gz": "b2749ba25602f54a5646f8e9316d5cbca944311bdbcb117257c76e4c38a9acef",
+        "research/stage19/results/gap_case_065_strips.jsonl.gz": "a24c81b23e96c5a892d8b25c1ec986ef589a20da2055bbea119ab9e0612aeccf"
+      }
+    },
+    {
+      "case": 66,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_066_b1024_strips.jsonl.gz": "bb3ec274daf7289ee71bc4c2645d9c13e7b38d71da331fdf5011140e56fe0265",
+        "research/stage19/results/gap_case_066_strips.jsonl.gz": "00005b690dda25481fc2fe02ec61faa4edf2e52ebd0b313013c0f5eab0b70ed6"
+      }
+    },
+    {
+      "case": 67,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_067_b1024_strips.jsonl.gz": "2c87b8ce5ff5d245ee9687245add1f14bcb9f8b1c67efd0ecd068ac187360849",
+        "research/stage19/results/gap_case_067_strips.jsonl.gz": "e8144cf1c96ed72ddf8b07be94bdf2f3bb9fde84e639bcd3b2d264488ff10fbb"
+      }
+    },
+    {
+      "case": 68,
+      "observer": "50",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_068_b1024_strips.jsonl.gz": "0cbac53fadd3d3599357f76613e9e84e52d9687261544b4ae7ea2858fa035f54",
+        "research/stage19/results/gap_case_068_strips.jsonl.gz": "719121a9d37c0a2792ab0dfc281ecae77f5129a57c66130d35010d44c5993d56"
+      }
+    },
+    {
+      "case": 69,
+      "observer": "60",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_069_b1024_strips.jsonl.gz": "252a1a03bd39992ee0cc9500b8d3fe313c8e2597fcbe34f47e6a97c4c43abe93",
+        "research/stage19/results/gap_case_069_strips.jsonl.gz": "0bdce2d331eb170c9eceb0504abd3a84a36f20eeffbb258d1c8a414697139b76"
+      }
+    },
+    {
+      "case": 70,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_070_b1024_strips.jsonl.gz": "2374e4b0074774e59a871d1018f70ce80833ba7bc2f04232e37d2478a0f537d4",
+        "research/stage19/results/gap_case_070_strips.jsonl.gz": "d880b8cd1059103f04b7d3e7e5d7abf89a7af04ba2be8dbddd764f490af5b3ea"
+      }
+    },
+    {
+      "case": 71,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_071_b1024_strips.jsonl.gz": "6377ab82784419a3dd26ee2198b3cf3268f3f9174ef317161b235c866fe2c030",
+        "research/stage19/results/gap_case_071_strips.jsonl.gz": "1d7d2178ccc992c6635a4df40ac19c106e3c6fd3fff37efc37f5255d5ae14ace"
+      }
+    },
+    {
+      "case": 72,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_072_b1024_strips.jsonl.gz": "2ba5b138e3d4c83765120f2c2004587e0d7937e92da08d147966ceb1f96c0de7"
+      }
+    },
+    {
+      "case": 73,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_073_b1024_strips.jsonl.gz": "ff2ab410023b1b9d2429104e3a99bec3e9c43549e7fd6243d6605cd4fa95f707"
+      }
+    },
+    {
+      "case": 74,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_074_b1024_strips.jsonl.gz": "3cf5430c1c6431682ef85d1af8a24d7be83739a1965c93b8e619c5c979fbcb22"
+      }
+    },
+    {
+      "case": 75,
+      "observer": "50",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_075_b1024_strips.jsonl.gz": "de54c34513af4723594a0f2b3f24cf262aba101e2d7e882d27125bd63fc37b0b",
+        "research/stage19/results/gap_case_075_strips.jsonl.gz": "a28176fcffeb8c0d8f54e124cfa50c23cb4d874ecee93c422f84e2a9dec558b1"
+      }
+    },
+    {
+      "case": 76,
+      "observer": "60",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_076_b1024_strips.jsonl.gz": "1e91075633e925dd5165aa805f30405578dbf660d55e730577f26088e5c19532",
+        "research/stage19/results/gap_case_076_strips.jsonl.gz": "bc1d5971ccc59bfda1281e4c71576d46957552818a41dc376b36cab043dfb45f"
+      }
+    },
+    {
+      "case": 77,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_077_b1024_strips.jsonl.gz": "95d0908e5d5e523437f90e59a3d3cd3977e05d9931149cd70bb010572cda0568",
+        "research/stage19/results/gap_case_077_strips.jsonl.gz": "1d2db492b3a82dc2769a58f7bbb54b7d93238683c19e21b813b4bd8549f2b6b0"
+      }
+    },
+    {
+      "case": 78,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_078_b1024_strips.jsonl.gz": "18ec9ae2ab9765cba7f38ccbc9d20a29b4d195a2269fe4ee5701be7732e32253",
+        "research/stage19/results/gap_case_078_strips.jsonl.gz": "9f8f4ddcee20fd4eeafb27688d24a6130b0a16aaa406c4bcedd7caf8b237d238"
+      }
+    },
+    {
+      "case": 79,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_079_b1024_strips.jsonl.gz": "d7ecf4cb73b0f9a6a722b518cd999a7b6d121341ca2508b34bfb9f5c1c237c37"
+      }
+    },
+    {
+      "case": 80,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_080_b1024_strips.jsonl.gz": "b564e463ed0ae3235c7a8955bc50367f4eb0e3e738ae14b60f2dab43d1c1035e"
+      }
+    },
+    {
+      "case": 81,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_081_b1024_strips.jsonl.gz": "5cc2469f3b956dff73c6d622748a56c40827b94d455fcacd1fd2f748cd8a5b08"
+      }
+    },
+    {
+      "case": 82,
+      "observer": "50",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_082_b1024_strips.jsonl.gz": "d203dbf6408f0daf9bf6cfce175f5e16caab35aef09f838a8029411361ebcb59",
+        "research/stage19/results/gap_case_082_strips.jsonl.gz": "e5bebee6096259ec70ebade88f9a0e6d10ea07b5aabc3f4df455cf92b7f8941e"
+      }
+    },
+    {
+      "case": 83,
+      "observer": "60",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_083_b1024_strips.jsonl.gz": "4c58aefc41f1447bb726239f7fab47abc5f05fd8c356135553b7beed63280172",
+        "research/stage19/results/gap_case_083_strips.jsonl.gz": "52db04b4db7ec56eba4d01642d95db87e0c85f84db7389984528c8f5492d1777"
+      }
+    },
+    {
+      "case": 84,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_084_b1024_strips.jsonl.gz": "6752fcd23882c293617a2e14fd486b147a0d3149c08cacbe085a79f3894c2d55",
+        "research/stage19/results/gap_case_084_strips.jsonl.gz": "688247644faa559122849fc87f65185a568cb4ac332c41c008dfadecdb632a4e"
+      }
+    },
+    {
+      "case": 85,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_085_b1024_strips.jsonl.gz": "d5d974f1d4b3addce8424879c2852610e6dcf6eafb099969f3a8fe1c05d11524",
+        "research/stage19/results/gap_case_085_strips.jsonl.gz": "05c5cff9fb86bd5b93f3ad1f52cdc2f6c01524a799dcf0002b778309d4e758c7"
+      }
+    },
+    {
+      "case": 86,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_086_b1024_strips.jsonl.gz": "f804e8aea6f96a6f33ff908ada33edf53ab343e10d6bdab213a43e04d263b0c3"
+      }
+    },
+    {
+      "case": 87,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_087_b1024_strips.jsonl.gz": "2e82d51914730c69010885be832f9a736b154d31b6f3572386307b3d98a3e87e"
+      }
+    },
+    {
+      "case": 88,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_088_b1024_strips.jsonl.gz": "499b9aba6275224d2ac62e6d3c404bce54ad445f5b974ccb55a2ea6a749fd820"
+      }
+    },
+    {
+      "case": 89,
+      "observer": "50",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_089_b1024_sharp_strips.jsonl.gz": "8a7e15651696c7d30c2d7cbcb92dbc5b5808693a06e43135c26a39ded03578bc",
+        "research/stage19/results/gap_case_089_strips.jsonl.gz": "f865562f97a822cb17770e9ed35a35f74cc0294a191d7428468f25194b9b9bc3"
+      }
+    },
+    {
+      "case": 90,
+      "observer": "60",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_090_b1024_sharp_strips.jsonl.gz": "27c33f0539152a945dd818ece6dd5f026fa4f290859e47c9dbb9604d484ecc1e",
+        "research/stage19/results/gap_case_090_strips.jsonl.gz": "fc0ad22a3abd1b6d6cf3958be8a7a56e2cc6f650761ef5298950ce17a0b8929f"
+      }
+    },
+    {
+      "case": 91,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_091_b1024_sharp_strips.jsonl.gz": "925973ebff9ca03f101da4b10a59662deb16d64a11815086843483cc41ebdbd6",
+        "research/stage19/results/gap_case_091_strips.jsonl.gz": "0787e04af64ef55b1bf39e3536e28537733e606d659d5d0159f176d241ad9c56"
+      }
+    },
+    {
+      "case": 92,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_092_b1024_sharp_strips.jsonl.gz": "17e2f0650b6f02905d5f11e22df83d27f57dfa9a72a602a97230b53ee1755a61",
+        "research/stage19/results/gap_case_092_strips.jsonl.gz": "e969a3b5a283396fae571ec0ea0f4ca51ee23e35a6821d7f5be529f8f3279913"
+      }
+    },
+    {
+      "case": 93,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_093_b1024_strips.jsonl.gz": "ab0597ee67b7b8d90d3b0e6ca36bfc0cccd47e46e671bbfa336aff2a4877eb16",
+        "research/stage19/results/gap_case_093_strips.jsonl.gz": "a62d019af356cdc85660c06da2fbd6b69c48ebacf90f0fa1bb22c94a468b62f4"
+      }
+    },
+    {
+      "case": 94,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_094_b1024_strips.jsonl.gz": "4954244e9a5bd9a809f5dc8a33991d14dd99cbb7ee50826a3be0a6f390f6f595",
+        "research/stage19/results/gap_case_094_strips.jsonl.gz": "ff27cbca7f7e1d5291593590503d37c25ff47dd03208671ed2db6898ee65313b"
+      }
+    },
+    {
+      "case": 95,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_095_b1024_strips.jsonl.gz": "73c251537324136d36f8f3ab8de8cd3f1de947543c821a57dcfa4a9f371522df",
+        "research/stage19/results/gap_case_095_strips.jsonl.gz": "f5d5d29d7b8f995d116a597eb4c2a36baae8fdd6154142ee7679fc20e54a97b9"
+      }
+    },
+    {
+      "case": 96,
+      "observer": "50",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_096_b1024_sharp_strips.jsonl.gz": "34e1ec784a79bef2c94f946c10a54501d6b560b1b9315475880c7f1f3c9580d9",
+        "research/stage19/results/gap_case_096_strips.jsonl.gz": "6701304c316f0e204738cee7c6aa125d4f5e94d14ad33b8b454ee92977305e67"
+      }
+    },
+    {
+      "case": 97,
+      "observer": "60",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_097_b1024_sharp_strips.jsonl.gz": "034951250f226a79e95d4144c71b3a671b39307eb15ce02ea55d5a6655a7853d",
+        "research/stage19/results/gap_case_097_strips.jsonl.gz": "e97a933852847cc3a3e8c31706ad044ee079578a66bd83ec8ef0cc9469cb8e74"
+      }
+    },
+    {
+      "case": 98,
+      "observer": "75",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_098_b1024_sharp_strips.jsonl.gz": "f6586f2395bcccc0dbfd2042a30a8d4e55be66bc90349489dea889ca5fb79db9",
+        "research/stage19/results/gap_case_098_strips.jsonl.gz": "bf05c1c3365ad536d7267e24939065042072d03e191139380635c445dbb9317d"
+      }
+    },
+    {
+      "case": 99,
+      "observer": "85",
+      "declared_low_exact": [
+        [
+          "935361047891777867650358292938421132579796827505",
+          -163
+        ],
+        [
+          "387973121",
+          -193
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "9",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "935361047891777708025624903663369941369325458995",
+          -163
+        ],
+        [
+          "538968067",
+          -192
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "822094670998632892173750996976167679149467017335",
+          -153
+        ],
+        [
+          "538968067",
+          -182
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_099_b1024_sharp_strips.jsonl.gz": "c1b6647762a813d69d4751a9c790d0e34487e70d94f1acab510b49de16495302",
+        "research/stage19/results/gap_case_099_strips.jsonl.gz": "95ffc5a7ae8ffa1df9e2925adf944339ecaaeccd07b965cd9736ce96d7b44a1c"
+      }
+    },
+    {
+      "case": 100,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_100_b1024_sharp_strips.jsonl.gz": "03a7041d1955f3a8c9043407339bac207737322aa789b008ef317cc943db8c15"
+      }
+    },
+    {
+      "case": 101,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_101_b1024_sharp_strips.jsonl.gz": "374f79bb5b1d718136aa6144a3ecfcfcef83602bd0b39dd2ce2afd2754aa021f"
+      }
+    },
+    {
+      "case": 102,
+      "observer": "critical",
+      "declared_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "declared_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_low_exact": [
+        [
+          "0",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "enclosing_high_exact": [
+        [
+          "3",
+          3
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "additional_uncovered_rounding_charge": 0,
+      "source_sha256": {
+        "research/stage11/results/main_102_b1024_sharp_strips.jsonl.gz": "540c0c24766637b6bf53025019000320228337aa2cdd069b3b26b5595a81bafc"
+      }
+    }
+  ],
+  "complete_declared_main_cases": 103,
+  "additional_uncovered_rounding_charge": 0,
+  "scope": "Declared radial-label interval inclusion only. Dyadic fold endpoints are exact; ordinary log endpoints were rounded outward in the source atlases. Existing overcoverage stays in the main bounds. No new all-case shell-complement functional claim."
+}

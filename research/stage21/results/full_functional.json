@@ -1,0 +1,19 @@
+{
+  "whole_shell_original_midpoint": true,
+  "whole_shell_inverse_phase_BV": false,
+  "original_main_upper": "[2.7114804823818731057829751129700407104999472114e-10 +/- 3.32e-57]",
+  "common_inner_complement_upper": "[3.8558049848634276034008064809165080519175994883e-17 +/- 1.69e-64]",
+  "common_outer_monotone_upper": "[1.2785603612643486936554694902379831990950782501e-24 +/- 3.11e-71]",
+  "outer_visible_edge_chart_upper": "[2.0410604378722103004201758015927249541675895058e-26 +/- 4.15e-73]",
+  "turning_original_functional_upper": "[2.7504861676638522833848089132762000485355378276e-24 +/- 4.61e-71]",
+  "whole_shell_original_functional_upper": "[2.7114808679624120866970685222814892469523677043e-10 +/- 4.48e-58]",
+  "relative_over_geometry_lower": "[0.017001525991352317268667869528195131173473130053 +/- 2.44e-49]",
+  "reduction_from_stage20_fraction": "[0.053735336864503338307845543839848813625901984287 +/- 3.13e-49]",
+  "inherited_complement_sha256": "56cfacd3b867f5a7224b54bbb46ab76c0aedfde068d736b1d397039aec48e17d",
+  "definition": "Sum over polar signs and physical fold sheets. Each fold-label density sums all physical event roots, and is extended by zero outside its phase-dependent support. The turning charge uses coarea and midpoint mass, not an inverse-phase velocity.",
+  "uniform_fixed_far_tail_certified": true,
+  "uniform_radial_growing_tail_certified": true,
+  "full_uniform_growing_window_tail_certified": true,
+  "growing_window_reference": "growing_tail.json; global_width.json; window_membership.json",
+  "full_shell_effective_power_remainder": false
+}

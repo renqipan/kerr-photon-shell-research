@@ -1,0 +1,18 @@
+{
+  "case": 10,
+  "n": 12,
+  "all_passed": true,
+  "completed_tiles": 128,
+  "unresolved_tiles": [],
+  "complement_geometry_upper": "[3.4615814242603894389959568526380377199591521314e-9 +/- 1.55e-56]",
+  "complement_midpoint_mass_upper": "[2.4561558078335168640176885279061326895265787998e-9 +/- 3.87e-56]",
+  "complement_original_functional_upper": "[5.9177372320939063030136453805441704094857309311e-9 +/- 4.86e-56]",
+  "main_original_functional_upper": "[1.3034062495973479079749219427195008102808950168e-6 +/- 2.09e-53]",
+  "whole_shell_original_functional_upper": "[1.3093239868294418142779355881000449806903807478e-6 +/- 4.58e-53]",
+  "full_shell_original_midpoint": true,
+  "source_sha256": {
+    "research/stage11/results/time_monotonicity_wide_k0.001.json": "1f842b5bb8acfedec85d25924764fecac52fa94294e76405efdb652f8aac2e27"
+  },
+  "elapsed_seconds": 52.51152761399953,
+  "definition": "Same common-fold, zero-extended original functional. Complement <= geometric mass + isolated midpoint mass. Ordinary/outer positive overcoverage is allowed for these two masses separately; inverse source phase is not used."
+}

@@ -1,0 +1,30 @@
+audit passed inputs
+audit passed curvature
+audit passed Peano
+audit passed assembly
+audit passed physical
+audit passed BV
+mixed C3 cube 24
+mixed C3 cube 48
+mixed C3 cube 72
+mixed C3 cube 96
+mixed C3 cube 120
+mixed C3 cube 144
+audit passed constants
+Traceback (most recent call last):
+  File "/workspace/kerr-photon-shell-research/research/stage21/audit.py", line 148, in <module>
+    start=time.monotonic();report[name]=fn();report[name]['audit_elapsed_seconds']=time.monotonic()-start
+                                        ^^^^
+  File "/workspace/kerr-photon-shell-research/research/stage21/audit.py", line 92, in budgets
+    g=load(OUT/'physical_functionals.json');assert b.grid()==g['cases']
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/kerr-photon-shell-research/research/stage18/stage18_common.py", line 12, in load
+    with gzip.open(path.with_suffix(path.suffix+'.gz'),'rt') as f:return json.load(f)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/gzip.py", line 65, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/gzip.py", line 201, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/kerr-photon-shell-research/research/stage21/results/physical_functionals.json.gz'

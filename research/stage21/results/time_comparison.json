@@ -1,0 +1,523 @@
+{
+  "all_passed": true,
+  "records": [
+    {
+      "order": 1,
+      "infinite_time_multiplier_upper_exact": [
+        [
+          "73577275",
+          -25
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "endpoint_drift_upper_exact": [
+        [
+          "1308079222281672270141097107371982652302132079463",
+          -182
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "order": 2,
+      "infinite_time_multiplier_upper_exact": [
+        [
+          "427313089636087597",
+          -54
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "endpoint_drift_upper_exact": [
+        [
+          "1263310244977918679507664169148730976724465991495",
+          -180
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "order": 3,
+      "infinite_time_multiplier_upper_exact": [
+        [
+          "10663060992367319713956298199",
+          -85
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "endpoint_drift_upper_exact": [
+        [
+          "49674582234095564191152461018670012520418563211",
+          -173
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    }
+  ],
+  "mixed_time_bounds": [
+    {
+      "label_order": 0,
+      "width_order": 0,
+      "ordinary_infinite_time_relative_upper_exact": [
+        [
+          "1",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_infinite_time_relative_upper_exact": [
+        [
+          "1",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "ordinary_endpoint_tail_absolute_upper_exact": [
+        [
+          "12512894376467121958032301",
+          -85
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_endpoint_tail_absolute_upper_exact": [
+        [
+          "12512894412495918976996269",
+          -85
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "label_order": 0,
+      "width_order": 1,
+      "ordinary_infinite_time_relative_upper_exact": [
+        [
+          "101978175",
+          -27
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_infinite_time_relative_upper_exact": [
+        [
+          "408318333",
+          -29
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "ordinary_endpoint_tail_absolute_upper_exact": [
+        [
+          "940176732614187591562938111251732434504793168623",
+          -182
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_endpoint_tail_absolute_upper_exact": [
+        [
+          "470726456474426477856714252405781989768522860559",
+          -181
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "label_order": 1,
+      "width_order": 0,
+      "ordinary_infinite_time_relative_upper_exact": [
+        [
+          "477745665",
+          -28
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_infinite_time_relative_upper_exact": [
+        [
+          "477745675",
+          -31
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "ordinary_endpoint_tail_absolute_upper_exact": [
+        [
+          "751525741731048866912061146817892019286902261993",
+          -180
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_endpoint_tail_absolute_upper_exact": [
+        [
+          "187881439703826068177440058151090827950218281833",
+          -181
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "label_order": 0,
+      "width_order": 2,
+      "ordinary_infinite_time_relative_upper_exact": [
+        [
+          "488154025",
+          -27
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_infinite_time_relative_upper_exact": [
+        [
+          "122360141",
+          -25
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "ordinary_endpoint_tail_absolute_upper_exact": [
+        [
+          "679057902541865965845375283211826821268633383515",
+          -181
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_endpoint_tail_absolute_upper_exact": [
+        [
+          "1363045787695844020456289073103922710733835390699",
+          -182
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "label_order": 1,
+      "width_order": 1,
+      "ordinary_infinite_time_relative_upper_exact": [
+        [
+          "348698099",
+          -25
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_infinite_time_relative_upper_exact": [
+        [
+          "349213267",
+          -28
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "ordinary_endpoint_tail_absolute_upper_exact": [
+        [
+          "1074802900702190153591375649335676705968049061227",
+          -180
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_endpoint_tail_absolute_upper_exact": [
+        [
+          "67305430956320188600536934695287627012554254399",
+          -179
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "label_order": 2,
+      "width_order": 0,
+      "ordinary_infinite_time_relative_upper_exact": [
+        [
+          "273514087",
+          -23
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_infinite_time_relative_upper_exact": [
+        [
+          "75843305",
+          -27
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "ordinary_endpoint_tail_absolute_upper_exact": [
+        [
+          "851466234210936191850735380055379509663659148513",
+          -178
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_endpoint_tail_absolute_upper_exact": [
+        [
+          "9587729464107738835844859954090752317288733021",
+          -177
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "label_order": 0,
+      "width_order": 3,
+      "ordinary_infinite_time_relative_upper_exact": [
+        [
+          "453630711",
+          -24
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_infinite_time_relative_upper_exact": [
+        [
+          "455650513",
+          -24
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "ordinary_endpoint_tail_absolute_upper_exact": [
+        [
+          "447323708116048342889216631532873433461887457737",
+          -179
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_endpoint_tail_absolute_upper_exact": [
+        [
+          "450425327177090388820340144633586769564552197243",
+          -179
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "label_order": 1,
+      "width_order": 2,
+      "ordinary_infinite_time_relative_upper_exact": [
+        [
+          "174911481",
+          -21
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_infinite_time_relative_upper_exact": [
+        [
+          "43865291",
+          -22
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "ordinary_endpoint_tail_absolute_upper_exact": [
+        [
+          "884211461515354813946780076553053159664775827251",
+          -178
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_endpoint_tail_absolute_upper_exact": [
+        [
+          "887964339523447433754301054143281468071004646509",
+          -181
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "label_order": 2,
+      "width_order": 1,
+      "ordinary_infinite_time_relative_upper_exact": [
+        [
+          "282703357",
+          -20
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_infinite_time_relative_upper_exact": [
+        [
+          "304982993",
+          -26
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "ordinary_endpoint_tail_absolute_upper_exact": [
+        [
+          "816293704768320315517663090783886938010913057665",
+          -176
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_endpoint_tail_absolute_upper_exact": [
+        [
+          "952588923531830254975936508693986464576808331269",
+          -182
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "label_order": 3,
+      "width_order": 0,
+      "ordinary_infinite_time_relative_upper_exact": [
+        [
+          "227862251",
+          -18
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_infinite_time_relative_upper_exact": [
+        [
+          "286187649",
+          -27
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "ordinary_endpoint_tail_absolute_upper_exact": [
+        [
+          "1318294621486224038160311450689922504079532894139",
+          -175
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "critical_Y_endpoint_tail_absolute_upper_exact": [
+        [
+          "1155626272766221291778624910900412077504307532547",
+          -183
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    }
+  ],
+  "conditions": "Physical near branch, S<=2^-20, eta<=2^-10, |e-1|<=16S and the stage19 critical drift cube; h>=b^2.",
+  "theorem": "At a critical event base, |Lambda_critical^(j)-Lambda_frozen_x^(j)|<=eta*(T_j*Lambda_infinity+F_j), j=1..3. Lambda_infinity is the four-leg infinite radial integral at the same base. Finite endpoints 10 and 30 are included.",
+  "kernel_comparison": "Q=A+B*y^2+C*y^4+y^6; positive coefficient weights transfer normalized coefficient jet bounds to Q/Q0. Inverse-square-root Bell polynomials are integrated against the positive base kernel.",
+  "pure_v_integrated_drift_comparison": true,
+  "mixed_time_absolute_bounds": true,
+  "mixed_finite_parameter_model_comparison": false,
+  "full_shell_relative_remainder": false
+}
