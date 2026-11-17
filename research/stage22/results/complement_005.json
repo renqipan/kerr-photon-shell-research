@@ -1,0 +1,44 @@
+{
+  "all_passed": true,
+  "case": 5,
+  "n": 12,
+  "observer_degrees": 50,
+  "completed_tiles": 215,
+  "unresolved_tiles": [],
+  "geometry": {
+    "main_x_low_exact": [
+      [
+        "684906740313490373591134657199158454141141135675",
+        -167
+      ],
+      [
+        "377709659",
+        -195
+      ]
+    ],
+    "main_x_high_exact": [
+      [
+        "1052281178878250101982401276129494629311317782189",
+        -160
+      ],
+      [
+        "722492461",
+        -188
+      ]
+    ],
+    "inner_label_top": 8,
+    "outer_label_top_squared": 20,
+    "partition": "Physical visible shell is covered by the canonical declared main, inner fold 0<=Z<=8, ordinary .45<=x<=2.31, and outer fold 0<=U<=sqrt(20). Positive overlap charges area and isolated midpoint separately."
+  },
+  "reference_label": "u=log(x/eps), as in the inherited ordinary-inclination main. Auxiliary inner/outer fold charts charge only positive area and isolated midpoint mass, which are coarea invariant.",
+  "complement_geometry_upper": "[7.0558638381378812931492569489927780893708279317e-5 +/- 1.17e-52]",
+  "complement_midpoint_mass_upper": "[7.0318182824024314673392531653447816830112250718e-5 +/- 4.10e-52]",
+  "complement_original_functional_upper": "[0.00014087682120540312760488510114337559772382053003 +/- 4.73e-51]",
+  "main_original_functional_upper": "[9.7838557954998839966846444087099599256327840125e-7 +/- 3.91e-54]",
+  "whole_shell_original_functional_upper": "[0.00014185520678495311600455356558424659371638380844 +/- 4.14e-51]",
+  "full_shell_original_midpoint": true,
+  "source_sha256": {
+    "research/stage11/results/time_monotonicity_wide_k0.001.json": "1f842b5bb8acfedec85d25924764fecac52fa94294e76405efdb652f8aac2e27"
+  },
+  "elapsed_seconds": 7.320868065005925
+}

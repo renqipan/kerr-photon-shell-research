@@ -1,0 +1,113 @@
+{
+  "inputs": {
+    "base_commit": "0a3d07b2fd9e54759032e6b4b918c2ebf9efa6b8",
+    "immutable_manifest_files": {
+      "stage18": 1733,
+      "stage19": 2445,
+      "stage20": 1350,
+      "stage21": 1274
+    },
+    "direct_git_blob_files": 1333,
+    "manifest_sha256": {
+      "stage18": "f5409136614d1bb511fd3c985b910d3b982218355a01e77553e2de1983c53e1d",
+      "stage19": "b8891dcc4ae7d17d9478e71c0066f7547bac28d2e62a7638d2390ac6276184b3",
+      "stage20": "ec59bd0d0c5ed23ab373fad971c159824ee46f9ebb778ef7cd1768b88394b494",
+      "stage21": "770903869ff0c2c69c0740702a62b0820da94430a2e1f50d7fcf234795ce405b"
+    },
+    "audit_elapsed_seconds": 1.2214908440000727
+  },
+  "BV": {
+    "all_passed": true,
+    "fresh_functional_evaluations": 1022,
+    "successful_splits": 511,
+    "complete_cells": 29449,
+    "retained_failed_parents": 1,
+    "exact_parent_child_partitions": true,
+    "elapsed_seconds": 147.46647138199478,
+    "final_cells_sha256": "8c8d5b3bf275971882e270c9eca21848cc79c6a5a52518ab65870eff5db9b6ea",
+    "new_cells_sha256": "a17429b241807fc865194b99a90d078ac147782c973ae206cd67c87bc5fabf74",
+    "audit_elapsed_seconds": 0.00841901699459413
+  },
+  "constants": {
+    "all_passed": true,
+    "mixed_model_difference_cubes": 144,
+    "fixed_X_mixed_time_difference": true,
+    "recentered_existing_root_comparison": true,
+    "recentered_mixed_C3": false,
+    "finite_integrated_leading_error": false,
+    "uniform_full_shell_relative_power": false,
+    "certificate_sha256": {
+      "research/stage22/results/bootstrap_width.json": "b928a7d5cc05045c0666c3697c37271ac45e7bde120d9c3a772cdb304acdb1d2",
+      "research/stage22/results/model_difference.json": "99092cb576e8fcce9c714e8176197deae145518c455d56bf6e8ddd0e4345bc0a",
+      "research/stage22/results/recentering.json": "0de7d2306ecd1cd51d53ff5fe6e8f11d8abffb3295d259886f6ead27d90128be",
+      "research/stage22/results/time_difference.json": "ae61baeac0faf78df8613e3803be7876e945daf1664ae6254509b1310b1a2020",
+      "research/stage22/results/inverse_constants.json": "d769d8aec851133fff622bc8051201b0dae5de0b87d9b5a720cad20b1c0e81dc",
+      "research/stage22/results/event_comparison.json": "2316af4091f7ee10333a66552359403cf11f8c81e8531e2e00e1242e20e63dea",
+      "research/stage22/bootstrap_width.py": "180dbdc9553c681fc82de8f4649de2975c3204e135c023f7c5f4a9e2abb4f1d5",
+      "research/stage22/model_difference.py": "30a5f4976cd4b4eb0a290623705863af08e2a13ff797a22e53b4b4413ee6540f",
+      "research/stage22/recentering.py": "a5a98a19fc0920f40db870ec0fcc8a2ca179a4e636ac8667f40156607f5bc6ca",
+      "research/stage22/time_difference.py": "e0757ac744727d4638c992ce556156e86d952591843fcda42b229e1e75894ce4",
+      "research/stage22/inverse_constants.py": "03824c416c82b8991c21295a69e40b5b279fd20335a6ccf85c4eeba53bdddad0",
+      "research/stage22/event_comparison.py": "b5f3f99ca373d6dfec79935aa8fbe1d3817b149c6ebcf668482e6eaacecf0939",
+      "research/stage22/results/model_validation.json": "2fa284ef1735cb0a6c515f752284e70ed910b85d52488f005ab6293b2c4766df",
+      "research/stage22/results/event_comparison_validation.json": "d7cc989b1dfa49b02d55442c36498209ae6e6d004acfb4960c016a3b65a8e1ad",
+      "research/stage22/results/finite_validation.json": "2afad03b4d31683f4a782910f1e3dd9ec55a5b131372fe725b1e7ecd4d648823",
+      "research/stage22/validate_model.py": "9942ad317c70ec18ed48f1054f22e5fb9c9a00efca2ad8ce88722df3cff0d2ef",
+      "research/stage22/validate_event_comparison.py": "ba5716ca6049143e0a66f0ec7f57c6b639b03e35e02953857da3ec42e8f6dc12",
+      "research/stage22/validate_finite.py": "66e5f5a92daec09422d592282ad332c84483ab1dbb2f847535b401531dd8a839"
+    },
+    "audit_elapsed_seconds": 57.70978250900225
+  },
+  "curvature": {
+    "complete_new_C3_boxes": 65536,
+    "individually_convex_boxes": 65536,
+    "costly_sharp_jet_spot_replays": 66,
+    "scope": "Every stored C3 box and complete width partition checked; expensive sharp integral jets are deterministically spot-replayed, not all recomputed.",
+    "audit_elapsed_seconds": 20.069878213995253
+  },
+  "Peano": {
+    "replayed_phase_curvature_boxes": 65536,
+    "exact_rational_Peano_slabs": 128317,
+    "complete_sign_groups": 448,
+    "audit_elapsed_seconds": 70.01310303499486
+  },
+  "assembly": {
+    "disjoint_main_parents": 512,
+    "complete_convex_prefix_by_sign": {
+      "-1": 2.53564453125,
+      "1": 2.54443359375
+    },
+    "audit_elapsed_seconds": 27.128941482005757
+  },
+  "budgets": {
+    "all_passed": true,
+    "all_103_declared_physical_mains_inherited": true,
+    "complete_shell_cases": [
+      3,
+      5,
+      10,
+      17,
+      24
+    ],
+    "residual_geometry_charge_unchanged": true,
+    "finite_parameter_family_is_not_continuous_proof": true,
+    "audit_elapsed_seconds": 19.193976267000835
+  },
+  "complements": {
+    "all_passed": true,
+    "known_full_shell_cases": [
+      3,
+      5,
+      10,
+      17,
+      24
+    ],
+    "remaining_shell_complements": 98,
+    "replayed_roots": 10782,
+    "period_aware_slope_boxes": 76672,
+    "ordinary_inclination_degrees": 50,
+    "positive_area_plus_isolated_midpoint_charge": true,
+    "audit_elapsed_seconds": 0.11734816699754447
+  },
+  "all_passed": true
+}
