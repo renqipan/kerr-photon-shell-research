@@ -1,0 +1,133 @@
+{
+  "all_passed": true,
+  "research_scope_frozen": false,
+  "whole_project_freeze_recommended": false,
+  "external_review_deferred_by_user": true,
+  "evidence": {
+    "affine_window_tradeoffs": [
+      {
+        "target": "0.25000000000000000000000000000000000000000000000",
+        "largest_guard_name": "clock first",
+        "largest_guard_ratio_upper_exact": [
+          [
+            "535501024171685706309453657381183329234521229595",
+            -161
+          ],
+          [
+            "0",
+            0
+          ]
+        ],
+        "core_fraction_of_certified_error_lower_exact": [
+          [
+            "347001773201475152592383777396761074892317716549",
+            -158
+          ],
+          [
+            "0",
+            0
+          ]
+        ],
+        "r_at_threshold": 22,
+        "kappa_threshold_lower_exact": [
+          [
+            "788763047136250525714843687120383810050419805891",
+            -250
+          ],
+          [
+            "0",
+            0
+          ]
+        ]
+      },
+      {
+        "target": "[0.10000000000000000000000000000000000000000000000 +/- 3.45e-50]",
+        "largest_guard_name": "clock first",
+        "largest_guard_ratio_upper_exact": [
+          [
+            "552942218178394962486162360384871127113538565875",
+            -162
+          ],
+          [
+            "0",
+            0
+          ]
+        ],
+        "core_fraction_of_certified_error_lower_exact": [
+          [
+            "1442220156328869631528315522709792341706789487219",
+            -160
+          ],
+          [
+            "0",
+            0
+          ]
+        ],
+        "r_at_threshold": 23,
+        "kappa_threshold_lower_exact": [
+          [
+            "332540054124856216153023376802859165143885735831",
+            -252
+          ],
+          [
+            "0",
+            0
+          ]
+        ]
+      },
+      {
+        "target": "[0.010000000000000000000000000000000000000000000000 +/- 7.72e-51]",
+        "largest_guard_name": "clock first",
+        "largest_guard_ratio_upper_exact": [
+          [
+            "790733866517141788026988153610004427956656672149",
+            -166
+          ],
+          [
+            "0",
+            0
+          ]
+        ],
+        "core_fraction_of_certified_error_lower_exact": [
+          [
+            "1433745566299508776523482786920578431671282144863",
+            -160
+          ],
+          [
+            "0",
+            0
+          ]
+        ],
+        "r_at_threshold": 24,
+        "kappa_threshold_lower_exact": [
+          [
+            "753347405351209326091424959318552600283144619403",
+            -264
+          ],
+          [
+            "0",
+            0
+          ]
+        ]
+      }
+    ],
+    "minimum_tail_radius": 10,
+    "old_minimum_tail_radius": 64,
+    "true_source_fraction_interval_width": "[0.022631488136563441384670195967709949345727019184 +/- 3.61e-49]",
+    "true_source_interval_width_fractional_reduction": "[0.056243521116413077583831570677088873228982222045 +/- 3.12e-49]",
+    "finite_source_symmetric_BV_estimator_floor": "[0.010564235145467662306748913139920060957101428932 +/- 1.41e-49]",
+    "complete_finite_shells": 7,
+    "remaining_complements": 96,
+    "geometric_benchmark_improved_this_round": false,
+    "qualitative_source_leading_limit_internally_proved": true,
+    "explicit_full_source_rate_closed": false
+  },
+  "recommendation": "Continue the source-rate and practical-oscillation questions while consolidating the internally proved geometric line. External review is deferred, not counted as completed. Do not freeze from round count or require all 103 finite complements.",
+  "priorities": [
+    "Quantitative growing-window source phase and polar selector comparison, with all boundary charges",
+    "Reduce leading clock/density comparison constants now dominating the improved geometric threshold; compare exponents and affine window choices with the same certified error target",
+    "Use source oscillation cancellation beyond the symmetric BV estimator; retain certified average and shared-variable refinement where useful",
+    "Select low-order 75/85-degree full-shell tests if their complements affect the proposed finite-methods claim"
+  ],
+  "acceptance_rule": "Decide consolidation or further expansion from the stability and usefulness of the scientific claims. The finite benchmark methods paper and the critical-family effective theory have separate completion criteria."
+}

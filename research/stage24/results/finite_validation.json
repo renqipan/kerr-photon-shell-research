@@ -1,0 +1,31 @@
+{
+  "all_passed": true,
+  "cases": 3,
+  "records": [
+    {
+      "case": 6,
+      "n": 12,
+      "chart": "inner",
+      "event_value": "12.0000000000000002594962983908935249246737105",
+      "negative_event_slope": "0.484581901817265698209236559546915822128837305",
+      "event_density": "0.0000000000333350100450124931180989944802195186578591795"
+    },
+    {
+      "case": 6,
+      "n": 12,
+      "chart": "ordinary",
+      "event_value": "11.9999999999990038228074180132335234716022249",
+      "negative_event_slope": "0.64708896422342950803778893200209846176271711",
+      "event_density": "0.00000000022216208840886381966594801686442365418967728"
+    },
+    {
+      "case": 6,
+      "n": 12,
+      "chart": "outer",
+      "event_value": "12.000000000000000202741075111011481741819862",
+      "negative_event_slope": "0.325384525334073204637949893938461084123982115",
+      "event_density": "4.33632103339389990177929327558009924023560239e-17"
+    }
+  ],
+  "scope": "Independent MP80 positive radial quadrature, analytic differentiated integrand and exact ZAMO screen determinant for new finite midpoint boxes."
+}

@@ -1,0 +1,623 @@
+{
+  "all_passed": true,
+  "R_min": 32,
+  "D": 1395,
+  "potential_R4_constant": 16,
+  "potential_scaled_upper_exact": [
+    [
+      "864964780387442202206146784430121329527438006627",
+      -156
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "model_clock_R_inverse_prefactor_lower_exact": [
+    [
+      "111674442498021534968500436489435437581502450923",
+      -160
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "physical_clock_R_inverse_prefactor_lower_exact": [
+    [
+      "1020987606882751086549369033738363385183788300093",
+      -164
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "polynomial_constants": {
+    "Br": [
+      [
+        "1191316068506897794459548686441845423668929464809",
+        -158
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "Cr": [
+      [
+        "765388258000260195895504110764977027177039187433",
+        -153
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "L1": [
+      [
+        "974434226933957707390141918671344965295442871943",
+        -154
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "L2": [
+      [
+        "156511889498721591178292386642959356334094039605",
+        -147
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "Bs": [
+      [
+        "332279584957334360060896490779257945606111311715",
+        -147
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "Cs": [
+      [
+        "854059571368626674693389354797223287728967656411",
+        -144
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "K1": [
+      [
+        "1087208751258095002964422888712691171003973964477",
+        -143
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "K2": [
+      [
+        "698614265079864364126105562886567776969840325047",
+        -138
+      ],
+      [
+        "0",
+        0
+      ]
+    ]
+  },
+  "guards": [
+    {
+      "name": "coarse radial entry",
+      "constant_upper_exact": [
+        [
+          "1",
+          1
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 2,
+      "b_power": 2,
+      "limit_lower_exact": [
+        [
+          "1",
+          -21
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "coarse constant entry",
+      "constant_upper_exact": [
+        [
+          "1402756060061294020116845473577299861600452641493",
+          -143
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 0,
+      "b_power": 2,
+      "limit_lower_exact": [
+        [
+          "1",
+          -21
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "radial model value",
+      "constant_upper_exact": [
+        [
+          "805896573",
+          -20
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 2,
+      "b_power": 2,
+      "limit_lower_exact": [
+        [
+          "1",
+          -4
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "period value",
+      "constant_upper_exact": [
+        [
+          "433727837521924274427517441661432701465435068487",
+          -153
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 2,
+      "b_power": 2,
+      "limit_lower_exact": [
+        [
+          "1",
+          -4
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "finite endpoint and phase",
+      "constant_upper_exact": [
+        [
+          "1191316068506897794459548686441845423668929464809",
+          -158
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 0,
+      "b_power": 1,
+      "limit_lower_exact": [
+        [
+          "1",
+          -4
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "model label time ratio",
+      "constant_upper_exact": [
+        [
+          "477745665",
+          -27
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 4,
+      "b_power": 2,
+      "limit_lower_exact": [
+        [
+          "840895639838050532613949986501380099250403444447",
+          -161
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "model label factor two",
+      "constant_upper_exact": [
+        [
+          "1",
+          4
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 4,
+      "b_power": 2,
+      "limit_lower_exact": [
+        [
+          "253258934824914767783924651461699637896634224841",
+          -155
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "log root first",
+      "constant_upper_exact": [
+        [
+          "974434226933957707390141918671344965295442871943",
+          -154
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 1,
+      "b_power": 1,
+      "limit_lower_exact": [
+        [
+          "1",
+          -3
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "log root second",
+      "constant_upper_exact": [
+        [
+          "156511889498721591178292386642959356334094039605",
+          -147
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 5,
+      "b_power": 2,
+      "limit_lower_exact": [
+        [
+          "1",
+          -3
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "clock first",
+      "constant_upper_exact": [
+        [
+          "271787319128199685224330359905243847667904876573",
+          -143
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 2,
+      "b_power": 1,
+      "limit_lower_exact": [
+        [
+          "1",
+          -3
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "clock second",
+      "constant_upper_exact": [
+        [
+          "349288026990679501463104164324648067695415978587",
+          -139
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 6,
+      "b_power": 2,
+      "limit_lower_exact": [
+        [
+          "1",
+          -3
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "screen value",
+      "constant_upper_exact": [
+        [
+          "403690874671517285246158338550023680564756457327",
+          -151
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 2,
+      "b_power": 2,
+      "limit_lower_exact": [
+        [
+          "1",
+          -2
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "trial sign first",
+      "constant_upper_exact": [
+        [
+          "1191316068506897794459548686441845423668929464809",
+          -158
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 0,
+      "b_power": 1,
+      "limit_lower_exact": [
+        [
+          "1",
+          -4
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "trial sign second",
+      "constant_upper_exact": [
+        [
+          "765388258000260195895504110764977027177039187433",
+          -153
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 4,
+      "b_power": 2,
+      "limit_lower_exact": [
+        [
+          "1",
+          -4
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "relative width cube",
+      "constant_upper_exact": [
+        [
+          "1395",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 0,
+      "b_power": 2,
+      "limit_lower_exact": [
+        [
+          "1",
+          -20
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "potential cube",
+      "constant_upper_exact": [
+        [
+          "1",
+          4
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 2,
+      "b_power": 2,
+      "limit_lower_exact": [
+        [
+          "292300327466180583640736966543256603931186508595",
+          -161
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "physical event denominator",
+      "constant_upper_exact": [
+        [
+          "701406877227961697964037896779069538565669559093",
+          -146
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 1,
+      "b_power": 2,
+      "limit_lower_exact": [
+        [
+          "1020987606882751086549369033738363385183788300093",
+          -164
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "width cutoff",
+      "constant_upper_exact": [
+        [
+          "989157765",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 0,
+      "b_power": 4,
+      "limit_lower_exact": [
+        [
+          "58460065493236116728147393308651320786237301719",
+          -162
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "integer-order rate",
+      "constant_upper_exact": [
+        [
+          "1",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 0,
+      "b_power": 1,
+      "limit_lower_exact": [
+        [
+          "748288838313422294120286634350736906063837462003",
+          -169
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "inner inclination cube",
+      "constant_upper_exact": [
+        [
+          "1",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "R_power": 0,
+      "b_power": 2,
+      "limit_lower_exact": [
+        [
+          "766247770432944429179173513575154591809369561091",
+          -179
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    }
+  ],
+  "theorem": "For every R>=32 satisfying the listed guards, the stage23 support, recentering and geometric density comparisons hold, with the stronger leading-model moment denominator. The common core may use any fixed R/r ratio whose label margins are verified.",
+  "full_event_inverse_C3_R32": false,
+  "scope": "Value, first clock slope, root comparison and geometric density. Existing absolute C3 inverse certificates retain their original R>=64 domain."
+}
