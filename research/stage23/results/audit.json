@@ -1,0 +1,128 @@
+{
+  "inputs": {
+    "base_commit": "0a92b146236c25b54f4a809ea7fde7316944c489",
+    "immutable_manifest_files": {
+      "stage18": 1733,
+      "stage19": 2445,
+      "stage20": 1350,
+      "stage21": 1274,
+      "stage22": 1559
+    },
+    "direct_git_blob_files": 1333,
+    "manifest_sha256": {
+      "stage18": "f5409136614d1bb511fd3c985b910d3b982218355a01e77553e2de1983c53e1d",
+      "stage19": "b8891dcc4ae7d17d9478e71c0066f7547bac28d2e62a7638d2390ac6276184b3",
+      "stage20": "ec59bd0d0c5ed23ab373fad971c159824ee46f9ebb778ef7cd1768b88394b494",
+      "stage21": "770903869ff0c2c69c0740702a62b0820da94430a2e1f50d7fcf234795ce405b",
+      "stage22": "86dc544f58cb29a08735ead301c9d62310a21c618a93ecd1c68ddbbe60f8911e"
+    },
+    "audit_elapsed_seconds": 2.1840279930038378
+  },
+  "BV": {
+    "all_passed": true,
+    "fresh_functional_evaluations": 1022,
+    "successful_splits": 511,
+    "complete_cells": 29960,
+    "retained_failed_parents": 1,
+    "exact_parent_child_partitions": true,
+    "elapsed_seconds": 204.57360104599502,
+    "final_cells_sha256": "b36c3089a60ab8b1202d3849a61358078e35968ecbefa7202f33ad8ed6d618d0",
+    "new_cells_sha256": "877582ca754ec8e521f600d28bc584f130b2611c6ca128ae8b23a7e7ecdaa53b",
+    "audit_elapsed_seconds": 0.010491266002645716
+  },
+  "constants": {
+    "all_passed": true,
+    "continuous_growing_window_majorants": true,
+    "complete_near_phase_support_proof": true,
+    "matched_model_tail_proof": true,
+    "geometric_leading_coefficient_expansion": true,
+    "geometric_relative_power": "1/6",
+    "relative_amplitude": 2605571,
+    "kappa_threshold_lower_exact": [
+      [
+        "1399281168184394122740778210245562855949417647851",
+        -474
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "uniform_finite_source_relative_power": false,
+    "external_mathematical_review_complete": false,
+    "numerical_diagnostics_200_digits": 6,
+    "recentered_C3_MP80_cases": 4,
+    "proof_status": "Internal analytic proof plus interval-constant/partition audits and independent scalar diagnostics. This is not proof-assistant verification or external mathematical review.",
+    "certificate_sha256": {
+      "research/stage23/results/polynomial_closure.json": "37b3e75eb74f76eb465fb893fb194d817d1aba7ad19fe61b8db05648e86b602a",
+      "research/stage23/results/recentered_c3.json": "157fc2d73dd2a6d4d9447779a78ebf223006889bd651ec9c5337129f42506fe8",
+      "research/stage23/results/growing_inverse.json": "abce4817aa204d1246c87f25fc9c10aa8d2ee24a0b26e5acaeeea1db4a01e1ad",
+      "research/stage23/results/closure_validation.json": "19f57d54a5ae44515349e95d9c857c9ebe40bfa0c15e4479f93e41818fcb7e95",
+      "research/stage23/results/recenter_validation.json": "9fb91b1522256d158fbdb4e198eb33a25e752e0edca419464cc015a18292cfab",
+      "research/stage23/results/finite_validation.json": "5e1feb1845212c6451a477db8ce03af33169b325f72f4d2179c41812f4477ea8",
+      "research/stage23/polynomial_closure.py": "5e79e74ada6b83ea03204a28d3d49da2e2c04091a89d0075601f1cf226be3d1f",
+      "research/stage23/recentered_c3.py": "09aacdc25e2c689e79dc7bffa7a8d5e8c68c70c6955ae261edb24ac511861afd",
+      "research/stage23/growing_inverse.py": "5c5dd9c11a4167bc2036947242646dbfe5b60d7091fc23cec476d13fff8f0d67",
+      "research/stage23/validate_closure.py": "60b4a46b9b42899b279ce66bc600fc697341faa476261e291ad4225089f59c93",
+      "research/stage23/validate_recenter.py": "44dfea412e25979e98f15309960845a0451fd7f142fed58c5a531f8886eb7bb9",
+      "research/stage23/validate_finite.py": "8c98412f37776f079319f49703120c85d18f06c8632ab778c8294c50d5dcc33e",
+      "research/stage23/closure_proof.md": "7ba4196618a91bd3dcda4638c470a6af845cbd5ff40d519f68bc83a1f9d63ce1"
+    },
+    "audit_elapsed_seconds": 50.19284840200271
+  },
+  "complements": {
+    "all_passed": true,
+    "known_full_shell_cases": [
+      3,
+      5,
+      10,
+      12,
+      17,
+      24
+    ],
+    "remaining_shell_complements": 97,
+    "replayed_roots": 15616,
+    "period_aware_slope_boxes": 81920,
+    "original_reference_labels_preserved": true,
+    "inherited_case_24_read_only": true,
+    "audit_elapsed_seconds": 0.13196380500448868
+  },
+  "curvature": {
+    "complete_new_C3_boxes": 67584,
+    "individually_convex_boxes": 67584,
+    "costly_sharp_jet_spot_replays": 68,
+    "scope": "Every stored C3 box and complete width partition checked; expensive sharp integral jets are deterministically spot-replayed, not all recomputed.",
+    "audit_elapsed_seconds": 24.343751255000825
+  },
+  "Peano": {
+    "replayed_phase_curvature_boxes": 67584,
+    "exact_rational_Peano_slabs": 132640,
+    "complete_sign_groups": 304,
+    "audit_elapsed_seconds": 83.56302818399854
+  },
+  "assembly": {
+    "disjoint_main_parents": 512,
+    "complete_convex_prefix_by_sign": {
+      "-1": 2.59716796875,
+      "1": 2.58837890625
+    },
+    "audit_elapsed_seconds": 24.582951026997762
+  },
+  "budgets": {
+    "all_passed": true,
+    "complete_shell_cases": [
+      3,
+      5,
+      10,
+      12,
+      17,
+      24
+    ],
+    "all_103_declared_physical_mains_inherited": true,
+    "benchmark_outside_asymptotic_threshold": true,
+    "true_source_interval_remains_broad": true,
+    "residual_geometric_fee_unchanged": true,
+    "audit_elapsed_seconds": 21.155741540002055
+  },
+  "all_passed": true
+}

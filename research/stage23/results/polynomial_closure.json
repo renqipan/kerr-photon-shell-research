@@ -1,0 +1,949 @@
+{
+  "all_passed": true,
+  "R_min": 64,
+  "D": 1395,
+  "coarse_D": 989157765,
+  "potential_residual_scaled_majorant_upper_exact": [
+    [
+      "864521769454089781329847855718398002424660061529",
+      -156
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "potential_residual_R4_coefficient": 16,
+  "model_clock_R_inverse_prefactor_lower_exact": [
+    [
+      "569504996559589787219656919732848170990286750741",
+      -171
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "physical_clock_R_inverse_prefactor_lower_exact": [
+    [
+      "1020987606882751086549369033738363385183788300093",
+      -164
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "polynomial_constants": {
+    "Br": [
+      [
+        "1191316068506897794459548686441845423668929464809",
+        -158
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "Cr": [
+      [
+        "1358104683034636589856080685212112791435963623157",
+        -154
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "L1": [
+      [
+        "764308651908054539876551434997274243647308141899",
+        -145
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "L2": [
+      [
+        "108914332946627321919064511874435834602846148583",
+        -138
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "Bs": [
+      [
+        "521215209627300771433872533392823278578862526123",
+        -139
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "Cs": [
+      [
+        "594187369256806147596597910266935879140449698991",
+        -135
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "K1": [
+      [
+        "1337577262294479139317765287140025312544532470399",
+        -126
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "K2": [
+      [
+        "95302705578753946058050910048220444070616771321",
+        -118
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "Mu": [
+      [
+        "477745665",
+        -28
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "Lt": [
+      [
+        "433727837521924274427517441661432701465435068487",
+        -157
+      ],
+      [
+        "0",
+        0
+      ]
+    ],
+    "Lp": [
+      [
+        "403690874671517285246158338550023680564756457327",
+        -155
+      ],
+      [
+        "0",
+        0
+      ]
+    ]
+  },
+  "polynomial_formulas": {
+    "label_shift": "2 R^4 b^2",
+    "log_root_error": "L1 R b + L2 R^5 b^2",
+    "scaled_clock_error": "Bs R b + Cs R^5 b^2",
+    "density_relative_error": "K1 R^2 b + K2 R^6 b^2"
+  },
+  "growing_window": "r=log(1/b)/c, R=4r; fixed common-label core 0<=Z<=sqrt(g(R^2/2)-Ci), g(X)=8X-4/X^2.",
+  "exponential_rate_lower_exact": [
+    [
+      "828533348691951294360621382363836376498882327735",
+      -159
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "log_b_threshold_exact": [
+    [
+      "828533348691951294360621382363836376498882327735",
+      -153
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "core_R_at_threshold_exact": [
+    [
+      "1",
+      8
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "guards": [
+    {
+      "name": "coarse entry: radial part",
+      "R_power": 2,
+      "b_power": 2,
+      "constant_upper_exact": [
+        [
+          "1",
+          1
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "1126833534511355956700746726001366142818207195233",
+          -352
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "1",
+          -21
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "coarse entry: constant part",
+      "R_power": 0,
+      "b_power": 2,
+      "constant_upper_exact": [
+        [
+          "1402756060061294020116845473577299861600452641493",
+          -143
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "1081540060470152660012369143345062261822368440097",
+          -352
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "1",
+          -21
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "radial model relative value",
+      "R_power": 2,
+      "b_power": 2,
+      "constant_upper_exact": [
+        [
+          "805896573",
+          -20
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "422872269434937739320224231586545225146888634489",
+          -342
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "1",
+          -4
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "period relative value",
+      "R_power": 2,
+      "b_power": 2,
+      "constant_upper_exact": [
+        [
+          "433727837521924274427517441661432701465435068487",
+          -153
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "1337635373610300468742571136085292409635618841729",
+          -348
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "1",
+          -4
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "phase and finite endpoint",
+      "R_power": 0,
+      "b_power": 1,
+      "constant_upper_exact": [
+        [
+          "1191316068506897794459548686441845423668929464809",
+          -158
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "739677196747632007400873024576116450720409256385",
+          -262
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "1",
+          -4
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "model time label shift",
+      "R_power": 4,
+      "b_power": 2,
+      "constant_upper_exact": [
+        [
+          "477745665",
+          -27
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "501368042351145485030216584550305696957902396651",
+          -334
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "840895639838050532613949986501380099250403444447",
+          -161
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "label factor two",
+      "R_power": 4,
+      "b_power": 2,
+      "constant_upper_exact": [
+        [
+          "1",
+          4
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "1126833534511355956700746726001366142818207195233",
+          -333
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "253258934824914767783924651461699637896634224841",
+          -155
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "log root first term",
+      "R_power": 1,
+      "b_power": 1,
+      "constant_upper_exact": [
+        [
+          "764308651908054539876551434997274243647308141899",
+          -145
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "118638054173538178864862719980251816330936374531",
+          -239
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "1",
+          -3
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "log root second term",
+      "R_power": 5,
+      "b_power": 2,
+      "constant_upper_exact": [
+        [
+          "108914332946627321919064511874435834602846148583",
+          -138
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "167948252151574439993978964288653416457916910641",
+          -308
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "1",
+          -3
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "clock slope first term",
+      "R_power": 2,
+      "b_power": 1,
+      "constant_upper_exact": [
+        [
+          "1337577171181787747843215531501016433207907890097",
+          -128
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "415244685507087042263776118318711327649663571919",
+          -215
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "1",
+          -3
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "clock slope second term",
+      "R_power": 6,
+      "b_power": 2,
+      "constant_upper_exact": [
+        [
+          "190605398173907617242066188321719346498123931041",
+          -121
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "1175670551630696917867908638028939362642775717487",
+          -285
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "1",
+          -3
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "screen value",
+      "R_power": 2,
+      "b_power": 2,
+      "constant_upper_exact": [
+        [
+          "403690874671517285246158338550023680564756457327",
+          -151
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "155625010447077968240481536215624538542080696213",
+          -343
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "1",
+          -2
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "trial sign: first term",
+      "R_power": 0,
+      "b_power": 1,
+      "constant_upper_exact": [
+        [
+          "1191316068506897794459548686441845423668929464809",
+          -158
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "739677196747632007400873024576116450720409256385",
+          -262
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "1",
+          -4
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "trial sign: second term",
+      "R_power": 4,
+      "b_power": 2,
+      "constant_upper_exact": [
+        [
+          "1358104683034636589856080685212112791435963623157",
+          -154
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "130889170864631354809358232457424898227568663899",
+          -328
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "1",
+          -4
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "critical phase angular cube",
+      "R_power": 0,
+      "b_power": 2,
+      "constant_upper_exact": [
+        [
+          "1395",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "383772651524253310448618574895484806941259530603",
+          -357
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "1",
+          -20
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "fold potential cube",
+      "R_power": 2,
+      "b_power": 2,
+      "constant_upper_exact": [
+        [
+          "1",
+          4
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "1126833534511355956700746726001366142818207195233",
+          -349
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "292300327466180583640736966543256603931186508595",
+          -161
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "physical negative event denominator",
+      "R_power": 1,
+      "b_power": 2,
+      "constant_upper_exact": [
+        [
+          "701406877227961697964037896779069538565669559093",
+          -146
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "270396135867758541421176073095810295406295007471",
+          -346
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "1020987606882751086549369033738363385183788300093",
+          -164
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "physical width cutoff",
+      "R_power": 0,
+      "b_power": 4,
+      "constant_upper_exact": [
+        [
+          "1395",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "1183571423582216532018353337799010901376327755329",
+          -568
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "58460065493236116728147393308651320786237301719",
+          -162
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "coarse width cutoff",
+      "R_power": 0,
+      "b_power": 4,
+      "constant_upper_exact": [
+        [
+          "989157765",
+          0
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "value_at_threshold_upper_exact": [
+        [
+          "200090248365719019051918475277117869745624327979",
+          -546
+        ],
+        [
+          "0",
+          0
+        ]
+      ],
+      "limit_lower_exact": [
+        [
+          "58460065493236116728147393308651320786237301719",
+          -162
+        ],
+        [
+          "0",
+          0
+        ]
+      ]
+    }
+  ],
+  "model_trial_width_upper_exact": [
+    [
+      "496418553885350436997013685078584652408547959173",
+      -148
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "root_bracket_model_levels": [
+    "s-1/4",
+    "s+1/4"
+  ],
+  "window_relative_power_amplitude_upper_exact": [
+    [
+      "1053965737068302353559562201966861989583724804173",
+      -162
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "inherited_tail_relative_amplitude_upper_exact": [
+    [
+      "226977043220209795442982454460759033610298123869",
+      -136
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "geometry_relative_amplitude_upper_exact": [
+    [
+      "907908235702092545160846880099503594052011691207",
+      -138
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "original_functional_relative_amplitude_upper_exact": [
+    [
+      "453954149261672954274881971177985526831415443469",
+      -137
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "convenient_common_relative_amplitude": 2605571,
+  "relative_power": "1/6",
+  "kappa_threshold_lower_exact": [
+    [
+      "1399281168184394122740778210245562855949417647851",
+      -474
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "positive_model_coefficient_lower_exact": [
+    [
+      "604436351075458307602392226133764155128831888431",
+      -194
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "common_relative_upper_at_threshold_exact": [
+    [
+      "715401635741036968921544045689853365470240886545",
+      -190
+    ],
+    [
+      "0",
+      0
+    ]
+  ],
+  "complete_near_root_support": true,
+  "model_coefficient_tail_via_fatou": true,
+  "finite_geometric_leading_coefficient_expansion": true,
+  "uniform_full_shell_geometric_relative_power": true,
+  "uniform_full_shell_midpoint_relative_power": true,
+  "uniform_original_functional_relative_power": true,
+  "uniform_finite_source_relative_power": false,
+  "external_mathematical_review_complete": false,
+  "theorem": "Uniformly |nu|<=1, integer n with 1<=n*kappa^(1/3)<=6, and 0<kappa<=threshold, each of |G_kappa/(kappa^2 C)-1|, |M_kappa/(kappa^2 C)-1| and E_kappa/(kappa^2 C) is <= A*kappa^(1/6). G is full-shell single-order geometric area, M its same-label isolated midpoint mass, E the original zero-extended midpoint-deviation functional. No source-weighted leading coefficient is asserted.",
+  "proof_reference": "closure_proof.md; stages6,18,19,20,21 and22 provide the explicitly inherited analytic identities and interval inputs."
+}
