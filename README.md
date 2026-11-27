@@ -7,7 +7,27 @@
 目前保存研究笔记、可复现代码和阶段结果，尚未完成可投稿的新论文。
 README 使用中文；新增推导、研究记录及结果摘要主要使用英文，便于后续论文整理。
 
-## 当前阶段：第30轮 WP1 径向正规形与物理标度（2026-11-27）
+## 当前阶段：第31轮 WP2 临界倾角交叉与匹配（2026-11-27）
+
+统一单阶面积系数的折叠坐标为 $Z=\sqrt{V_\nu(X)}$。
+保留两条极向符号支和正的事件宽度导数后，证明 $C(s,\nu)=-\partial_s\Phi(s,\nu)>0$，
+并给出光滑性与正则求积公式。
+
+- **正侧。** $C(s,\nu)\sim D_+(s)/\sqrt{\nu}$。对物理序列 $1\ll\nu\ll\kappa^{-2/3}$，
+  单阶全壳面积与临界系数及普通倾角 $\kappa^{7/3}$ 定理有共同的领先项。
+- **负侧。** 设 $L$ 为移动可见边缘，模型面积系数按 $L^{11/4}e^{-2sT_*\sqrt L}$ 衰减。
+  固定亚临界倾角另有 $\log G_{\kappa,n}/n\to-\Gamma_i$，
+  其中 $\Gamma_i$ 是可见极端球形轨道上的最小半周期 Lyapunov 指数。
+  增长负偏移窗口的相对物理匹配仍待建立。
+- **峰值。** 大 $s$ 模型峰趋于 $\nu_*\simeq-0.58624$，半高全宽渐近为 $3.04558/\sqrt s$。
+  有限 $s$ 网格、两侧尾部、有限自旋紧域与半径及宽度坐标对照均已归档。
+
+[倾角匹配证明](research/stage31/crossover_theory.md) ·
+[亚临界对数率](research/stage31/subcritical.md) ·
+[热图与切片](research/stage31/results/crossover.png) ·
+[复现与数据](research/stage31/README.md)
+
+## 第30轮：WP1 径向正规形与物理标度（2026-11-27）
 
 从精确 Kerr 势推导径向正规形、物理转向、事件反演和有限距离屏幕 Jacobian。
 以 $b=\kappa^{1/3}$、$X_*=2^{1/3}$ 记，球形轨道的 Mino 径向增长率和每个极向半周期的 Lyapunov 指数，
@@ -157,7 +177,7 @@ $[2.789957\%,5.000991\%]$，区间仍较宽。
 
 ## 阅读入口
 
-- [PRD 研究路线图](PRD_RESEARCH_ROADMAP.md) · [第30轮 WP1 推导](research/stage30/normal_form.md) · [第29轮 WP0 审查](research/stage29/README.md) · [第28轮定量理论](research/stage28/theory_draft.md)
+- [PRD 研究路线图](PRD_RESEARCH_ROADMAP.md) · [第31轮 WP2 匹配](research/stage31/crossover_theory.md) · [第30轮 WP1 推导](research/stage30/normal_form.md) · [第29轮 WP0 审查](research/stage29/README.md) · [第28轮定量理论](research/stage28/theory_draft.md)
 
 - [第24轮：阈值、单阶源系数与代表支持](research/stage24/results_summary.md) · [完成度判断](research/stage24/completion_assessment.md)
 
@@ -226,7 +246,11 @@ $[2.789957\%,5.000991\%]$，区间仍较宽。
 
 ## 复现
 
-### 当前工作流：第30轮
+### 当前工作流：第31轮
+
+    .venv/bin/python research/stage31/reproduce.py
+
+### 第30轮径向与屏幕核验
 
     .venv/bin/python research/stage30/verify.py --check
 
@@ -273,13 +297,13 @@ python3.12 -m venv .venv
 
 ## 下一研究里程碑
 
-1. **WP2 倾角匹配。** 沿用已核验的事件 Jacobian 和宽度反演，
-   推导 $C(s,\nu)$ 的双侧大 $|\nu|$ 渐近，确定正侧候选系数与负侧移动可见边缘的衰减，
-   建立普通倾角单阶全壳定理与共同物理重叠域。输出系数图、代表性切片和有限自旋对照。
-2. **WP3 相位与传播时间。** 以已建立的紧域领先关系 $\kappa\Delta t\to2\Psi_0$ 为起点，
-   检查全壳尾部、条件推送测度及 $\Delta t-2\Delta\phi$ 的首个非零项。
-3. **WP4–WP5 有限源与独立有限自旋验证。** 证明明确源类下的选择定理，
-   同时从独立射线数据比较定自旋与联合极限的误差。第28轮指定圆帽和逐例精度作为基准。
-4. **WP8 证明核验。** 沿台账独立复核支撑、尾界和源选择，投稿前更新优先文献版本及前向引用。
+1. **WP3 相位与传播时间。** 以紧域领先关系 $\kappa\Delta t\to2\Psi_0$ 为起点，
+   证明精确单阶下的条件推送规律和可用尾界，检验 $\Delta t-2\Delta\phi$ 的首个非零项。
+2. **WP4 有限源。** 从指定赤道圆帽推进到明确的连续或分段光滑源类，
+   处理方位平均、极向边缘和全壳遗漏，并作可复算的有限自旋检验。
+3. **WP5 有限自旋验证。** 用独立全壳数值对照临界和普通侧的领先系数。
+   检验负偏移增长窗口中可见边缘与指数误差的共同尺度，比较与固定亚临界对数律的衔接。
+4. **WP8 证明核验。** 复核普通全壳和正侧重叠使用的单阶尾界、亚临界对数率与源选择，
+   将已验证的数学关系和有限数值适用域写入一篇 PRD 主稿。投稿前更新文献与前向引用。
 
 目前的几何认证使用固定有限距离和静止有限源。103组有限案例的精度按原标签逐例报告。
