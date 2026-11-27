@@ -1,0 +1,27 @@
+{
+  "all_passed": true,
+  "prior_stage25_hashes": 28,
+  "complete_new_shell_cases": [
+    0,
+    1
+  ],
+  "full_shell_case_count": 9,
+  "independent_model_point_checks": 6,
+  "pilot_leaves": 900,
+  "pilot_status_counts": {
+    "inactive": 19,
+    "outside": 385,
+    "boundary": 432,
+    "inside": 64
+  },
+  "transverse_witness_cells": 6,
+  "refined_pilot_status_counts": {
+    "inactive": 19,
+    "outside": 511,
+    "boundary": 192,
+    "inside": 178
+  },
+  "two_direction_pilot_inner_rectangles": 12288,
+  "external_review_performed": false,
+  "scope": "Outward-bound and partition assembly, independent model diagnostics, immutable prior inputs. Full interval integrations can be regenerated with --full."
+}
