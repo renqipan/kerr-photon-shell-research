@@ -1,0 +1,557 @@
+{
+  "method": "Decimal (80 digits), not interval enclosures; Fraction for phase counting",
+  "critical_cubic": [
+    {
+      "b": "0.05",
+      "X": "0.7",
+      "Y": "0.9",
+      "delta": "0.03",
+      "q": "2.9935029290119507534706023950664550113669192833185227058959041857675100075898982",
+      "scaled_exact_radial_potential": "0.363473292826211472351488801075743103515139331025601432861574446479003921187136",
+      "cubic": "0.36253061224489795918367346938775510204081632653061224489795918367346938775510204",
+      "abs_residual_over_b_squared": "0.377072232525405267126132675195200589729201797995675185446105122213813372813584",
+      "curvature_identity_residual": "-9.2E-80",
+      "impact_normal_dot_finite_difference": "3.36923301123637776228850061833967125598845E-41",
+      "scaled_orbit_inclination_offset": "0.141381198750212586589787264622632332586929702262650408428417239113190802741456",
+      "scaled_orbit_inclination_model": "0.13840331723020099049021363542569392314419348329660797278394952439635745281038052",
+      "scaled_observer_polar_potential_at_i_star": "-2.61963454117878419685679094429763440748581201867396112588216219900602769710552",
+      "scaled_observer_polar_potential_model": "-2.5632653061224489795918367346938775510204081632653061224489795918367346938775510",
+      "offset_from_leading_equatorial_critical_over_kappa": "-1.61194366549456145922624699971819091324813367563239978393456207884813086807680"
+    },
+    {
+      "b": "0.02",
+      "X": "0.7",
+      "Y": "0.9",
+      "delta": "0.03",
+      "q": "2.9989724208482934983053104754684578338115413505501047479340059967956941155837297",
+      "scaled_exact_radial_potential": "0.36268131605729544586552088141346325807817258867610463279214698528683550374234375",
+      "cubic": "0.36253061224489795918367346938775510204081632653061224489795918367346938775510204",
+      "abs_residual_over_b_squared": "0.376759530993716704618530064270390093390655363730969735469504033415289968104275",
+      "curvature_identity_residual": "-2.347E-79",
+      "impact_normal_dot_finite_difference": "2.0861630511751371876792178509997902381265615E-40",
+      "scaled_orbit_inclination_offset": "0.138878830905350548562659638242104926767899156181787540668097861995278868475025",
+      "scaled_orbit_inclination_model": "0.13840331723020099049021363542569392314419348329660797278394952439635745281038052",
+      "scaled_observer_polar_potential_at_i_star": "-2.57227064092987616867838838915957900609816313176167090234924369169919307799125",
+      "scaled_observer_polar_potential_model": "-2.5632653061224489795918367346938775510204081632653061224489795918367346938775510",
+      "offset_from_leading_equatorial_critical_over_kappa": "-1.684091950442123693101482415838916550533228986459992231414645168173697605733800"
+    },
+    {
+      "b": "0.01",
+      "X": "0.7",
+      "Y": "0.9",
+      "delta": "0.03",
+      "q": "2.9997435314318787540523483580742679110648049279404395039039088327429664260155709",
+      "scaled_exact_radial_potential": "0.362568283733079170865989727892200201926479382985496729478743793240981995725",
+      "cubic": "0.36253061224489795918367346938775510204081632653061224489795918367346938775510204",
+      "abs_residual_over_b_squared": "0.3767148818121168231625850444509988566305645488448458078460956751260796989796",
+      "curvature_identity_residual": "-1.23E-80",
+      "impact_normal_dot_finite_difference": "8.333555525393371039753762280927938239720741E-40",
+      "scaled_orbit_inclination_offset": "0.1385221618660293404066289957220909059499574160722133279942491619299628326824",
+      "scaled_orbit_inclination_model": "0.13840331723020099049021363542569392314419348329660797278394952439635745281038052",
+      "scaled_observer_polar_potential_at_i_star": "-2.565516149784780967693579255223997568257175956442916547748896602310348373705",
+      "scaled_observer_polar_potential_model": "-2.5632653061224489795918367346938775510204081632653061224489795918367346938775510",
+      "offset_from_leading_equatorial_critical_over_kappa": "-1.7080773789979879722725959025808753456086332434439646952772891550193266402088000"
+    },
+    {
+      "b": "0.005",
+      "X": "0.7",
+      "Y": "0.9",
+      "delta": "0.03",
+      "q": "2.9999359094904215816289742187360698673209090991539384268995593119036655776639757",
+      "scaled_exact_radial_potential": "0.3625400298379078218699324833734201702186900468775300965078075811925785337088",
+      "cubic": "0.36253061224489795918367346938775510204081632653061224489795918367346938775510204",
+      "abs_residual_over_b_squared": "0.3767037203945074503605594266027271149488138767140643939359007643658381479184",
+      "curvature_identity_residual": "1.3265E-79",
+      "impact_normal_dot_finite_difference": "3.33231420878170226397547129158387060315182989E-39",
+      "scaled_orbit_inclination_offset": "0.1384330262782250876436382322404548267608713075728906556753294401529822794912",
+      "scaled_orbit_inclination_model": "0.13840331723020099049021363542569392314419348329660797278394952439635745281038052",
+      "scaled_observer_polar_potential_at_i_star": "-2.563827986418081445307533372782045371931103122742376832684044248367457446364",
+      "scaled_observer_polar_potential_model": "-2.5632653061224489795918367346938775510204081632653061224489795918367346938775510",
+      "offset_from_leading_equatorial_critical_over_kappa": "-1.72006484328318014063433907188076356830845733636604477860301875386603138890880"
+    },
+    {
+      "b": "0.05",
+      "X": "1.3",
+      "Y": "2.1",
+      "delta": "0.12",
+      "q": "3.0200883896289071831471055184044880599163194023913815545980952415461132385777636",
+      "scaled_exact_radial_potential": "5.90086064869607445380763812506197239175316597510289293760653158065351892629376",
+      "cubic": "5.8827928994082840236686390532544378698224852071005917159763313609467455621301776",
+      "abs_residual_over_b_squared": "7.22709971511617205559962872301380877227230720092048865208008788270934566543296",
+      "curvature_identity_residual": "6.3E-80",
+      "impact_normal_dot_finite_difference": "2.8139089687290090179262788407418319780605E-42",
+      "scaled_orbit_inclination_offset": "-0.432996161059045520733834290571648027393559790831995387287491068017601559117964",
+      "scaled_orbit_inclination_model": "-0.43374857866215290250754661842056031324045983177789329366840367851846045579246868",
+      "scaled_observer_polar_potential_at_i_star": "8.03558278485053152595089255846876775906991685659008312841614037432800871091168",
+      "scaled_observer_polar_potential_model": "8.0331360946745562130177514792899408284023668639053254437869822485207100591715976",
+      "offset_from_leading_equatorial_critical_over_kappa": "-1.73337775439560473291104427371291100807028979449967210859292777728290307385360"
+    },
+    {
+      "b": "0.02",
+      "X": "1.3",
+      "Y": "2.1",
+      "delta": "0.12",
+      "q": "3.0032133993687530309933410950529906629114134440698041773008815263607053793308057",
+      "scaled_exact_radial_potential": "5.8856843312225446670801479856593882747749601256273225736799438434197060123984375",
+      "cubic": "5.8827928994082840236686390532544378698224852071005917159763313609467455621301776",
+      "abs_residual_over_b_squared": "7.22857953565160852877233101237601238118729631682714425903120618240112567064975",
+      "curvature_identity_residual": "5.467E-79",
+      "impact_normal_dot_finite_difference": "1.75192361745374267532950592030141561526257E-41",
+      "scaled_orbit_inclination_offset": "-0.433628622982447928970297382432466364729074123091177300138229924494062482341675",
+      "scaled_orbit_inclination_model": "-0.43374857866215290250754661842056031324045983177789329366840367851846045579246868",
+      "scaled_observer_polar_potential_at_i_star": "8.0335409401048304937908818209938744988716173877845041169527173095363860939095",
+      "scaled_observer_polar_potential_model": "8.0331360946745562130177514792899408284023668639053254437869822485207100591715976",
+      "offset_from_leading_equatorial_critical_over_kappa": "-1.732665577042983898853925158570578276347831633415231085751898159362279914308800"
+    },
+    {
+      "b": "0.01",
+      "X": "1.3",
+      "Y": "2.1",
+      "delta": "0.12",
+      "q": "3.0008033226932431796904213444170100064921932316691577709200335853098661973949030",
+      "scaled_exact_radial_potential": "5.88351577851166264024710090060494006876929903323559356863209294275634439029",
+      "cubic": "5.8827928994082840236686390532544378698224852071005917159763313609467455621301776",
+      "abs_residual_over_b_squared": "7.228791033786165784618473505021989468138261350018526557615818095988281598224",
+      "curvature_identity_residual": "-7.101E-80",
+      "impact_normal_dot_finite_difference": "7.003839994602323934630048891821976840783413E-41",
+      "scaled_orbit_inclination_offset": "-0.4337186051568628888310895963058549986500913470532902575140461876887352161466",
+      "scaled_orbit_inclination_model": "-0.43374857866215290250754661842056031324045983177789329366840367851846045579246868",
+      "scaled_observer_polar_potential_at_i_star": "8.033237783752566472946747909706172066728003849888179579879375236601307451954",
+      "scaled_observer_polar_potential_model": "8.0331360946745562130177514792899408284023668639053254437869822485207100591715976",
+      "offset_from_leading_equatorial_critical_over_kappa": "-1.7323641921918667358284694763062853077061620175343111727676964577859027323088000"
+    },
+    {
+      "b": "0.005",
+      "X": "1.3",
+      "Y": "2.1",
+      "delta": "0.12",
+      "q": "3.0002008289705027822986216735647006447343322336764000119684484781385190162780960",
+      "scaled_exact_radial_potential": "5.88297362050608513195725472113574889689291470186785469904322221865151626784",
+      "cubic": "5.8827928994082840236686390532544378698224852071005917159763313609467455621301776",
+      "abs_residual_over_b_squared": "7.228843912044331544626715252441082817179790690519322675634308190828228392896",
+      "curvature_identity_residual": "1.1302E-79",
+      "impact_normal_dot_finite_difference": "2.8011507650312076015890836812740348792864645E-40",
+      "scaled_orbit_inclination_offset": "-0.4337410862494104230456082640589406934945839057758143297758949256580211488504",
+      "scaled_orbit_inclination_model": "-0.43374857866215290250754661842056031324045983177789329366840367851846045579246868",
+      "scaled_observer_polar_potential_at_i_star": "8.033161546801994377984605046310939777577828623193008436481533204911827721768",
+      "scaled_observer_polar_potential_model": "8.0331360946745562130177514792899408284023668639053254437869822485207100591715976",
+      "offset_from_leading_equatorial_critical_over_kappa": "-1.73220824987680725612472147432427646962534697179073293976028643899214126570880"
+    },
+    {
+      "b": "0.05",
+      "X": "2.4",
+      "Y": "3.8",
+      "delta": "0.25",
+      "q": "3.0464485256239717220093518083748652183291399463663493951305869575273642442570401",
+      "scaled_exact_radial_potential": "27.50742990969204594165398231179849706355623592271433826992086813198405319096",
+      "cubic": "27.353111111111111111111111111111111111111111111111111111111111111111111111111111",
+      "abs_residual_over_b_squared": "61.7275194323739322171484802749543809780499246412908635239028083491768319395556",
+      "curvature_identity_residual": "-7.8E-80",
+      "impact_normal_dot_finite_difference": "2.42049194963601939799879890272969110265E-43",
+      "scaled_orbit_inclination_offset": "-1.000232170770953178859261439988471827829265885151486028811174687344881044431504",
+      "scaled_orbit_inclination_model": "-0.99920607904264753480282109698099506553751398399633124158808640403614061793424888",
+      "scaled_observer_polar_potential_at_i_star": "18.61986490323170125199184916444227369361421825060029899780154973282546241047576",
+      "scaled_observer_polar_potential_model": "18.505555555555555555555555555555555555555555555555555555555555555555555555555556",
+      "offset_from_leading_equatorial_critical_over_kappa": "-1.96563431114022800047831677064637327922743423937853882383616221339925698631120"
+    },
+    {
+      "b": "0.02",
+      "X": "2.4",
+      "Y": "3.8",
+      "delta": "0.25",
+      "q": "3.0074069513609194892299280884174716936226434209361454747123338993195802647220774",
+      "scaled_exact_radial_potential": "27.377815798964823837826581149718016562494896836598077846769618991239866186354688",
+      "cubic": "27.353111111111111111111111111111111111111111111111111111111111111111111111111111",
+      "abs_residual_over_b_squared": "61.7617196342818167886750965172636284594643137174168391462697003218876881089425",
+      "curvature_identity_residual": "-4.43E-80",
+      "impact_normal_dot_finite_difference": "1.5079719704878539560423962323859205117804E-42",
+      "scaled_orbit_inclination_offset": "-0.999371104879925563681586345289770645644408456751309754937879917007816841500675",
+      "scaled_orbit_inclination_model": "-0.99920607904264753480282109698099506553751398399633124158808640403614061793424888",
+      "scaled_observer_polar_potential_at_i_star": "18.5238573978594096393882442465761005681987948779385106962002044710848887941475",
+      "scaled_observer_polar_potential_model": "18.505555555555555555555555555555555555555555555555555555555555555555555555555556",
+      "offset_from_leading_equatorial_critical_over_kappa": "-1.825568142632650391990298987861210207497317305415377234150889569211155371158800"
+    },
+    {
+      "b": "0.01",
+      "X": "2.4",
+      "Y": "3.8",
+      "delta": "0.25",
+      "q": "3.0018508511483535909520719471523437313193911838390193373370085816058038914042339",
+      "scaled_exact_radial_potential": "27.35928777160382610132731375682760813694544669487291431380342226985346435561",
+      "cubic": "27.353111111111111111111111111111111111111111111111111111111111111111111111111111",
+      "abs_residual_over_b_squared": "61.76660492714990216202645716497025834335583761803202692311158742353244498889",
+      "curvature_identity_residual": "-1.11E-80",
+      "impact_normal_dot_finite_difference": "6.0290958669218033928941678662831572257083E-42",
+      "scaled_orbit_inclination_offset": "-0.9992473659794851964975434288330131175779370555180267721273541764105273067967",
+      "scaled_orbit_inclination_model": "-0.99920607904264753480282109698099506553751398399633124158808640403614061793424888",
+      "scaled_observer_polar_potential_at_i_star": "18.510131454451139027237062792134908988067211200675611202634441075262175129646",
+      "scaled_observer_polar_potential_model": "18.505555555555555555555555555555555555555555555555555555555555555555555555555556",
+      "offset_from_leading_equatorial_critical_over_kappa": "-1.7788154742895630228605800612092412136296409840280202191430397290128845742088000"
+    },
+    {
+      "b": "0.005",
+      "X": "2.4",
+      "Y": "3.8",
+      "delta": "0.25",
+      "q": "3.0004626573637763812138724752478242289083500713887535048501700560529893232004190",
+      "scaled_exact_radial_potential": "27.354655306766934785682148423163084246288447191551793153980332680550212314112",
+      "cubic": "27.353111111111111111111111111111111111111111111111111111111111111111111111111111",
+      "abs_residual_over_b_squared": "61.76782623294698284149248207892540709344321762728171476886277756404812003556",
+      "curvature_identity_residual": "-7.778E-80",
+      "impact_normal_dot_finite_difference": "2.411358691078449122800374617594230716884853E-41",
+      "scaled_orbit_inclination_offset": "-0.99921640268247306511402748482802626386088232098869146228918501683348341487",
+      "scaled_orbit_inclination_model": "-0.99920607904264753480282109698099506553751398399633124158808640403614061793424888",
+      "scaled_observer_polar_potential_at_i_star": "18.506699557648627832747907608177394767449150855635892318305527873215242005388",
+      "scaled_observer_polar_potential_model": "18.505555555555555555555555555555555555555555555555555555555555555555555555555556",
+      "offset_from_leading_equatorial_critical_over_kappa": "-1.75543389090389827579176896538083649866979772674861157178050693452978175210880"
+    }
+  ],
+  "equatorial_quadratic": [
+    {
+      "kappa": "0.05",
+      "y": "2",
+      "B": "1.9",
+      "scaled_exact_radial_potential": "1.6957842314173350867287139991741722020554671359847598943071252643190213639170761",
+      "quadratic": "1.41",
+      "abs_residual_over_kappa": "5.715684628346701734574279983483444041109342719695197886142505286380427278341522"
+    },
+    {
+      "kappa": "0.02",
+      "y": "2",
+      "B": "1.9",
+      "scaled_exact_radial_potential": "1.5204879888020011364369565351954548893348644281406201732932055042636649991427462",
+      "quadratic": "1.41",
+      "abs_residual_over_kappa": "5.52439944010005682184782675977274446674322140703100866466027521318324995713731"
+    },
+    {
+      "kappa": "0.01",
+      "y": "2",
+      "B": "1.9",
+      "scaled_exact_radial_potential": "1.4646189741487718006511582179005120562633481626078253890518948635031998808382543",
+      "quadratic": "1.41",
+      "abs_residual_over_kappa": "5.46189741487718006511582179005120562633481626078253890518948635031998808382543"
+    },
+    {
+      "kappa": "0.005",
+      "y": "2",
+      "B": "1.9",
+      "scaled_exact_radial_potential": "1.4371543702546291739026332482273950555282793125400771211088912816863350599509125",
+      "quadratic": "1.41",
+      "abs_residual_over_kappa": "5.4308740509258347805266496454790111056558625080154242217782563372670119901825"
+    },
+    {
+      "kappa": "0.05",
+      "y": "3",
+      "B": "2.1",
+      "scaled_exact_radial_potential": "9.1553047258422711699711583482321012619335092512194000929242670790194276271218264",
+      "quadratic": "7.21",
+      "abs_residual_over_kappa": "38.906094516845423399423166964642025238670185024388001858485341580388552542436528"
+    },
+    {
+      "kappa": "0.02",
+      "y": "3",
+      "B": "2.1",
+      "scaled_exact_radial_potential": "7.9603969906024512624747684190577423270660813542683886811620598900169793934213812",
+      "quadratic": "7.21",
+      "abs_residual_over_kappa": "37.51984953012256312373842095288711635330406771341943405810299450084896967106906"
+    },
+    {
+      "kappa": "0.01",
+      "y": "3",
+      "B": "2.1",
+      "scaled_exact_radial_potential": "7.5805950867044002774570358462878356163891430604013477671008244737319804834218950",
+      "quadratic": "7.21",
+      "abs_residual_over_kappa": "37.05950867044002774570358462878356163891430604013477671008244737319804834218950"
+    },
+    {
+      "kappa": "0.005",
+      "y": "3",
+      "B": "2.1",
+      "scaled_exact_radial_potential": "7.3941482585376077165361625387057986571344034850449239517092165238177233820549404",
+      "quadratic": "7.21",
+      "abs_residual_over_kappa": "36.82965170752154330723250774115973142688069700898479034184330476354467641098808"
+    }
+  ],
+  "half_open_phase_events": [
+    {
+      "initial_phase": "0",
+      "half_period_duration": "0",
+      "fractional_full_periods": "0",
+      "polar_turns": 0,
+      "equator_crossings": 0,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "0",
+      "half_period_duration": "1/6",
+      "fractional_full_periods": "1/12",
+      "polar_turns": 0,
+      "equator_crossings": 0,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "0",
+      "half_period_duration": "1/4",
+      "fractional_full_periods": "1/8",
+      "polar_turns": 0,
+      "equator_crossings": 0,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "0",
+      "half_period_duration": "1/2",
+      "fractional_full_periods": "1/4",
+      "polar_turns": 1,
+      "equator_crossings": 0,
+      "endpoint_is_turn": true
+    },
+    {
+      "initial_phase": "0",
+      "half_period_duration": "2",
+      "fractional_full_periods": "1",
+      "polar_turns": 2,
+      "equator_crossings": 2,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "0",
+      "half_period_duration": "25/4",
+      "fractional_full_periods": "25/8",
+      "polar_turns": 6,
+      "equator_crossings": 6,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "0",
+      "half_period_duration": "17/2",
+      "fractional_full_periods": "17/4",
+      "polar_turns": 9,
+      "equator_crossings": 8,
+      "endpoint_is_turn": true
+    },
+    {
+      "initial_phase": "1/4",
+      "half_period_duration": "0",
+      "fractional_full_periods": "0",
+      "polar_turns": 0,
+      "equator_crossings": 0,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1/4",
+      "half_period_duration": "1/6",
+      "fractional_full_periods": "1/12",
+      "polar_turns": 0,
+      "equator_crossings": 0,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1/4",
+      "half_period_duration": "1/4",
+      "fractional_full_periods": "1/8",
+      "polar_turns": 1,
+      "equator_crossings": 0,
+      "endpoint_is_turn": true
+    },
+    {
+      "initial_phase": "1/4",
+      "half_period_duration": "1/2",
+      "fractional_full_periods": "1/4",
+      "polar_turns": 1,
+      "equator_crossings": 0,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1/4",
+      "half_period_duration": "2",
+      "fractional_full_periods": "1",
+      "polar_turns": 2,
+      "equator_crossings": 2,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1/4",
+      "half_period_duration": "25/4",
+      "fractional_full_periods": "25/8",
+      "polar_turns": 7,
+      "equator_crossings": 6,
+      "endpoint_is_turn": true
+    },
+    {
+      "initial_phase": "1/4",
+      "half_period_duration": "17/2",
+      "fractional_full_periods": "17/4",
+      "polar_turns": 9,
+      "equator_crossings": 8,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1/2",
+      "half_period_duration": "0",
+      "fractional_full_periods": "0",
+      "polar_turns": 0,
+      "equator_crossings": 0,
+      "endpoint_is_turn": true
+    },
+    {
+      "initial_phase": "1/2",
+      "half_period_duration": "1/6",
+      "fractional_full_periods": "1/12",
+      "polar_turns": 0,
+      "equator_crossings": 0,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1/2",
+      "half_period_duration": "1/4",
+      "fractional_full_periods": "1/8",
+      "polar_turns": 0,
+      "equator_crossings": 0,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1/2",
+      "half_period_duration": "1/2",
+      "fractional_full_periods": "1/4",
+      "polar_turns": 0,
+      "equator_crossings": 1,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1/2",
+      "half_period_duration": "2",
+      "fractional_full_periods": "1",
+      "polar_turns": 2,
+      "equator_crossings": 2,
+      "endpoint_is_turn": true
+    },
+    {
+      "initial_phase": "1/2",
+      "half_period_duration": "25/4",
+      "fractional_full_periods": "25/8",
+      "polar_turns": 6,
+      "equator_crossings": 6,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1/2",
+      "half_period_duration": "17/2",
+      "fractional_full_periods": "17/4",
+      "polar_turns": 8,
+      "equator_crossings": 9,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "3/4",
+      "half_period_duration": "0",
+      "fractional_full_periods": "0",
+      "polar_turns": 0,
+      "equator_crossings": 0,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "3/4",
+      "half_period_duration": "1/6",
+      "fractional_full_periods": "1/12",
+      "polar_turns": 0,
+      "equator_crossings": 0,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "3/4",
+      "half_period_duration": "1/4",
+      "fractional_full_periods": "1/8",
+      "polar_turns": 0,
+      "equator_crossings": 1,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "3/4",
+      "half_period_duration": "1/2",
+      "fractional_full_periods": "1/4",
+      "polar_turns": 0,
+      "equator_crossings": 1,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "3/4",
+      "half_period_duration": "2",
+      "fractional_full_periods": "1",
+      "polar_turns": 2,
+      "equator_crossings": 2,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "3/4",
+      "half_period_duration": "25/4",
+      "fractional_full_periods": "25/8",
+      "polar_turns": 6,
+      "equator_crossings": 7,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "3/4",
+      "half_period_duration": "17/2",
+      "fractional_full_periods": "17/4",
+      "polar_turns": 8,
+      "equator_crossings": 9,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1",
+      "half_period_duration": "0",
+      "fractional_full_periods": "0",
+      "polar_turns": 0,
+      "equator_crossings": 0,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1",
+      "half_period_duration": "1/6",
+      "fractional_full_periods": "1/12",
+      "polar_turns": 0,
+      "equator_crossings": 0,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1",
+      "half_period_duration": "1/4",
+      "fractional_full_periods": "1/8",
+      "polar_turns": 0,
+      "equator_crossings": 0,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1",
+      "half_period_duration": "1/2",
+      "fractional_full_periods": "1/4",
+      "polar_turns": 1,
+      "equator_crossings": 0,
+      "endpoint_is_turn": true
+    },
+    {
+      "initial_phase": "1",
+      "half_period_duration": "2",
+      "fractional_full_periods": "1",
+      "polar_turns": 2,
+      "equator_crossings": 2,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1",
+      "half_period_duration": "25/4",
+      "fractional_full_periods": "25/8",
+      "polar_turns": 6,
+      "equator_crossings": 6,
+      "endpoint_is_turn": false
+    },
+    {
+      "initial_phase": "1",
+      "half_period_duration": "17/2",
+      "fractional_full_periods": "17/4",
+      "polar_turns": 9,
+      "equator_crossings": 8,
+      "endpoint_is_turn": true
+    }
+  ]
+}
