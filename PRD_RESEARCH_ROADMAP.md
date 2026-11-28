@@ -134,9 +134,11 @@ $$
 
 ### WP6 — Conditional phase-space measure (P1)
 
-- [ ] Distinguish intrinsic critical-shell symplectic volume, the fixed-energy incoming section's measure, and the observer's solid angle; derive precise flux/section/Jacobian relations rather than identifying them.
-- [ ] Form the conditional probability measure of rays with exactly $n$ polar events and show concentration on $X=O(1)$ using the existing tail estimates.
-- [ ] Compare limiting normalized radial distributions under the incoming and screen measures, and explain how a transition region of vanishing unconditioned critical-shell volume can dominate a selected scattering family.
+- [x] Distinguish intrinsic critical-shell symplectic volume, the fixed-energy incoming section's measure, and the observer's solid angle; derive precise flux/section/Jacobian relations rather than identifying them.
+- [x] Form the conditional probability measure of rays with exactly $n$ polar events and show concentration on $X=O(1)$ using the existing tail estimates.
+- [x] Compare limiting normalized radial distributions under the incoming and screen measures, and explain how a transition region of vanishing unconditioned critical-shell volume can dominate a selected scattering family.
+
+[Stage 35](research/stage35/README.md) gives the exact flux Jacobian and proves full-shell conditional concentration. The ordinary-screen and all-launch incoming laws agree in the limit. The critical screen adds a visible-edge truncation and a strictly decreasing fold weight.
 
 **Acceptance:** a well-defined conditional measure and at least one comparison result; include only if it strengthens the distinction from Shir–Hadar.
 
