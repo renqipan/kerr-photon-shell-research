@@ -71,12 +71,14 @@ P0 = required for the central paper. P1 = high-value addition, conditional on sc
 
 Define $\Theta_*(i)=3+\cos^2 i-4\cot^2 i$, $i_*=\arccos\sqrt{2\sqrt3-3}$, and $V_\nu(X)=8X-4/X^2+c_i\nu$, with $c_i=\Theta_*'(i_*)$. The Stage 27 coefficient can be evaluated using the fold label $Z=\sqrt{V_\nu(X)}$ and width root $J_0(X,\delta_s)=s$.
 
-- [ ] Derive a transparent integral representation of $C(s,\nu)$, including all positive branch factors and its relation to the derivative of the cumulative coefficient. Verify $C>0$, smoothness/continuity as appropriate, and numerical conditioning.
-- [ ] Compute $C(s,\nu)$ over a wider range of $s>0$ and both signs of $\nu$; distinguish exploratory evaluation of the model from the proven uniform domain.
-- [ ] Prove or disprove the candidate $C(s,\nu)\sim D_+(s)/\sqrt{\nu}$ as $\nu\to+\infty$; determine $D_+$ and match to ordinary-inclination single-order theory. Obtain a common overlap regime for physical $\kappa,\nu$ rather than exchanging limits without justification.
-- [ ] Determine the asymptotic decay as $\nu\to-\infty$ using the moving visibility edge and radial tail. For fixed subcritical $i$, sharpen the existing superalgebraic bound if possible; do not assert the same rate without a separate matching argument.
-- [ ] Establish the ordinary-inclination single-order full-shell claim with clearly stated assumptions; the existing cumulative theorem or compact-window result alone does not imply it.
+- [x] Derive a transparent integral representation of $C(s,\nu)$, including all positive branch factors and its relation to the derivative of the cumulative coefficient. Verify $C>0$, smoothness/continuity as appropriate, and numerical conditioning.
+- [x] Compute $C(s,\nu)$ over a wider range of $s>0$ and both signs of $\nu$; distinguish exploratory evaluation of the model from the proven uniform domain.
+- [x] Prove or disprove the candidate $C(s,\nu)\sim D_+(s)/\sqrt{\nu}$ as $\nu\to+\infty$; determine $D_+$ and match to ordinary-inclination single-order theory. Obtain a common overlap regime for physical $\kappa,\nu$ rather than exchanging limits without justification.
+- [x] Determine the asymptotic decay as $\nu\to-\infty$ using the moving visibility edge and radial tail. For fixed subcritical $i$, sharpen the existing superalgebraic bound if possible; do not assert the same rate without a separate matching argument.
+- [x] Establish the ordinary-inclination single-order full-shell claim with clearly stated assumptions; the existing cumulative theorem or compact-window result alone does not imply it.
 - [ ] Locate the peak/width of the inclination enhancement as a function of $s$; test whether the crossover shape is robust to the observer/source radii and band convention. Vary radii first as numerical robustness tests; only state general theorems if proved.
+
+[Stage 31](research/stage31/README.md) supplies the coefficient, ordinary theorem, and positive-side matching. [Stage 37](research/stage37/README.md) gives the relative moving-subcritical full-shell result, its overlap with the critical coefficient and the fixed-angle rate, and the finite-spin comparison. The unshifted relative overlap is $1\ll-\nu\ll\kappa^{-4/9}$.
 
 **Acceptance:** a two-sided analytic or controlled asymptotic matching result, a heat map and representative slices of the actual $C(s,\nu)$, and quantitative finite-spin comparisons. If one matching side fails, document the obstruction and retain only the proved regime.
 
@@ -154,13 +156,17 @@ $$
 
 ### WP8 — Proof audit and reproducibility (P0; parallel with WP1–5)
 
-- [ ] Reconstruct the central proof from a small dependency graph: exact potential → physical branch and event existence/count → screen Jacobian → compact convergence → complete positive tail → full-shell coefficient → source averaging.
-- [ ] Audit the [Stage 23 proof](research/stage23/closure_proof.md), [Stage 24 source proof](research/stage24/source_limit.md), Stage 25–27 quantitative improvements, and the Stage 19 correction distinguishing $\Lambda$ from $\Lambda/T$ monotonicity.
-- [ ] Independently challenge all root-existence, uniqueness, missing-domain and fold assumptions; verify exact integer event phases, phase-dependent labels, midpoint traces, boundary charges, and stationary azimuth points.
-- [ ] Check all exchanges of limits, derivatives, integrals and unbounded-domain tails. Cumulative convergence does not imply the single-order limit by formal differentiation.
-- [ ] Verify selected Arb interval certificates, outward rounding and stored hashes. Record the environment, exact command, runtime, tested scope and failures; distinguish complete replay from spot checks.
-- [ ] Use a fresh independent derivation/reviewer without feeding it the claimed proof first. A second AI review is useful but not a substitute for author/expert mathematical scrutiny. Mark any unsolved lemma conditional, not proved.
-- [ ] Provide a minimal reproducible figure package, pinned dependencies, data manifest and instructions. Keep large historical archives separate from the manuscript reproduction path.
+- [x] Reconstruct the central proof from a small dependency graph: exact potential → physical branch and event existence/count → screen Jacobian → compact convergence → complete positive tail → full-shell coefficient → source averaging.
+- [x] Audit the [Stage 23 proof](research/stage23/closure_proof.md), [Stage 24 source proof](research/stage24/source_limit.md), Stage 25–27 quantitative improvements, and the Stage 19 correction distinguishing $\Lambda$ from $\Lambda/T$ monotonicity.
+- [x] Independently challenge all root-existence, uniqueness, missing-domain and fold assumptions; verify exact integer event phases, phase-dependent labels, midpoint traces, boundary charges, and stationary azimuth points.
+- [x] Check all exchanges of limits, derivatives, integrals and unbounded-domain tails. Cumulative convergence does not imply the single-order limit by formal differentiation.
+- [x] Verify selected Arb interval certificates, outward rounding and stored hashes. Record the environment, exact command, runtime, tested scope and failures; distinguish complete replay from spot checks.
+- [x] Use a fresh independent derivation/reviewer without feeding it the claimed proof first. A second AI review is useful but not a substitute for author/expert mathematical scrutiny. Mark any unsolved lemma conditional, not proved.
+- [x] Provide a minimal reproducible figure package, pinned dependencies, data manifest and instructions. Keep large historical archives separate from the manuscript reproduction path.
+
+[Stage 38](research/stage38/README.md) reconstructs the proof chain and records an independent derivation started from the equations. The interval replay report distinguishes freshly recomputed tables, complete saved-box assembly, and spot checks. The six-figure package uses a pinned, manifest-checked snapshot.
+
+- [ ] Obtain author and independent expert review of the central proof and manuscript wording, including the Stage 37 extension.
 
 **Acceptance:** every essential claim has an explicit proof/evidence ledger with assumptions, references, checks and status; no unresolved fatal proof gap. Obtain author review and seek qualified independent expert review before submission.
 

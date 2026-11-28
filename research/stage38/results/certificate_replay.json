@@ -1,0 +1,378 @@
+{
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python_flint": "0.9.0",
+    "workers": 3,
+    "packages": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "mpmath": "1.4.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "all_selected_replays_passed": true,
+  "checks": [
+    {
+      "name": "15-stationary-endpoints",
+      "stage": 15,
+      "scope": "Fresh Arb root and slope evaluations at both endpoints; all archived continuation and junction guards.",
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/stage15:research/stage38 /workspace/work/stage38-pinned/bin/python -c 'import flint, json; from replay_checks import stationary_endpoints; report=stationary_endpoints(); print(json.dumps(dict(report=report, arb_precision_bits=flint.ctx.prec)))'",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\"report\": {\"fresh_endpoint_slopes\": [\"[0.255 +/- 8.04e-4]\", \"[-0.251 +/- 9.56e-4]\"], \"saved_continuation_boxes\": 64, \"saved_junctions\": 63, \"consequence\": \"Opposite azimuth speeds on a joined geometric event branch.\"}, \"arb_precision_bits\": 160}\n",
+      "report": {
+        "fresh_endpoint_slopes": [
+          "[0.255 +/- 8.04e-4]",
+          "[-0.251 +/- 9.56e-4]"
+        ],
+        "saved_continuation_boxes": 64,
+        "saved_junctions": 63,
+        "consequence": "Opposite azimuth speeds on a joined geometric event branch."
+      },
+      "arb_precision_bits": 160,
+      "elapsed_seconds": 2.2753784649976296
+    },
+    {
+      "name": "19-period-and-slopes",
+      "stage": 19,
+      "scope": "All stored chart/width partitions and inequalities; fresh interval period/exclusion and slope evaluations on selected charts.",
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/stage19:research/stage38 /workspace/work/stage38-pinned/bin/python -c 'import flint, json; from replay_checks import period_and_slopes; report=period_and_slopes(); print(json.dumps(dict(report=report, arb_precision_bits=flint.ctx.prec)))'",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\"report\": {\"charts\": 192, \"stored_slope_boxes\": 24576, \"freshly_recomputed_period_charts\": 3, \"freshly_recomputed_slope_boxes\": 18, \"historical_failed_diagnostic\": false}, \"arb_precision_bits\": 160}\n",
+      "report": {
+        "charts": 192,
+        "stored_slope_boxes": 24576,
+        "freshly_recomputed_period_charts": 3,
+        "freshly_recomputed_slope_boxes": 18,
+        "historical_failed_diagnostic": false
+      },
+      "arb_precision_bits": 160,
+      "elapsed_seconds": 2.0383344939982635
+    },
+    {
+      "name": "23-growing-constants",
+      "stage": 23,
+      "scope": "Complete regeneration of three selected constant tables and guard checks from their archived inputs.",
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/stage23:research/stage38 /workspace/work/stage38-pinned/bin/python -c 'import flint, json; from audit import constants; report=constants(); print(json.dumps(dict(report=report, arb_precision_bits=flint.ctx.prec)))'",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\"report\": {\"all_passed\": true, \"continuous_growing_window_majorants\": true, \"complete_near_phase_support_proof\": true, \"matched_model_tail_proof\": true, \"geometric_leading_coefficient_expansion\": true, \"geometric_relative_power\": \"1/6\", \"relative_amplitude\": 2605571, \"kappa_threshold_lower_exact\": [[\"1399281168184394122740778210245562855949417647851\", -474], [\"0\", 0]], \"uniform_finite_source_relative_power\": false, \"external_mathematical_review_complete\": false, \"numerical_diagnostics_200_digits\": 6, \"recentered_C3_MP80_cases\": 4, \"proof_status\": \"Internal analytic proof plus interval-constant/partition audits and independent scalar diagnostics. This is not proof-assistant verification or external mathematical review.\", \"certificate_sha256\": {\"research/stage23/results/polynomial_closure.json\": \"37b3e75eb74f76eb465fb893fb194d817d1aba7ad19fe61b8db05648e86b602a\", \"research/stage23/results/recentered_c3.json\": \"157fc2d73dd2a6d4d9447779a78ebf223006889bd651ec9c5337129f42506fe8\", \"research/stage23/results/growing_inverse.json\": \"abce4817aa204d1246c87f25fc9c10aa8d2ee24a0b26e5acaeeea1db4a01e1ad\", \"research/stage23/results/closure_validation.json\": \"19f57d54a5ae44515349e95d9c857c9ebe40bfa0c15e4479f93e41818fcb7e95\", \"research/stage23/results/recenter_validation.json\": \"9fb91b1522256d158fbdb4e198eb33a25e752e0edca419464cc015a18292cfab\", \"research/stage23/results/finite_validation.json\": \"5e1feb1845212c6451a477db8ce03af33169b325f72f4d2179c41812f4477ea8\", \"research/stage23/polynomial_closure.py\": \"5e79e74ada6b83ea03204a28d3d49da2e2c04091a89d0075601f1cf226be3d1f\", \"research/stage23/recentered_c3.py\": \"09aacdc25e2c689e79dc7bffa7a8d5e8c68c70c6955ae261edb24ac511861afd\", \"research/stage23/growing_inverse.py\": \"5c5dd9c11a4167bc2036947242646dbfe5b60d7091fc23cec476d13fff8f0d67\", \"research/stage23/validate_closure.py\": \"60b4a46b9b42899b279ce66bc600fc697341faa476261e291ad4225089f59c93\", \"research/stage23/validate_recenter.py\": \"44dfea412e25979e98f15309960845a0451fd7f142fed58c5a531f8886eb7bb9\", \"research/stage23/validate_finite.py\": \"8c98412f37776f079319f49703120c85d18f06c8632ab778c8294c50d5dcc33e\", \"research/stage23/closure_proof.md\": \"7ba4196618a91bd3dcda4638c470a6af845cbd5ff40d519f68bc83a1f9d63ce1\"}}, \"arb_precision_bits\": 160}\n",
+      "report": {
+        "all_passed": true,
+        "continuous_growing_window_majorants": true,
+        "complete_near_phase_support_proof": true,
+        "matched_model_tail_proof": true,
+        "geometric_leading_coefficient_expansion": true,
+        "geometric_relative_power": "1/6",
+        "relative_amplitude": 2605571,
+        "kappa_threshold_lower_exact": [
+          [
+            "1399281168184394122740778210245562855949417647851",
+            -474
+          ],
+          [
+            "0",
+            0
+          ]
+        ],
+        "uniform_finite_source_relative_power": false,
+        "external_mathematical_review_complete": false,
+        "numerical_diagnostics_200_digits": 6,
+        "recentered_C3_MP80_cases": 4,
+        "proof_status": "Internal analytic proof plus interval-constant/partition audits and independent scalar diagnostics. This is not proof-assistant verification or external mathematical review.",
+        "certificate_sha256": {
+          "research/stage23/results/polynomial_closure.json": "37b3e75eb74f76eb465fb893fb194d817d1aba7ad19fe61b8db05648e86b602a",
+          "research/stage23/results/recentered_c3.json": "157fc2d73dd2a6d4d9447779a78ebf223006889bd651ec9c5337129f42506fe8",
+          "research/stage23/results/growing_inverse.json": "abce4817aa204d1246c87f25fc9c10aa8d2ee24a0b26e5acaeeea1db4a01e1ad",
+          "research/stage23/results/closure_validation.json": "19f57d54a5ae44515349e95d9c857c9ebe40bfa0c15e4479f93e41818fcb7e95",
+          "research/stage23/results/recenter_validation.json": "9fb91b1522256d158fbdb4e198eb33a25e752e0edca419464cc015a18292cfab",
+          "research/stage23/results/finite_validation.json": "5e1feb1845212c6451a477db8ce03af33169b325f72f4d2179c41812f4477ea8",
+          "research/stage23/polynomial_closure.py": "5e79e74ada6b83ea03204a28d3d49da2e2c04091a89d0075601f1cf226be3d1f",
+          "research/stage23/recentered_c3.py": "09aacdc25e2c689e79dc7bffa7a8d5e8c68c70c6955ae261edb24ac511861afd",
+          "research/stage23/growing_inverse.py": "5c5dd9c11a4167bc2036947242646dbfe5b60d7091fc23cec476d13fff8f0d67",
+          "research/stage23/validate_closure.py": "60b4a46b9b42899b279ce66bc600fc697341faa476261e291ad4225089f59c93",
+          "research/stage23/validate_recenter.py": "44dfea412e25979e98f15309960845a0451fd7f142fed58c5a531f8886eb7bb9",
+          "research/stage23/validate_finite.py": "8c98412f37776f079319f49703120c85d18f06c8632ab778c8294c50d5dcc33e",
+          "research/stage23/closure_proof.md": "7ba4196618a91bd3dcda4638c470a6af845cbd5ff40d519f68bc83a1f9d63ce1"
+        }
+      },
+      "arb_precision_bits": 160,
+      "elapsed_seconds": 77.7912155199956
+    },
+    {
+      "name": "24-tail-and-cap-constants",
+      "stage": 24,
+      "scope": "Complete regeneration of selected root-graph, angular, cap and growing-window constant tables.",
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/stage24:research/stage38 /workspace/work/stage38-pinned/bin/python -c 'import flint, json; from audit import constants; report=constants(); print(json.dumps(dict(report=report, arb_precision_bits=flint.ctx.prec)))'",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\"report\": {\"all_passed\": true, \"clock_triangle_boxes\": 528, \"tail_root_graph_boxes\": 293, \"cap_quadrature_slabs\": 2048, \"complete_continuous_guard_domain\": true, \"uniform_geometric_relative_power\": \"1/6\", \"qualitative_single_order_source_limit_internal_analytic_proof\": true, \"explicit_full_shell_source_error_rate\": false, \"external_review_performed\": false, \"proof_assistant_verification\": false, \"certificate_sha256\": {\"research/stage24/results/model_clock.json\": \"a206ab8088561f060c94bf38287dd18765d2e8408383b367940ed5ba88f63901\", \"research/stage24/results/growing_tail.json\": \"3550e65443af26643ed8e780b95a166fd654138f83a05e4a16fb87e2275a73c9\", \"research/stage24/results/window_constants.json\": \"2aff4c124cf112c9e848fb627e26f3f58224362048260484f37fe3e3fe4787b8\", \"research/stage24/results/optimized_window.json\": \"5cc075a10c0713adb4d3b323dffee441af01b93ca337b7581502ab6c0014156b\", \"research/stage24/results/source_coefficient.json\": \"9cb9c6f0ce0f596c99422ed1f15c6fb04534fa726d7e50e1c5dcc6e3cfa14b52\", \"research/stage24/results/tail_diagnostics.json\": \"b481059dac44aa39cb791f71614ab3a8d64fc292bcdf3959e89b581eef1f3d11\", \"research/stage24/model_clock.py\": \"741d61504f475c659415dcca1dc3be82fb135a065b16fd413a9f70acd60da3c2\", \"research/stage24/tail_rate.py\": \"9c438404a6f0f84f3b88504deb9bfa64d04c26bf6442858bf5636f3cbba0ab0f\", \"research/stage24/window_constants.py\": \"96a5356f67595ec0ca3b35f47a37b2a0db4d929133be8ef331b78e374fc284d9\", \"research/stage24/optimized_window.py\": \"bd13166c12930badedc38d5178460b24ae4ec01d54526261c716fff9603300fe\", \"research/stage24/source_coefficient.py\": \"ad510c6cc47ebaba498f982c81318d43217df45d05660a38ff3dbf1b92c6354e\", \"research/stage24/tail_diagnostics.py\": \"b56d4bc68c42660578c008b707377e303368a27729248107930684a33646585d\", \"research/stage24/threshold_proof.md\": \"5482a4adb9a478e2dd04a2f2c9b3da180a4105540b6a2add5ea540cb25ba962e\", \"research/stage24/source_limit.md\": \"3f931f18f0cee95e02fe1ee262d7e5b9be2c10fa415c7fbbf76dac9bb180d201\"}}, \"arb_precision_bits\": 160}\n",
+      "report": {
+        "all_passed": true,
+        "clock_triangle_boxes": 528,
+        "tail_root_graph_boxes": 293,
+        "cap_quadrature_slabs": 2048,
+        "complete_continuous_guard_domain": true,
+        "uniform_geometric_relative_power": "1/6",
+        "qualitative_single_order_source_limit_internal_analytic_proof": true,
+        "explicit_full_shell_source_error_rate": false,
+        "external_review_performed": false,
+        "proof_assistant_verification": false,
+        "certificate_sha256": {
+          "research/stage24/results/model_clock.json": "a206ab8088561f060c94bf38287dd18765d2e8408383b367940ed5ba88f63901",
+          "research/stage24/results/growing_tail.json": "3550e65443af26643ed8e780b95a166fd654138f83a05e4a16fb87e2275a73c9",
+          "research/stage24/results/window_constants.json": "2aff4c124cf112c9e848fb627e26f3f58224362048260484f37fe3e3fe4787b8",
+          "research/stage24/results/optimized_window.json": "5cc075a10c0713adb4d3b323dffee441af01b93ca337b7581502ab6c0014156b",
+          "research/stage24/results/source_coefficient.json": "9cb9c6f0ce0f596c99422ed1f15c6fb04534fa726d7e50e1c5dcc6e3cfa14b52",
+          "research/stage24/results/tail_diagnostics.json": "b481059dac44aa39cb791f71614ab3a8d64fc292bcdf3959e89b581eef1f3d11",
+          "research/stage24/model_clock.py": "741d61504f475c659415dcca1dc3be82fb135a065b16fd413a9f70acd60da3c2",
+          "research/stage24/tail_rate.py": "9c438404a6f0f84f3b88504deb9bfa64d04c26bf6442858bf5636f3cbba0ab0f",
+          "research/stage24/window_constants.py": "96a5356f67595ec0ca3b35f47a37b2a0db4d929133be8ef331b78e374fc284d9",
+          "research/stage24/optimized_window.py": "bd13166c12930badedc38d5178460b24ae4ec01d54526261c716fff9603300fe",
+          "research/stage24/source_coefficient.py": "ad510c6cc47ebaba498f982c81318d43217df45d05660a38ff3dbf1b92c6354e",
+          "research/stage24/tail_diagnostics.py": "b56d4bc68c42660578c008b707377e303368a27729248107930684a33646585d",
+          "research/stage24/threshold_proof.md": "5482a4adb9a478e2dd04a2f2c9b3da180a4105540b6a2add5ea540cb25ba962e",
+          "research/stage24/source_limit.md": "3f931f18f0cee95e02fe1ee262d7e5b9be2c10fa415c7fbbf76dac9bb180d201"
+        }
+      },
+      "arb_precision_bits": 160,
+      "elapsed_seconds": 4.124749573995359
+    },
+    {
+      "name": "25-geometric-and-source",
+      "stage": 25,
+      "scope": "Complete geometric and source window regeneration; saved finite cap assembly.",
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/stage25:research/stage38 /workspace/work/stage38-pinned/bin/python -c 'import flint, json; from replay_checks import stage25; report=stage25(); print(json.dumps(dict(report=report, arb_precision_bits=flint.ctx.prec)))'",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\"report\": {\"geometric_rows\": 3, \"source_rows\": 3, \"saved_direct_phase_leaves\": 685}, \"arb_precision_bits\": 160}\n",
+      "report": {
+        "geometric_rows": 3,
+        "source_rows": 3,
+        "saved_direct_phase_leaves": 685
+      },
+      "arb_precision_bits": 160,
+      "elapsed_seconds": 33.397943316995224
+    },
+    {
+      "name": "26-clock-and-atlas",
+      "stage": 26,
+      "scope": "Full saved certificate audit and phase classifications; historical integral boxes remain inputs.",
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/stage26:research/stage38 /workspace/work/stage38-pinned/bin/python -c 'import flint, json; from audit import verify; report=verify(); print(json.dumps(dict(report=report, arb_precision_bits=flint.ctx.prec)))'",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\"report\": {\"all_passed\": true, \"prior_stage25_hashes\": 28, \"complete_new_shell_cases\": [0, 1], \"full_shell_case_count\": 9, \"independent_model_point_checks\": 6, \"pilot_leaves\": 900, \"pilot_status_counts\": {\"inactive\": 19, \"outside\": 385, \"boundary\": 432, \"inside\": 64}, \"transverse_witness_cells\": 6, \"refined_pilot_status_counts\": {\"inactive\": 19, \"outside\": 511, \"boundary\": 192, \"inside\": 178}, \"two_direction_pilot_inner_rectangles\": 12288, \"external_review_performed\": false, \"scope\": \"Outward-bound and partition assembly, independent model diagnostics, immutable prior inputs. Full interval integrations can be regenerated with --full.\"}, \"arb_precision_bits\": 160}\n",
+      "report": {
+        "all_passed": true,
+        "prior_stage25_hashes": 28,
+        "complete_new_shell_cases": [
+          0,
+          1
+        ],
+        "full_shell_case_count": 9,
+        "independent_model_point_checks": 6,
+        "pilot_leaves": 900,
+        "pilot_status_counts": {
+          "inactive": 19,
+          "outside": 385,
+          "boundary": 432,
+          "inside": 64
+        },
+        "transverse_witness_cells": 6,
+        "refined_pilot_status_counts": {
+          "inactive": 19,
+          "outside": 511,
+          "boundary": 192,
+          "inside": 178
+        },
+        "two_direction_pilot_inner_rectangles": 12288,
+        "external_review_performed": false,
+        "scope": "Outward-bound and partition assembly, independent model diagnostics, immutable prior inputs. Full interval integrations can be regenerated with --full."
+      },
+      "arb_precision_bits": 160,
+      "elapsed_seconds": 8.80028212400066
+    },
+    {
+      "name": "27-speed-and-atlas",
+      "stage": 27,
+      "scope": "Full saved phase and midpoint atlas replay; complete relative-speed scan regeneration.",
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/stage27:research/stage38 /workspace/work/stage38-pinned/bin/python -c 'import flint, json; from replay_checks import stage27; report=stage27(); print(json.dumps(dict(report=report, arb_precision_bits=flint.ctx.prec)))'",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\"report\": {\"all_passed\": true, \"prior_hashes\": 46, \"original_phase_leaves\": 16384, \"additional_phase_anchors\": 8043, \"finite_cases\": 103, \"complete_cases\": [0, 1, 3, 5, 6, 7, 8, 10, 12, 17, 24], \"extension_label_leaves\": 488, \"independent_fixed_fold_diagnostics\": 6, \"independent_finite_anchor_checks\": 8, \"relative_speed_recomputed\": true}, \"arb_precision_bits\": 160}\n",
+      "report": {
+        "all_passed": true,
+        "prior_hashes": 46,
+        "original_phase_leaves": 16384,
+        "additional_phase_anchors": 8043,
+        "finite_cases": 103,
+        "complete_cases": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7,
+          8,
+          10,
+          12,
+          17,
+          24
+        ],
+        "extension_label_leaves": 488,
+        "independent_fixed_fold_diagnostics": 6,
+        "independent_finite_anchor_checks": 8,
+        "relative_speed_recomputed": true
+      },
+      "arb_precision_bits": 160,
+      "elapsed_seconds": 42.70125621400075
+    },
+    {
+      "name": "28-latest-source-assembly",
+      "stage": 28,
+      "scope": "Full saved atlas and source assembly replay; stored interval derivative fields remain inputs.",
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/stage28:research/stage38 /workspace/work/stage38-pinned/bin/python -c 'import flint, json; from audit import verify; report=verify(); print(json.dumps(dict(report=report, arb_precision_bits=flint.ctx.prec)))'",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\"report\": {\"all_passed\": true, \"prior_hashes\": 60, \"normalized_model_cells\": 2080, \"finite_phase_leaves\": 8192, \"azimuth_anchors\": 6464, \"case_count\": 103, \"full_shell_cases\": [0, 1, 3, 5, 6, 7, 8, 10, 12, 14, 15, 17, 24], \"independent_model_checks\": 6, \"independent_finite_cell_checks\": 6}, \"arb_precision_bits\": 160}\n",
+      "report": {
+        "all_passed": true,
+        "prior_hashes": 60,
+        "normalized_model_cells": 2080,
+        "finite_phase_leaves": 8192,
+        "azimuth_anchors": 6464,
+        "case_count": 103,
+        "full_shell_cases": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7,
+          8,
+          10,
+          12,
+          14,
+          15,
+          17,
+          24
+        ],
+        "independent_model_checks": 6,
+        "independent_finite_cell_checks": 6
+      },
+      "arb_precision_bits": 160,
+      "elapsed_seconds": 34.273073996002495
+    },
+    {
+      "name": "28-inner-fold-branches",
+      "stage": 28,
+      "scope": "All saved 85-degree root labels and positive trace bounds; fresh brackets on three paired tiles.",
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/stage28:research/stage38 /workspace/work/stage38-pinned/bin/python -c 'import flint, json; from replay_checks import inner_fold_branches; report=inner_fold_branches(); print(json.dumps(dict(report=report, arb_precision_bits=flint.ctx.prec)))'",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\"report\": {\"saved_leaves\": 384, \"paired_leaves\": 379, \"fresh_tiles\": 3, \"disjoint_label_measure\": \"[1.4094754236141681896535976118320803651875888785 +/- 2.86e-47]\", \"positive_midpoint_mass_lower\": \"[2.4892120468635716222448928669558248062846731359e-6 +/- 1.86e-53]\"}, \"arb_precision_bits\": 160}\n",
+      "report": {
+        "saved_leaves": 384,
+        "paired_leaves": 379,
+        "fresh_tiles": 3,
+        "disjoint_label_measure": "[1.4094754236141681896535976118320803651875888785 +/- 2.86e-47]",
+        "positive_midpoint_mass_lower": "[2.4892120468635716222448928669558248062846731359e-6 +/- 1.86e-53]"
+      },
+      "arb_precision_bits": 160,
+      "elapsed_seconds": 2.3447484909993364,
+      "replayed_separately": true
+    },
+    {
+      "name": "printed-outward-rounding",
+      "stage": 28,
+      "scope": "Outward printed spin thresholds, same-power inequalities and finite source fraction interval.",
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/stage28:research/stage38 /workspace/work/stage38-pinned/bin/python -c 'import flint, json; from replay_checks import outward_rounding; report=outward_rounding(); print(json.dumps(dict(report=report, arb_precision_bits=flint.ctx.prec)))'",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\"report\": {\"printed_threshold_checks\": [{\"stage\": 23, \"printed_threshold\": \"2.8687126243e-95\", \"error_upper\": \"[4.5588022364230504582904584531594126561130755504e-10 +/- 1.53e-57]\"}, {\"stage\": 27, \"printed_threshold\": \"1.7317228272e-19\", \"error_upper\": \"[0.097056155088355935955826891627193323812910548184 +/- 3.46e-50]\"}, {\"stage\": 28, \"printed_threshold\": \"2.5767571091e-18\", \"error_upper\": \"[0.096012128904534861512140271073195389284368288740 +/- 2.41e-49]\"}], \"printed_cap_percent\": [\"2.789957\", \"5.000991\"], \"cap_endpoints_enclosed\": true}, \"arb_precision_bits\": 160}\n",
+      "report": {
+        "printed_threshold_checks": [
+          {
+            "stage": 23,
+            "printed_threshold": "2.8687126243e-95",
+            "error_upper": "[4.5588022364230504582904584531594126561130755504e-10 +/- 1.53e-57]"
+          },
+          {
+            "stage": 27,
+            "printed_threshold": "1.7317228272e-19",
+            "error_upper": "[0.097056155088355935955826891627193323812910548184 +/- 3.46e-50]"
+          },
+          {
+            "stage": 28,
+            "printed_threshold": "2.5767571091e-18",
+            "error_upper": "[0.096012128904534861512140271073195389284368288740 +/- 2.41e-49]"
+          }
+        ],
+        "printed_cap_percent": [
+          "2.789957",
+          "5.000991"
+        ],
+        "cap_endpoints_enclosed": true
+      },
+      "arb_precision_bits": 160,
+      "elapsed_seconds": 1.4059020389977377
+    },
+    {
+      "name": "historical-hashes",
+      "stage": 38,
+      "scope": "All file SHA-256 entries in historical stage 19 and 23\u201328 manifests.",
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/stage38:research/stage38 /workspace/work/stage38-pinned/bin/python -c 'import flint, json; from replay_checks import historical_hashes; report=historical_hashes(); print(json.dumps(dict(report=report, arb_precision_bits=flint.ctx.prec)))'",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\"report\": {\"19\": {\"files\": 2445, \"manifest_sha256\": \"b8891dcc4ae7d17d9478e71c0066f7547bac28d2e62a7638d2390ac6276184b3\"}, \"23\": {\"files\": 1312, \"manifest_sha256\": \"c3c6fe3121d85be707ff2c8733e38e0c398a23133042f29b5c2eb0b11e83922f\"}, \"24\": {\"files\": 255, \"manifest_sha256\": \"632348bb88aee117e8a51a38df623bb3d75502d8450285521adaadadb7a005b4\"}, \"25\": {\"files\": 28, \"manifest_sha256\": \"acc3e559cd933340400d5c9ea06c7a15fed5a7966b760f732e0e34e401bcdd5e\"}, \"26\": {\"files\": 46, \"manifest_sha256\": \"ee47ce529a66482d8e63fc018ed6a45218fe94a770703878b3f5e0f26d9558ed\"}, \"27\": {\"files\": 60, \"manifest_sha256\": \"0fb1cce600965884e7909c9c1b79e73d121cb9c8784a7a68b63a62fb3a72fe1f\"}, \"28\": {\"files\": 45, \"manifest_sha256\": \"85929c6a9475ef08bba8fd7e468b99a85f2ef02c460ca116590816de6ced4c28\"}}, \"arb_precision_bits\": 53}\n",
+      "report": {
+        "19": {
+          "files": 2445,
+          "manifest_sha256": "b8891dcc4ae7d17d9478e71c0066f7547bac28d2e62a7638d2390ac6276184b3"
+        },
+        "23": {
+          "files": 1312,
+          "manifest_sha256": "c3c6fe3121d85be707ff2c8733e38e0c398a23133042f29b5c2eb0b11e83922f"
+        },
+        "24": {
+          "files": 255,
+          "manifest_sha256": "632348bb88aee117e8a51a38df623bb3d75502d8450285521adaadadb7a005b4"
+        },
+        "25": {
+          "files": 28,
+          "manifest_sha256": "acc3e559cd933340400d5c9ea06c7a15fed5a7966b760f732e0e34e401bcdd5e"
+        },
+        "26": {
+          "files": 46,
+          "manifest_sha256": "ee47ce529a66482d8e63fc018ed6a45218fe94a770703878b3f5e0f26d9558ed"
+        },
+        "27": {
+          "files": 60,
+          "manifest_sha256": "0fb1cce600965884e7909c9c1b79e73d121cb9c8784a7a68b63a62fb3a72fe1f"
+        },
+        "28": {
+          "files": 45,
+          "manifest_sha256": "85929c6a9475ef08bba8fd7e468b99a85f2ef02c460ca116590816de6ced4c28"
+        }
+      },
+      "arb_precision_bits": 53,
+      "elapsed_seconds": 0.6203381929954048
+    }
+  ],
+  "superseded_checks": [
+    {
+      "name": "28-inner-fold-branches",
+      "stage": 28,
+      "scope": "All saved 85-degree root labels and positive trace bounds; fresh brackets on three paired tiles.",
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/stage28:research/stage38 /workspace/work/stage38-pinned/bin/python -c 'import flint, json; from replay_checks import inner_fold_branches; report=inner_fold_branches(); print(json.dumps(dict(report=report, arb_precision_bits=flint.ctx.prec)))'",
+      "exit_code": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/workspace/kerr-photon-shell-research/research/stage38/replay_checks.py\", line 171, in inner_fold_branches\n    assert leaves[-1][\"right\"]==cert[\"label_interval\"][1]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+      "stdout": "",
+      "failure": "AssertionError",
+      "elapsed_seconds": 1.6697131670007366
+    }
+  ],
+  "assembly": "Pinned batch plus one corrected dyadic partition replay, with the failed assertion retained."
+}

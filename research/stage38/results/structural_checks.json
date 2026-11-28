@@ -1,0 +1,198 @@
+{
+  "potential": {
+    "cases": 60,
+    "max_relative_error": 1.362659883169889e-60
+  },
+  "half_open_floors": {
+    "cases": 75,
+    "one_sided_fold_bins_are_adjacent": true,
+    "half_open_boundary": "Launch excluded and arrival included."
+  },
+  "finite_fold_spot_checks": [
+    {
+      "b": 0.1,
+      "n": 20,
+      "Z": 0.0,
+      "sign": -1,
+      "midpoint_width": 4.232212740629878e-05,
+      "worst_phase_residual": 2.1316282072803006e-14,
+      "min_phi_increment": 159.79411144425967,
+      "midpoint_screen_density": 0.00014088025050533953
+    },
+    {
+      "b": 0.1,
+      "n": 20,
+      "Z": 0.0,
+      "sign": 1,
+      "midpoint_width": 2.8305921939096095e-05,
+      "worst_phase_residual": 1.7763568394002505e-14,
+      "min_phi_increment": 168.39528648791202,
+      "midpoint_screen_density": 0.00014088038667787052
+    },
+    {
+      "b": 0.1,
+      "n": 20,
+      "Z": 1e-05,
+      "sign": -1,
+      "midpoint_width": 4.232212522668662e-05,
+      "worst_phase_residual": 9.592326932761353e-14,
+      "min_phi_increment": 159.7941126671849,
+      "midpoint_screen_density": 0.00014088025050535793
+    },
+    {
+      "b": 0.1,
+      "n": 20,
+      "Z": 1e-05,
+      "sign": 1,
+      "midpoint_width": 2.830592342476612e-05,
+      "worst_phase_residual": 1.7763568394002505e-14,
+      "min_phi_increment": 168.39528548665385,
+      "midpoint_screen_density": 0.00014088038667785325
+    },
+    {
+      "b": 0.1,
+      "n": 20,
+      "Z": 2.25,
+      "sign": -1,
+      "midpoint_width": 4.618824193030594e-05,
+      "worst_phase_residual": 1.3855583347321954e-13,
+      "min_phi_increment": 122.74413611815407,
+      "midpoint_screen_density": 0.0001406930452757279
+    },
+    {
+      "b": 0.1,
+      "n": 20,
+      "Z": 2.25,
+      "sign": 1,
+      "midpoint_width": 3.3092696244317985e-05,
+      "worst_phase_residual": 2.842170943040401e-14,
+      "min_phi_increment": 128.74879438329071,
+      "midpoint_screen_density": 0.00014069325627299092
+    },
+    {
+      "b": 0.05,
+      "n": 40,
+      "Z": 0.0,
+      "sign": -1,
+      "midpoint_width": 2.880888939848634e-06,
+      "worst_phase_residual": 1.0658141036401503e-13,
+      "min_phi_increment": 633.3680129664499,
+      "midpoint_screen_density": 7.091918037000393e-05
+    },
+    {
+      "b": 0.05,
+      "n": 40,
+      "Z": 0.0,
+      "sign": 1,
+      "midpoint_width": 2.359914007051646e-06,
+      "worst_phase_residual": 1.7763568394002505e-13,
+      "min_phi_increment": 651.7810693435094,
+      "midpoint_screen_density": 7.091918294811704e-05
+    },
+    {
+      "b": 0.05,
+      "n": 40,
+      "Z": 1e-05,
+      "sign": -1,
+      "midpoint_width": 2.8808889032334206e-06,
+      "worst_phase_residual": 4.263256414560601e-14,
+      "min_phi_increment": 633.3680141975237,
+      "midpoint_screen_density": 7.091918037000366e-05
+    },
+    {
+      "b": 0.05,
+      "n": 40,
+      "Z": 1e-05,
+      "sign": 1,
+      "midpoint_width": 2.359914037366648e-06,
+      "worst_phase_residual": 4.405364961712621e-13,
+      "min_phi_increment": 651.7810682169693,
+      "midpoint_screen_density": 7.091918294811654e-05
+    },
+    {
+      "b": 0.05,
+      "n": 40,
+      "Z": 2.25,
+      "sign": -1,
+      "midpoint_width": 3.1298841343548676e-06,
+      "worst_phase_residual": 2.1316282072803006e-14,
+      "min_phi_increment": 485.99055783073345,
+      "midpoint_screen_density": 7.089490206372346e-05
+    },
+    {
+      "b": 0.05,
+      "n": 40,
+      "Z": 2.25,
+      "sign": 1,
+      "midpoint_width": 2.637347205071578e-06,
+      "worst_phase_residual": 6.394884621840902e-14,
+      "min_phi_increment": 499.04644030030977,
+      "midpoint_screen_density": 7.089490619622193e-05
+    },
+    {
+      "b": 0.025,
+      "n": 80,
+      "Z": 0.0,
+      "sign": -1,
+      "midpoint_width": 1.879504290577286e-07,
+      "worst_phase_residual": 4.845901457883883e-12,
+      "min_phi_increment": 2524.0192271112464,
+      "midpoint_screen_density": 3.552043774909426e-05
+    },
+    {
+      "b": 0.025,
+      "n": 80,
+      "Z": 0.0,
+      "sign": 1,
+      "midpoint_width": 1.7018662501314773e-07,
+      "worst_phase_residual": 4.845901457883883e-12,
+      "min_phi_increment": 2562.036664532876,
+      "midpoint_screen_density": 3.552043779324809e-05
+    },
+    {
+      "b": 0.025,
+      "n": 80,
+      "Z": 1e-05,
+      "sign": -1,
+      "midpoint_width": 1.879504284635872e-07,
+      "worst_phase_residual": 4.163780431554187e-12,
+      "min_phi_increment": 2524.0192283372453,
+      "midpoint_screen_density": 3.5520437749094215e-05
+    },
+    {
+      "b": 0.025,
+      "n": 80,
+      "Z": 1e-05,
+      "sign": 1,
+      "midpoint_width": 1.7018662555508523e-07,
+      "worst_phase_residual": 4.348521542851813e-12,
+      "min_phi_increment": 2562.036663271865,
+      "midpoint_screen_density": 3.5520437793248036e-05
+    },
+    {
+      "b": 0.025,
+      "n": 80,
+      "Z": 2.25,
+      "sign": -1,
+      "midpoint_width": 2.0346517643164577e-07,
+      "worst_phase_residual": 4.263256414560601e-14,
+      "min_phi_increment": 1936.3786108437344,
+      "midpoint_screen_density": 3.5517375387258644e-05
+    },
+    {
+      "b": 0.025,
+      "n": 80,
+      "Z": 2.25,
+      "sign": 1,
+      "midpoint_width": 1.865673378746079e-07,
+      "worst_phase_residual": 1.1368683772161603e-13,
+      "min_phi_increment": 1963.5279169814312,
+      "midpoint_screen_density": 3.5517375458866084e-05
+    }
+  ],
+  "logical_counterexamples": {
+    "clock_normalized_derivative": "5/2",
+    "relabeling_absolute_functional": "1/6",
+    "monotone_cumulative_counterexample": "F_e(s)=-2s+e*sin(s/e); derivative oscillation has unit amplitude."
+  }
+}

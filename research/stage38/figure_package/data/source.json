@@ -1,0 +1,72 @@
+{
+  "limit_caps": [
+    {
+      "latitude": 0.0,
+      "azimuth": 0.0,
+      "radius": 0.4,
+      "fraction": 0.0391970170472312
+    },
+    {
+      "latitude": 0.35,
+      "azimuth": 0.6,
+      "radius": 0.28,
+      "fraction": 0.0223189321964953
+    },
+    {
+      "latitude": 0.6,
+      "azimuth": -1.0,
+      "radius": 0.22,
+      "fraction": 0.022664802503507
+    }
+  ],
+  "limit_bands": [
+    {
+      "half_width": 0.1,
+      "fraction": 0.09525004889789127
+    },
+    {
+      "half_width": 0.2,
+      "fraction": 0.19150327442760348
+    }
+  ],
+  "finite": [
+    {
+      "b": 0.1,
+      "n": 20,
+      "Xmax": 14,
+      "label_nodes": 288,
+      "width_nodes": 1024,
+      "cap_fractions": [
+        0.038661556509686786,
+        0.021890386822324154,
+        0.02223094666560504
+      ],
+      "band_fractions": [
+        0.09412811651127957,
+        0.18916328117292663
+      ]
+    },
+    {
+      "b": 0.05,
+      "n": 40,
+      "Xmax": 12,
+      "label_nodes": 192,
+      "width_nodes": 1024,
+      "cap_fractions": [
+        0.038969753719843334,
+        0.02224004055643065,
+        0.02242483238738131
+      ],
+      "band_fractions": [
+        0.0949209194372945,
+        0.19044936524927275
+      ]
+    }
+  ],
+  "benchmark_certificate": {
+    "fraction_lower": 0.02789957161754,
+    "fraction_upper": 0.05000990016927,
+    "midpoint_relative_radius": 0.28379512843101135,
+    "source": "stage28/results/source.json"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "files": {
+    "data/screen_areas.csv": {
+      "sha256": "f78215cd9f8dc0afb8679b5e5f0b8f54712a8beba7ce8074bb1333bddd97e6c3",
+      "source": "research/stage34/results/geometry.json",
+      "source_sha256": "0053ddae413ad6086500869b17c70af00acd142ae48e3fb8d89bd4149052b19f",
+      "rows": 24
+    },
+    "data/crossover.csv": {
+      "sha256": "157f89f02e17314971a2095f9b4ba93808630fed9f3130587b06635d94e98589",
+      "source": "research/stage31/results/model_grid.csv",
+      "source_sha256": "157f89f02e17314971a2095f9b4ba93808630fed9f3130587b06635d94e98589",
+      "rows": 1650
+    },
+    "data/lapses.csv": {
+      "sha256": "35746f6d85841988f929a5485c6ef1ee32c49c1f7c3cbcba12889e93620cd827",
+      "source": "research/stage32/results/observables.json",
+      "source_sha256": "cc206ae73b8ee094ba4c2acf4edf531aaaa3e5b4c589ecd899ada251106c54eb",
+      "rows": 12
+    },
+    "data/equatorial.csv": {
+      "sha256": "48a7625af9efcecca0235aebef1fc409bf85fd1e11ed07564a13bdf0c4e0bcb5",
+      "source": "research/stage32/results/observables.json",
+      "source_sha256": "cc206ae73b8ee094ba4c2acf4edf531aaaa3e5b4c589ecd899ada251106c54eb",
+      "rows": 4
+    },
+    "data/source.json": {
+      "sha256": "dcd68b33d16602f94edcce1562527488668b749b80c2ac8312e173e92ca804b1",
+      "source": "research/stage33/results/occupations.json",
+      "source_sha256": "30f7950eb2744b49f05847ed3577fdcd7a1ff2f7357af437a6a00cfc53fe298f"
+    },
+    "data/negative_overlap.csv": {
+      "sha256": "d76fd31547342429ec492f4a1ebec9eab4b59dea9bbad71eddb9b6727df75a07",
+      "source": "research/stage37/results/negative_overlap.json",
+      "source_sha256": "c5a010bbbccf3b13f4e5d91202a8cf465b3043b7d1e9e26389b515332ecb5b29",
+      "rows": 18
+    }
+  }
+}

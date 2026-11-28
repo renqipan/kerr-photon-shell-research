@@ -1,0 +1,31 @@
+{
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python_flint": "0.9.0",
+    "workers": 1
+  },
+  "all_selected_replays_passed": true,
+  "checks": [
+    {
+      "name": "15-stationary-endpoints",
+      "stage": 15,
+      "scope": "Fresh Arb root and slope evaluations at both endpoints; all archived continuation and junction guards.",
+      "command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 PYTHONPATH=research/stage15:research/stage38 /workspace/work/stage38-audit-env/bin/python -c 'import flint, json; from replay_checks import stationary_endpoints; report=stationary_endpoints(); print(json.dumps(dict(report=report, arb_precision_bits=flint.ctx.prec)))'",
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\"report\": {\"fresh_endpoint_slopes\": [\"[0.255 +/- 8.04e-4]\", \"[-0.251 +/- 9.56e-4]\"], \"saved_continuation_boxes\": 64, \"saved_junctions\": 63, \"consequence\": \"Opposite azimuth speeds on a joined geometric event branch.\"}, \"arb_precision_bits\": 160}\n",
+      "report": {
+        "fresh_endpoint_slopes": [
+          "[0.255 +/- 8.04e-4]",
+          "[-0.251 +/- 9.56e-4]"
+        ],
+        "saved_continuation_boxes": 64,
+        "saved_junctions": 63,
+        "consequence": "Opposite azimuth speeds on a joined geometric event branch."
+      },
+      "arb_precision_bits": 160,
+      "elapsed_seconds": 4.338740211002005
+    }
+  ]
+}
