@@ -11,7 +11,7 @@ import numpy as np
 OUT = Path(__file__).resolve().parent/"results"
 
 
-def main():
+def main(save=None):
     archive = json.loads((OUT/"flash.json").read_text())
     rows = [row for row in archive["rows"] if "crossings" in row]
     colors = ("#a54e27", "#527e60", "#255b8b")
@@ -39,7 +39,10 @@ def main():
               ylabel="Longitude span [radians]", xlim=(0, 5.7), ylim=(0, 7),
               title="Angular resolution at a fixed screen label")
     right.legend(frameon=False, fontsize=8, loc="upper left", bbox_to_anchor=(0., .84))
-    fig.savefig(OUT/"within_order_scales.png", dpi=190)
+    if save is None:
+        fig.savefig(OUT/"within_order_scales.png", dpi=190)
+    else:
+        save(fig)
 
 
 if __name__ == "__main__":

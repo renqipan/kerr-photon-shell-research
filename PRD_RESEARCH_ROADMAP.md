@@ -114,7 +114,7 @@ $$
 
 [Stage 33 theorem and finite examples](research/stage33/README.md). The replayed full-shell benchmark cap interval has relative radius $28.38\%$.
 
-In the moving subcritical layer, Stage 41 proves that fixed boundary-null source patches with positive occupation preserve the normalized leading screen and time law. The proof derives the exact longitude speed in one event bin and identifies an interior latitude resolution scale of order $x_e$ at a fixed radial label. A full-shell law for sources shrinking on that scale remains a separate question. [Stage 41 theorem and finite checks](research/stage41/README.md)
+In the moving subcritical layer, Stage 41 proves that fixed boundary-null source patches with positive occupation preserve the normalized leading screen and time law. The proof derives the exact longitude speed in one event bin and identifies an interior latitude resolution scale of order $x_e$ at a fixed radial label. Stage 42 proves a full-shell temporal harmonic law for an equatorial strip of width $c x_e$ with a fixed longitude profile and controls the omitted mass on the shrinking selected scale. [Stage 41 theorem](research/stage41/README.md) · [Stage 42 closeout and figures](research/stage42/README.md)
 
 - [ ] Tighten the benchmark cap fraction to a certified relative enclosure radius below $10\%$.
 

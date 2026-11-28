@@ -98,7 +98,7 @@ def crossover(output):
     finish(fig,output,"03-inclination-crossover.png")
 
 
-def lapses(output):
+def lapses(output, inset_left=.08):
     fig,(left,right)=plot_pair()
     rows=table("lapses.csv")
     eq=table("equatorial.csv")
@@ -114,7 +114,7 @@ def lapses(output):
         right.plot([r["b"] for r in group],[r["b_gap_over_M"] for r in group],"o-",color=color)
     right.axhline(rows[0]["gap_limit"],color="#666666",ls="--",label="Inclined leading gap")
     right.set(xlabel=r"$b$",ylabel=r"$b(\Delta t/M-2\Delta\phi)$",title="Co-rotating lapse",xscale="log")
-    inset=right.inset_axes([.08,.54,.43,.34])
+    inset=right.inset_axes([inset_left,.54,.43,.34])
     inset.plot([r["kappa"] for r in eq],[r["gap_minus_log"] for r in eq],"o:",color=PALETTE[2],ms=3)
     inset.set(xscale="log",title="Equatorial log residual",xlabel=r"$\kappa$")
     inset.tick_params(labelsize=7)

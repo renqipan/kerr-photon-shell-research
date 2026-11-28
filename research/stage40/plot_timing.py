@@ -14,7 +14,7 @@ from scipy.special import erf
 OUT = Path(__file__).resolve().parent/"results"
 
 
-def main():
+def main(save=None):
     with gzip.open(OUT/"ray_samples.csv.gz", "rt", newline="") as stream:
         rays = np.array([[float(row[key]) for key in ("beta_scaled", "time_deficit", "weight_sr")]
                          for row in csv.DictReader(stream) if
@@ -60,7 +60,10 @@ def main():
     right.set(xlabel="Normalized time deficit", ylabel="Cumulative probability",
               xlim=(-.24, 2.5), ylim=(-.02, 1.02), title="Geometric arrival response")
     right.legend(frameon=False, loc="lower right", fontsize=8)
-    fig.savefig(OUT/"edge_timing.png", dpi=190)
+    if save is None:
+        fig.savefig(OUT/"edge_timing.png", dpi=190)
+    else:
+        save(fig)
 
 
 if __name__ == "__main__":
