@@ -82,11 +82,13 @@ Define $\Theta_*(i)=3+\cos^2 i-4\cot^2 i$, $i_*=\arccos\sqrt{2\sqrt3-3}$, and $V
 
 ### WP3 — Polar order, azimuthal winding, and travel time (P0, bounded scope)
 
-- [ ] Starting from the exact separated equations, develop the already available Stage 24 phase expansion $\kappa\Phi_r=\Psi_0(X,\delta)+O(b^2)$ on compact cores. Establish the physical domain and tail needed for any full-shell observable.
-- [ ] Derive and verify $n_\theta=O(\kappa^{-1/3})$ and $\Delta\phi=O(\kappa^{-1})$ in the transition family, using the actual orbital constants rather than the equatorial orbit.
-- [ ] Derive the leading coordinate-time function $\kappa\Delta t/M$ with fixed finite endpoints. Investigate cancellation in $\Delta t-2M\Delta\phi$; determine the first nonzero term and its regime, rather than assuming it is finite.
-- [ ] Compute the conditional pushforward of screen area at $s=nb$ to $\kappa\Delta\phi/(2\pi)$ and $\kappa\Delta t/M$. Do not assume a three-dimensional density exists for a two-dimensional screen.
-- [ ] Compare with the equatorial strong-deflection return laws after converting conventions. Explain what is common and what is genuinely different.
+- [x] Starting from the exact separated equations, develop the already available Stage 24 phase expansion $\kappa\Phi_r=\Psi_0(X,\delta)+O(b^2)$ on compact cores. Establish the physical domain and tail needed for any full-shell observable.
+- [x] Derive and verify $n_\theta=O(\kappa^{-1/3})$ and $\Delta\phi=O(\kappa^{-1})$ in the transition family, using the actual orbital constants rather than the equatorial orbit.
+- [x] Derive the leading coordinate-time function $\kappa\Delta t/M$ with fixed finite endpoints. Investigate cancellation in $\Delta t-2M\Delta\phi$; determine the first nonzero term and its regime, rather than assuming it is finite.
+- [x] Compute the conditional pushforward of screen area at $s=nb$ to $\kappa\Delta\phi/(2\pi)$ and $\kappa\Delta t/M$. Do not assume a three-dimensional density exists for a two-dimensional screen.
+- [x] Compare with the equatorial strong-deflection return laws after converting conventions. Explain what is common and what is genuinely different.
+
+[Stage 32 derivation and exact-ray checks](research/stage32/README.md).
 
 **Acceptance:** at least one new leading joint relation with derivation and independent numerical tests. Full joint distributions and subleading cancellation are optional if they do not change the main paper's conclusions.
 
@@ -102,11 +104,15 @@ p[f]=\frac{\int_{\theta_-}^{\theta_+}\bar f(\theta)\,\Theta_0(\theta)^{-1/2}\,d\
 \Theta_0=3+\cos^2\theta-4\cot^2\theta.
 $$
 
-- [ ] Prove or qualify $A_n[f]/G_n\to p[f]$ as a weak convergence statement for a fixed continuous function on the source sphere; start from the complete single-order phase, positive tails and Stage 24 fast-azimuth proof.
-- [ ] Check both polar signs, event parity, observer phase, turning-point integrability and uniformity over compact $(s,\nu)$ domains.
-- [ ] Extend to Lipschitz functions or region indicators with limit-measure-zero boundaries. State clearly what norm/class is used for any quantitative rate; do not assert uniform convergence over all bounded measurable weights.
-- [ ] Validate normalization $p[1]=1$, reproduce $p_{0.4}$, and evaluate several nontrivial new source examples (off-equator caps, narrower equatorial bands, smooth latitude-dependent or spherical-harmonic weights).
-- [ ] Verify the actual finite-source integral, without replacing the indicator with its azimuth average. Seek a representative relative enclosure radius below 10% for the cap fraction at the benchmark; if that fails, publish the honest wide interval and explain the limitation.
+- [x] Prove or qualify $A_n[f]/G_n\to p[f]$ as a weak convergence statement for a fixed continuous function on the source sphere; start from the complete single-order phase, positive tails and Stage 24 fast-azimuth proof.
+- [x] Check both polar signs, event parity, observer phase, turning-point integrability and uniformity over compact $(s,\nu)$ domains.
+- [x] Extend to Lipschitz functions or region indicators with limit-measure-zero boundaries. State clearly what norm/class is used for any quantitative rate; do not assert uniform convergence over all bounded measurable weights.
+- [x] Validate normalization $p[1]=1$, reproduce $p_{0.4}$, and evaluate several nontrivial new source examples (off-equator caps, narrower equatorial bands, smooth latitude-dependent or spherical-harmonic weights).
+- [x] Verify the actual finite-source integral, without replacing the indicator with its azimuth average. Seek a representative relative enclosure radius below 10% for the cap fraction at the benchmark; if that fails, publish the honest wide interval and explain the limitation.
+
+[Stage 33 theorem and finite examples](research/stage33/README.md). The replayed full-shell benchmark cap interval has relative radius $28.38\%$.
+
+- [ ] Tighten the benchmark cap fraction to a certified relative enclosure radius below $10\%$.
 
 **Acceptance:** a general-source theorem under explicit assumptions or a clearly limited extension beyond the original cap, with independent finite examples. The theorem must not imply a point source, shrinking/moving source, optical depth, or observed flux without additional proof.
 
