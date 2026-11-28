@@ -419,7 +419,7 @@ python3.12 -m venv .venv
 
 ## 下一研究里程碑
 
-已按第 1–42 轮研究记录逐句修订[英文 PRD 预印本](manuscript/README.md)，更新了[编译版 PDF](manuscript/kerr-photon-rings.pdf)，并加入作者单位与邮箱。稿件补明精确极向单阶的分支求和、几何中点和圆帽证书、亚临界有限概率区间以及薄源谐波的数值适用域。
+已按第 1–42 轮研究记录逐句修订[英文 PRD 预印本](manuscript/README.md)，更新了[编译版 PDF](manuscript/kerr-photon-rings.pdf)，并加入作者单位与邮箱。本版补充强偏折、有限距离屏幕、近极端发射、时延与计算方法的文献出处，并明确其与本项目精确单阶面积及传播时间结果的关系。
 
 1. **准备投稿材料。** 作者确认修订稿的主张范围与图表，整理投稿材料。
    [原创性与撰稿判断](research/stage42/prd_assessment.md)

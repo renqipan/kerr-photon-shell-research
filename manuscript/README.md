@@ -1,6 +1,6 @@
 # Kerr 光子环 PRD 稿件
 
-英文预印本依据[研究总结](../research/project_summary.md)及第 1–42 轮的研究记录修订，使用 REVTeX 4.2 的 `aps, prd, preprint` 选项。
+英文预印本依据[研究总结](../research/project_summary.md)及第 1–42 轮的研究记录修订，使用 REVTeX 4.2 的 `aps, prd, preprint` 选项。参考文献涵盖有限距离 Kerr 屏幕、强偏折、近极端发射、时延和辐射转移，并注明渐近公式与区间算术的来源。
 
 - [编译后的 PDF](kerr-photon-rings.pdf)
 - [正文](main.tex) · [证明附录](appendices.tex) · [参考文献](references.bib)
