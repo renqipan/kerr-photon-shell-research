@@ -1,0 +1,77 @@
+[
+  {
+    "path": "overlap",
+    "n": 160,
+    "row": {
+      "path": "overlap",
+      "n": "160",
+      "label_nodes": "16",
+      "x": "0.012601231702893621",
+      "w": "9.929938172824536e-22",
+      "sign": "-1.0",
+      "weight_sr": "2.4066312785702955e-29",
+      "radial_label": "0.14634113159838305",
+      "beta_scaled": "-0.38256456682492024",
+      "time_over_M": "57668.38946429252",
+      "azimuth": "28632.733107497268",
+      "time_deficit": "7.987398451110344",
+      "azimuth_deficit": "4.030184642325331"
+    },
+    "root_precision": 82,
+    "exact_count": 160,
+    "time_over_M": "57668.389464292254138718173788785",
+    "azimuth": "28632.733107497129813213941106078",
+    "time_deficit_abs_difference": 3.7228562769129763e-13,
+    "azimuth_deficit_abs_difference": 1.9350299537112377e-13
+  },
+  {
+    "path": "transition_045",
+    "n": 640,
+    "row": {
+      "path": "transition_045",
+      "n": "640",
+      "label_nodes": "16",
+      "x": "0.012638191979331451",
+      "w": "1.1420158181881385e-78",
+      "sign": "1.0",
+      "weight_sr": "2.8142607712333468e-86",
+      "radial_label": "0.48050394671591784",
+      "beta_scaled": "0.6932122030683906",
+      "time_over_M": "246224.69827715604",
+      "azimuth": "122383.49519344122",
+      "time_deficit": "8.788912295775487",
+      "azimuth_deficit": "4.432766077791359"
+    },
+    "root_precision": 138,
+    "exact_count": 640,
+    "time_over_M": "246224.69827715425212652744449462",
+    "azimuth": "122383.49519344032408938118711488",
+    "time_deficit_abs_difference": 2.5191787937057637e-12,
+    "azimuth_deficit_abs_difference": 1.2623706691856853e-12
+  },
+  {
+    "path": "transition_045",
+    "n": 2560,
+    "row": {
+      "path": "transition_045",
+      "n": "2560",
+      "label_nodes": "16",
+      "x": "0.005008986665443373",
+      "w": "1.5711095139785318e-194",
+      "sign": "-1.0",
+      "weight_sr": "1.6525164291352726e-202",
+      "radial_label": "1.105041454411464",
+      "beta_scaled": "-1.0512251601731686",
+      "time_over_M": "2481230.895123375",
+      "azimuth": "1237806.0071000538",
+      "time_deficit": "12.038062781405939",
+      "azimuth_deficit": "6.028305047530147"
+    },
+    "root_precision": 254,
+    "exact_count": 2560,
+    "time_over_M": "2481230.8951209694755201614679869",
+    "azimuth": "1237806.0070988510779423478315113",
+    "time_deficit_abs_difference": 8.46358807920894e-10,
+    "azimuth_deficit_abs_difference": 4.2316526624704384e-10
+  }
+]

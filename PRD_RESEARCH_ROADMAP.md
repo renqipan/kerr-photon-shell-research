@@ -90,7 +90,7 @@ Define $\Theta_*(i)=3+\cos^2 i-4\cot^2 i$, $i_*=\arccos\sqrt{2\sqrt3-3}$, and $V
 - [x] Compute the conditional pushforward of screen area at $s=nb$ to $\kappa\Delta\phi/(2\pi)$ and $\kappa\Delta t/M$. Do not assume a three-dimensional density exists for a two-dimensional screen.
 - [x] Compare with the equatorial strong-deflection return laws after converting conventions. Explain what is common and what is genuinely different.
 
-[Stage 32 derivation and exact-ray checks](research/stage32/README.md).
+[Stage 32 derivation and exact-ray checks](research/stage32/README.md). In the moving subcritical layer, Stage 40 proves the exact-order joint screen and propagation lapse law and identifies the scale on which the lowest-order timing center needs correction. The result is geometric. Selection by a localized flash awaits a source-phase argument in the moving layer. [Stage 40 theorem and finite checks](research/stage40/README.md)
 
 **Acceptance:** at least one new leading joint relation with derivation and independent numerical tests. Full joint distributions and subleading cancellation are optional if they do not change the main paper's conclusions.
 
