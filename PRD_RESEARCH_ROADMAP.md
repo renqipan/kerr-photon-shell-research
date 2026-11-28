@@ -118,13 +118,17 @@ $$
 
 ### WP5 — Predictive finite-spin theory and independent numerics (P0)
 
-- [ ] Reuse Stage 6–8 data and the 103-case ledger; select a compact set of representative ordinary, critical, and subcritical cases rather than refining all cases.
-- [ ] Produce actual data-collapse plots for $G_n/\kappa^2$ at fixed $\nu$ and $s=nb$ (use integer $n$ and actual resulting $s$), and $G_n/\kappa^{7/3}$ at fixed ordinary inclination. Suggested $\kappa=10^{-2},10^{-3},10^{-4},10^{-5},10^{-6},10^{-7}$, subject to precision, domain and cost.
-- [ ] Derive the first nonzero correction to the integrated area, starting from the Stage 8 event-root expansion. Test whether terms of order $b$ cancel upon phase/sign integration and whether logarithmic terms occur. Do not assume a power series or fit a coefficient and call it an analytic prediction.
-- [ ] Compare fixed-spin strong-deflection, leading joint limit, subleading joint limit (if derived), and exact geodesic integration on the same physical domain. Quantify relative errors and runtime; show where the new model helps and where it does not.
-- [ ] Explore physically less extreme spins, e.g. $a/M=0.99,0.998,0.999,0.9999,0.99999,0.999999$, where meaningful; report breakdown at low order or outside the scaling region. Do not extrapolate the Stage 27 certified cutoff to these spins.
-- [ ] Independently integrate screen measure from the original Kerr Hamiltonian or an independently coded exact separated solver. Avoid importing existing root/event and density implementations into the reference calculation. Compare integrated solid angles and source fractions, not only individual rays.
-- [ ] Report step/precision convergence, conservation of null constraint and constants, event-count checks, branch coverage, and unresolved sampling error. Use adaptive/importance sampling or root-boundary integration to resolve extremely narrow images; naive uniform screen sampling is insufficient.
+- [x] Reuse Stage 6–8 data and the 103-case ledger; select a compact set of representative ordinary, critical, and subcritical cases rather than refining all cases.
+- [x] Produce actual data-collapse plots for $G_n/\kappa^2$ at fixed $\nu$ and $s=nb$ (use integer $n$ and actual resulting $s$), and $G_n/\kappa^{7/3}$ at fixed ordinary inclination. Suggested $\kappa=10^{-2},10^{-3},10^{-4},10^{-5},10^{-6},10^{-7}$, subject to precision, domain and cost.
+- [x] Derive the first nonzero correction to the integrated area, starting from the Stage 8 event-root expansion. Test whether terms of order $b$ cancel upon phase/sign integration and whether logarithmic terms occur. Do not assume a power series or fit a coefficient and call it an analytic prediction.
+- [x] Compare fixed-spin strong-deflection, leading joint limit, subleading joint limit (if derived), and exact geodesic integration on the same physical domain. Quantify relative errors and runtime; show where the new model helps and where it does not.
+- [x] Explore physically less extreme spins, e.g. $a/M=0.99,0.998,0.999,0.9999,0.99999,0.999999$, where meaningful; report breakdown at low order or outside the scaling region. Do not extrapolate the Stage 27 certified cutoff to these spins.
+- [x] Independently integrate screen measure from the original Kerr Hamiltonian or an independently coded exact separated solver. Avoid importing existing root/event and density implementations into the reference calculation. Compare integrated solid angles and source fractions, not only individual rays.
+- [x] Report step/precision convergence, conservation of null constraint and constants, event-count checks, branch coverage, and unresolved sampling error. Use adaptive/importance sampling or root-boundary integration to resolve extremely narrow images; naive uniform screen sampling is insufficient.
+
+[Stage 34 proof, independent solver and finite-spin replays](research/stage34/README.md). The exact-order endpoint correction is analytic. The principal geometric benchmark has a prior interval radius below $1\%$, and the independent geometry agrees with it. The independent cap fractions have small refinement spreads. Their full-shell interval remains the Stage 28 enclosure.
+
+- [ ] Enclose the residual finite indicator-crossing error at the benchmark and bring its certified cap fraction radius below $10\%$.
 
 **Acceptance:** reproduce the principal benchmark and at least several new cases with independently controlled numerical error; target <1% numerical error for principal geometric examples and <10% relative uncertainty for selected finite-source examples where feasible. Show convergence trends with error bars and retain disagreements. Subleading analytic correction is P1 if the leading theory plus validated predictions already supports the manuscript.
 

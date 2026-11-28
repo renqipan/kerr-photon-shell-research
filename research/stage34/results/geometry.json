@@ -1,0 +1,2473 @@
+{
+  "geometry": [
+    {
+      "family": "critical",
+      "kappa": 0.01,
+      "b": 0.2154434690031884,
+      "n": 6,
+      "s": 1.2926608140191305,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.9999499987499375,
+      "replays": [
+        {
+          "area": 1.8134687083635178e-05,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.010000000000000004,
+          "max_event_residual": 4.583000645652646e-13,
+          "seconds": 3.1756758730043657
+        },
+        {
+          "area": 1.8132129669825162e-05,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.010000000000000004,
+          "max_event_residual": 5.275779813018744e-13,
+          "seconds": 6.643200607999461
+        }
+      ],
+      "area": 1.8132129669825162e-05,
+      "relative_refinement": 0.00014104321205423863,
+      "leading": 3.6722197046740935e-05,
+      "corrected": 1.5000119782567564e-05,
+      "strong_deflection": 1.670454515568811e-05,
+      "leading_error": 1.0252555940989487,
+      "corrected_error": -0.17273259921970308,
+      "strong_error": -0.07873231330971486,
+      "strong_seconds": 0.002724447003856767,
+      "model_seconds": 0.0022803620013291948,
+      "gamma_min_sampled": 0.7192069354151714,
+      "log_area_per_turn": -1.8196375122459878
+    },
+    {
+      "family": "critical",
+      "kappa": 0.01,
+      "b": 0.2154434690031884,
+      "n": 9,
+      "s": 1.9389912210286955,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.9999499987499375,
+      "replays": [
+        {
+          "area": 1.5814450488779706e-06,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.0015473135223200308,
+          "max_event_residual": 7.176481631177012e-13,
+          "seconds": 7.105844462996174
+        },
+        {
+          "area": 1.5814451506558024e-06,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.001550585571666431,
+          "max_event_residual": 7.212008767965017e-13,
+          "seconds": 24.32341389499925
+        }
+      ],
+      "area": 1.5814451506558024e-06,
+      "relative_refinement": 6.435748457308494e-08,
+      "leading": 2.6827246954587984e-06,
+      "corrected": 1.2979413498962465e-06,
+      "strong_deflection": 1.6714062486474898e-06,
+      "leading_error": 0.6963754287313166,
+      "corrected_error": -0.1792688166529146,
+      "strong_error": 0.05688537345375644,
+      "strong_seconds": 0.006800396004109643,
+      "model_seconds": 0.00797659900126746,
+      "gamma_min_sampled": 0.7192069354151714,
+      "log_area_per_turn": -1.4841301640723488
+    },
+    {
+      "family": "critical",
+      "kappa": 0.01,
+      "b": 0.2154434690031884,
+      "n": 14,
+      "s": 3.0162085660446376,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.9999499987499375,
+      "replays": [
+        {
+          "area": 3.321721760646063e-08,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 3.6563440528673695e-05,
+          "max_event_residual": 6.572520305780927e-13,
+          "seconds": 7.333161588998337
+        },
+        {
+          "area": 3.3217218181684526e-08,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 3.657408813879849e-05,
+          "max_event_residual": 4.778399897986674e-13,
+          "seconds": 16.78100198700122
+        }
+      ],
+      "area": 3.3217218181684526e-08,
+      "relative_refinement": 1.731704010303661e-08,
+      "leading": 5.751554883822992e-08,
+      "corrected": 2.811948313521059e-08,
+      "strong_deflection": 3.3371593958783985e-08,
+      "leading_error": 0.7314980599411882,
+      "corrected_error": -0.15346664547860156,
+      "strong_error": 0.004647462537503477,
+      "strong_seconds": 0.004931847004627343,
+      "model_seconds": 0.0038252090016612783,
+      "gamma_min_sampled": 0.7192069354151714,
+      "log_area_per_turn": -1.230014105395039
+    },
+    {
+      "family": "ordinary",
+      "kappa": 0.01,
+      "b": 0.2154434690031884,
+      "n": 9,
+      "s": 1.9389912210286955,
+      "angle_degrees": 59.99999999999999,
+      "setting": 60.0,
+      "spin": 0.9999499987499375,
+      "replays": [
+        {
+          "area": 9.494330992926937e-07,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.001300257161360597,
+          "max_event_residual": 6.945555242054979e-13,
+          "seconds": 6.572739442002785
+        },
+        {
+          "area": 9.494654237927444e-07,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.0013019686133854294,
+          "max_event_residual": 6.252776074688882e-13,
+          "seconds": 13.127738297000178
+        },
+        {
+          "area": 9.494654239966444e-07,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            364,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.0013019525039161385,
+          "max_event_residual": 6.377121053446899e-13,
+          "seconds": 23.38546360500186
+        }
+      ],
+      "area": 9.494654239966444e-07,
+      "relative_refinement": 2.1475241685605853e-10,
+      "leading": 2.09305563065087e-06,
+      "corrected": 8.36322879051083e-07,
+      "strong_deflection": 1.0090903269497828e-06,
+      "leading_error": 1.2044569267624716,
+      "corrected_error": -0.11916447096019922,
+      "strong_error": 0.06279839312331736,
+      "strong_seconds": 0.0035544880011002533,
+      "model_seconds": 0.005090040500363102,
+      "gamma_min_sampled": 0.7191264653730753,
+      "log_area_per_turn": -1.5408185247017652
+    },
+    {
+      "family": "critical",
+      "kappa": 0.001,
+      "b": 0.10000000000000002,
+      "n": 14,
+      "s": 1.4000000000000004,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.999999499999875,
+      "replays": [
+        {
+          "area": 1.6125052107527841e-07,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.00044475654949837024,
+          "max_event_residual": 9.325873406851315e-13,
+          "seconds": 3.226840634000837
+        },
+        {
+          "area": 1.612505118007406e-07,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.00044511471159492777,
+          "max_event_residual": 1.1723955140041653e-12,
+          "seconds": 6.498053465002158
+        }
+      ],
+      "area": 1.612505118007406e-07,
+      "relative_refinement": 5.7516330998523185e-08,
+      "leading": 2.2478810833017356e-07,
+      "corrected": 1.5031406262154305e-07,
+      "strong_deflection": 1.6828468640938635e-07,
+      "leading_error": 0.3940303557482485,
+      "corrected_error": -0.06782272537969902,
+      "strong_error": 0.04362264981420938,
+      "strong_seconds": 0.0004503370000747964,
+      "model_seconds": 0.0013599150006484706,
+      "gamma_min_sampled": 0.33399795402885823,
+      "log_area_per_turn": -1.1171647648083918
+    },
+    {
+      "family": "critical",
+      "kappa": 0.001,
+      "b": 0.10000000000000002,
+      "n": 20,
+      "s": 2.0000000000000004,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.999999499999875,
+      "replays": [
+        {
+          "area": 1.6021950485238663e-08,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 5.557272005212063e-05,
+          "max_event_residual": 1.5027978861326119e-12,
+          "seconds": 6.385708116002206
+        },
+        {
+          "area": 1.6021951325402732e-08,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 5.5600355321712675e-05,
+          "max_event_residual": 1.4885870314174099e-12,
+          "seconds": 12.548716363002313
+        },
+        {
+          "area": 1.6021951325410527e-08,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            364,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 5.5607045148594686e-05,
+          "max_event_residual": 1.55964130499342e-12,
+          "seconds": 22.072768354999425
+        }
+      ],
+      "area": 1.6021951325410527e-08,
+      "relative_refinement": 4.865418658672647e-13,
+      "leading": 2.149239370774137e-08,
+      "corrected": 1.535030401614059e-08,
+      "strong_deflection": 1.7055821893874025e-08,
+      "leading_error": 0.34143421554744213,
+      "corrected_error": -0.041920443747991976,
+      "strong_error": 0.06452838031181618,
+      "strong_seconds": 0.0014303820062195882,
+      "model_seconds": 0.0027028385011362843,
+      "gamma_min_sampled": 0.33399795402885823,
+      "log_area_per_turn": -0.8974653048571357
+    },
+    {
+      "family": "critical",
+      "kappa": 0.001,
+      "b": 0.10000000000000002,
+      "n": 30,
+      "s": 3.0000000000000004,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.999999499999875,
+      "replays": [
+        {
+          "area": 4.533251087566638e-10,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 1.744290639373894e-06,
+          "max_event_residual": 6.110667527536862e-13,
+          "seconds": 2.8881760600052075
+        },
+        {
+          "area": 4.5332513429516397e-10,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 1.7451115310389388e-06,
+          "max_event_residual": 7.496225862269057e-13,
+          "seconds": 5.874092664998898
+        }
+      ],
+      "area": 4.5332513429516397e-10,
+      "relative_refinement": 5.6335945744367433e-08,
+      "leading": 6.092915242912098e-10,
+      "corrected": 4.3705520786832056e-10,
+      "strong_deflection": 4.5608011434280773e-10,
+      "leading_error": 0.3440497298667202,
+      "corrected_error": -0.03589019270272786,
+      "strong_error": 0.00607727178403028,
+      "strong_seconds": 0.0005112190046929754,
+      "model_seconds": 0.0016153274991665967,
+      "gamma_min_sampled": 0.33399795402885823,
+      "log_area_per_turn": -0.7171470504047908
+    },
+    {
+      "family": "ordinary",
+      "kappa": 0.001,
+      "b": 0.10000000000000002,
+      "n": 20,
+      "s": 2.0000000000000004,
+      "angle_degrees": 59.99999999999999,
+      "setting": 60.0,
+      "spin": 0.999999499999875,
+      "replays": [
+        {
+          "area": 4.867307993679353e-09,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 5.097868670017239e-05,
+          "max_event_residual": 1.1119993814645568e-12,
+          "seconds": 3.1280502649970003
+        },
+        {
+          "area": 4.8662635261710375e-09,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 5.1132868494847915e-05,
+          "max_event_residual": 1.1084466677857563e-12,
+          "seconds": 6.302808555999945
+        },
+        {
+          "area": 4.8662638569104034e-09,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            364,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 5.1220270457865685e-05,
+          "max_event_residual": 1.4566126083082054e-12,
+          "seconds": 11.145554334994813
+        }
+      ],
+      "area": 4.8662638569104034e-09,
+      "relative_refinement": 6.796576914561651e-08,
+      "leading": 7.317915626083622e-09,
+      "corrected": 4.785126215051229e-09,
+      "strong_deflection": 5.20808962024661e-09,
+      "leading_error": 0.5038057617224594,
+      "corrected_error": -0.016673498241151496,
+      "strong_error": 0.07024398458188674,
+      "strong_seconds": 0.002343653999560047,
+      "model_seconds": 0.0034689290005189832,
+      "gamma_min_sampled": 0.3341715666811437,
+      "log_area_per_turn": -0.9570469684726891
+    },
+    {
+      "family": "critical",
+      "kappa": 0.0001,
+      "b": 0.046415888336127795,
+      "n": 30,
+      "s": 1.392476650083834,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.9999999949999999,
+      "replays": [
+        {
+          "area": 1.9532529995953116e-09,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.0903582106763792e-05,
+          "max_event_residual": 2.2311041902867146e-12,
+          "seconds": 6.101028765006049
+        },
+        {
+          "area": 1.953252886301753e-09,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.091346367830234e-05,
+          "max_event_residual": 2.4371615836571436e-12,
+          "seconds": 12.666172398996423
+        }
+      ],
+      "area": 1.953252886301753e-09,
+      "relative_refinement": 5.800250404818758e-08,
+      "leading": 2.324092939583697e-09,
+      "corrected": 1.921607423939631e-09,
+      "strong_deflection": 2.0176530988472052e-09,
+      "leading_error": 0.1898576758199928,
+      "corrected_error": -0.01620141589655555,
+      "strong_error": 0.032970749971544144,
+      "strong_seconds": 0.0007562269966001622,
+      "model_seconds": 0.003413718000956578,
+      "gamma_min_sampled": 0.1549704045605448,
+      "log_area_per_turn": -0.668458990245362
+    },
+    {
+      "family": "critical",
+      "kappa": 0.0001,
+      "b": 0.046415888336127795,
+      "n": 43,
+      "s": 1.9958831984534953,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.9999999949999999,
+      "replays": [
+        {
+          "area": 1.8831692300021506e-10,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.5774838995136806e-06,
+          "max_event_residual": 2.7995383788947947e-12,
+          "seconds": 6.1141860999996425
+        },
+        {
+          "area": 1.883169307051373e-10,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.5778988175389816e-06,
+          "max_event_residual": 3.268496584496461e-12,
+          "seconds": 7.9751102380032535
+        }
+      ],
+      "area": 1.883169307051373e-10,
+      "relative_refinement": 4.09146549595721e-08,
+      "leading": 2.1815179910765378e-10,
+      "corrected": 1.8651936807274153e-10,
+      "strong_deflection": 2.0154604097588414e-10,
+      "leading_error": 0.15842902861045083,
+      "corrected_error": -0.009545411693281824,
+      "strong_error": 0.07024918163869565,
+      "strong_seconds": 0.00046944499626988545,
+      "model_seconds": 0.001492114501161268,
+      "gamma_min_sampled": 0.1549704045605448,
+      "log_area_per_turn": -0.5207649946707936
+    },
+    {
+      "family": "critical",
+      "kappa": 0.0001,
+      "b": 0.046415888336127795,
+      "n": 65,
+      "s": 3.0170327418483067,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.9999999949999999,
+      "replays": [
+        {
+          "area": 4.9547249438067244e-12,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 7.553206980231943e-08,
+          "max_event_residual": 1.3216094885137863e-12,
+          "seconds": 8.367468924996501
+        },
+        {
+          "area": 4.954725304148773e-12,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 7.55271522191591e-08,
+          "max_event_residual": 2.1458390619955026e-12,
+          "seconds": 22.805102174999774
+        }
+      ],
+      "area": 4.954725304148773e-12,
+      "relative_refinement": 7.272694784104054e-08,
+      "leading": 5.734717929776552e-12,
+      "corrected": 4.9151554261874146e-12,
+      "strong_deflection": 4.987052948749596e-12,
+      "leading_error": 0.15742398977692296,
+      "corrected_error": -0.007986290971211951,
+      "strong_error": 0.006524608856469438,
+      "strong_seconds": 0.0015097739960765466,
+      "model_seconds": 0.0031125735004025046,
+      "gamma_min_sampled": 0.1549704045605448,
+      "log_area_per_turn": -0.4004719905814863
+    },
+    {
+      "family": "ordinary",
+      "kappa": 0.0001,
+      "b": 0.046415888336127795,
+      "n": 43,
+      "s": 1.9958831984534953,
+      "angle_degrees": 59.99999999999999,
+      "setting": 60.0,
+      "spin": 0.9999999949999999,
+      "replays": [
+        {
+          "area": 2.8463295171985897e-11,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.4828722319442784e-06,
+          "max_event_residual": 2.2737367544323206e-12,
+          "seconds": 6.029627648997121
+        },
+        {
+          "area": 2.8465874054369405e-11,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.4814156706498153e-06,
+          "max_event_residual": 2.6290081223123707e-12,
+          "seconds": 11.950079453999933
+        },
+        {
+          "area": 2.8465876264593685e-11,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            364,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.482417984812123e-06,
+          "max_event_residual": 3.325340003357269e-12,
+          "seconds": 21.05272964300093
+        }
+      ],
+      "area": 2.8465876264593685e-11,
+      "relative_refinement": 7.764469498305424e-08,
+      "leading": 3.4617172498721933e-11,
+      "corrected": 2.8379066638395166e-11,
+      "strong_deflection": 3.076868866589816e-11,
+      "leading_error": 0.21609368975510268,
+      "corrected_error": -0.0030496031596433104,
+      "strong_error": 0.08089729541081248,
+      "strong_seconds": 0.005024503996537533,
+      "model_seconds": 0.01891397150029661,
+      "gamma_min_sampled": 0.1550613704692073,
+      "log_area_per_turn": -0.5647050016294975
+    },
+    {
+      "family": "critical",
+      "kappa": 1e-05,
+      "b": 0.021544346900318843,
+      "n": 65,
+      "s": 1.4003825485207249,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.99999999995,
+      "replays": [
+        {
+          "area": 2.0615878557046325e-11,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 9.376792124253192e-07,
+          "max_event_residual": 3.254285729781259e-12,
+          "seconds": 6.517343776999041
+        },
+        {
+          "area": 2.0615877512231637e-11,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 9.380547263644611e-07,
+          "max_event_residual": 3.709033080667723e-12,
+          "seconds": 13.599119405000238
+        }
+      ],
+      "area": 2.0615877512231637e-11,
+      "relative_refinement": 5.068009777676848e-08,
+      "leading": 2.244082191281886e-11,
+      "corrected": 2.054117007663012e-11,
+      "strong_deflection": 2.121941335836214e-11,
+      "leading_error": 0.08852130594511265,
+      "corrected_error": -0.0036237815032220677,
+      "strong_error": 0.029275292588075263,
+      "strong_seconds": 0.0008789470011834055,
+      "model_seconds": 0.024498287501046434,
+      "gamma_min_sampled": 0.07193178245790544,
+      "log_area_per_turn": -0.37853783975368666
+    },
+    {
+      "family": "critical",
+      "kappa": 1e-05,
+      "b": 0.021544346900318843,
+      "n": 93,
+      "s": 2.0036242617296525,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.99999999995,
+      "replays": [
+        {
+          "area": 1.9765637500048883e-12,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 1.1570438426932526e-07,
+          "max_event_residual": 7.005951374594588e-12,
+          "seconds": 2.986731614000746
+        },
+        {
+          "area": 1.9765638384361903e-12,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 1.157134455971261e-07,
+          "max_event_residual": 7.062794793455396e-12,
+          "seconds": 5.784091736000846
+        }
+      ],
+      "area": 1.9765638384361903e-12,
+      "relative_refinement": 4.473991697259501e-08,
+      "leading": 2.1212306846991174e-12,
+      "corrected": 1.9724074859007633e-12,
+      "strong_deflection": 2.1186132630528897e-12,
+      "leading_error": 0.07319108214454828,
+      "corrected_error": -0.0021028172501200704,
+      "strong_error": 0.07186685390798475,
+      "strong_seconds": 0.0006110160029493272,
+      "model_seconds": 0.0013756064981862437,
+      "gamma_min_sampled": 0.07193178245790544,
+      "log_area_per_turn": -0.28978130337599345
+    },
+    {
+      "family": "critical",
+      "kappa": 1e-05,
+      "b": 0.021544346900318843,
+      "n": 139,
+      "s": 2.9946642191443194,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.99999999995,
+      "replays": [
+        {
+          "area": 5.790790976204964e-14,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 3.762082147551991e-09,
+          "max_event_residual": 4.718003765447065e-12,
+          "seconds": 2.9308780939973076
+        },
+        {
+          "area": 5.790791692527376e-14,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 3.761915100422771e-09,
+          "max_event_residual": 3.552713678800501e-12,
+          "seconds": 5.673335213999962
+        }
+      ],
+      "area": 5.790791692527376e-14,
+      "relative_refinement": 1.237002555792379e-07,
+      "leading": 6.209667205548873e-14,
+      "corrected": 5.780677757290659e-14,
+      "strong_deflection": 5.833574243300678e-14,
+      "leading_error": 0.07233475753618057,
+      "corrected_error": -0.001746554836322134,
+      "strong_error": 0.007388031385848315,
+      "strong_seconds": 0.0006545850046677515,
+      "model_seconds": 0.001635406501009129,
+      "gamma_min_sampled": 0.07193178245790544,
+      "log_area_per_turn": -0.2192800164404198
+    },
+    {
+      "family": "ordinary",
+      "kappa": 1e-05,
+      "b": 0.021544346900318843,
+      "n": 93,
+      "s": 2.0036242617296525,
+      "angle_degrees": 59.99999999999999,
+      "setting": 60.0,
+      "spin": 0.99999999995,
+      "replays": [
+        {
+          "area": 1.414516912900401e-13,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 1.1374375672879537e-07,
+          "max_event_residual": 4.632738637155853e-12,
+          "seconds": 3.0026869410066865
+        },
+        {
+          "area": 1.4146617200905858e-13,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 1.1314179410120268e-07,
+          "max_event_residual": 5.5706550483591855e-12,
+          "seconds": 5.833891583002696
+        },
+        {
+          "area": 1.4146617069573695e-13,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            364,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 1.1373550810921514e-07,
+          "max_event_residual": 6.30961949354969e-12,
+          "seconds": 10.495014372994774
+        }
+      ],
+      "area": 1.4146617069573695e-13,
+      "relative_refinement": 9.28364448834942e-09,
+      "leading": 1.5505168232709383e-13,
+      "corrected": 1.4137785501124382e-13,
+      "strong_deflection": 1.5339590897997829e-13,
+      "leading_error": 0.09603364228029032,
+      "corrected_error": -0.0006242883656126796,
+      "strong_error": 0.0843292656157324,
+      "strong_seconds": 0.0007217610036605038,
+      "model_seconds": 0.0014771794994885568,
+      "gamma_min_sampled": 0.07227359441476297,
+      "log_area_per_turn": -0.3181367288469453
+    },
+    {
+      "family": "critical",
+      "kappa": 1e-06,
+      "b": 0.010000000000000002,
+      "n": 140,
+      "s": 1.4000000000000004,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.9999999999995,
+      "replays": [
+        {
+          "area": 2.1588920910900438e-13,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 4.3462576915354996e-08,
+          "max_event_residual": 1.3415046851150692e-11,
+          "seconds": 3.0193297939986223
+        },
+        {
+          "area": 2.1588920623988425e-13,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 4.3479306948068056e-08,
+          "max_event_residual": 1.3727685654885136e-11,
+          "seconds": 5.809742240999185
+        }
+      ],
+      "area": 2.1588920623988425e-13,
+      "relative_refinement": 1.3289780349939588e-08,
+      "leading": 2.2478810833017356e-13,
+      "corrected": 2.1571665796563984e-13,
+      "strong_deflection": 2.213955879516672e-13,
+      "leading_error": 0.04121976380978176,
+      "corrected_error": -0.0007992445627535982,
+      "strong_error": 0.025505590611438755,
+      "strong_seconds": 0.0005641669995384291,
+      "model_seconds": 0.0014646599993284326,
+      "gamma_min_sampled": 0.0335375652334652,
+      "log_area_per_turn": -0.20831436466354866
+    },
+    {
+      "family": "critical",
+      "kappa": 1e-06,
+      "b": 0.010000000000000002,
+      "n": 200,
+      "s": 2.0000000000000004,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.9999999999995,
+      "replays": [
+        {
+          "area": 2.0787695044559462e-14,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            4,
+            100,
+            0
+          ],
+          "width_cutoff_count": 4,
+          "width_scan_nonmonotone": 0,
+          "max_w": 5.424033930779627e-09,
+          "max_event_residual": 1.3272938303998671e-11,
+          "seconds": 6.537428639996506
+        },
+        {
+          "area": 2.0787699641212242e-14,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            10,
+            198,
+            0
+          ],
+          "width_cutoff_count": 10,
+          "width_scan_nonmonotone": 0,
+          "max_w": 5.424390751905388e-09,
+          "max_event_residual": 1.6058265828178264e-11,
+          "seconds": 13.07742418399721
+        }
+      ],
+      "area": 2.0787699641212242e-14,
+      "relative_refinement": 2.2112368658610115e-07,
+      "leading": 2.149239370774137e-14,
+      "corrected": 2.0778145013296743e-14,
+      "strong_deflection": 2.2310150807681078e-14,
+      "leading_error": 0.03389956939401073,
+      "corrected_error": -0.00045962891904383074,
+      "strong_error": 0.07323807793771131,
+      "strong_seconds": 0.0010978330028592609,
+      "model_seconds": 0.004642337997211143,
+      "gamma_min_sampled": 0.0335375652334652,
+      "log_area_per_turn": -0.15752207473265487
+    },
+    {
+      "family": "critical",
+      "kappa": 1e-06,
+      "b": 0.010000000000000002,
+      "n": 300,
+      "s": 3.0000000000000004,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.9999999999995,
+      "replays": [
+        {
+          "area": 5.896021744106877e-16,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            12,
+            92,
+            0
+          ],
+          "width_cutoff_count": 12,
+          "width_scan_nonmonotone": 0,
+          "max_w": 1.7086881632152584e-10,
+          "max_event_residual": 8.469669410260394e-12,
+          "seconds": 2.649437822998152
+        },
+        {
+          "area": 5.896021969094304e-16,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            24,
+            184,
+            0
+          ],
+          "width_cutoff_count": 24,
+          "width_scan_nonmonotone": 0,
+          "max_w": 1.7106984372113467e-10,
+          "max_event_residual": 4.604316927725449e-12,
+          "seconds": 5.219359629001701
+        }
+      ],
+      "area": 5.896021969094304e-16,
+      "relative_refinement": 3.815919066822919e-08,
+      "leading": 6.092915242912098e-16,
+      "corrected": 5.893789673678346e-16,
+      "strong_deflection": 5.940208524221523e-16,
+      "leading_error": 0.03339425715335986,
+      "corrected_error": -0.00037861043050035903,
+      "strong_error": 0.007494299607232913,
+      "strong_seconds": 0.000949585999478586,
+      "model_seconds": 0.0014622420021623839,
+      "gamma_min_sampled": 0.0335375652334652,
+      "log_area_per_turn": -0.11689027868974387
+    },
+    {
+      "family": "ordinary",
+      "kappa": 1e-06,
+      "b": 0.010000000000000002,
+      "n": 200,
+      "s": 2.0000000000000004,
+      "angle_degrees": 59.99999999999999,
+      "setting": 60.0,
+      "spin": 0.9999999999995,
+      "replays": [
+        {
+          "area": 7.011912941683672e-16,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            6,
+            98,
+            0
+          ],
+          "width_cutoff_count": 6,
+          "width_scan_nonmonotone": 0,
+          "max_w": 5.256710123334191e-09,
+          "max_event_residual": 9.521272659185342e-12,
+          "seconds": 4.710567396003171
+        },
+        {
+          "area": 7.011133755727178e-16,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            10,
+            198,
+            0
+          ],
+          "width_cutoff_count": 10,
+          "width_scan_nonmonotone": 0,
+          "max_w": 5.369042653754897e-09,
+          "max_event_residual": 1.1851852832478471e-11,
+          "seconds": 3.8983754759974545
+        },
+        {
+          "area": 7.0111331676372985e-16,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            18,
+            346,
+            0
+          ],
+          "width_cutoff_count": 18,
+          "width_scan_nonmonotone": 0,
+          "max_w": 5.38357378871922e-09,
+          "max_event_residual": 1.332978172285948e-11,
+          "seconds": 6.895387265001773
+        }
+      ],
+      "area": 7.0111331676372985e-16,
+      "relative_refinement": 8.387943367348306e-08,
+      "leading": 7.317915626083622e-16,
+      "corrected": 7.010212032313029e-16,
+      "strong_deflection": 7.67148219969757e-16,
+      "leading_error": 0.043756472899759036,
+      "corrected_error": -0.00013138180408855948,
+      "strong_error": 0.09418577800067718,
+      "strong_seconds": 0.00069156099925749,
+      "model_seconds": 0.001492090003011981,
+      "gamma_min_sampled": 0.03394709710399483,
+      "log_area_per_turn": -0.17446931074879987
+    },
+    {
+      "family": "critical",
+      "kappa": 1e-07,
+      "b": 0.00464158883361278,
+      "n": 302,
+      "s": 1.4017598277510595,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.999999999999995,
+      "replays": [
+        {
+          "area": 2.1885854768210475e-15,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            11,
+            93,
+            0
+          ],
+          "width_cutoff_count": 12,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.0022718430711614e-09,
+          "max_event_residual": 2.3874235921539366e-11,
+          "seconds": 6.030671460997837
+        },
+        {
+          "area": 2.1885863012961176e-15,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            22,
+            186,
+            0
+          ],
+          "width_cutoff_count": 22,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.003035814329788e-09,
+          "max_event_residual": 2.319211489520967e-11,
+          "seconds": 11.142404350997822
+        }
+      ],
+      "area": 2.1885863012961176e-15,
+      "relative_refinement": 3.7671581405000524e-07,
+      "leading": 2.230465246649919e-15,
+      "corrected": 2.1882062138999047e-15,
+      "strong_deflection": 2.2418819151914373e-15,
+      "leading_error": 0.01913515831155488,
+      "corrected_error": -0.00017366799563167667,
+      "strong_error": 0.024351616321347302,
+      "strong_seconds": 0.0009479450018261559,
+      "model_seconds": 0.0025926199996320065,
+      "gamma_min_sampled": 0.015527893726619436,
+      "log_area_per_turn": -0.11177324696703728
+    },
+    {
+      "family": "critical",
+      "kappa": 1e-07,
+      "b": 0.00464158883361278,
+      "n": 431,
+      "s": 2.000524787287108,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.999999999999995,
+      "replays": [
+        {
+          "area": 2.1119743532297398e-16,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            16,
+            88,
+            0
+          ],
+          "width_cutoff_count": 16,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.5098171534085883e-10,
+          "max_event_residual": 2.5352164811920375e-11,
+          "seconds": 2.6862737710034708
+        },
+        {
+          "area": 2.1119738127815096e-16,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            32,
+            176,
+            0
+          ],
+          "width_cutoff_count": 32,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.509971418107533e-10,
+          "max_event_residual": 3.342393029015511e-11,
+          "seconds": 5.2922148070065305
+        }
+      ],
+      "area": 2.1119738127815096e-16,
+      "relative_refinement": 2.5589722133609673e-07,
+      "leading": 2.1451602450580237e-16,
+      "corrected": 2.111763497255653e-16,
+      "strong_deflection": 2.2675326281757873e-16,
+      "leading_error": 0.015713467693430738,
+      "corrected_error": -9.958244964203278e-05,
+      "strong_error": 0.07365565541241437,
+      "strong_seconds": 0.0005726520030293614,
+      "model_seconds": 0.0014665005001006648,
+      "gamma_min_sampled": 0.015527893726619436,
+      "log_area_per_turn": -0.0837441729034542
+    },
+    {
+      "family": "critical",
+      "kappa": 1e-07,
+      "b": 0.00464158883361278,
+      "n": 646,
+      "s": 2.9984663865138557,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.999999999999995,
+      "replays": [
+        {
+          "area": 6.032971227434578e-18,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            22,
+            82,
+            0
+          ],
+          "width_cutoff_count": 22,
+          "width_scan_nonmonotone": 0,
+          "max_w": 7.946388467721595e-12,
+          "max_event_residual": 1.8530954548623413e-11,
+          "seconds": 9.924952439003391
+        },
+        {
+          "area": 6.032979073543779e-18,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            44,
+            164,
+            0
+          ],
+          "width_cutoff_count": 44,
+          "width_scan_nonmonotone": 0,
+          "max_w": 7.971002718319058e-12,
+          "max_event_residual": 1.807620719773695e-11,
+          "seconds": 14.621047253000143
+        }
+      ],
+      "area": 6.032979073543779e-18,
+      "relative_refinement": 1.3005364522799562e-06,
+      "leading": 6.126245413560767e-18,
+      "corrected": 6.032485511080797e-18,
+      "strong_deflection": 6.079022623234207e-18,
+      "leading_error": 0.015459417127101638,
+      "corrected_error": -8.181073677948625e-05,
+      "strong_error": 0.007631975700419957,
+      "strong_seconds": 0.0005315779999364167,
+      "model_seconds": 0.0031321669994213153,
+      "gamma_min_sampled": 0.015527893726619436,
+      "log_area_per_turn": -0.06137661105743848
+    },
+    {
+      "family": "ordinary",
+      "kappa": 1e-07,
+      "b": 0.00464158883361278,
+      "n": 431,
+      "s": 2.000524787287108,
+      "angle_degrees": 59.99999999999999,
+      "setting": 60.0,
+      "spin": 0.999999999999995,
+      "replays": [
+        {
+          "area": 3.3227430759145823e-18,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            18,
+            86,
+            0
+          ],
+          "width_cutoff_count": 18,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.494374778860095e-10,
+          "max_event_residual": 1.3642420526593924e-11,
+          "seconds": 2.6870396209997125
+        },
+        {
+          "area": 3.3216415987602838e-18,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            38,
+            170,
+            0
+          ],
+          "width_cutoff_count": 38,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.4864781554795737e-10,
+          "max_event_residual": 2.006572685786523e-11,
+          "seconds": 3.862371751005412
+        },
+        {
+          "area": 3.3216411558607955e-18,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            66,
+            298,
+            0
+          ],
+          "width_cutoff_count": 66,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.4899753475902605e-10,
+          "max_event_residual": 2.8478552849264815e-11,
+          "seconds": 6.260921517998213
+        }
+      ],
+      "area": 3.3216411558607955e-18,
+      "relative_refinement": 1.3333754838848433e-07,
+      "leading": 3.3884779332097014e-18,
+      "corrected": 3.3215478096186565e-18,
+      "strong_deflection": 3.866746603905271e-18,
+      "leading_error": 0.020121612845197756,
+      "corrected_error": -2.8102446278488458e-05,
+      "strong_error": 0.16410726579620927,
+      "strong_seconds": 0.0005783769956906326,
+      "model_seconds": 0.0016615360000287183,
+      "gamma_min_sampled": 0.016169529760019688,
+      "log_area_per_turn": -0.09337835890730362
+    },
+    {
+      "family": "subcritical",
+      "kappa": 0.01,
+      "b": 0.2154434690031884,
+      "n": 9,
+      "s": 1.9389912210286955,
+      "angle_degrees": 42.0,
+      "setting": 42.0,
+      "spin": 0.9999499987499375,
+      "replays": [
+        {
+          "area": 4.4652961921674515e-07,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.00042018467474628477,
+          "max_event_residual": 4.4231285301066237e-13,
+          "seconds": 6.2888317559991265
+        },
+        {
+          "area": 4.465296398671897e-07,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.0004209343937566625,
+          "max_event_residual": 6.341593916658894e-13,
+          "seconds": 12.462374181995983
+        }
+      ],
+      "area": 4.465296398671897e-07,
+      "relative_refinement": 4.624652591232866e-08,
+      "leading": null,
+      "corrected": null,
+      "strong_deflection": 4.425260687735484e-07,
+      "leading_error": null,
+      "corrected_error": null,
+      "strong_error": -0.008965969414330699,
+      "strong_seconds": 0.03636875999654876,
+      "model_seconds": 3.5159500839654356e-05,
+      "gamma_min_sampled": 0.9264177912032089,
+      "log_area_per_turn": -1.6246400062390904
+    },
+    {
+      "family": "subcritical",
+      "kappa": 0.001,
+      "b": 0.10000000000000002,
+      "n": 20,
+      "s": 2.0000000000000004,
+      "angle_degrees": 42.0,
+      "setting": 42.0,
+      "spin": 0.999999499999875,
+      "replays": [
+        {
+          "area": 1.1462239098954179e-11,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.198606878575095e-08,
+          "max_event_residual": 3.268496584496461e-13,
+          "seconds": 2.892057475000911
+        },
+        {
+          "area": 1.1462239133033306e-11,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.2006519833436608e-08,
+          "max_event_residual": 3.232969447708456e-13,
+          "seconds": 5.548109349998413
+        },
+        {
+          "area": 1.1462239133025677e-11,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            364,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.2010533439578258e-08,
+          "max_event_residual": 3.090860900556436e-13,
+          "seconds": 19.205853899999056
+        }
+      ],
+      "area": 1.1462239133025677e-11,
+      "relative_refinement": 6.655595261715013e-13,
+      "leading": null,
+      "corrected": null,
+      "strong_deflection": 1.1462217019637245e-11,
+      "leading_error": null,
+      "corrected_error": null,
+      "strong_error": -1.9292380987190327e-06,
+      "strong_seconds": 0.0005324799931258895,
+      "model_seconds": 1.840250115492381e-05,
+      "gamma_min_sampled": 0.9019033852152949,
+      "log_area_per_turn": -1.259598151845075
+    },
+    {
+      "family": "subcritical",
+      "kappa": 0.0001,
+      "b": 0.046415888336127795,
+      "n": 43,
+      "s": 1.9958831984534953,
+      "angle_degrees": 42.0,
+      "setting": 42.0,
+      "spin": 0.9999999949999999,
+      "replays": [
+        {
+          "area": 6.991992601444749e-21,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.1759531079654325e-17,
+          "max_event_residual": 2.2026824808563106e-13,
+          "seconds": 5.052478830999462
+        },
+        {
+          "area": 6.991992671549645e-21,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 2.1769487682246455e-17,
+          "max_event_residual": 2.2026824808563106e-13,
+          "seconds": 10.125530289995368
+        }
+      ],
+      "area": 6.991992671549645e-21,
+      "relative_refinement": 1.0026454401293364e-08,
+      "leading": null,
+      "corrected": null,
+      "strong_deflection": 6.991992671848399e-21,
+      "leading_error": null,
+      "corrected_error": null,
+      "strong_error": 4.2728043325723775e-11,
+      "strong_seconds": 0.0004416610026964918,
+      "model_seconds": 3.167300019413233e-05,
+      "gamma_min_sampled": 0.9016452953440585,
+      "log_area_per_turn": -1.0792911944800374
+    },
+    {
+      "family": "subcritical",
+      "kappa": 1e-05,
+      "b": 0.021544346900318843,
+      "n": 93,
+      "s": 2.0036242617296525,
+      "angle_degrees": 42.0,
+      "setting": 42.0,
+      "spin": 0.99999999995,
+      "replays": [
+        {
+          "area": 1.2025430330148456e-40,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 5.739865187662944e-37,
+          "max_event_residual": 3.836930773104541e-13,
+          "seconds": 5.406607502998668
+        },
+        {
+          "area": 1.2025430843589201e-40,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 5.741118843717358e-37,
+          "max_event_residual": 2.842170943040401e-14,
+          "seconds": 9.399631637999846
+        }
+      ],
+      "area": 1.2025430843589201e-40,
+      "relative_refinement": 4.269624533826121e-08,
+      "leading": null,
+      "corrected": null,
+      "strong_deflection": 1.2025430842670118e-40,
+      "leading_error": null,
+      "corrected_error": null,
+      "strong_error": -7.642830812670809e-11,
+      "strong_seconds": 0.0007726109979557805,
+      "model_seconds": 4.25600228481926e-06,
+      "gamma_min_sampled": 0.9016427130497874,
+      "log_area_per_turn": -0.988375969552873
+    },
+    {
+      "family": "subcritical",
+      "kappa": 1e-06,
+      "b": 0.010000000000000002,
+      "n": 200,
+      "s": 2.0000000000000004,
+      "angle_degrees": 42.0,
+      "setting": 42.0,
+      "spin": 0.9999999999995,
+      "replays": [
+        {
+          "area": 1.0166061414194744e-82,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            4,
+            100,
+            0
+          ],
+          "width_cutoff_count": 4,
+          "width_scan_nonmonotone": 0,
+          "max_w": 7.245593848470743e-79,
+          "max_event_residual": 5.684341886080802e-14,
+          "seconds": 5.4034950970017235
+        },
+        {
+          "area": 1.0166061279001024e-82,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            10,
+            198,
+            0
+          ],
+          "width_cutoff_count": 10,
+          "width_scan_nonmonotone": 0,
+          "max_w": 7.246336949785413e-79,
+          "max_event_residual": 5.968558980384842e-13,
+          "seconds": 10.030409316001169
+        }
+      ],
+      "area": 1.0166061279001024e-82,
+      "relative_refinement": 1.3298534737264643e-08,
+      "leading": null,
+      "corrected": null,
+      "strong_deflection": 1.016606127880286e-82,
+      "leading_error": null,
+      "corrected_error": null,
+      "strong_error": -1.949285177715865e-11,
+      "strong_seconds": 0.0006172079956741072,
+      "model_seconds": 3.747300070244819e-05,
+      "gamma_min_sampled": 0.9016426872267043,
+      "log_area_per_turn": -0.9439775393583062
+    },
+    {
+      "family": "moderate",
+      "kappa": 0.1410673597966589,
+      "b": 0.5205656563941121,
+      "n": 4,
+      "s": 2.0822626255764485,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.99,
+      "replays": [
+        {
+          "area": 0.0001114444120475283,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.010000000000000004,
+          "max_event_residual": 2.389199948993337e-13,
+          "seconds": 5.756228963000467
+        },
+        {
+          "area": 0.00011145957422159703,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.010000000000000004,
+          "max_event_residual": 2.3447910280083306e-13,
+          "seconds": 11.317879680995247
+        },
+        {
+          "area": 0.00011146327767352881,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            364,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.010000000000000004,
+          "max_event_residual": 3.339550858072471e-13,
+          "seconds": 25.11754819699854
+        }
+      ],
+      "area": 0.00011146327767352881,
+      "relative_refinement": 3.322575837598161e-05,
+      "leading": 0.00031794302073306414,
+      "corrected": 5.6254855285629355e-05,
+      "strong_deflection": 0.00011114155691446451,
+      "leading_error": 1.8524463605341457,
+      "corrected_error": -0.4953059298112744,
+      "strong_error": -0.0028863385841443323,
+      "strong_seconds": 0.0018567850056570023,
+      "model_seconds": 0.0030595615025958978,
+      "gamma_min_sampled": 1.7253058678815991,
+      "log_area_per_turn": -2.2754538423826522
+    },
+    {
+      "family": "moderate",
+      "kappa": 0.06321392251711647,
+      "b": 0.3983555876109011,
+      "n": 5,
+      "s": 1.9917779380545055,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.998,
+      "replays": [
+        {
+          "area": 3.830916746118993e-05,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.010000000000000004,
+          "max_event_residual": 3.8191672047105385e-13,
+          "seconds": 6.053477212997677
+        },
+        {
+          "area": 3.831159861929858e-05,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.010000000000000004,
+          "max_event_residual": 3.943512183468556e-13,
+          "seconds": 12.066744855001161
+        },
+        {
+          "area": 3.831147511220996e-05,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            364,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.010000000000000004,
+          "max_event_residual": 3.97015753605956e-13,
+          "seconds": 26.608025434004958
+        }
+      ],
+      "area": 3.831147511220996e-05,
+      "relative_refinement": 3.223762286930255e-06,
+      "leading": 8.847962687116765e-05,
+      "corrected": 2.3377559115533945e-05,
+      "strong_deflection": 3.805311091461121e-05,
+      "leading_error": 1.3094810787635005,
+      "corrected_error": -0.3898026884356781,
+      "strong_error": -0.006743780990996151,
+      "strong_seconds": 0.0014860090013826266,
+      "model_seconds": 0.007194342997536296,
+      "gamma_min_sampled": 1.3263708722057566,
+      "log_area_per_turn": -2.0339522190734636
+    },
+    {
+      "family": "moderate",
+      "kappa": 0.04471017781221634,
+      "b": 0.3549240803391188,
+      "n": 6,
+      "s": 2.1295444820347127,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.999,
+      "replays": [
+        {
+          "area": 1.3866663196730032e-05,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.006411720424584746,
+          "max_event_residual": 3.6060043839825084e-13,
+          "seconds": 6.574078901998291
+        },
+        {
+          "area": 1.3866665379536673e-05,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.006446607188027518,
+          "max_event_residual": 3.9168668308775523e-13,
+          "seconds": 10.226794153997616
+        },
+        {
+          "area": 1.386666537955113e-05,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            364,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.006455965333311314,
+          "max_event_residual": 3.9168668308775523e-13,
+          "seconds": 11.755958423003904
+        }
+      ],
+      "area": 1.386666537955113e-05,
+      "relative_refinement": 1.0425836311775472e-12,
+      "leading": 2.695780481268177e-05,
+      "corrected": 8.278592239582367e-06,
+      "strong_deflection": 1.4257215844721354e-05,
+      "leading_error": 0.9440726429034523,
+      "corrected_error": -0.40298608115325074,
+      "strong_error": 0.028164699621738842,
+      "strong_seconds": 0.0006771960033802316,
+      "model_seconds": 0.0015325864987971727,
+      "gamma_min_sampled": 1.1829152547565311,
+      "log_area_per_turn": -1.8643371286976669
+    },
+    {
+      "family": "moderate",
+      "kappa": 0.014141782065920051,
+      "b": 0.24182510224422687,
+      "n": 8,
+      "s": 1.934600817953815,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.9999,
+      "replays": [
+        {
+          "area": 3.098720528894424e-06,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.0025270132131732987,
+          "max_event_residual": 5.506706202140776e-13,
+          "seconds": 3.219998378001037
+        },
+        {
+          "area": 3.098720809494371e-06,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.002533665250317479,
+          "max_event_residual": 5.826450433232822e-13,
+          "seconds": 6.402802395998151
+        },
+        {
+          "area": 3.0987208094951764e-06,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            364,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.002535376956436314,
+          "max_event_residual": 6.208367153703875e-13,
+          "seconds": 11.425634489001823
+        }
+      ],
+      "area": 3.0987208094951764e-06,
+      "relative_refinement": 2.599551177281025e-13,
+      "leading": 5.451869812615157e-06,
+      "corrected": 2.4144227642133465e-06,
+      "strong_deflection": 3.265233289603445e-06,
+      "leading_error": 0.7593936813892377,
+      "corrected_error": -0.22083242968678785,
+      "strong_error": 0.05373587694575033,
+      "strong_seconds": 0.0005843140024808235,
+      "model_seconds": 0.001456526999390917,
+      "gamma_min_sampled": 0.8070947105131886,
+      "log_area_per_turn": -1.5855651467164602
+    },
+    {
+      "family": "moderate",
+      "kappa": 0.00447212477463554,
+      "b": 0.1647547599480479,
+      "n": 12,
+      "s": 1.9770571193765747,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.99999,
+      "replays": [
+        {
+          "area": 3.008898834735242e-07,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.0004536007794840946,
+          "max_event_residual": 9.64561763794336e-13,
+          "seconds": 6.549991676998616
+        },
+        {
+          "area": 3.0088990022524e-07,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.0004541716966075393,
+          "max_event_residual": 9.00612917575927e-13,
+          "seconds": 13.757752441997582
+        },
+        {
+          "area": 3.0088990022532257e-07,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            364,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.00045431632790956356,
+          "max_event_residual": 9.734435479913373e-13,
+          "seconds": 14.839391800000158
+        }
+      ],
+      "area": 3.0088990022532257e-07,
+      "relative_refinement": 2.744715335923527e-13,
+      "leading": 4.6712520967843275e-07,
+      "corrected": 2.6835447688653325e-07,
+      "strong_deflection": 3.188803434112829e-07,
+      "leading_error": 0.552478861299845,
+      "corrected_error": -0.10813065946854661,
+      "strong_error": 0.05979078451117226,
+      "strong_seconds": 0.000621281003986951,
+      "model_seconds": 0.0015264389985532034,
+      "gamma_min_sampled": 0.5500437580391488,
+      "log_area_per_turn": -1.2513767849244724
+    },
+    {
+      "family": "moderate",
+      "kappa": 0.0014142132088399936,
+      "b": 0.1122461954776229,
+      "n": 18,
+      "s": 2.020431518597212,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.999999,
+      "replays": [
+        {
+          "area": 2.8880975009611337e-08,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            104,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 8.243988569403878e-05,
+          "max_event_residual": 1.1439738045737613e-12,
+          "seconds": 12.676284239998495
+        },
+        {
+          "area": 2.8880976822207505e-08,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            208,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 8.248842790017784e-05,
+          "max_event_residual": 1.3962164757685969e-12,
+          "seconds": 14.20274498299841
+        },
+        {
+          "area": 2.8880976822233177e-08,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            0,
+            364,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 8.250070348504891e-05,
+          "max_event_residual": 1.4388490399142029e-12,
+          "seconds": 13.675850660001743
+        }
+      ],
+      "area": 2.8880976822233177e-08,
+      "relative_refinement": 8.889026728290103e-13,
+      "leading": 3.9923536706026564e-08,
+      "corrected": 2.7386235196345916e-08,
+      "strong_deflection": 3.0653460315857664e-08,
+      "leading_error": 0.38234717446580935,
+      "corrected_error": -0.051755230963537846,
+      "strong_error": 0.06137200637410545,
+      "strong_seconds": 0.0006344279972836375,
+      "model_seconds": 0.001719480500469217,
+      "gamma_min_sampled": 0.3747690477127816,
+      "log_area_per_turn": -0.9644490388894033
+    },
+    {
+      "family": "moderate",
+      "kappa": 0.06321392251711642,
+      "b": 0.398355587610901,
+      "n": 2,
+      "s": 0.796711175221802,
+      "angle_degrees": 47.05859713512011,
+      "setting": 0.0,
+      "spin": 0.998,
+      "replays": [
+        {
+          "area": 2.4453735342447833e-05,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 4,
+          "radial_nodes": 64,
+          "width_nodes": 8,
+          "branch_counts": [
+            101,
+            3,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.010000000000000004,
+          "max_event_residual": 3.3306690738754696e-14,
+          "seconds": 0.6649804190019495
+        },
+        {
+          "area": 2.4161971599686995e-05,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 8,
+          "radial_nodes": 104,
+          "width_nodes": 8,
+          "branch_counts": [
+            203,
+            5,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.010000000000000004,
+          "max_event_residual": 4.8405723873656825e-14,
+          "seconds": 1.2720438779942924
+        },
+        {
+          "area": 2.4278909100261176e-05,
+          "cap_area": null,
+          "cap_fraction": null,
+          "label_nodes_per_panel": 14,
+          "radial_nodes": 144,
+          "width_nodes": 8,
+          "branch_counts": [
+            354,
+            10,
+            0
+          ],
+          "width_cutoff_count": 0,
+          "width_scan_nonmonotone": 0,
+          "max_w": 0.010000000000000004,
+          "max_event_residual": 2.886579864025407e-14,
+          "seconds": 2.300184169005661
+        }
+      ],
+      "area": 2.4278909100261176e-05,
+      "relative_refinement": 0.004816423179941122,
+      "leading": 0.027288903658141902,
+      "corrected": 0.0027099495544244292,
+      "strong_deflection": 2.4452069291421114e-05,
+      "leading_error": 1122.975692048221,
+      "corrected_error": 110.61743483751819,
+      "strong_error": 0.007132124035921894,
+      "strong_seconds": 0.00047090199950616807,
+      "model_seconds": 0.0014678904990432784,
+      "gamma_min_sampled": 1.3263708722057563,
+      "log_area_per_turn": -5.312951261377563
+    }
+  ],
+  "historical": [
+    {
+      "case": 13,
+      "area_main": 4.866152447087948e-09,
+      "average_only": 0.03894558380910005,
+      "bounds": {
+        "case": 13,
+        "kappa": "0.001",
+        "observer": "60",
+        "nu": "0.0",
+        "n": 20,
+        "geometry_lower": "[4.4048621117005016376702433800816848502292242876e-9 +/- 4.25e-56]",
+        "geometry_upper": "[5.3649253797378471727713823871915450020321611267e-9 +/- 4.43e-56]",
+        "relative_radius_upper": "[0.098268592728213070031346315572865022823105441406 +/- 3.48e-49]",
+        "original_main_upper": "[1.1014783660497562378486246751876388752101227659e-8 +/- 4.50e-55]",
+        "original_whole_shell_upper": null,
+        "reference_label": "log(x/epsilon)"
+      }
+    },
+    {
+      "case": 17,
+      "area_main": 1.6021951243238098e-08,
+      "average_only": 0.03872100279830963,
+      "bounds": {
+        "case": 17,
+        "kappa": "0.001",
+        "observer": "critical",
+        "nu": "0.0",
+        "n": 20,
+        "geometry_lower": "[1.5948455858265804786384751819098499326556316406e-8 +/- 2.64e-55]",
+        "geometry_upper": "[1.6095650372598360663714387908619078522111719660e-8 +/- 4.33e-55]",
+        "relative_radius_upper": "[0.0045934972650534224526583724087413479604746629254 +/- 2.98e-50]",
+        "original_main_upper": "[2.4741637198779647644901764403812971702104759914e-10 +/- 2.64e-57]",
+        "original_whole_shell_upper": "[2.4741641054585037454042698496927457066628964843e-10 +/- 2.42e-58]",
+        "reference_label": "Z"
+      }
+    }
+  ],
+  "subcritical_gamma": 0.9016426716503685
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "case": "critical",
+    "seconds": 36.920834907003155,
+    "area": 1.602195132539634e-08,
+    "cap_area": 6.212268077728427e-10,
+    "cap_fraction": 0.03877347990616712,
+    "label_nodes_per_panel": 14,
+    "radial_nodes": 72,
+    "width_nodes": 384,
+    "branch_counts": [
+      0,
+      364,
+      0
+    ],
+    "width_cutoff_count": 0,
+    "width_scan_nonmonotone": 0,
+    "max_w": 5.560704514859508e-05,
+    "max_event_residual": 1.55964130499342e-12
+  },
+  {
+    "case": "critical",
+    "seconds": 67.0773983149993,
+    "area": 1.6021951325393434e-08,
+    "cap_area": 6.163001383378908e-10,
+    "cap_fraction": 0.038465984936623,
+    "label_nodes_per_panel": 24,
+    "radial_nodes": 96,
+    "width_nodes": 640,
+    "branch_counts": [
+      0,
+      624,
+      0
+    ],
+    "width_cutoff_count": 0,
+    "width_scan_nonmonotone": 0,
+    "max_w": 5.560928458135582e-05,
+    "max_event_residual": 1.4672707493446069e-12
+  },
+  {
+    "case": "critical",
+    "seconds": 88.50210693800182,
+    "area": 1.6021951325395036e-08,
+    "cap_area": 6.170941614878169e-10,
+    "cap_fraction": 0.03851554339137913,
+    "label_nodes_per_panel": 32,
+    "radial_nodes": 112,
+    "width_nodes": 1024,
+    "branch_counts": [
+      0,
+      832,
+      0
+    ],
+    "width_cutoff_count": 0,
+    "width_scan_nonmonotone": 0,
+    "max_w": 5.5609803096020975e-05,
+    "max_event_residual": 1.5631940186722204e-12
+  },
+  {
+    "case": "ordinary",
+    "seconds": 40.21521636599937,
+    "area": 4.866263856910403e-09,
+    "cap_area": 1.8588975174867454e-10,
+    "cap_fraction": 0.03819968608662667,
+    "label_nodes_per_panel": 14,
+    "radial_nodes": 72,
+    "width_nodes": 384,
+    "branch_counts": [
+      0,
+      364,
+      0
+    ],
+    "width_cutoff_count": 0,
+    "width_scan_nonmonotone": 0,
+    "max_w": 5.1220270457865956e-05,
+    "max_event_residual": 1.3997691894473974e-12
+  },
+  {
+    "case": "ordinary",
+    "seconds": 23.87098403199343,
+    "area": 4.866263856909752e-09,
+    "cap_area": 1.8582345219929804e-10,
+    "cap_fraction": 0.038186061763881105,
+    "label_nodes_per_panel": 24,
+    "radial_nodes": 96,
+    "width_nodes": 640,
+    "branch_counts": [
+      0,
+      624,
+      0
+    ],
+    "width_cutoff_count": 0,
+    "width_scan_nonmonotone": 0,
+    "max_w": 5.1224605063111244e-05,
+    "max_event_residual": 1.545430450278218e-12
+  },
+  {
+    "case": "ordinary",
+    "seconds": 27.40056018500036,
+    "area": 4.866263856910001e-09,
+    "cap_area": 1.8918055460036193e-10,
+    "cap_fraction": 0.03887593442590031,
+    "label_nodes_per_panel": 32,
+    "radial_nodes": 112,
+    "width_nodes": 1024,
+    "branch_counts": [
+      0,
+      832,
+      0
+    ],
+    "width_cutoff_count": 0,
+    "width_scan_nonmonotone": 0,
+    "max_w": 5.12249768679247e-05,
+    "max_event_residual": 1.4033219031261979e-12
+  }
+]
