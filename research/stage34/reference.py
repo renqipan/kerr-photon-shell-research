@@ -227,15 +227,14 @@ class Screen:
         x, xu = self.label(u,w)
         return xu*self.area_jacobian(self.impacts(x,w))
 
-    def integrate(self, label_nodes, width_nodes=8, cap=None):
+    def event_quadrature(self, label_nodes, width_nodes, branches):
+        """Yield exact event-bin width nodes with their coordinate weights."""
         lo,hi = self.x_edges
         # Panels grow geometrically in proximity to the near horizon.
         offsets = np.geomspace(max(self.b**2/6,1e-6), hi-lo, 13)[:-1]
         panels = np.r_[0., np.arcsin(np.sqrt(offsets/(hi-lo))), np.pi/2]
         labels, label_weights = rule(label_nodes)
         widths, width_weights = rule(width_nodes)
-        area = source_area = 0.
-        branches = [0,0,0]
         for left,right in zip(panels[:-1],panels[1:],strict=True):
             for u, weight in zip((left+right)/2+(right-left)*labels/2,
                                  (right-left)*label_weights/2,strict=True):
@@ -245,14 +244,19 @@ class Screen:
                     for v0,v1 in bins:
                         w0,w1 = np.exp([v0,v1])
                         w = (w0+w1)/2+(w1-w0)*widths/2
-                        if cap is None:
-                            dOmega = self.measure(u,np.log(w),sign)
-                        else:
-                            _, dOmega, n, z, phi = self.ray(u,np.log(w),sign,True)
-                            assert np.all(n==self.n)
-                            source_area += weight*(w1-w0)/2*np.dot(
-                                width_weights*dOmega,np.sqrt(1-z*z)*np.cos(phi)>np.cos(cap))
-                        area += weight*(w1-w0)/2*np.dot(width_weights,dOmega)
+                        yield u, np.log(w), sign, weight*(w1-w0)/2*width_weights
+
+    def integrate(self, label_nodes, width_nodes=8, cap=None):
+        area = source_area = 0.
+        branches = [0,0,0]
+        for u, v, sign, weights in self.event_quadrature(label_nodes,width_nodes,branches):
+            if cap is None:
+                dOmega = self.measure(u,v,sign)
+            else:
+                _, dOmega, n, z, phi = self.ray(u,v,sign,True)
+                assert np.all(n==self.n)
+                source_area += np.dot(weights*dOmega,np.sqrt(1-z*z)*np.cos(phi)>np.cos(cap))
+            area += np.dot(weights,dOmega)
         return dict(area=area, cap_area=source_area if cap is not None else None,
                     cap_fraction=source_area/area if cap is not None else None, label_nodes_per_panel=label_nodes,
                     radial_nodes=self.radial_nodes,width_nodes=width_nodes, branch_counts=branches,

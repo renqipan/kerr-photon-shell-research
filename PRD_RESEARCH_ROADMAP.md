@@ -144,9 +144,11 @@ $$
 
 ### WP7 — Simple radiative observable (P1; optional PRD application)
 
-- [ ] Use a fixed-radius, specified emitting surface and timelike source/observer velocities. Compute $g=(-p\cdot u_o)/(-p\cdot u_s)$ and the observed specific flux $\int_{\Omega_n}g^3 I_{\nu_o/g}^{\rm em}\,d\Omega$ (bolometric weight $g^4$).
-- [ ] Establish when the geometric scaling survives the bounded source/redshift weight; separately handle any singular or moving-source limit.
-- [ ] Give one physically interpretable example and compare geometric fraction with flux fraction. Do not call the circular-cap fraction a flux or escape probability. Full GRMHD, EHT predictions and optically thick transfer are out of scope.
+- [x] Use a fixed-radius, specified emitting surface and timelike source/observer velocities. Compute $g=(-p\cdot u_o)/(-p\cdot u_s)$ and the observed specific flux $\int_{\Omega_n}g^3 I_{\nu_o/g}^{\rm em}\,d\Omega$ (bolometric weight $g^4$).
+- [x] Establish when the geometric scaling survives the bounded source/redshift weight; separately handle any singular or moving-source limit.
+- [x] Give one physically interpretable example and compare geometric fraction with flux fraction. Do not call the circular-cap fraction a flux or escape probability. Full GRMHD, EHT predictions and optically thick transfer are out of scope.
+
+[Stage 36](research/stage36/README.md) gives the exact endpoint redshift, a thermal benchmark with separate geometric, specific and bolometric fractions, and conditions for bounded moving patterns and a degenerating velocity example. The finite weighted fractions are quadrature estimates.
 
 **Acceptance:** a verified simple weighted example if included. No need to delay a strong geometrical paper for a realistic accretion-flow model.
 

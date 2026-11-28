@@ -1,0 +1,177 @@
+{
+  "scenario": {
+    "R_s": 10.0,
+    "R_o": 30.0,
+    "Omega": 0.06,
+    "cap_radius": 0.4,
+    "h_nu_over_kT": 3.0,
+    "kappa": 0.001,
+    "n": 20,
+    "nu": 0
+  },
+  "limit_conditioned_on_geometric_area": {
+    "geometric_area": 1.0,
+    "specific_flux_over_intensity": 0.6111509761885845,
+    "bolometric_flux_over_intensity": 0.5607635408154071,
+    "geometric_cap_area": 0.03919701704723131,
+    "cap_specific_flux_over_intensity": 0.018828963477320652,
+    "cap_bolometric_flux_over_intensity": 0.016820765010404626,
+    "geometric_fraction": 0.03919701704723131,
+    "specific_flux_fraction": 0.030809021356304842,
+    "bolometric_flux_fraction": 0.02999618160971294,
+    "min_redshift": 0.7973589950844256,
+    "max_redshift": 0.9250277812072797
+  },
+  "checks": {
+    "max_energy_contraction_relative_error": 2.220446049250313e-16,
+    "bolometric_frequency_integral_relative_error": 0.0
+  },
+  "moving_pattern_checks": [
+    {
+      "n": 20,
+      "b": 0.1,
+      "sign": -1,
+      "fold_label": 2.25,
+      "retarded_to_static_target": -0.88,
+      "max_increment_ratio_error": 0.0011819505236663197,
+      "max_gap_slope": 3.6939435443265185
+    },
+    {
+      "n": 20,
+      "b": 0.1,
+      "sign": 1,
+      "fold_label": 2.25,
+      "retarded_to_static_target": -0.88,
+      "max_increment_ratio_error": 0.0011381134378922741,
+      "max_gap_slope": 3.692568926675746
+    },
+    {
+      "n": 40,
+      "b": 0.05,
+      "sign": -1,
+      "fold_label": 2.25,
+      "retarded_to_static_target": -0.88,
+      "max_increment_ratio_error": 0.0002962402073609649,
+      "max_gap_slope": 3.6433147442411977
+    },
+    {
+      "n": 40,
+      "b": 0.05,
+      "sign": 1,
+      "fold_label": 2.25,
+      "retarded_to_static_target": -0.88,
+      "max_increment_ratio_error": 0.000290067749546874,
+      "max_gap_slope": 3.6430693579751043
+    },
+    {
+      "n": 80,
+      "b": 0.025,
+      "sign": -1,
+      "fold_label": 2.25,
+      "retarded_to_static_target": -0.88,
+      "max_increment_ratio_error": 7.428428262801212e-05,
+      "max_gap_slope": 3.630593061944858
+    },
+    {
+      "n": 80,
+      "b": 0.025,
+      "sign": 1,
+      "fold_label": 2.25,
+      "retarded_to_static_target": -0.88,
+      "max_increment_ratio_error": 7.346340355363079e-05,
+      "max_gap_slope": 3.6305535794366905
+    },
+    {
+      "n": 160,
+      "b": 0.0125,
+      "sign": -1,
+      "fold_label": 2.25,
+      "retarded_to_static_target": -0.88,
+      "max_increment_ratio_error": 1.860732164715717e-05,
+      "max_gap_slope": 3.627391711729551
+    },
+    {
+      "n": 160,
+      "b": 0.0125,
+      "sign": 1,
+      "fold_label": 2.25,
+      "retarded_to_static_target": -0.88,
+      "max_increment_ratio_error": 1.8501413172944403e-05,
+      "max_gap_slope": 3.6273849607532127
+    }
+  ],
+  "finite": [
+    {
+      "label_nodes_per_panel": 14,
+      "width_nodes": 384,
+      "radial_nodes": 72,
+      "seconds": 25.08177682400128,
+      "branches": [
+        0,
+        364,
+        0
+      ],
+      "checked_rays": 139776,
+      "max_event_residual": 1.55964130499342e-12,
+      "geometric_area": 1.6021951325396343e-08,
+      "specific_flux_over_intensity": 9.836146193169058e-09,
+      "bolometric_flux_over_intensity": 9.031624966049843e-09,
+      "geometric_cap_area": 6.212268077728428e-10,
+      "cap_specific_flux_over_intensity": 2.9825007963542906e-10,
+      "cap_bolometric_flux_over_intensity": 2.664284546572299e-10,
+      "geometric_fraction": 0.03877347990616712,
+      "specific_flux_fraction": 0.03032184290251357,
+      "bolometric_flux_fraction": 0.0294995037613655,
+      "min_redshift": 0.5469718006951753,
+      "max_redshift": 0.9842528582519551
+    },
+    {
+      "label_nodes_per_panel": 24,
+      "width_nodes": 640,
+      "radial_nodes": 96,
+      "seconds": 33.460939778000466,
+      "branches": [
+        0,
+        624,
+        0
+      ],
+      "checked_rays": 399360,
+      "max_event_residual": 1.4672707493446069e-12,
+      "geometric_area": 1.6021951325393434e-08,
+      "specific_flux_over_intensity": 9.836146193167205e-09,
+      "bolometric_flux_over_intensity": 9.031624966048137e-09,
+      "geometric_cap_area": 6.163001383378907e-10,
+      "cap_specific_flux_over_intensity": 2.9630697400778657e-10,
+      "cap_bolometric_flux_over_intensity": 2.6471889126313577e-10,
+      "geometric_fraction": 0.038465984936622996,
+      "specific_flux_fraction": 0.03012429544953487,
+      "bolometric_flux_fraction": 0.029310217403653523,
+      "min_redshift": 0.5469627854026322,
+      "max_redshift": 0.9842477534499973
+    },
+    {
+      "label_nodes_per_panel": 32,
+      "width_nodes": 1024,
+      "radial_nodes": 112,
+      "seconds": 37.365183104004245,
+      "branches": [
+        0,
+        832,
+        0
+      ],
+      "checked_rays": 851968,
+      "max_event_residual": 1.5631940186722204e-12,
+      "geometric_area": 1.6021951325395036e-08,
+      "specific_flux_over_intensity": 9.836146193166676e-09,
+      "bolometric_flux_over_intensity": 9.031624966047544e-09,
+      "geometric_cap_area": 6.170941614878171e-10,
+      "cap_specific_flux_over_intensity": 2.9617520123588045e-10,
+      "cap_bolometric_flux_over_intensity": 2.645725699162507e-10,
+      "geometric_fraction": 0.038515543391379144,
+      "specific_flux_fraction": 0.030110898660863538,
+      "bolometric_flux_fraction": 0.02929401640467297,
+      "min_redshift": 0.5469617627763587,
+      "max_redshift": 0.9842500386403201
+    }
+  ]
+}
