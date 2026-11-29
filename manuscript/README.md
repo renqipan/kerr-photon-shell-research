@@ -1,10 +1,10 @@
 # Kerr 光子环 PRD 稿件
 
-英文预印本依据[研究总结](../research/project_summary.md)及第 1–42 轮的研究记录修订，使用 REVTeX 4.2 的 `aps, prd, preprint` 选项。精简稿聚焦精确极向单阶的立体角跨越、固定源区选择、亚临界屏幕与时延联合律，以及薄带闪光的时间谐波。五幅双子图使用加宽的面板间距。
+英文审稿修订稿依据[研究总结](../research/project_summary.md)及第 1–43 轮的研究记录，使用 REVTeX 4.2 的 `aps, prd, preprint` 选项。第43轮补足了临界倾角的跨阶次验证、移动边缘的时延与复谐波检验，以及相对反演证明和区间预算。
 
 - [编译后的 PDF](kerr-photon-rings.pdf)
 - [正文](main.tex) · [证明附录](appendices.tex) · [参考文献](references.bib)
-- [图件索引与生成命令](../research/stage42/figure_index.md)
+- [审稿补算与计算材料](../research/stage43/README.md) · [历史图件索引](../research/stage42/figure_index.md)
 
 ## 编译
 
@@ -15,7 +15,7 @@ cd manuscript
 latexmk -pdf -halt-on-error -outdir=../tmp/manuscript -jobname=kerr-photon-rings main.tex
 ```
 
-新构建的 PDF 位于 `tmp/manuscript/kerr-photon-rings.pdf`。稿件直接引用仓库内已保存的矢量图。若需重新生成图件，可按图件索引中的命令运行 Python 绘图脚本。
+新构建的 PDF 位于 `tmp/manuscript/kerr-photon-rings.pdf`。稿件引用第42轮与第43轮保存的矢量图。[当前图件复现](../research/stage43/reproduction.md)
 
 ## 结果与数据
 

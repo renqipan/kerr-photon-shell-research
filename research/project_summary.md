@@ -1,6 +1,6 @@
 # Near-extremal Kerr photon rings
 
-**Research summary and article preparation note · 28 November 2026 · Through Stage 42**
+**Research summary and article preparation note · 29 November 2026 · Through Stage 43**
 
 **Working title**
 
@@ -76,4 +76,4 @@ The literature comparison credits the critical viewing angle and NHEKline, spher
 
 The main argument can proceed from the radial scale and exact event bin to the two-sided crossover, then use the source–time product laws and subcritical screen–time contrast as consequences for observables. The finite-endpoint correction and representative ray and interval checks provide direct comparisons with the theory. The conditional incoming measure and redshift-weighted emission are distinct applications with their own assumptions. Detailed tail estimates and certificate arithmetic can support the main argument in appendices. [Conditional measures](stage35/README.md) · [Radiative example](stage36/README.md) · [Proof audit](stage38/proof_audit.md) · [Figure reproduction package](stage38/figure_package/README.md)
 
-The core asymptotic results support a focused article within their stated domains. Preparation for submission requires a common notation and claim ledger, author review of the Stage 37–42 proof chains, updated literature coverage and the submission materials. The vector figures have draft English captions that distinguish model evaluations, finite quadrature and strict enclosures. A tighter practical-spin cap claim or a finite-error claim across subcritical spins would require additional certification. The thin-flash timing theorem concerns a geometric equatorial strip on the fixed source sphere. [Article figure index](stage42/figure_index.md) · [Originality and PRD assessment](stage42/prd_assessment.md) · [Submission criteria](../PRD_RESEARCH_ROADMAP.md#7-submission-readiness-checklist)
+Stage 43 adds 22 finite-spin inclination scenes, extends the moving-edge comparison and two complex harmonics to $n=40960$, and proves relative turning-coefficient and slope control in the growing window. The reference strip tail at $n=2560$ is bounded using outward arithmetic. The timing and harmonic convergence runs are floating quadratures. The author-review package contains the 36 earlier area scenes, new inputs, numerical methods, and interval budgets. The flash theorem applies to the geometric arrival-time response of the specified source sphere. [Referee-revision results](stage43/results_summary.md) · [Reproduction and scope](stage43/reproduction.md)
