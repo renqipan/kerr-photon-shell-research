@@ -1,8 +1,8 @@
 # Kerr 光子环 PRD 稿件
 
-英文审稿修订稿依据[研究总结](../research/project_summary.md)及第 1–44 轮的研究记录，使用 REVTeX 4.2 的 `aps, prd, preprint` 选项。第43轮补足了临界倾角的跨阶次验证、移动边缘的时延与复谐波检验，以及相对反演证明和区间预算。第44轮收紧临界圆帽证书，认证三个有限自旋的移动边缘面积，并加入赤道盘交点、遮挡和谐波。
+英文审稿修订稿依据[研究总结](../research/project_summary.md)及第 1–44 轮的研究记录，使用 REVTeX 4.2 的 `aps, prd, preprint` 选项。第43轮补足了临界倾角的跨阶次验证、移动边缘的时延与复谐波检验，以及相对反演证明和区间预算。第44轮收紧临界圆帽证书，认证三个有限自旋的移动边缘面积，并加入赤道盘交点、遮挡和谐波。第二轮审稿小修补写数据可用性声明，并以固定提交标识论文的数值复现包。
 
-- [编译后的 PDF](kerr-photon-rings.pdf)
+- [编译后的 PDF](kerr-photon-rings.pdf) · [复现入口和数据](../reproducibility/README.md)
 - [正文](main.tex) · [证明附录](appendices.tex) · [参考文献](references.bib)
 - [审稿补算与计算材料](../research/stage43/README.md) · [收尾研究与复算](../research/stage44/README.md) · [历史图件索引](../research/stage42/figure_index.md)
 

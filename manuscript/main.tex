@@ -26,7 +26,7 @@
 \date{November 29, 2026}
 
 \begin{abstract}
-We compute the solid angle of Kerr rays that turn outside the horizon between a finite source sphere and a finite observer and have one exact polar order. In the joint limit with $s=n\kappa^{1/3}$ fixed, where $n$ counts polar turns and $\kappa=\sqrt{1-a_{\rm Kerr}^2/M^2}$, a cubic radial normal form determines the width of the order. The observer fold changes the solid-angle scaling from $\kappa^{7/3}$ at fixed inclinations above the critical angle to $\kappa^2$ in a layer of angular width $O(\kappa^{2/3})$. We obtain the crossover coefficient and match it on both sides. At the moving visibility edge below the critical angle, the signed screen height is asymptotically Gaussian after rescaling, and its square determines the centered time deficit. Fixed source masks preserve the leading normalized time law. A simultaneous flash from a narrowing equatorial strip can retain source longitude harmonics after radial integration. For a fixed equatorial annulus, the harmonics acquire a radial phase average weighted by the disk intersections and their transmission. Finite-spin ray quadratures test these laws, and outward interval calculations enclose the critical-cap fraction and the moving-edge area at several spins.
+We compute the solid angle of Kerr rays that turn outside the horizon between a finite source sphere and a finite observer and have one exact polar order. In the joint limit with $s=n\kappa^{1/3}$ fixed, where $n$ counts polar turns and $\kappa=\sqrt{1-a_{\rm Kerr}^2/M^2}$, a cubic radial normal form determines the width of the order. The observer fold changes the solid-angle scaling from $\kappa^{7/3}$ at fixed inclinations above the critical angle to $\kappa^2$ in a layer of angular width $O(\kappa^{2/3})$. We obtain the crossover coefficient and match it on both sides. At the moving visibility edge below the critical angle, the signed screen height is asymptotically Gaussian after rescaling, and its square determines the centered time deficit. In the critical and moving subcritical regimes, a fixed mask preserves the leading normalized time law if it has positive limiting occupation and its boundary has zero probability under the limiting source measure. A simultaneous flash from a narrowing equatorial strip can retain source longitude harmonics after radial integration. For a fixed equatorial annulus, the harmonics acquire a radial phase average weighted by the disk intersections and their transmission. Finite-spin ray quadratures test these laws, and outward interval calculations enclose the critical-cap fraction and the moving-edge area at several spins.
 \end{abstract}
 
 \maketitle
@@ -48,7 +48,7 @@ We use a source sphere at $10M$ and a zero-angular-momentum observer (ZAMO) at $
 
 In the joint limit with $s=n\kappa^{1/3}$ fixed and positive, the radial excursion on the transition scale is comparable to the spherical radius offset. A cubic radial normal form determines the width of the complete order bin. The sky projection fold changes the leading one-order solid angle from $\kappa^{7/3}$ at fixed inclinations above $i_*$ to $\kappa^2$ when the inclination differs from $i_*$ by $O(\kappa^{2/3})$. The crossover coefficient matches the ordinary inclination law in the upper overlap. On the lower side, rays concentrate near a moving visibility edge, where the area is exponentially suppressed. The relative area law retains the finite-spin instability in its exponent, and we identify the lower overlap in which it agrees with the critical coefficient.
 
-Previous timing studies use delays between relativistic images, variability correlations across subrings, and light echoes as probes of strongly lensed photon paths \cite{BozzaManciniDelay,WongGlimmer,HadarAutocorrelations,WongEchoes}. Conditioning on one exact order gives a distribution of propagation times across its sky area. For a fixed source mask of positive limiting occupation and negligible boundary measure, the selected solid angle carries an occupation factor and the leading normalized time law is preserved in the critical and moving subcritical regimes. At the subcritical edge the centered time deficit depends quadratically on the rescaled screen height. For a simultaneous flash from a narrowing equatorial strip, a harmonic of the arrival-time phase can retain a Fourier mode of the source longitude profile after radial integration.
+Previous timing studies use delays between relativistic images, variability correlations across subrings, and light echoes as probes of strongly lensed photon paths \cite{BozzaManciniDelay,WongGlimmer,HadarAutocorrelations,WongEchoes}. Conditioning on one exact order gives a distribution of propagation times across its sky area. For a fixed source mask of positive limiting occupation whose boundary has zero probability under the limiting source measure, the selected solid angle carries an occupation factor and the leading normalized time law is preserved in the critical and moving subcritical regimes. At the subcritical edge the centered time deficit depends quadratically on the rescaled screen height. For a simultaneous flash from a narrowing equatorial strip, a harmonic of the arrival-time phase can retain a Fourier mode of the source longitude profile after radial integration.
 
 Relativistic thin-disk transfer functions combine the map from the sky to the equator with local emission and redshift \cite{CunninghamDisk,BeckwithDone}. We use that intersection geometry to ask how the normalized arrival-phase harmonics change when the emitter has a radial extent. A fixed annulus introduces a radius-dependent gap phase and may block a high-order intersection through an earlier disk passage. These effects enter separately in the limiting radial integral.
 
@@ -374,7 +374,7 @@ The near-turn part of the width derivative gives these slopes (Appendix~\ref{app
 Now use a shrinking strip $|\theta_s-\pi/2|\le c x_e/2$ with $c>0$ fixed and a bounded, nonnegative longitude profile $f$ of positive mean $\bar f=(2\pi)^{-1}\int_0^{2\pi}f\,\dif\phi$. Allow continuous profiles and piecewise continuous windows with a longitude-null discontinuity set. The geometric arrival-time response is the pushforward of the strip measure $f(\phi_s)\dif\Omega$ under the propagation time, restricted to one polar order. Define $H_\kappa=\tau_\kappa-2\varphi_\kappa$, the gap center $D_{\rm c}$, and the circular phase
 \begin{align}
  J_*&=\sum_{R=R_s,R_o}\int_1^R\sqrt{\frac{r+3}{r-1}}\,\dif r,
- & D_{\rm c}&=nH_\kappa(x_e)+J_*,\\
+ & D_{\rm c}&=nH_\kappa(x_e)+J_*, \label{eq:gap-center}\\
  \chi&=(1/2-\Omega_o)\Mtime-\phi_{o,0}-D_{\rm c}/2\pmod{2\pi}.
  \label{eq:phase}
 \end{align}
@@ -394,26 +394,26 @@ To see the two factors, use $\chi=-\phi_s+(D-D_{\rm c})/2\bmod 2\pi$. In the str
 \end{equation}
 At fixed strip latitude on compact interiors of the radial layer, $\partial_{z_e}\Psi\sim -2(1-2\Omega_*)x_e^{-3/2}$. The longitude thus averages over the radial layer while the centered gap has vanishing shear and just the two sign offsets. Changing from bin phase to latitude bounds the strip tails by $O(x_e)$ times the near-layer area tails, and the far area is negligible relative to the selected area (Appendix~\ref{app:timing}). These estimates yield Eq.~\eqref{eq:harmonics} over the complete physical order.
 
-For a rectangular window of half-width $0.30$ rad the limiting first-harmonic magnitude is $[\sin(0.30)/0.30]\cos(H_*/4)\simeq0.84462$. A window centered at $\phi_{\rm c}$ gives the factor $e^{-im\phi_{\rm c}}$. Uniform longitude gives vanishing nonzero harmonics. The Boyer--Lindquist period is $4\pi M/(1-2\Omega_o)$. Along a circular receiver worldline the proper-time period is this value divided by $u_o^t=\dif t/\dif\tau_o$. The unnormalized harmonic carries the factor $O(x_eG_{\kappa,n})$ and can have exponentially small total weight.
+For a rectangular window of half-width $0.30$ rad the limiting first-harmonic magnitude is $[\sin(0.30)/0.30]\cos(H_*/4)\simeq0.84462$. A window centered at $\phi_{\rm c}$ gives the factor $e^{-im\phi_{\rm c}}$. Uniform longitude gives vanishing nonzero harmonics. The Boyer--Lindquist time interval for folding the arrival phase is $4\pi M/(1-2\Omega_o)$, which advances $\chi$ by $2\pi$. Along the circular receiver worldline the corresponding proper-time interval is $4\pi M/[(1-2\Omega_o)u_o^t]$, with $u_o^t=\dif t_{\rm BL}/\dif\tau_o$ for physical coordinate and proper time in the same units. The unnormalized harmonic carries the factor $O(x_eG_{\kappa,n})$ and can have exponentially small total weight.
 
 \begin{figure}[tbp]
  \centering
  \includegraphics[width=\linewidth]{complex-harmonics.pdf}
- \caption{Complex geometric arrival-phase harmonics for a strip of latitude width $x_e$ at $s=2$, $\tau_{\rm edge}=0.45$. The circular ZAMO starts at longitude zero, and the source window has center $0.70$ rad and half-width $0.30$ rad. Both panels use $\chi=-\phi_s+(D-D_{\rm c})/2$ with the same gap center $D_{\rm c}=nH_\kappa(x_e)+J_*$. Symbols are two independent scrambles with $2^{17}$ points per sign in the central stratum and separate end strata, covering $0\leq z_e\leq36$. Dotted lines are the limits in Eq.~\eqref{eq:harmonics}.}
+ \caption{Real and imaginary parts of the normalized arrival-phase coefficients $\mathbb E_f[e^{im\chi}]$ for a strip of latitude width $x_e$ at $s=2$, $\tau_{\rm edge}=0.45$. The circular ZAMO starts at longitude zero, and the source window has center $0.70$ rad and half-width $0.30$ rad. Both panels use $\chi$ from Eq.~\eqref{eq:phase} with the center in Eq.~\eqref{eq:gap-center}. Symbols are two independent scrambles with $2^{17}$ points per sign in the central stratum and separate end strata, covering $0\leq z_e\leq36$. Solid lines connect the two-scramble means. Dotted lines give the limits in Eq.~\eqref{eq:harmonics}. The unnormalized strip area scales as $x_eG_{\kappa,n}$.}
  \label{fig:coherence}
 \end{figure}
 
 \subsection{Equatorial disks and occultation}
 \label{sec:disk}
 
-Consider a razor-thin equatorial annulus $R_-\le R\le R_+<R_o$, with $R_->1$ fixed as $\kappa\to0$. Give one flash the geometric weight $W(R)f(\phi_s)$, with $W$ bounded, nonnegative, and piecewise continuous. Let $\mathfrak t\in[0,1]$ be a constant transmission per intervening disk crossing. In backward tracing, a candidate emission intersection has weight $Wf\,\mathfrak t^{N_{\rm pre}}$, where $N_{\rm pre}$ counts earlier intersections with the annulus. For $\mathfrak t=0$, only the first intersection can contribute. The disk model uses the solid-angle response and a prescribed transmission.
+Consider a razor-thin equatorial annulus $R_-\le R\le R_+<R_o$, with $R_->1$ fixed as $\kappa\to0$. Give one flash the geometric weight $W(R)f(\phi_s)$, with $W$ bounded, nonnegative, and piecewise continuous. Let $\mathcal T\in[0,1]$ be a constant transmission per intervening disk crossing. In backward tracing, a candidate emission intersection has weight $Wf\,\mathcal T^{N_{\rm pre}}$, where $N_{\rm pre}$ counts earlier intersections with the annulus. For $\mathcal T=0$, only the first intersection can contribute. The disk model uses the solid-angle response and a prescribed transmission.
 
 On the two radial legs define the polar phases
 \begin{equation}
 \begin{aligned}
- E_{\rm in}(R)&=\varphi_\sigma+
+ \mathcal E_{\rm in}(R)&=\varphi_\sigma+
   \frac{1}{T}\int_R^{R_o}\frac{\dif r}{\sqrt{\RR}},\\
- E_{\rm ret}(R)&=\varphi_\sigma+
+ \mathcal E_{\rm ret}(R)&=\varphi_\sigma+
   \frac{1}{T}\left(\int_{r_t}^{R_o}+\int_{r_t}^{R}\right)
       \frac{\dif r}{\sqrt{\RR}} .
 \end{aligned}
@@ -425,21 +425,21 @@ At the moving edge the turn lies between the horizon and $R_-$ on each compact c
 \begin{equation}
 \begin{aligned}
  \RR_*(R)&=(R-1)^3(R+3),&
- Y(R)&=\tfrac12\sqrt{\frac{R+3}{R-1}},\\
+ \mathcal Y(R)&=\tfrac12\sqrt{\frac{R+3}{R-1}},\\
  J(R)&=\sqrt{(R-1)(R+3)}+
                 4\operatorname{asinh}\left(\frac{\sqrt{R-1}}{2}\right).
 \end{aligned}
  \label{eq:disk-kernels}
 \end{equation}
-The limiting inbound phase is $1/2+[Y(R)-Y(R_o)]/T_*$. Let $N_{\rm in}^*$ be the number of integers between its values at $R_+$ and $R_-$. Take annular edges for which neither endpoint phase is an integer. Away from return-crossing ties the limiting total number of blockers is
+The limiting inbound phase is $1/2+[\mathcal Y(R)-\mathcal Y(R_o)]/T_*$. Let $N_{\rm in}^*$ be the number of integers between its values at $R_+$ and $R_-$. Take annular edges for which neither endpoint phase is an integer. Away from return-crossing ties the limiting total number of blockers is
 \begin{equation}
  N_{\rm pre}^*(R)=N_{\rm in}^*
-  +\left\lfloor\frac{Y(R_-)-Y(R)}{T_*}\right\rfloor .
+  +\left\lfloor\frac{\mathcal Y(R_-)-\mathcal Y(R)}{T_*}\right\rfloor .
  \label{eq:disk-blockers}
 \end{equation}
 The inbound phase remains bounded on the fixed annulus, so high-order emission intersections in the concentrating layer are on the returning leg.
 
-Relative to the reference sphere area, the limiting radial measure is $\dif R/(T_*\sqrt{\RR_*(R)})$ before the emission and transmission weights. Keep the phase center $D_{\rm c}$ of Eq.~\eqref{eq:phase} with $R_s=10$. The gap at disk emission radius $R$ is $D_{\rm c}+J(R)-J(10)+(j_\sigma-\tfrac12)H_*+o(1)$. After averaging source longitude on the radial concentration scale, the weighted disk area $A_{\rm d}$ and its normalized harmonic $c_m^{\rm d}=\mathbb E_{\rm d}[e^{im\chi}]$ therefore satisfy
+Relative to the reference sphere area, the limiting radial measure is $\dif R/(T_*\sqrt{\RR_*(R)})$ before the emission and transmission weights. Keep the phase center $D_{\rm c}$ of Eq.~\eqref{eq:gap-center} with $R_s=10$. The gap at disk emission radius $R$ is $D_{\rm c}+J(R)-J(10)+(j_\sigma-\tfrac12)H_*+o(1)$. After averaging source longitude on the radial concentration scale, the weighted disk area $A_{\rm d}$ and its normalized harmonic $c_m^{\rm d}=\mathbb E_{\rm d}[e^{im\chi}]$ therefore satisfy
 \begin{equation}
 \begin{aligned}
  \frac{A_{\rm d}}{G_{\kappa,n}}&\longrightarrow
@@ -450,7 +450,7 @@ Relative to the reference sphere area, the limiting radial measure is $\dif R/(T
            e^{im[J(R)-J(10)]/2}\,\dif\mu_{\rm d}(R)}
        {\displaystyle\int_{R_-}^{R_+}\dif\mu_{\rm d}(R)},\\
  \dif\mu_{\rm d}(R)&=
-  W(R)\mathfrak t^{N_{\rm pre}^*(R)}\,\frac{\dif R}{\sqrt{\RR_*(R)}},
+  W(R)\mathcal T^{N_{\rm pre}^*(R)}\,\frac{\dif R}{\sqrt{\RR_*(R)}},
  &\widehat f_m&=\frac{1}{2\pi}\int_0^{2\pi}f(\phi)e^{-im\phi}\,\dif\phi .
 \end{aligned}
  \label{eq:disk-harmonics}
@@ -538,18 +538,18 @@ At the moving edge, the full-band certificate in Table~\ref{tab:edge-certificate
  \end{ruledtabular}
 \end{table}
 
-The largest raw CDF discrepancy in Table~\ref{tab:edge-checks} occurs at the limiting onset $D_t=8$. At $n=2560$ the fraction below this onset is about $0.274$ at the finer resolution. The finite spherical intercept and slope reduce the discrepancy at this order to about $0.098$. The time CDF continues to approach its limit through $n=40960$.
+The largest CDF discrepancy in Table~\ref{tab:edge-checks} occurs at the limiting onset $D_t=8$. At $n=2560$ about $0.274$ of the finer-resolution sample weight lies below this onset. Using the finite spherical intercept and slope reduces the maximum discrepancy at this order to about $0.098$. The grid discrepancies fall along the sequence, reaching $0.179$ and $0.066$ at $n=40960$ for the limiting and finite spherical normalizations, respectively. This trend supports convergence to the Gamma law.
 
 The strip integrations in Fig.~\ref{fig:coherence} cover $0\leq z_e\leq36$. At $n=2560$, restricting these integrations to $0.025^2\leq z_e\leq12$ would remove about $2.8\%$ of the uniform strip weight and $4.6$--$4.7\%$ with the shifted longitude window. At the same scene the outward area charge for $z_e>36$ is below $2.28\times10^{-16}G_{\rm fe}$. It bounds the omitted area and Fourier numerator for either profile. For a true retained strip area $A_{\rm in}$ the normalized change is bounded by twice this charge divided by $A_{\rm in}$. The other scenes use numerical positive tail integrals. Terminal phase residuals are below $3\times10^{-11}$ half-period units, and doubling the radial rule at selected rays changes the phase by at most $1.1\times10^{-4}$ rad. The spread between the plotted scrambles measures sampling sensitivity.
 
-At $n=40960$ the localized first and second harmonics are approximately $0.539-0.649\mathrm{i}$ and $-0.095-0.430\mathrm{i}$, compared with limiting values $0.646-0.544\mathrm{i}$ and $0.075-0.436\mathrm{i}$. The complex phases approach the limits more slowly than the magnitudes. The first harmonic for uniform longitude at this order is below $0.002$ in both scrambles.
+At $n=40960$ the two-scramble means for the localized strip are approximately $0.539-0.649\mathrm{i}$ and $-0.095-0.430\mathrm{i}$ for $m=1,2$, compared with limiting values $0.646-0.544\mathrm{i}$ and $0.075-0.436\mathrm{i}$. Their magnitudes are $0.844$ and $0.440$ compared with limits $0.845$ and $0.443$, and their phase offsets from the limits are $-0.178$ and $-0.387$ rad. Part of the phase drift comes from the radial gap near the turning point. For example, evaluating the two subtracted radial legs with the extremal spherical kernel at the finite $x_e$ gives a gap smaller than $J_*$ by $0.334$ at this order. The first harmonic for uniform longitude is below $0.002$ in both scrambles.
 
 \begin{table}[tbp]
  \caption{Harmonics from fixed equatorial annuli with $W=1$ and the same longitude window as Fig.~\ref{fig:coherence}. The limiting weight and magnitudes follow from Eq.~\eqref{eq:disk-harmonics}. The finite entries are the rounded spans of the two scrambles at $n=40960$, $s=2$, $\tau_{\rm edge}=0.45$.}
  \label{tab:disk-harmonics}
  \begin{ruledtabular}
  \begin{tabular}{ccrrrrr}
- $[R_-,R_+]$ & $\mathfrak t$ & $(A_{\rm d}/G)_\infty$ & $|c_1^{\rm d}|_\infty$ & $|c_1^{\rm d}|$ & $|c_2^{\rm d}|_\infty$ & $|c_2^{\rm d}|$\\
+ $[R_-,R_+]$ & $\mathcal T$ & $(A_{\rm d}/G)_\infty$ & $|c_1^{\rm d}|_\infty$ & $|c_1^{\rm d}|$ & $|c_2^{\rm d}|_\infty$ & $|c_2^{\rm d}|$\\
  \midrule
  $[9.5,10.5]$ & $1$   & $0.00081$ & $0.832$ & $0.832$ & $0.417$ & $0.416$--$0.417$\\
  $[3,18]$     & $1$   & $0.02440$ & $0.365$ & $0.365$--$0.370$ & $0.104$ & $0.111$\\
@@ -560,7 +560,7 @@ At $n=40960$ the localized first and second harmonics are approximately $0.539-0
  \end{ruledtabular}
 \end{table}
 
-The first two limiting inbound crossings are at $R\simeq1.95164$ and $1.18884$. The two outer annuli in Table~\ref{tab:disk-harmonics} have no blockers. The inner annulus contains the first inbound crossing and adds a return blocker for $R>2.86139$. At transmission $1/2$ the extra return passage downweights the outer part of this annulus, reducing the total response while increasing its first-harmonic magnitude. At zero transmission the leading returning measure vanishes.
+The first two limiting inbound crossings are at $R\simeq1.95164$ and $1.18884$. In the limiting layer the two outer annuli in Table~\ref{tab:disk-harmonics} have no blockers. The inner annulus contains the first inbound crossing and adds a return blocker for $R>2.86139$. At $\mathcal T=1/2$ the extra return passage downweights the outer part of this annulus, reducing the total response while increasing its first-harmonic magnitude. At $\mathcal T=0$ the leading returning measure vanishes.
 
 We evaluate the two-leg clock at each sampled radius, with $z_e\le36$, on both screen signs. At $n=40960$ each scramble uses $2^{18}$ points per sign in the central radial stratum and separate samples at the two ends. A positive numerical tail integration gives an omitted area scale below $4.3\times10^{-16}G_{\kappa,n}$ for the transparent models at this order. Independent quadratures between fixed radii locate the intervening crossings and agree with the integer counts. The terminal phase residual is below $3.0\times10^{-11}$ half-period units, and doubling the radial rule at selected rays changes the centered phase by at most $1.1\times10^{-4}$ rad. The finite magnitudes follow the predicted change with radial geometry. The complex phases still have visible finite-spin offsets. For example, the wide transparent annulus has first-harmonic phase about $1.69$ rad at $n=40960$, compared with the limiting $1.86$ rad in the common phase convention.
 
@@ -572,6 +572,11 @@ The observer fold controls how the exact one-order area changes across the criti
 For a simultaneous flash, the normalized response of a thin equatorial strip can retain longitude harmonics, with unnormalized weight $O(x_eG_{\kappa,n})$. An equatorial annulus generally has weight of order $G_{\kappa,n}$ and adds a radial phase integral. Increasing the emitting width can reduce coherence, while occultation can change the surviving radial mixture or remove the leading returning response. The outward enclosures distinguish finite errors in the geometric area and cap fraction from the sampling errors in the complex harmonics.
 
 Photon-ring autocorrelation calculations model correlations of fluctuating intensity across subrings \cite{HadarAutocorrelations,WongEchoes}. Applying the geometric response to a flux or visibility requires an emission model, frequency shifts, and radiative transfer \cite{LindquistTransfer,CunninghamDisk}.
+
+
+\section*{Data availability}
+
+The source code and numerical data supporting this work are publicly available in the versioned GitHub repository~\cite{PanKerrReproduction}. The \href{https://github.com/renqipan/kerr-photon-shell-research/tree/1e221e990694934a160f0c0d85ed2b7329120239/reproducibility}{commit-pinned reproduction archive} contains the fixed inputs, software versions, interval-coverage records, and complex coefficients and sampling diagnostics for Fig.~\ref{fig:coherence} and Table~\ref{tab:disk-harmonics}. Its scripts regenerate the direct critical-cap integral and combine it with archived bounds, and recompute the moving-edge area enclosures in Table~\ref{tab:edge-certificate}.
 
 \appendix
 \input{appendices}
