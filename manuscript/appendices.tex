@@ -1,258 +1,111 @@
-\section{Physical support and integration of the exact bin}
+\section{Physical support and relative area tails}
 \label{app:bounds}
 
-\subsection{Returning branch and a necessary width bound}
-
-Write $y=r-r_c$. On the physical arc $0<x<3$ and $z_0\equiv\kappa^2/x^2\leq(3-x)/4$. The expansion used for the entire band is
+Write $r=r_c+y$, $z_0=\kappa^2/x^2\leq(3-x)/4$. The exact polynomial is
 \begin{align}
- \RR(r_c+y)&=y^4+4r_c y^3+c_2y^2+c_1y+c_0,\\
- c_2&=4r_c h-w\sqrt{r_c}(x+4)-w^2,\\
- c_1&=-2r_c^{3/2}(x+2)w-2xw^2,\\
+ \RR(r_c+y)&=y^4+4r_cy^3+c_2y^2+c_1y+c_0,\nonumber\\
+ c_2&=4r_ch-w\sqrt{r_c}(x+4)-w^2,\qquad
+ c_1=-2r_c^{3/2}(x+2)w-2xw^2,\nonumber\\
  c_0&=-4r_c^{3/2}x(1-z_0)w+
- \left[1+\frac{x^3-7x^2}{4}+\kappa^2\right]w^2 .
- \label{eq:quartic-exact}
+       \bigl[1+(x^3-7x^2)/4+\kappa^2\bigr]w^2 .
+ \label{eq:quartic}
 \end{align}
-Compare with $4[y^3+hy^2-w(y+x)]$, whose unique positive root $p_0$ solves $p_0^2(p_0+h)=w(p_0+x)\equiv C_0$. In particular $p_0\leq\sqrt w$. On $0<\kappa\leq0.01$, $0<w\leq0.03$, the exact polynomial is negative at $p_0/3$ and positive at $4p_0$. One explicit comparison uses $t_0=p_0/(p_0+x)$ and $w/(p_0+x)=p_0t_0+z_0t_0^2$. Substitution of $y=p_0/3$ in Eq.~\eqref{eq:quartic-exact}, followed by $1-z_0\geq r_c/4$ and $r_c\geq1$, bounds $\RR/C_0$ above by
-\begin{equation}
- \frac{4r_c}{9}-r_c^{5/2}
- +\left[r_c^{5/2}-\frac{4r_c}{3}
-         +(1.0001-4/9)p_0\right]t_0+0.750075t_0^2+\frac{p_0}{81}.
-\end{equation}
-At both endpoints of $0\leq t_0\leq1$ this convex upper bound is below $-1/32$. For $y=\xi_0 p_0$ with $\xi_0\geq1$, using $\sqrt{r_c}(x+4)\leq4r_c$ and $t_0(x+2)\leq2$ gives
-$\RR/C_0\geq r_c(3.29878\xi_0^2-8.01044\xi_0-15.392)$, which is positive at $\xi_0=4$. Since $c_1<0$, the derivative of the quartic has just one positive zero, its minimum on $y>0$. Therefore the largest positive root is simple, with
-$p_0/3<\rho\equiv r_t-r_c<4p_0$. In particular it lies below both finite endpoints.
+Compare with $4[y^3+hy^2-w(y+x)]$, whose positive root $p_0$ satisfies $p_0^2(p_0+h)=w(p_0+x)\equiv C_0$. In particular $p_0\leq\sqrt w$. For $0<\kappa\leq0.01$, $0<w\leq0.01$, substitution using $w/(p_0+x)=p_0 t_0+z_0t_0^2$, $t_0=p_0/(p_0+x)$, gives $\RR(r_c+p_0/3)/C_0<-1/32$ and $\RR(r_c+4p_0)>0$. For the lower trial radius, use $1-z_0\geq r_c/4$ and maximize the resulting convex quadratic in $t_0$ at $0$ and $1$. For the upper trial radius, at $y=\xi p_0$, $\xi\geq1$, a lower bound on $\RR/C_0$ is $r_c(3.29878\xi^2-8.01044\xi-15.392)$. The quartic derivative has one positive zero, so the outer displacement $\rho=r_t-r_c$ is simple and $p_0/3<\rho<4p_0$.
 
-For the root-quotient coefficients $A_1=\RR'(r_t)$, $B_1=\RR''(r_t)/2$ and $C_3=4(r_c+\rho)$, the root separation and the mean slope give $A_1\geq C_0/(128p_0)$. The identity $2\rho B_1-A_1=8\rho^3+12r_c\rho^2-c_1>0$ gives $B_1\geq C_0/(1024p_0^2)$. After $y=\rho+u^2$, each leg has the positive denominator $\sqrt{A_1+B_1u^2+C_3u^4+u^6}$. Its first three coefficients are bounded below by $2^{-14}$ times the corresponding coefficients of the cubic comparison at $p_0$. The exact band has bounded impacts $|\ell|<7.2$, $0\leq q<28$ and the elliptic quadrature has $T\geq\pi/18$. Extending the upper endpoint to infinity and comparing to Eq.~\eqref{eq:clock} therefore gives
+In $y=\rho+u^2$, the exact square-root denominator is $\sqrt{A_1+B_1u^2+4r_tu^4+u^6}$, with $A_1=\RR'(r_t)$ and $B_1=\RR''(r_t)/2$. The root brackets give $A_1\geq C_0/(128p_0)$ and $B_1\geq C_0/(1024p_0^2)$, using $2\rho B_1>A_1$. The first three coefficients bound those of the regularized comparison cubic from below by a factor $2^{-14}$. The band bounds $|\ell|<7.2$, $q<28$ imply $T\geq\pi/18$ by the elliptic formula. Extending both legs to infinity gives $J_0(X,w/b^4)\geq c_0' b\Lambda/T$ with $c_0'=\pi/(2304T_*)$. Thus for $s\geq s_0>0$ and small $b$, each selected width obeys
 \begin{equation}
- J_0(X,w/b^4)\geq c_0' b\Lambda/T,qquad
- c_0'=\frac{\pi}{2304 T_*}.
- \label{eq:necessary-clock}
-\end{equation}
-Double-root and polar-axis degeneracies are zero-measure limits of these returning-ray charts. Numerical guards and additional coefficient bounds for the band are in the archived turning and clock calculations \cite{ResearchArchive}.
-
-For $n\geq s_0/b$ with $s_0>0$, Eq.~\eqref{eq:floor} requires $b\Lambda/T\geq s_0/2$ for small $b$. Thus all selected widths satisfy
-\begin{equation}
- w\leq b^4\delta_{\widetilde s}(X)\leq D_0 b^4,qquad
- \widetilde s=c_0's_0/2>0 .
+ w\leq b^4\delta_{\widetilde s}(X)\leq D_0 b^4,\qquad
+ \widetilde s=c_0's_0/2 .
  \label{eq:necessary-width}
 \end{equation}
-Here $D_0$ is finite since $A\geq4\delta$ in Eq.~\eqref{eq:clock}, which gives $J_0\lesssim \delta^{-1/4}$ uniformly in $X$. The bound also applies to a cumulative clock floor with scaled threshold bounded below. It shows that any fixed upper width in $(0,0.03]$ eventually gives the same high-order set. A cutoff that itself scales as $b^4$ can cut the model event widths.
+The uniform bound $D_0<\infty$ follows from $A\geq4\delta$ in Eq.~\eqref{eq:clock}. The tube has unique impact labels: $\ell_x<0$ at fixed $w$, and at fixed $\ell$ the allowed widths form an interval on which $(\partial_w q)_\ell=-B_o/\ell_x>0$.
 
-The normal tube has a unique anchor and width for each impact pair in its image. At fixed $w$, $\ell_x=-2h/a-3wx/(4a\sqrt{1+x})<0$. At fixed $\ell$, admissible widths form an interval since both endpoint values of $\ell(x,w)$ are affine in $w$. The signed impact determinant is $-B_o$ and therefore $(\partial_w q)_\ell=-B_o/\ell_x>0$ on that interval. The near and far sheets of the observer label may still share a given $Z$.
+On any region $h\geq h_0>0$ fixed, Eq.~\eqref{eq:necessary-width} and the model tails make the widths exponentially small in $1/b$. If all widths there are bounded by $W$, its impact-space area is $O(W)$ since $B_o\lesssim h/x$ and $\int h\,\dif x/x=O(1)$ on the spherical arc. At fixed $\ell$, $\Theta_i$ is affine with unit slope in $q$. Integrating $\Theta_i^{-1/2}$ over a visible length $v_\ell$ costs at most $2\sqrt{v_\ell}$. Cauchy--Schwarz then bounds the sky area by $O(\sqrt W)$, including any distant visibility edge.
 
-On $h\geq h_0>0$ for fixed $h_0$, the model tail in Eq.~\eqref{eq:modeltails} gives $w\leq W$ with $W$ exponentially small in $1/b$, up to powers of $b^{-1}$. To control the sky measure there, $B_o\lesssim h/x$ and $\int h\,\dif x/x=O(1)$ on the physical arc imply that the entire width strip $0<w\leq W$ has impact-space area $O(W)$. At a fixed $\ell$, the observer polar potential is affine in $q$ with unit slope. The integral of $\Theta_i^{-1/2}$ over a slice of visible length $v_\ell$ is at most $2\sqrt{v_\ell}$. Integrating in the bounded $\ell$ range and applying Cauchy--Schwarz gives a sky area $O(\sqrt W)$, since $S_o$ is bounded. This bound also charges a distant visibility edge without a transverse-crossing assumption. All selected contributions with $h\geq h_0$ are consequently $O(e^{-c/b})$ for some $c>0$.
-
-\subsection{Slope, support, and tightness of the single order}
-
-For $h<h_0$ and $w\leq D_0 b^4$, let $S=h+\rho$, $q_1=\rho/S$, $t_1=\rho/(\rho+x)$ and $d_0=2+q_1-t_1\in[1,3]$. The physical and comparison roots give $\rho\lesssim h$. The root identity implies $w=\rho^2 S(1+O(S))/(\rho+x)$ uniformly in these ratios. At fixed $x$, differentiate the root and the coefficients in Eq.~\eqref{eq:quartic-exact} with respect to $v=\log w$. The leading relations are
+For small $h_0$, in the near chart put $S=h+\rho\asymp h$, $q_1=\rho/S$, $t_1=\rho/(\rho+x)$, and $d_0=2+q_1-t_1$. On the width envelope in Eq.~\eqref{eq:necessary-width}, implicit differentiation of Eq.~\eqref{eq:quartic} gives
 \begin{align}
- \rho_v/\rho &=1/d_0+O(S),&
- \frac{A_1}{4r_c\rho S}&=d_0+O(S),&
- \frac{B_1}{4r_c S}&=1+2q_1+O(S),\\
- \frac{(A_1)_v}{4r_c\rho S}
- &=\frac{2(1+2q_1)}{d_0}-t_1+O(S),&
- \frac{(B_1)_v}{4r_c\rho}&=3/d_0+O(S),&
- (C_3)_v&=4\rho_v .
- \label{eq:slope-coeff}
+ \frac{\rho_v}{\rho}&=d_0^{-1}+O(S),\quad
+ \frac{A_1}{4r_c\rho S}=d_0+O(S),\quad
+ \frac{B_1}{4r_c S}=1+2q_1+O(S),\nonumber\\
+ \frac{(A_1)_v}{4r_c\rho S}&=\frac{2(1+2q_1)}{d_0}-t_1+O(S),
+ \qquad \frac{(B_1)_v}{4r_c\rho}=\frac{3}{d_0}+O(S).
 \end{align}
-For example, the leading expression for $(A_1)_v/(4r_c\rho S)$ exceeds $1/2$, since subtracting $1/2$ and multiplying by $d_0$ gives $(t_1-3/4)^2+7/16+(7/2-t_1)q_1>0$. Keeping just the $(A_1)_v$ term on $\sqrt\rho\leq u\leq2\sqrt\rho$ gives $-\Lambda_v\gtrsim S^{-1/2}$. The moving upper endpoints shorten both integrals as $w$ increases and have the same sign as this contribution. Splitting the integral at $\sqrt\rho$ and $\sqrt S$ gives $\Lambda\lesssim S^{-1/2}(1+|\log q_1|)$. The angular period has bounded parameter derivatives in this near region. Because $T_v=O(w)$ and $w(1+|\log q_1|)=O(S^2)$, the same lower bound holds for $-\partial_v(\Lambda/T)$.
+Both coefficient derivatives are positive, with the leading expression for the first exceeding $1/2$. The derivative of the quartic coefficient $4r_t$ is also positive and the integration endpoints recede. Keeping the $A_1$ term on $\sqrt\rho\le u\le2\sqrt\rho$ gives $-\Lambda_v\gtrsim S^{-1/2}$. Also $\Lambda\lesssim S^{-1/2}(1+|\log q_1|)$. The $T_v$ contribution is relatively small because $T_v=O(w)$ and $w(1+|\log q_1|)=O(S^2)$. At fixed $\Theta_i$, the anchor drift is $x_v=-\Theta_v/\Theta_x$ with $\Theta_x\gtrsim h/x$ and $\Theta_v=O(w)$. Its contribution to the slope is bounded by $O(S^{1/2})$ using $|x\partial_x(\Lambda/T)|\lesssim S^{-1/2}(1+|\log q_1|)$ from the differentiated quotient. The launch phase at fixed $\Theta_i$ has derivative $O(w)$. The ordinary chart at fixed $X$ has the same bound away from the fold. Hence the event clock is decreasing with inverse slope $|\partial_v\mathcal E|^{-1}\lesssim\sqrt h$ in these charts. The near graphs at fixed fold coordinate are connected by $\Theta_x>0$ and extend over the trial width intervals used to bracket the roots. Any far sheet is covered by the fixed-$h_0$ bound.
 
-For an ordinary observer the launch phase has width derivative $O(w)$ while $\Theta_i$ is bounded away from zero. In the folded chart the differentiated coefficient bounds from Eq.~\eqref{eq:quartic-exact}, using $|xh_x|\leq2h$, give
-$|x\partial_x(\Lambda/T)|\lesssim S^{-1/2}(1+|\log q_1|)$. Since
-$\Theta_x\gtrsim h/x$ and $\Theta_v=O(w)$ at fixed $x$, the drift contribution at fixed $\Theta_i$ is bounded by
-$S^{-1/2}O((w/h)(1+|\log q_1|))=S^{-1/2}O(S)$ for fixed $D_0$. The initial phase is regular in the signed square root of $\Theta_i$ and has $v$ derivative $O(w)$ at fixed $\Theta_i$. Choosing $h_0$ small then yields
+The resulting envelopes for the area normalized by $b^7$ in $(X,\eta)$ and by $b^6$ in $(Z,\eta)$ are, respectively, $(H/X)\sqrt H\,\delta_{\widetilde s}(X)$ and $\sqrt H\,\delta_{\widetilde s}(X(Z))$, up to constant factors. The near visibility expansion
 \begin{equation}
- |\mathcal E_v|^{-1}\lesssim \sqrt h
- \label{eq:slope}
+ \Theta_i=\Theta_*(i)+8x-4\kappa^2/x^2+O(h^2+w)
 \end{equation}
-with negative clock derivative at fixed $X$ in the ordinary case and at fixed $Z$ in the folded case. The corresponding bound on connected trial charts gives one near width per sign and phase. In particular the compact inverse brackets each phase by two model clock levels on either side of $s$. Before solving for the root, the exact regularized integral has squared denominator
-$A_b+B_bu^2+4r_tu^4+b^2u^6$, with $(A_b,B_b)=(A,B)+O(b^2)$ on a fixed positive compact set. The integrand and fixed-label width derivative converge there with $O(b)$ errors after integration and subtraction of the endpoint tails. This follows by splitting at $u\asymp b^{-1}$ and integrating the bound $O(b^2u^6(1+u^4)^{-3/2})$ below that scale. At fixed $Z$, $\partial_v X=O(b^2)$ on the core, so the slope limit is unchanged. For the near chart, the estimates apply to trial widths before any event root is assumed. For bounded $Z$ and small $b$, the near graph stays in a compact positive interval in $X$ for widths up to a fixed multiple of $b^4$. Its label drift is $x_v=-\Theta_v/\Theta_x$, and strict monotonicity in $x$ makes it connected on the trial interval. Any far sheet at the same $Z$ contributes to the separately bounded complement.
+excludes small $X$ at bounded $\nu$ in the near fold chart, and gives $Z^2\asymp X$ at large $X$. Equation~\eqref{eq:modeltails} makes both envelopes integrable. For the positive overlap set $d_i=\Theta_*(i)$ and $Q_i=d_i/b^2\to\infty$. Above $X=A_0/\sqrt{Q_i}$ with $A_0$ sufficiently large, $\Theta_i\geq d_i/2+4x$ and the fixed-$X$ launch derivative $O(w/\sqrt{d_i})$ is negligible. Below this cut the fold range is $Z=O(\sqrt{Q_i})$ and the small-$X$ tail is exponentially small in $\sqrt{Q_i}$ after normalization by $b^7/\sqrt{d_i}$. This yields the physical positive overlap by dominated convergence on the remaining chart.
 
-By Eqs.~\eqref{eq:fold-density}, \eqref{eq:necessary-width}, and \eqref{eq:slope}, a bound on the normalized ordinary bin density is a constant times $(H/X)\sqrt H\,\delta_{\widetilde s}(X)$ in $\dif X\,\dif\eta$. The normalized critical bound in $\dif Z\,\dif\eta$ is a constant times $\sqrt H\,\delta_{\widetilde s}(X(Z))$. Both bounds are integrable on the omitted label tails. In the critical family with bounded $\nu$, small $X$ is excluded when $h<h_0$ by
-\begin{equation}
- \Theta_i=\Theta_*(i)+8x-4\kappa^2/x^2+O(h^2+w).
- \label{eq:theta-tail}
-\end{equation}
-At large $X$ this same expansion gives $Z^2\asymp X$ on the visible near part, and Eq.~\eqref{eq:modeltails} dominates all algebraic factors. For each label in the near-fold window, monotonicity of $\Theta_i(x,w)$ in $x$ supplies a unique near graph, with a common trial interval obtained by enlarging the radial window by $O(w/\Theta_x)$. Charts truncated at a fixed $h_0$ may be extended a short distance to a slightly larger near domain for this purpose. The contribution outside the near region was already bounded by its positive area. This proves tightness for the physical single order with the extra thickness of order $b$. For the cumulative threshold the same argument integrates the entire width strip and omits the slope factor in Eq.~\eqref{eq:slope}.
-
-For the positive joint overlap, put $d_i=\Theta_*(i)$ and $Q_i=d_i/b^2\to\infty$ with $d_i\to0$. When $X\geq A_0'/\sqrt{Q_i}$ with fixed sufficiently large $A_0'$, Eq.~\eqref{eq:theta-tail} gives $\Theta_i\geq d_i/2+4x$ in the near region. The fixed-$x$ phase derivative is $O(w/\sqrt{d_i})$, so the radial slope bound still controls the event density. After normalizing by $b^7/\sqrt{d_i}$ the ordinary envelope applies, with pointwise limit $S_*g'(X)W_s(X)$ per sign. For $X<A_0'/\sqrt{Q_i}$ the fold label has range $Z=O(\sqrt{Q_i})$ and uses Eq.~\eqref{eq:slope} at fixed $\Theta_i$. By Eq.~\eqref{eq:modeltails} this region is exponentially small in $\sqrt{Q_i}$ up to polynomial factors after rescaling. It follows that $G_{\kappa,n}\sqrt{d_i}/b^7-2S_*\mathcal M(s)\to0$ with $\mathcal M$ evaluated at the actual $s=nb$. Combining with $d_i\sim c_i b^2\nu$ gives Eq.~\eqref{eq:posoverlap}.
-
-\section{Clock asymptotics and the finite endpoints}
+\section{Clock tails and the first endpoint correction}
 \label{app:clock}
 
-\subsection{The model width tails and the enhancement peak}
+Factor the quartic in Eq.~\eqref{eq:clock} as $4(u^2+d_1)(u^2+d_2)$ with $0<d_1<d_2$. Then $d_1+d_2=H+3d$, $d_1d_2=3d^2+2Hd-\delta$, and $J_0=2K(1-d_1/d_2)/(T_*\sqrt{d_2})$, with elliptic parameter as argument. With $a_s=sT_*\sqrt H$, evaluation at $d/H=e^{-2a_s}$ and $e^{-a_s/2}$ brackets the inverse in either tail. There $d/X$ is exponentially small up to powers of $H$, and $d_1/d_2\sim2d/H$, $d_2\sim H$. The elliptic logarithm $K(1-\epsilon)=\log(4/\sqrt\epsilon)+O(\epsilon|\log\epsilon|)$ \cite{NISTHandbook} gives $d/H\sim8e^{-a_s}$ and $\partial_{\log d}J_0\sim-1/(T_*\sqrt H)$. This yields Eq.~\eqref{eq:modeltails}. Differentiated tails retain exponential decay up to algebraic factors.
 
-In the factorization of Eq.~\eqref{eq:clock}, $d_1+d_2=H+3d$ and $d_1d_2=3d^2+2Hd-\delta$. The discriminant is $(H-d)^2+4d^2(H-X)/(d+X)>0$. At the inverse level put $a_s=sT_*\sqrt H$. In either label tail the inverse $d/H$ lies between $e^{-2a_s}$ and $e^{-a_s/2}$ for sufficiently large $H$. To see the bracket, evaluate the elliptic integral at these two trial values and use $K(1-\epsilon)=\log(4/\sqrt\epsilon)+O(\epsilon|\log\epsilon|)$ from Ref.~\cite{NISTHandbook}, Sec.~19.12, with complementary modulus $\sqrt{\epsilon}$. Throughout the bracket $d/X$ is exponentially small times a power, even on the small-$X$ side. Then $d_1/d_2=(2d/H)[1+O(d/H+d/X)]$ and $d_2/H=1+O(d/H)$. Substituting into the equation for $J_0=s$ gives $\log(d/H)=\log8-a_s+o(1)$. Differentiation of the elliptic logarithm gives $\partial_{\log d}J_0\sim-1/(T_*\sqrt H)$, and $\partial_{\log d}\log\delta\to2$. These estimates yield Eq.~\eqref{eq:modeltails}. Further fixed-order derivatives are bounded by polynomial factors times the same exponential envelope with a slightly smaller decay constant. This supplies the integrable bounds for derivatives of $C$ and $\Phi$.
-
-For the model limit $s\to\infty$, the same bracket holds uniformly in $X$ because $\sqrt H\gtrsim\sqrt X+1/X$. Let
-$\psi(X)=2T_*\sqrt{H(X)}$, $\psi_*=\psi(X_*)$, $a_*=[\psi''(X_*)/2]^{1/2}$ and $f_*(X)=128T_*H(X)^{7/2}/X$. Write $L=X_*+\zeta/(a_*\sqrt{s})$. A quadratic expansion of $\psi$ and the square-root boundary in Eq.~\eqref{eq:abel} give, uniformly for bounded $\zeta$,
+For the large-$s$ model peak, put $\psi=2T_*\sqrt H$ and $\zeta=(L-X_*)\sqrt{s\psi''(X_*)/2}$. The quadratic expansion of $\psi$ in Eq.~\eqref{eq:abel} yields an inclination profile proportional to
 \begin{equation}
- C(s,\nu)\sim
- \frac{2S_*\sqrt{g'(X_*)}f_*(X_*)}{\sqrt{a_*}}\,
- s^{-1/4}e^{-s\psi_*}\mathcal F(\zeta),\qquad
- \mathcal F(\zeta)=\int_0^\infty t^{-1/2}e^{-(\zeta+t)^2}\,\dif t .
- \label{eq:peak-profile}
+ \mathcal F(\zeta)=\int_0^\infty t^{-1/2}e^{-(\zeta+t)^2}\,\dif t
 \end{equation}
-On a fixed neighborhood of $X_*$ the rescaled Gaussian bounds dominate the fold integral and vanish uniformly as $|\zeta|\to\infty$. Away from that neighborhood there is a strict exponential gap. It bounds the Abel integral uniformly in the edge by splitting $g(X)-g(L)$ above and below unity. Hence peaks and half-height crossings lie at bounded $\zeta$. Integration by parts gives $\mathcal F''+2\zeta\mathcal F'+\mathcal F=0$, so every stationary point of the positive profile is a strict maximum. It vanishes at either infinity and therefore has one maximum and two half-height crossings $\zeta_-,\zeta_+$. If $\zeta_{\rm p}$ maximizes $\mathcal F$, the peak shift in $\nu$ is $-g'(X_*)\zeta_{\rm p}/(c_i a_*\sqrt{s})+o(s^{-1/2})$ relative to $-g(X_*)/c_i$. The leading width is $g'(X_*)(\zeta_+-\zeta_-)/(c_i a_*\sqrt{s})$. Evaluating the one-dimensional profile gives the coefficients quoted in Sec.~\ref{sec:inclination}.
+after removing $s^{-1/4}e^{-s\psi(X_*)}$. The exponential gap outside the neighborhood of $X_*$ and the vanishing tails of the rescaled profile confine the peak and half-height crossings to bounded $\zeta$. The equation $\mathcal F''+2\zeta\mathcal F'+\mathcal F=0$ makes each stationary point a strict maximum, hence the peak is unique. The two half-height points give the width quoted in Sec.~\ref{sec:inclination} through $\nu=-g(L)/c_i$.
 
-\subsection{Finite-endpoint correction for one bin}
-
-On a radial window $R^{-1}\leq X\leq R^2$ with window parameter $R$, the relative errors of the first three coefficients between the finite and model root quotients are $O(b^2P(R))$ for a polynomial $P$. This includes the small constant term by comparing the roots relative to their turning displacement. For trial clock levels in a compact positive interval, $\delta$ is bounded, and the model clock integrals and inverse slopes on this window have polynomial bounds in $R$. Write $Q_0=A+Bu^2+4u^4$ and $D_b(Q)=(Q+b^2u^6)^{-1/2}-Q^{-1/2}$. The positive quotients give
+For the finite-endpoint shift, use the window $R^{-1}\leq X\leq R^2$ with $R$ a window parameter. Comparison of the regularized coefficients gives relative errors $O(b^2P(R))$ for a polynomial $P$, including the constant term by comparing the two turning displacements relative to each other. The sextic term and the finite upper endpoint $U_R$ of each leg give the first-order correction. Subtracting the pure-quartic integrands from the corresponding full denominators incurs $O(b^2P(R))$ in the sextic-minus-quartic difference: for $Q=A+Bu^2+4u^4$, the difference of $(Q+b^2u^6)^{-1/2}-Q^{-1/2}$ from its value at $Q=4u^4$ is bounded by $O(b^2)\min\{1,(A+Bu^2)/u^4\}$. The pure-quartic calculation is
 \begin{equation}
- |D_b(Q_0)-D_b(4u^4)|\lesssim b^2\min\{1,(A+Bu^2)/u^4\}.
+ 2\int_0^{U_R}\left[\frac{1}{\sqrt{4u^4+b^2u^6}}-\frac{1}{2u^2}\right]\dif u
+ -2\int_{U_R}^\infty\frac{\dif u}{2u^2}
+ =-\frac{\sqrt{4+b^2U_R^2}}{2U_R},\qquad U_R=\frac{\sqrt{R_j-r_t}}b .
 \end{equation}
-This has integral $O(b^2P(R))$. For the fixed endpoint $R_j$ of each leg, write $U_j=\sqrt{R_j-r_t}/b$. The difference of the omitted quartic tails beyond $U_j$ is $O(P(R)U_j^{-3})$. The pure quartic comparison gives
-\begin{equation}
- 2\int_0^{U_j}D_b(4u^4)\,\dif u
- -2\int_{U_j}^\infty(4u^4)^{-1/2}\,\dif u
- =-\frac{\sqrt{4+b^2 U_j^2}}{2U_j} .
- \label{eq:endpoint-integral}
-\end{equation}
-Consequently $b\Lambda/T=J_0-bB_R+O(b^2P(R))$. The pure-quartic term in Eq.~\eqref{eq:endpoint-integral} is independent of width at order $b$. Differentiating the interpolation gives a slope remainder $O(b^2P(R))$. For large $u$, the differentiated sextic difference is bounded by a constant times $b^2(|A_v|+|B_v|u^2)/u^4$. The relative constant-term comparison controls the small-$u$ part, including widths that decay exponentially in the radial label. The moving endpoints and the critical chart drift give smaller or $O(b^2P(R))$ corrections. The archive gives explicit coefficient and slope estimates on growing windows \cite{ResearchArchive}.
+Summing the two legs with $R_j=R_s,R_o$ gives $b\Lambda/T=J_0-bB_R+O(b^2P(R))$. The first-order term is width-independent. Differentiation of the regularized quotients and endpoint terms gives the same order of remainder for the fixed-label log-width slope. At the exact root, the model clock level shifts by $b(B_R+j_\sigma-1/2+\eta-\varphi_\sigma^0)$, where $\varphi_\sigma^0$ is the limiting launch phase. The $\eta$ and sign sum gives just the $B_R$ shift, since $j_++j_-=\varphi_+^0+\varphi_-^0=1$. Taking $R$ proportional to $1+|\log b|$ makes the normalized complement $O(b^2)$ by the area envelopes. Coarea then gives Eq.~\eqref{eq:BR}.
 
-At the event roots, the clock level becomes
-\begin{equation}
- J_0=s+b(B_R+j_\sigma-\tfrac12+\eta-\varphi_\sigma^0)+O(b^2P(R)),
-\end{equation}
-where $\varphi_\sigma^0$ is the limiting launch phase. The leading regular sky factors have $O(b^2P(R))$ errors on the same window. Coarea evaluates $W$ at this perturbed level. Since $j_++j_-=1$ and $\varphi_+^0+\varphi_-^0=1$, the integral of $j_\sigma-\tfrac12+\eta-\varphi_\sigma^0$ sums to zero over both signs and $0\leq\eta<1$. Only the $B_R$ shift survives. Taking the window parameter proportional to $1+|\log b|$ makes the positive physical and model tails $O(b^2)$ after normalization, by Appendix~\ref{app:bounds}. This yields Eq.~\eqref{eq:BR}. The coefficient decreases with scaled order. One direct check is that at fixed $X$, $\delta(d)$ is strictly increasing and convex and $J_0(d)$ is strictly decreasing and convex. The latter follows by applying
-$3(\partial_d Q_0)^2>2Q_0\partial_d^2 Q_0$ to the positive integrand in Eq.~\eqref{eq:clock}, using $A_d\geq16d+4H$ and $A_{dd}\leq16$. It implies $\partial_s^2\delta_s>0$ and hence $\partial_s W_s<0$.
-
-\section{Subcritical edge inversion}
+\section{Relative estimates at the subcritical edge}
 \label{app:edge}
 
-\subsection{The moving saddle}
-
-In Eq.~\eqref{eq:moving-limit}, the selected set has no visible labels $x<u_e/2$ for sufficiently small $b$. Indeed, Eqs.~\eqref{eq:critical-impacts} and \eqref{eq:necessary-width} give
-$\Theta_i(x,w)\leq\Theta_*(i)+8x+O(x^2+\kappa+w)$ at small $x$, while $-\Theta_*(i)\sim8u_e$. For $u_e/2\leq x\leq r_0$ with $r_0$ fixed and small, $\kappa^2/x^3=O(L^{-3})$. The derivative $\Theta_x$ is uniformly positive and $\Theta_w$ is bounded. At fixed $\Theta_i$ there is a spherical label $x_0$ with $x-x_0=O(w)$ and $x_v=O(w)$. The width envelope in Eq.~\eqref{eq:necessary-width} gives $w/x^2\to0$ uniformly on this strip.
-
-Set $k_1=4r_c^{3/2}x(1-\kappa^2/x^2)$, $\lambda_r^2=4r_c h$ and $d_c=\sqrt{k_1}/\lambda_r$. The finite-endpoint intercept is obtained from the spherical outer square-root integral,
+In Eq.~\eqref{eq:moving-limit}, visibility and Eq.~\eqref{eq:necessary-width} exclude $x<u_e/2$. In the remaining near region $\kappa^2/x^3=O(L^{-3})$, $\Theta_x$ is bounded below by a positive constant, and $w/x^2\to0$. Let
 \begin{align}
- F_c(y)&=\frac{2\lambda_r^2 y}
+ d_c&=\frac{\sqrt{4r_c^{3/2}x(1-z_0)}}{\lambda_r},
+ & F_c(y)&=\frac{2\lambda_r^2 y}
  {\lambda_r\sqrt{\lambda_r^2+4r_cy+y^2}+\lambda_r^2+2r_cy},\\
- A_\kappa(x)&=\frac{4 F_c(R_s-r_c)F_c(R_o-r_c)}{d_c^2} .
+ A_\kappa(x)&=\frac{4F_c(R_s-r_c)F_c(R_o-r_c)}{d_c^2}.
  \label{eq:intercept}
 \end{align}
-The two-leg clock and width derivative satisfy
+With $p_t=(r_t-r_c)/x=d_c\sqrt w/x+O(w/x^2)$, split each radial leg at $y=x\sqrt{p_t}$. In the inner piece the scaled potential is quadratic to relative order $O(\sqrt{p_t})$ after the simple root is divided out. It contributes $\log(2/\sqrt{p_t})+o(1)$ to $\lambda_r\Lambda$ per leg. In the outer piece, replacing the potential by its spherical value costs $o(1)$, by the relative bound $O((w/x^2)/\xi^2+(w/x^2)/\xi+w/x)$ with $\xi=y/x$. Its integral is $\log[F_c(R_j-r_c)/F_c(x\sqrt{p_t})]$, with $F_c(x\sqrt{p_t})\sim x\sqrt{p_t}$. Consequently
 \begin{equation}
- \lambda_r\Lambda=\log[A_\kappa(x)/w]+o(1),\quad
- \lambda_r\Lambda_v=-1+o(1),\quad
- |\lambda_r x\Lambda_x|\lesssim1+|\log(w/x^2)| .
+ \lambda_r\Lambda=\log(A_\kappa(x)/w)+o(1),\qquad
+ \lambda_r\Lambda_v=-1+o(1),\qquad
+ |\lambda_r x\Lambda_x|\lesssim 1+|\log(w/x^2)| .
  \label{eq:edge-clock}
 \end{equation}
-For these estimates scale $y=x\xi$ and denote the rescaled turn by $p_t=(r_t-r_c)/x$. The normalized quartic $x^{-3}\RR(r_c+x\xi)$ has spherical quadratic coefficient $\lambda_r^2/x$, a bounded positive number, and its constant displacement is $-(k_1/x)(w/x^2)+O(w^2/x^3)$. The first root estimates give $p_t=d_c\sqrt w/x+O(w/x^2)$ and $\partial_v\log p_t=1/2+O(p_t)$. For $p_t\leq\xi\leq\sqrt{p_t}$, regularizing $\xi=p_t+u^2$ yields the normalized inner lapse $\log(2\sqrt{p_t}/p_t)+o(1)$ on each leg. The denominator after division by the simple root has constant term $2(\lambda_r^2/x)p_t[1+O(p_t)]$ and linear coefficient $\lambda_r^2/x+O(p_t)$ in $u^2$. The higher terms give a relative $O(\sqrt{p_t})$ on this interval. Above $\sqrt{p_t}$ the displacement changes the normalized lapse by $o(1)$, by the relative potential bound $O((w/x^2)/\xi^2+(w/x^2)/\xi+w/x)$. The remaining integral is the spherical lapse
-$\log[F_c(R_j-r_c)/F_c(x\sqrt{p_t})]$, with $F_c(x\sqrt{p_t})=x\sqrt{p_t}[1+o(1)]$. Combining gives the intercept. In the near strip $A_\kappa(x)\asymp x^2$, and $A_\kappa(x)\sim64x^2$ when $x\to0$ there.
+For the width derivative the inner constant coefficient of the root quotient has logarithmic slope $1/2+o(1)$. Rescaling its regularized coordinate by $\sqrt{p_t}$ gives the integrable weight $(1+u^2)^{-3/2}$ and a contribution $-1/2$ per leg. The other differentiated terms are $O(p_t(1+|\log p_t|))$. At fixed fold label the drift costs $O((w/x)(1+|\log(w/x^2)|))$ in the normalized clock and derivative. Together with $T-T_c=O(w)$ this retains the slope in Eq.~\eqref{eq:edge-width-law}. Trial levels $\log(A_\kappa(x_0)/w)=n\gamma_\kappa(x_0)\pm1$ bracket the whole bin when the near chart is sufficiently small. Since $A_\kappa(x_0)\sim64x_0^2$ as $x_0\to0$ there and the bounded phase offsets cost $O(\gamma_\kappa(x_0))$ in the exponent, Eq.~\eqref{eq:edge-width-law} follows.
 
-For the derivative, rescale the regularized coordinate by the square root of the ratio of constant and quadratic coefficients. The log-width derivative of the constant coefficient divided by that coefficient tends to $1/2$, and the integral is dominated in the new coordinate by $(1+u^2)^{-3/2}$. It contributes $-1/2$ to $\lambda_r\Lambda_v$ on each leg. Derivatives of the other coefficients cost $O(p_t(1+|\log p_t|))$ and the moving upper endpoint is negligible. A logarithmic $x$ derivative at fixed $w$ acts on positive coefficients with bounded relative derivatives in the scaled coordinate, and on an upper endpoint whose logarithmic derivative is bounded. This yields the $x$ bound in Eq.~\eqref{eq:edge-clock}.
-
-The label drift is $O(w)$, so its correction to the normalized clock and width slope is $O((w/x)(1+|\log(w/x^2)|))=o(1)$. The period has $T-T_c=O(w)$ and the launch phase is bounded with width derivative $O(w)$ at fixed fold. Hence $\gamma_\kappa(x_0)\mathcal E_v|_{\Theta_i}=-1+o(1)$. Trial widths with $\log[A_\kappa(x_0)/w]=n\gamma_\kappa(x_0)\pm1$ bracket the exact bin after reducing $r_0$ to bound the phase offset multiplied by $\gamma_\kappa$. All roots in the near strip obey $w\lesssim x_0^2 e^{-n\gamma_\kappa(x_0)}$. On the concentration interval the phase offsets cost $o(1)$ in the logarithm of width, giving Eq.~\eqref{eq:edge-width-law}. For the finite-edge approximation in Eq.~\eqref{eq:finite-edge}, the offsets tend to $\eta-1$ and $\eta$ at the fold. Integrating their factors $e^{-\gamma_e(\eta-1)}$ and $e^{-\gamma_e\eta}$, together with the inverse logarithmic slope $\gamma_e$, gives $2\sinh\gamma_e$.
-
-In the fixed-fold chart the one-sign density is
+In the $(x_0,\eta)$ chart the one-sign density is
 \begin{equation}
- \frac{S_o B_o}{\Theta_x(x,w)}\,
+ \frac{S_oB_o}{\Theta_x(x,w)}
  \frac{\Theta_x(x_0,0)}{\sqrt{\Theta_i(x_0,0)}}\,
- \frac{w}{|\mathcal E_v|_{\Theta_i}}\,\dif x_0\,\dif\eta.
- \label{eq:edge-density}
+ \frac{w}{|\partial_v\mathcal E|_{\Theta_i}} .
 \end{equation}
-The relevant asymptotic integral is of the endpoint Laplace type with an inverse-square-root amplitude \cite{NISTHandbook}, Sec.~2.3. Here the edge and its slope must be retained at their exact finite-spin values. On bounded $z_e>0$, the exact instability difference obeys
-$n[\gamma_\kappa(x_0)-\gamma_e]\to z_e$, since $\gamma_\kappa'(x)\sim T_*/\sqrt{x}$ there and $\ell_e/x_e\to0$. In the larger near strip we have $\gamma_\kappa'(x)\gtrsim1/\sqrt x$ and $\Theta_i(x_0,0)\gtrsim x_0-x_e$. In $t_e=n(\sqrt{x_0}-\sqrt{x_e})$, the density divided by the area scale in Eq.~\eqref{eq:edge-area} is bounded by a constant times $(1+t_e)^6 t_e^{-1/2}e^{-c t_e}$. The fixed-far area bound $O(e^{-c_0/b})$ is negligible even relative to the exponentially small leading area because $\gamma_e\to0$ and $x_e\gtrsim b^2$. This proves the relative limit and justifies insertions of bounded tests into the Laplace integral.
+Use $\gamma_\kappa'(x)\gtrsim x^{-1/2}$ and $\Theta_i(x_0,0)\gtrsim x_0-x_e$ in the near region. In $t_e=n(\sqrt{x_0}-\sqrt{x_e})$ the density normalized by the scale of Eq.~\eqref{eq:edge-area} is bounded by $C(1+t_e)^6t_e^{-1/2}e^{-c t_e}$. The far area $O(e^{-c_0/b})$ is negligible at that scale since $\gamma_e\to0$ and $x_e\gtrsim b^2$. These bounds justify the endpoint Laplace integral and bounded tests of the conditional law.
 
-For the overlap expansion, evaluating $\Theta_i(x,0)$ at $x=u_e$ makes the first-order terms vanish by $c_i(i-i_*)=-8u_e+4\kappa^2/u_e^2$. The residual coefficient of $u_e^2$ is $6+4\cot^2 i_*+32\Theta_*''(i_*)/c_i^2$. Dividing its negative by the limiting edge slope $8$ gives $K_e$ in Eq.~\eqref{eq:edge-expanded}. Since $q_c=3+8x+O(x^2+xL^{-3})$ near the edge, the logarithmic period derivative $-1/12$ supplies a relative $-2x/3$ correction to $T_*$. Substitution in Eq.~\eqref{eq:instability} gives the stated instability correction. The difference of the exact and extremal visibility edges is $O(\kappa^2/x_e^2)$. The implied difference in the two spherical instability exponents is $O(\kappa^2/x_e^{5/2})$, which gives $O(L^{-5/2})$ after multiplication by $n$.
+For Eq.~\eqref{eq:edge-expanded}, substituting $x=u_e$ makes the linear visibility terms cancel by $c_i(i-i_*)=-8u_e+4\kappa^2/u_e^2$. The coefficient of the residual $u_e^2$ is $6+4\cot^2 i_*+32\Theta_*''(i_*)/c_i^2$. Its negative divided by the limiting edge slope $8$ gives $K_e$. The angular period satisfies $\partial_q\log T|_{(1,2,3)}=-1/12$, from its elliptic integral, and $q_c=3+8x+O(x^2+xL^{-3})$ near the edge. Inserting this period correction into $2\sqrt{r_ch}\,T_c$ gives the expanded exponent.
 
-\subsection{The fixed subcritical rate}
+At fixed subcritical $i$, the extremal visible interval is bounded away from $x=0,3$. Its endpoints are simple since the derivative of the extremal $\Theta_i(x,0)$ has one positive zero, while $\Theta_i$ is positive at $x=\sqrt 2$. The uniform logarithmic saddle law on a compact neighborhood gives $w=e^{-n\gamma_\kappa(x)+O(1)}$ for the exact bin. Integrating the visibility factors across both transverse edges gives the upper exponential rate. An interval in the visible interior with instability arbitrarily close to the minimum gives the lower rate.
 
-At fixed $i<i_*$, $\Theta_*(i)<0$ excludes a fixed small interval in $x$ at all eligible widths. At extremal spin the observer polar potential is negative at $x=0,3$ and positive at $x=\sqrt2$. Its derivative has one positive zero, since it is $4[2+(3+2\cot^2 i)x-(1+\cot^2 i)x^3]$. The two visible edges are therefore simple. On a compact neighborhood of this visible interval the spherical saddle is bounded away from degeneracy, and the estimates from root subtraction give $\Lambda=-\lambda_r^{-1}\log w+O(1)$ and $\Lambda_v\to-\lambda_r^{-1}$ uniformly. Thus $w=\exp[-n\gamma_\kappa(x)+O(1)]$ on an event. For an upper bound, the exact observer inverse-square-root factor is uniformly integrable in $x$ at each width by transversality of the two visible edges. This bounds the total area by $O(e^{-n(\Gamma_i-\varepsilon)})$ for each fixed $\varepsilon>0$. For a lower bound choose a compact interval of positive length in the visible interior with $\gamma_0<\Gamma_i+\varepsilon$. Its full integer bins each have width comparable to $e^{-n\gamma_\kappa}$ by the width slope on this interval, supplying the lower exponential rate. This also covers a minimum attained at a visibility boundary by continuity from the visible side. Sending $\varepsilon$ to zero proves Eq.~\eqref{eq:fixedsub}.
+\section{Averaging and the timing estimates}
+\label{app:timing}
 
-\section{Averaging source longitude on a complete bin}
-\label{app:averaging}
-
-On every compact critical fold interval, the exact event density divided by $b^6$ tends to $2S_*W_s(X_0)$ per sign, uniformly over the phase interval. At the exact width root the terminal phase in half-period units is $n+j_\sigma-1/2+\eta$. In the usual regular polar-amplitude variable it gives one complete limiting half-traverse of $\Theta_0$. Derivatives of the actual polar amplitude with respect to the impacts are bounded there, and the actual latitude converges uniformly to the corresponding limiting traverse for either parity. The polar ends have integrable inverse-square-root residence factors.
-
-At fixed $Z$ the radial contribution to $\kappa\phd$ differs from its model value at the same trial width by $O(b^2)$ on a compact fold chart, also after one log-width derivative. The additional factor $Y^{-1}$ relative to the clock makes the bound $b^2(1+u^6)(1+u^4)^{-3/2}(1+u^2)^{-1}$ integrable. The angular first derivative with respect to bin phase is $O(1)$ on the core. The $v$ derivative of $\Psi_0$ is strictly negative, since in $Y=Y_t+u^2$ both $Y_t$ and the positive coefficients $A,B$ increase with width. Dividing by the exact event-clock slope gives
+On a critical compact fold core the log-width derivative of $\kappa\phd$ tends to $\partial_{\log\delta}\Psi_0$ uniformly, by the same quotient comparison as for the clock with the additional integrable factor $Y^{-1}$. Dividing by the exact clock slope gives
 \begin{equation}
  b^2\partial_\eta\phd\longrightarrow
- \frac{\partial_{\log\delta}\Psi_0}{\partial_{\log\delta}J_0}
- \bigg|_{(X_0,\delta_s(X_0))}>0
- \label{eq:crit-derivative}
+ \left.\frac{\partial_{\log\delta}\Psi_0}{\partial_{\log\delta} J_0}
+ \right|_{(X_0,\delta_s(X_0))}>0 .
 \end{equation}
-uniformly on the compact phase-label set.
+Both derivatives are negative because the turning coordinate and the regularized coefficients increase with width. To average a longitude test of zero mean, change variables from $\eta$ to longitude on any fixed subinterval. Replacing the inverse derivative by its constant leading value costs $o(1)$, and complete longitude periods cancel. The two incomplete pieces cost $O(b^2)$. Approximation of the polar test by step values on a fine $\eta$ partition then gives the source average along the limiting half-traverse. The leading lapse test is constant in $\eta$ on each fold label. Relative area tails and continuous upper and lower approximations to boundary-null masks finish the proof of Eq.~\eqref{eq:critical-product}.
 
-For a periodic function of zero azimuth average, change variable from $\eta$ to the unwrapped phase on any fixed subinterval. Replacing the inverse phase derivative by its constant leading value costs $o(1)$ in the original integral. With the constant derivative, complete longitude periods cancel and the two end pieces contribute $O(b^2)$. This is uniform over the incoming phase. For a continuous test of both source coordinates, use uniform continuity to replace the limiting polar angle by a constant on each of finitely many short phase intervals. Take the fast-phase limit on that partition before refining the partition. This gives $p[f]$ uniformly at each compact label and sign. The leading lapse test is independent of $\eta$ on the same interval, so it factors out. The positive tail of Appendix~\ref{app:bounds} and the positive lower bound on $C$ extend the result to the complete order. Continuous upper and lower cutoffs approximate the indicator of a fixed region with $p(\partial\mathcal D)=0$. Division by $p(\mathcal D)+o(1)$ then gives the normalized limit after the mask.
+For the moving-edge deficits, angular endpoint and period errors are $O(1+nw)$ before rescaling. The radial impact correction to $K_j$ is $O(w/x^2)$, with integrated scaled error $O(nw/\sqrt x)$. The subtracted spherical kernel multiplies $\Lambda=nT_c+O(1+nw)$, so replacing this lapse by $nT_c$ there costs $O(\sqrt{x}(1+nw))$ after scaling. The remaining numerator times $x$ is bounded by $C\xi/(1+\xi)$ in $\xi=(r-r_c)/x$. On $\xi\geq2p_t$ the scaled radial square root is bounded below by $c\xi\sqrt{1+\xi}$, and between $p_t$ and $2p_t$ by $c\sqrt{p_t(\xi-p_t)}$. The inner piece is $O(p_t)$ and the outer piece is dominated by $(1+\xi)^{-3/2}$. Its limit gives the stated $-k_j$ per leg. The center constants are $d_t=(16/3-4K_e)T_*+I_t$ and $d_\phi=(2/3-2K_e)T_*+I_\phi$, where $I_j=\int_{\rm half} A_j^*\dif\lambda$. They follow by expanding $K_t^c(r_c)=4/x+8+O(x+\kappa^2/x)$ and $K_\phi^c(r_c)=2/x+2+O(x+\kappa^2/x)$, together with the period and edge expansions.
 
-\section{Timing and phase estimates at the moving edge}
-\label{app:phase}
+For the within-bin slopes, set $r=r_c+x(p_t+u^2)$. The scaled positive root quotient has constant coefficient of order $p_t$ and all other coefficients bounded. Its width derivative localizes at $u=O(\sqrt{p_t})$, where $xK_j\to k_j$. The other terms in the derivative of the normalized lapse are $O((p_t+w/x)(1+|\log p_t|))$, including fixed-fold drift. Thus $\lambda_r x\partial_v\Mtime\to-4$ and $\lambda_r x\partial_v\phd\to-2$. Dividing by the clock slope proves Eq.~\eqref{eq:bin-speed}. The within-bin longitude average uses the same partition argument, now on the scale $x_e^{-1}$.
 
-\subsection{The two-leg lapse and its center}
+At fixed source latitude in the thin strip and on $z_e$ in a compact subinterval of $(0,\infty)$, Eq.~\eqref{eq:edge-clock} and the smooth terminal polar phase give $\ell_e\partial_{x_0}v=O(1)$ and $\partial_{x_0}x=1+o(1)$. For the two-leg remainder from subtracting the spherical kernel, write the lapse as $nf_j(x)+x^{-3/2}\mathcal J_j$ plus the angular endpoint and impact corrections. The normalized subtracted numerator in the regularized quotient is bounded by $C[\min(1,p_t+u^2)+w/x]$, also after a fixed-width log-radius derivative. Hence $\mathcal J_j$ and its log-radius derivative are bounded, and its log-width derivative is $o(1)$ by localization at $u=O(\sqrt{p_t})$. The scaled derivative in $z_e$ of the remainder tends to zero, since $\ell_e/x\to0$, and the scaled angular and impact derivatives vanish there. The leading derivative is that of $nf_j(x)$, giving $x_e^{3/2}\partial_{z_e}\Mtime\to-4$ and $x_e^{3/2}\partial_{z_e}\phd\to-2$. This gives radial longitude averaging at each strip latitude.
 
-On a bounded concentration interval write $x=x_e+O(\ell_e)$, so $x/x_e\to1$, $\kappa^2/x^3\to0$ and $w\lesssim x^2e^{-c n\sqrt x}$. At the actual ray impacts the half-period differs from $T_c$ by $O(w)$ and the incomplete angular integrals are uniformly bounded. The full angular term therefore differs from $n$ times the spherical angular half-period integral by $O(1+nw)$. On the radial legs the impact correction to either $K_j$ is $O(w/x^2)$, since $\Delta\gtrsim(r-1)^2$. Its integrated contribution is $O(nw/\sqrt x)$ after multiplication by $x^{3/2}$, which vanishes. Using $\Lambda=T(n+O(1))$ to subtract the spherical kernel $K_j^c(r_c)$ produces another scaled error $O(\sqrt{x}(1+nw))$. Hence the remaining leading integral is the one with the subtracted spherical kernel, as in Eq.~\eqref{eq:subtracted-kernels}.
+For the gap kernel $K_D=K_t-2K_\phi$, the spherical derivative in radius is uniformly bounded when $\kappa^2/x^3\to0$. The impact displacement costs $O(nw/x)=o(1)$ in the integrated gap. After subtracting its spherical value at $r_c$, the radial integrand is bounded by $C(r-r_c)^{-1/2}$ outside the adjacent simple-root interval, which contributes $O(\sqrt{x}\,p_t)$. At fixed $r>1$ the kernel tends to $(r+1)^2$, its spherical value tends to $4$, and the potential tends to $(r-1)^3(r+3)$. The two-leg integral therefore tends to $J_*$. The angular gap kernel is even about the equator, so a turn to an equator crossing contributes half of a half-period integral. Combining the angular and radial contributions gives Eq.~\eqref{eq:two-gap}, since $H_\kappa'(x)=O(1)$ and $n\ell_e\to0$. The null first variation at fixed endpoint radii and latitudes gives $\dif\Mtime=\ell\,\dif\phd$ \cite{KovnerFermat}. It also gives the vanishing gap shear, $\partial_{z_e}D=(\ell-2)\partial_{z_e}\phd\sim2\sqrt{x_e}$, since $\ell-2\sim-x_e^2$ on the radial core.
 
-For domination in $\xi=(r-r_c)/x$, the kernel difference times $x$ is bounded by $C\xi/(1+\xi)$ using $\partial_r K_j^c(r)=O((r-1)^{-2})$. The scaled quartic from Appendix~\ref{app:edge} bounds the radial denominator from below by $c\xi\sqrt{1+\xi}$ on $\xi\geq2p_t$. On $[p_t,2p_t]$ the positive root quotient bounds the same scaled square root from below by $c\sqrt{p_t(\xi-p_t)}$. This part contributes $O(p_t)$ to the subtracted integral. On the remaining interval the integrable majorant is $C(1+\xi)^{-3/2}$. These bounds justify both radial limits and give the two-leg offsets in Eq.~\eqref{eq:screen-time}. The time-center coefficients follow from $K_t^c(r_c)=4/x+8+O(x+\kappa^2/x)$, $K_\phi^c(r_c)=2/x+2+O(x+\kappa^2/x)$, Eq.~\eqref{eq:edge-expanded}, and $T_c(x_e)=T_*[1-2x_e/3+O(x_e^2+x_eL^{-3})]$. Explicitly, with $I_j=\int_{\rm half}A_j^*\dif\lambda$,
-\begin{equation}
- d_t=(16/3-4K_e)T_*+I_t,\qquad
- d_\phi=(2/3-2K_e)T_*+I_\phi .
-\end{equation}
-Their combination $d_t-2d_\phi$ equals $H_*$.
-
-\subsection{Within-bin derivative and radial longitude average}
-
-In the near-turn coordinate $r=r_c+x(p_t+u^2)$, the shifted radial clock quotient has form $Q_r=A_r+B_ru^2+C_ru^4+xu^6$ with $A_r\asymp p_t$ and $B_r,C_r\asymp1$. The radial lapse $\mathsf t_{j,r}$ for $\mathsf t_t=\Mtime$ or $\mathsf t_\phi=\phd$ has the integral representation
-\begin{equation}
- \lambda_r x\mathsf t_{j,r}=
- \frac{2\lambda_r}{\sqrt x}\sum_{R=R_s,R_o}
- \int_0^{\sqrt{(R-r_c)/x-p_t}}
- \frac{xK_j(r)}{\sqrt{Q_r}}\,\dif u .
- \label{eq:turn-integral}
-\end{equation}
-At fixed $x$ its log-width derivative is concentrated at $u\asymp\sqrt{A_r/B_r}$ by the constant-coefficient derivative. The numerator $xK_j$ tends to $k_j$ there. The other derivative terms, including the derivative of the numerator, cost $O((p_t+w/x)(1+|\log p_t|))$. At fixed $w$, the logarithmic radial derivative of the normalized lapse is $O(1+|\log p_t|)$. Here $Q_r$ has bounded relative coefficient derivatives and both $xK_j$ and its log-radius derivative are bounded on the radial legs. That gives a vanishing normalized drift error at a fixed fold label, where $x_v/x=O(w/x)$. The angular slope is $O(1/\lambda_r+nw)$ before normalization. Thus $\lambda_r x\partial_v\mathsf t_j\to-k_j$ at fixed $x_0$. Dividing by the exact clock derivative of Appendix~\ref{app:edge} proves Eq.~\eqref{eq:bin-speed}. The fast average at a fixed label now follows by the change of phase variable used in Appendix~\ref{app:averaging}, with scale $x_e^{-1}$ for the unwrapped longitude. It yields the product limit for a fixed mask with the relative tail of Eq.~\eqref{eq:edge-density}.
-
-For the thin strip, work at a fixed source latitude with $z_e\in[d_-,d_+]\Subset(0,\infty)$. The exact terminal phase differs from the nearest phase integer $n+j_\sigma$ by $O(x_e)$, and the source phase is a smooth function of latitude there, with derivative of magnitude $1/(T\sqrt{\Theta(\theta_s)})$. In the inverse width equation at fixed latitude, the launch-phase derivative in $x_0$ is $O(1+(x_0-x_e)^{-1/2})$ by the complementary polar amplitude. Equation~\eqref{eq:edge-clock} and the exact width slope give $\partial_{x_0}v=O(n/\sqrt{x})$ on this core. Consequently $\partial_{x_0}x=1+o(1)$, and $\ell_e\partial_{x_0}v=O(1)$.
-
-To differentiate the lapse at this fixed latitude, separate $nf_j(x)$ from the two-leg subtracted radial remainder $x^{-3/2}\mathcal J_j$ and the incomplete polar and impact terms. In Eq.~\eqref{eq:turn-integral} the radial remainder uses $x[K_j(r)-K_j^c(r_c)]$ in place of $xK_j$. Its value and log-radius derivative at fixed $w$ are bounded by $C[\min\{1,p_t+u^2\}+w/x]$, from the exact spherical decomposition of $P$. The same positive quotients used for Eq.~\eqref{eq:edge-clock} give $\mathcal J_j=O(1)$ and $(\partial_{\log x}\mathcal J_j)_w=O(1)$. The log-width derivative is $o(1)$, since the sole potentially finite term localizes at $u=O(\sqrt{p_t})$ where the subtracted numerator vanishes in the limit. The other differentiated terms have the same small bounds as in the within-bin derivative. These terms in $x_e^{3/2}\partial_{z_e}\mathsf t_j$ vanish by $\ell_e/x\to0$ and $\ell_e\partial_{x_0}v=O(1)$. The differentiated launch phase in the incomplete polar part costs at most $O(\sqrt{x_e\ell_e})$ after scaling on the core. The impact-derivative terms vanish by the exponential local width bound. The remaining derivative is that of $nf_j(x)$, giving
-\begin{equation}
- x_e^{3/2}\partial_{z_e}\Mtime\to-4,\qquad
- x_e^{3/2}\partial_{z_e}\phd\to-2 .
- \label{eq:radial-phase-speed}
-\end{equation}
-The convergence is uniform in the strip on the declared core. Thus the radial derivative of $\Psi$ has a constant, strictly negative leading term of order $x_e^{-3/2}$. As in the bin average, change variables to the phase on radial subintervals, approximate the radial weight by step functions, and then refine. This gives uniform longitude averaging at each latitude in the thin strip.
-
-\subsection{Gap, sign phase, and selected tails}
-
-The exact kernel of $D$ is $K_D=[(r-1)(r+1)+(1-a)^2]P/\Delta$. For spherical impacts,
-\begin{align}
- P_c(r)&=(r-1)(r+1)+x^2-2\kappa^2(1+1/x),\\
- K_D^c(r_c)&=2r_c(r_c+1)+2r_c(1-a)^2/x .
-\end{align}
-The derivative of $K_D^c$ on the radial legs is uniformly bounded in the moving regime because $\kappa^2/x^3\to0$. The impact perturbation gives integrated error $O(nw/x)=o(1)$. For $r-r_c\geq2(r_t-r_c)$ the integrand of the subtracted radial gap is bounded by $C(r-r_c)^{-1/2}$ from the positive root quotient. The remaining interval adjacent to the turn contributes $O(\sqrt x\,p_t)$, using the same bound near the simple root as in Eq.~\eqref{eq:subtracted-kernels}. At fixed $r>1$ the spherical kernel tends to $(r+1)^2$, its saddle value tends to $4$, and the radial potential tends to $(r-1)^3(r+3)$. The subtracted gap thus tends to the stated $J_*$ on the two legs.
-
-The launch phase tends to $1/2$ on bounded radial intervals, while the terminal equatorial phase tends to $n+j_\sigma$. The angular kernel is even in $\cos\theta$, so the gap integral on a quarter polar period from equator to turn is half the half-period contribution. Combining the angular remainder with the radial saddle lapse gives Eq.~\eqref{eq:two-gap}, using $H_\kappa'(x)=O(1)$ from the displayed kernel and complete polar integral. The null-geodesic variational principle provides an independent shear calculation \cite{KovnerFermat}. Vary the endpoints at fixed radii and polar angles with emission time zero. The first variation of the on-shell null action gives $-E\,\dif t_o+L_z(\dif\phi_o-\dif\phi_s)=0$. Dividing by $EM$ gives $\dif\Mtime=\ell\,\dif\phd$. Thus $\dif D=(\ell-2)\dif\phd$. Along the layer $\ell-2=-x_e^2[1+o(1)]$ and Eq.~\eqref{eq:radial-phase-speed} yields $\partial_{z_e}D=2\sqrt{x_e}[1+o(1)]$. This confirms the vanishing radial shear. The sign offset comes from the polar endpoints.
-
-On the core the coarea density tends to the Gamma radial density times uniform bin phase and uniform sign. On changing phase to source latitude in the strip, the polar density tends to $1/(T_*\sqrt3)$, since $\Theta_0(\pi/2)=3$. Uniform longitude averaging then gives $\bar f$ for the selected mass and the longitude Fourier coefficient for its harmonic. On each sign the extra phase in Eq.~\eqref{eq:two-gap} gives $e^{\pm imH_*/4}$. These steps admit an additional bounded continuous radial test. The relative tails follow by the same latitude change on the whole near strip up to small fixed $r_0$. The phase derivative of the source polar angle is bounded away from zero near the equator there, so the allowed phase interval has length $O(x_e)$. The omitted near mass is bounded by $x_e$ times the Laplace tails of Appendix~\ref{app:edge}. The fixed-far mass is $O(e^{-c_0/b})=o(x_eG_{\kappa,n})$. Removing the core cutoffs after dividing by the selected mass proves Eq.~\eqref{eq:harmonics} and its independence of $z_e$.
-
-\section{What the finite certificates bound}
-\label{app:certificates}
-
-The geometric interval encloses the integral over both polar signs and all physically admissible widths in the order. The archived constructions use necessary-width exclusions, sign-aware event-root enclosures, and positive area charges for unresolved or complementary cells. The exclusions use bounds for $\Lambda/T$, including the period, as well as the launch phase. A sign bound for the radial derivative $\partial_w\Lambda$ by itself gives no sign for $\partial_w(\Lambda/T)$.
-
-At fixed physical fold label $Z$, let $\rho(Z,\eta)$ be the positive sum over the branches in the bin, with each extended by zero where its phase has no physical preimage. Let $M_{\rm mid}=\int_0^\infty\rho(Z,1/2)\,\dif Z$. The symmetrized absolute midpoint deviation is
-\begin{equation}
- E_{\rm mid}=\int_0^\infty\!\dif Z\int_0^1\!\dif\eta\,
- \left|\frac{\rho(Z,\eta)+\rho(Z,1-\eta)}{2}
-             -\rho(Z,1/2)\right|.
- \label{eq:midpoint-deviation}
-\end{equation}
-The triangle inequality gives $|G_{\kappa,n}-M_{\rm mid}|\le E_{\rm mid}$ and bounds $E_{\rm mid}$ by the sum of the absolute deviations over the individual sheets. For any nonnegative omitted component, its contribution is bounded by its phase-integrated area plus its isolated midpoint mass. This is why a geometric area bound alone cannot certify the midpoint functional. A change of radial coordinate that depends on $\eta$ also changes Eq.~\eqref{eq:midpoint-deviation} unless the associated transport error is charged. In the domain of Eq.~\eqref{eq:effective}, the archived bound $84\kappa^{1/6}$ applies to both $|M_{\rm mid}/(\kappa^2 C)-1|$ and $E_{\rm mid}/(\kappa^2 C)$. At the finite critical benchmark the sum of the full-band sheetwise deviation bounds is below $2.474165\times10^{-10}\,\mathrm{sr}$. The 103-case archive gives separate geometry intervals, with full-band absolute-functional bounds in the native labels for 13 cases \cite{ResearchArchive}.
-
-For the cap, direct phase enclosures on selected strips classify cells as inside, outside, or crossing the cap boundary. The crossing cells contribute only to the upper area bound until further resolved. The remaining near chart uses an enclosure for the azimuthally averaged cap area together with a bound on its discrepancy from the true mask. The discrepancy bound uses inverse azimuth speed on charts where that speed is bounded away from zero. On the finite benchmark's complementary annulus the azimuth speed vanishes on a regular midpoint branch, so the complementary estimate uses positive sky mass and cap-support bounds that remain valid at stationary phase. The cap interval in Sec.~\ref{sec:critical-bounds} combines these disjoint contributions before division by the certified total area.
-
-\begin{figure}[tbp]
- \centering
- \includegraphics[width=\linewidth]{S1-area-prediction-errors.pdf}
- \caption{Finite-spin area comparisons near $s=2$. The left panel shows absolute errors of the two joint predictions and the fixed-spin logarithmic prediction against the exact-ray areas. The right panel compares the moving subcritical numerical area with the uncorrected $b^6C$ coefficient, for two fixed values of $\tau_{\mathrm{edge}}$. Dotted reference lines give the limiting ratios from Eq.~\eqref{eq:neg-overlap}.}
- \label{fig:errors}
-\end{figure}
-
-\begin{figure}[tbp]
- \centering
- \includegraphics[width=\linewidth]{S2-within-order-scales.pdf}
- \caption{Resolution within one exact polar order. At fixed fold label and sign, relative arrival-time spacing for successive returns to the same source longitude approaches the rotation-period limit. At a fixed interior latitude the exact unwrapped longitude sweep follows Eq.~\eqref{eq:lat-res} as the window width varies on the scale $x_e$.}
- \label{fig:scales}
-\end{figure}
+The phase-to-latitude change near the equator contributes $1/(T_*\sqrt3)$ and restricts each sign to $O(x_e)$ of the bin. This controls the omitted near-strip mass by $O(x_e)$ times the radial tails of Appendix~\ref{app:edge}. The far bound is $o(x_eG_{\kappa,n})$. The radial longitude average, the equal limiting sign weights, and the phase shifts $\pm H_*/4$ give Eq.~\eqref{eq:harmonics} with any bounded continuous test of $z_e$, proving independence.

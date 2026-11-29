@@ -19,6 +19,8 @@ from research.stage41.plot_flash import main as scales
 
 
 def save_panel(fig, out, filename):
+    # Include the y-axis labels and color bars when opening the gap between panels.
+    fig.get_layout_engine().set(wspace=0.10)
     for ext in (".pdf", ".png"):
         fig.savefig((out/filename).with_suffix(ext), dpi=240)
     plt.close(fig)
@@ -51,7 +53,7 @@ def coherence(out):
         right.scatter(z[keep], d[keep]-gap_average, color=color, s=3, alpha=.42,
                       label=f"Screen sign {sign:+d}")
         right.axhline(sign*archive["gap_half_polar"]/2, color=color, lw=1.2, ls=":")
-    right.set(xlabel=r"Radial layer $z_e$", ylabel=r"$D$ relative to the numerical branch mean",
+    right.set(xlabel=r"Radial layer $z_e$", ylabel=r"Centered gap $D$",
               xlim=(0,8), title=r"Residual phase shear, $n=2560$")
     right.legend(frameon=False, loc="center right")
     save_panel(fig,out,"07-thin-flash-coherence")

@@ -1,6 +1,6 @@
 # Figures for the Kerr manuscript
 
-Figures 1–7 form a proposed main-text sequence. Figures S1–S2 are candidates for an appendix or supplemental material. The PDFs have vector graphics and embedded fonts. PNG files are for preview. All axes show mass-normalized or dimensionless quantities unless units are specified.
+The condensed manuscript uses plots 02, 03, 05, 06, and 07 in that order. The other plots document supporting comparisons. The PDFs have vector graphics and embedded fonts, and PNG files are for preview. All plots use widened spacing between their two subplots. Axes show mass-normalized or dimensionless quantities unless units are specified.
 
 | Figure | Files | Draft caption |
 | --- | --- | --- |
