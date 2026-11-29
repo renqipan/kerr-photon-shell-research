@@ -1,0 +1,59 @@
+{
+  "format_version": "1.0",
+  "reference_environment": {
+    "python": "3.12.14",
+    "platform": "Linux x86_64",
+    "python_flint": "0.8.0",
+    "flint": "3.3.1",
+    "blas_threads": 1
+  },
+  "source_radius_over_M": 10,
+  "observer_radius_over_M": 30,
+  "normal_width_band": [0, 0.01],
+  "critical_cap": {
+    "case_index": 17,
+    "kappa": "0.001",
+    "n": 20,
+    "nu": 0,
+    "center_latitude_longitude": [0, 0],
+    "angular_radius_radians": "0.4",
+    "canonical_label": [0, 24],
+    "canonical_bins_per_sign": 16384,
+    "direct_label": [0, 8],
+    "direct_bins_per_unit": 8,
+    "classifier_depth": 14,
+    "direct_arithmetic_bits": 128,
+    "assembly_arithmetic_bits": 160
+  },
+  "moving_edge": {
+    "s": 2,
+    "reference_order": 2560,
+    "orders": [2560, 10240, 40960],
+    "tau_edge": "0.45",
+    "tau_window": ["0.449", "0.451"],
+    "tau_cells_per_spin": 32,
+    "core_u": [0, 5],
+    "point_cells_per_unit_u": 640,
+    "window_cells_per_unit_u": 256,
+    "arithmetic_bits": 264
+  },
+  "harmonics": {
+    "s": 2,
+    "tau_edge": "0.45",
+    "mode_numbers": [1, 2],
+    "observer_initial_longitude": 0,
+    "window_center_radians": 0.7,
+    "window_half_width_radians": 0.3,
+    "u_strata": [0, 0.025, 3.4641016151377544, 6],
+    "radial_nodes_per_panel": 20,
+    "figure_orders": [640, 2560, 10240, 40960],
+    "figure_central_power_seed_pairs": [[15, 41], [17, 41], [17, 73]],
+    "disk_seeds": [5081, 7919],
+    "disk_baseline_orders": [2560, 40960],
+    "disk_baseline_central_power": 16,
+    "disk_table_order": 40960,
+    "disk_table_central_power": 18,
+    "disk_annuli": [[9.5, 10.5], [3, 18], [1.24, 10]],
+    "disk_transmissions": [[1], [1], [1, 0.5, 0]]
+  }
+}

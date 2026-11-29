@@ -139,7 +139,8 @@ def coherence(out):
                  ylabel=rf"Components of $\langle e^{{{j+1}i\chi}}\rangle$" if j else
                        r"Components of $\langle e^{i\chi}\rangle$")
         axis.set_xticks(n,labels=[str(k) for k in n])
-        axis.legend(frameon=False,loc="best")
+    handles, labels = left.get_legend_handles_labels()
+    fig.legend(handles, labels, loc="outside upper center", ncol=2, frameon=False, fontsize=9)
     save(fig,out/"complex-harmonics.pdf")
 
 
