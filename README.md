@@ -419,7 +419,7 @@ python3.12 -m venv .venv
 
 ## 下一研究里程碑
 
-已完成[英文 PRD 预印本精简稿](manuscript/README.md)及其[编译版 PDF](manuscript/kerr-photon-rings.pdf)。稿件聚焦精确极向单阶立体角、临界倾角两侧的匹配、亚临界屏幕与时延联合律，以及薄带闪光谐波。五幅正文图加宽了子图间距，数值比较保留代表性的独立射线积分与区间结果。
+已修订[英文 PRD 预印本](manuscript/README.md)及其[编译版 PDF](manuscript/kerr-photon-rings.pdf)。引言补充 EHT 观测、强偏折和近极端 Kerr 发射的背景，并说明精确极向单阶立体角与既有研究所用观测量的关系。正文聚焦临界倾角两侧的匹配、亚临界屏幕与时延联合律，以及薄带闪光谐波，数值比较保留代表性的独立射线积分与区间结果。
 
 1. **准备投稿材料。** 作者确认修订稿的主张范围与图表，整理投稿材料。
    [原创性与撰稿判断](research/stage42/prd_assessment.md)
