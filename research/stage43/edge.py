@@ -107,7 +107,7 @@ class EdgeScene:
         start = .5+sign*ellipkinc(np.arcsin(np.clip(complement,0,1)),m)/(2*K)
         return ell,W,V,m,K,T,start,gamma,intercept
 
-    def radial(self, x, v, nodes, lapses):
+    def radial(self, x, v, nodes, lapses, endpoints=None):
         """Integrate the exact outer-root quotient using log(A), A=R'(r_t)."""
         a, k2 = self.screen.a, self.screen.k**2
         w, sw = np.exp(v), np.exp(v/2)
@@ -135,7 +135,8 @@ class EdgeScene:
         clock = np.zeros_like(v)
         azimuth = np.zeros_like(v)
         gap = np.zeros_like(v)
-        for end in self.screen.ends:
+        ends = self.screen.ends if endpoints is None else endpoints
+        for end in ends:
             log_q = (np.log(end-rt)-log_ratio)/2
             # asinh(exp(log_q)); this form also works when exp(log_q) overflows.
             limit = log_q+np.log1p(np.sqrt(1+np.exp(-2*log_q)))
@@ -155,14 +156,14 @@ class EdgeScene:
                     gap += (dr*(distance*(2+distance)+(1-a)**2)*kernel).sum(axis=1)
         return clock,azimuth,gap
 
-    def invert(self, x, polar, end, nodes, lapses=False):
+    def invert(self, x, polar, end, nodes, lapses=False, endpoints=None):
         """Solve for the width and check the unscaled polar-phase residual."""
         ell,W,V,m,K,T,start,gamma,intercept = polar
         target_count = end-start
         v = np.log(intercept)-gamma*target_count
-        clock,_,_ = self.radial(x,v,nodes,False)
+        clock,_,_ = self.radial(x,v,nodes,False,endpoints)
         v += gamma*(clock/T-target_count)
-        clock,phi_r,gap_r = self.radial(x,v,nodes,lapses)
+        clock,phi_r,gap_r = self.radial(x,v,nodes,lapses,endpoints)
         residual = clock/T-target_count
         assert np.max(np.abs(residual)) < 5e-9
         if not lapses:

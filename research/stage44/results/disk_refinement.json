@@ -1,0 +1,492 @@
+{
+  "window_center": 0.7,
+  "window_half_width": 0.3,
+  "harmonics": [
+    1,
+    2
+  ],
+  "limit": {
+    "models": [
+      {
+        "annulus": "narrow",
+        "radii": [
+          9.5,
+          10.5
+        ],
+        "transmission": 1.0,
+        "inward_blockers": 0,
+        "outgoing_thresholds": [],
+        "weight_over_spherical_area": 0.0008099394494809317,
+        "coefficient": [
+          [
+            0.6305311569052845,
+            -0.5427993173300029
+          ],
+          [
+            0.06179390294403665,
+            -0.4119017195604711
+          ]
+        ]
+      },
+      {
+        "annulus": "broad",
+        "radii": [
+          3.0,
+          18.0
+        ],
+        "transmission": 1.0,
+        "inward_blockers": 0,
+        "outgoing_thresholds": [],
+        "weight_over_spherical_area": 0.024402097938538463,
+        "coefficient": [
+          [
+            -0.10563329690296851,
+            0.34945504499423885
+          ],
+          [
+            -0.10103524357941243,
+            0.024863696926776802
+          ]
+        ]
+      },
+      {
+        "annulus": "inner",
+        "radii": [
+          1.24,
+          10.0
+        ],
+        "transmission": 1.0,
+        "inward_blockers": 1,
+        "outgoing_thresholds": [
+          2.8613906057075282
+        ],
+        "weight_over_spherical_area": 0.11801006991995312,
+        "coefficient": [
+          [
+            0.4629907712102208,
+            -0.28578071719293235
+          ],
+          [
+            0.007437561841788002,
+            -0.20140869387025506
+          ]
+        ]
+      },
+      {
+        "annulus": "inner",
+        "radii": [
+          1.24,
+          10.0
+        ],
+        "transmission": 0.5,
+        "inward_blockers": 1,
+        "outgoing_thresholds": [
+          2.8613906057075282
+        ],
+        "weight_over_spherical_area": 0.053375758943772576,
+        "coefficient": [
+          [
+            0.5223733477315862,
+            -0.35629004825338834
+          ],
+          [
+            0.021492455029343653,
+            -0.22899310141825835
+          ]
+        ]
+      },
+      {
+        "annulus": "inner",
+        "radii": [
+          1.24,
+          10.0
+        ],
+        "transmission": 0.0,
+        "inward_blockers": 1,
+        "outgoing_thresholds": [
+          2.8613906057075282
+        ],
+        "weight_over_spherical_area": 0.0,
+        "coefficient": null
+      }
+    ],
+    "first_two_inward_radii": [
+      1.9516440662642411,
+      1.1888448369289522
+    ]
+  },
+  "rays": [
+    {
+      "n": 40960,
+      "annulus": "narrow",
+      "radii": [
+        9.5,
+        10.5
+      ],
+      "power": 18,
+      "seed": 5081,
+      "radial_nodes": 20,
+      "finite": [
+        {
+          "transmission": 1.0,
+          "scaled_mass": 2.945631762061159e-10,
+          "mass_over_sphere": 0.000807555294965789,
+          "uniform_mass_over_sphere": 0.008484570782618033,
+          "coefficient": [
+            [
+              0.532786856176233,
+              -0.6390144265207411
+            ],
+            [
+              -0.0812030050158724,
+              -0.4088461443264428
+            ]
+          ]
+        }
+      ],
+      "max_log_width": -2796.166210948923,
+      "terminal_residual": 2.9103830456733704e-11,
+      "count_pairs": {
+        "0,0": 548864
+      },
+      "checks": [
+        {
+          "sign": -1,
+          "phase_refinement": 0.00010800361633300781,
+          "weight_refinement": 2.0918267118474887e-11,
+          "inverse_slope_error": 5.4689364148430286e-11,
+          "count_samples": 7,
+          "radial_root_phase_residual": 0.0
+        },
+        {
+          "sign": 1,
+          "phase_refinement": 0.00010800361633300781,
+          "weight_refinement": 2.0918600185382275e-11,
+          "inverse_slope_error": 2.6951996190405225e-11,
+          "count_samples": 7,
+          "radial_root_phase_residual": 0.0
+        }
+      ],
+      "u_max": 6.0,
+      "positive_numerical_tail_over_sphere": 4.2432256609447557e-16
+    },
+    {
+      "n": 40960,
+      "annulus": "narrow",
+      "radii": [
+        9.5,
+        10.5
+      ],
+      "power": 18,
+      "seed": 7919,
+      "radial_nodes": 20,
+      "finite": [
+        {
+          "transmission": 1.0,
+          "scaled_mass": 2.9473134604074683e-10,
+          "mass_over_sphere": 0.0008080163384748891,
+          "uniform_mass_over_sphere": 0.00848457078274729,
+          "coefficient": [
+            [
+              0.5254470825221729,
+              -0.6446688634535792
+            ],
+            [
+              -0.09459014415511291,
+              -0.40547610005771334
+            ]
+          ]
+        }
+      ],
+      "max_log_width": -2796.1662096287364,
+      "terminal_residual": 2.9103830456733704e-11,
+      "count_pairs": {
+        "0,0": 548864
+      },
+      "checks": [
+        {
+          "sign": -1,
+          "phase_refinement": 0.00010800361633300781,
+          "weight_refinement": 2.0918267118474887e-11,
+          "inverse_slope_error": 5.4689364148430286e-11,
+          "count_samples": 7,
+          "radial_root_phase_residual": 0.0
+        },
+        {
+          "sign": 1,
+          "phase_refinement": 0.00010800361633300781,
+          "weight_refinement": 2.0918600185382275e-11,
+          "inverse_slope_error": 2.6951996190405225e-11,
+          "count_samples": 7,
+          "radial_root_phase_residual": 0.0
+        }
+      ],
+      "u_max": 6.0,
+      "positive_numerical_tail_over_sphere": 4.2432256609447557e-16
+    },
+    {
+      "n": 40960,
+      "annulus": "broad",
+      "radii": [
+        3.0,
+        18.0
+      ],
+      "power": 18,
+      "seed": 5081,
+      "radial_nodes": 20,
+      "finite": [
+        {
+          "transmission": 1.0,
+          "scaled_mass": 8.938480435484683e-09,
+          "mass_over_sphere": 0.02450515810425966,
+          "uniform_mass_over_sphere": 0.25408361068531343,
+          "coefficient": [
+            [
+              -0.03667661600211161,
+              0.3680492660849427
+            ],
+            [
+              -0.09096288416706921,
+              0.06329150996534005
+            ]
+          ]
+        }
+      ],
+      "max_log_width": -2796.1639768970713,
+      "terminal_residual": 2.9103830456733704e-11,
+      "count_pairs": {
+        "0,0": 548864
+      },
+      "checks": [
+        {
+          "sign": -1,
+          "phase_refinement": 0.00010977685451507568,
+          "weight_refinement": 1.2278178473934531e-11,
+          "inverse_slope_error": 3.647770974168907e-11,
+          "count_samples": 7,
+          "radial_root_phase_residual": 0.0
+        },
+        {
+          "sign": 1,
+          "phase_refinement": 0.00010974705219268799,
+          "weight_refinement": 1.1823431123048067e-11,
+          "inverse_slope_error": 4.657185748158099e-11,
+          "count_samples": 7,
+          "radial_root_phase_residual": 0.0
+        }
+      ],
+      "u_max": 6.0,
+      "positive_numerical_tail_over_sphere": 4.252951767145829e-16
+    },
+    {
+      "n": 40960,
+      "annulus": "broad",
+      "radii": [
+        3.0,
+        18.0
+      ],
+      "power": 18,
+      "seed": 7919,
+      "radial_nodes": 20,
+      "finite": [
+        {
+          "transmission": 1.0,
+          "scaled_mass": 8.964253780060707e-09,
+          "mass_over_sphere": 0.02457581663377926,
+          "uniform_mass_over_sphere": 0.254083610689218,
+          "coefficient": [
+            [
+              -0.04861654922666282,
+              0.3620902552328801
+            ],
+            [
+              -0.09824489268308975,
+              0.051116973671582494
+            ]
+          ]
+        }
+      ],
+      "max_log_width": -2796.1639701095773,
+      "terminal_residual": 2.9103830456733704e-11,
+      "count_pairs": {
+        "0,0": 548864
+      },
+      "checks": [
+        {
+          "sign": -1,
+          "phase_refinement": 0.00010977685451507568,
+          "weight_refinement": 1.2278178473934531e-11,
+          "inverse_slope_error": 3.647770974168907e-11,
+          "count_samples": 7,
+          "radial_root_phase_residual": 0.0
+        },
+        {
+          "sign": 1,
+          "phase_refinement": 0.00010974705219268799,
+          "weight_refinement": 1.1823431123048067e-11,
+          "inverse_slope_error": 4.657185748158099e-11,
+          "count_samples": 7,
+          "radial_root_phase_residual": 0.0
+        }
+      ],
+      "u_max": 6.0,
+      "positive_numerical_tail_over_sphere": 4.252951767145829e-16
+    },
+    {
+      "n": 40960,
+      "annulus": "inner",
+      "radii": [
+        1.24,
+        10.0
+      ],
+      "power": 18,
+      "seed": 5081,
+      "radial_nodes": 20,
+      "finite": [
+        {
+          "transmission": 1.0,
+          "scaled_mass": 4.1567455141999396e-08,
+          "mass_over_sphere": 0.11395863845074049,
+          "uniform_mass_over_sphere": 1.1870394558781394,
+          "coefficient": [
+            [
+              0.3988359898824265,
+              -0.3544233229724006
+            ],
+            [
+              -0.061335320580526306,
+              -0.19011674941709308
+            ]
+          ]
+        },
+        {
+          "transmission": 0.5,
+          "scaled_mass": 1.86572467637415e-08,
+          "mass_over_sphere": 0.05114949739338788,
+          "uniform_mass_over_sphere": 0.5345156022520708,
+          "coefficient": [
+            [
+              0.45001179764610943,
+              -0.4364367489187597
+            ],
+            [
+              -0.05779576406254479,
+              -0.22378217366706177
+            ]
+          ]
+        },
+        {
+          "transmission": 0.0,
+          "scaled_mass": 0.0,
+          "mass_over_sphere": 0.0,
+          "uniform_mass_over_sphere": 0.0,
+          "coefficient": null
+        }
+      ],
+      "max_log_width": -2796.166545251805,
+      "terminal_residual": 2.9103830456733704e-11,
+      "count_pairs": {
+        "1,0": 443244,
+        "1,1": 105620
+      },
+      "checks": [
+        {
+          "sign": -1,
+          "phase_refinement": 0.00010357797145843506,
+          "weight_refinement": 1.1368905816766528e-11,
+          "inverse_slope_error": 3.661893011042139e-11,
+          "count_samples": 7,
+          "radial_root_phase_residual": 4.440892098500626e-16
+        },
+        {
+          "sign": 1,
+          "phase_refinement": 0.0001035928726196289,
+          "weight_refinement": 1.1823209078443142e-11,
+          "inverse_slope_error": 2.6951996190405225e-11,
+          "count_samples": 7,
+          "radial_root_phase_residual": 2.220446049250313e-16
+        }
+      ],
+      "u_max": 6.0,
+      "positive_numerical_tail_over_sphere": 4.242048648677704e-16
+    },
+    {
+      "n": 40960,
+      "annulus": "inner",
+      "radii": [
+        1.24,
+        10.0
+      ],
+      "power": 18,
+      "seed": 7919,
+      "radial_nodes": 20,
+      "finite": [
+        {
+          "transmission": 1.0,
+          "scaled_mass": 4.1352346774021086e-08,
+          "mass_over_sphere": 0.11336891130361473,
+          "uniform_mass_over_sphere": 1.1870394558930955,
+          "coefficient": [
+            [
+              0.40339376807188554,
+              -0.34119172959570737
+            ],
+            [
+              -0.058491574359307755,
+              -0.17318202705663452
+            ]
+          ]
+        },
+        {
+          "transmission": 0.5,
+          "scaled_mass": 1.8557431849003494e-08,
+          "mass_over_sphere": 0.05087585129834159,
+          "uniform_mass_over_sphere": 0.5345215831132404,
+          "coefficient": [
+            [
+              0.4523378078894692,
+              -0.4245744078139307
+            ],
+            [
+              -0.05552741397248962,
+              -0.20674814258404653
+            ]
+          ]
+        },
+        {
+          "transmission": 0.0,
+          "scaled_mass": 0.0,
+          "mass_over_sphere": 0.0,
+          "uniform_mass_over_sphere": 0.0,
+          "coefficient": null
+        }
+      ],
+      "max_log_width": -2796.1665475220207,
+      "terminal_residual": 2.9103830456733704e-11,
+      "count_pairs": {
+        "1,0": 443242,
+        "1,1": 105622
+      },
+      "checks": [
+        {
+          "sign": -1,
+          "phase_refinement": 0.00010357797145843506,
+          "weight_refinement": 1.1368905816766528e-11,
+          "inverse_slope_error": 3.661893011042139e-11,
+          "count_samples": 7,
+          "radial_root_phase_residual": 4.440892098500626e-16
+        },
+        {
+          "sign": 1,
+          "phase_refinement": 0.0001035928726196289,
+          "weight_refinement": 1.1823209078443142e-11,
+          "inverse_slope_error": 2.6951996190405225e-11,
+          "count_samples": 7,
+          "radial_root_phase_residual": 2.220446049250313e-16
+        }
+      ],
+      "u_max": 6.0,
+      "positive_numerical_tail_over_sphere": 4.242048648677704e-16
+    }
+  ]
+}
