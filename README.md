@@ -36,6 +36,8 @@ python3.12 -m venv .venv
 
 The manuscript uses REVTeX 4.2 with the `aps, prd, preprint` options. The `manuscript/` directory contains the text, appendices, bibliography, and compiled PDF. The `research/` directory preserves derivations, scripts, and numerical results by research stage. The `reproducibility/` directory contains the entry points for checking the manuscript's certificates, figures, and tables. [Build instructions](manuscript/README.md) · [Research-stage index](research/project_summary.md)
 
-## Next research milestone
+## 下一研究里程碑
 
-The manuscript revisions, cap and moving-edge certificate replays from the unpacked archive, and strip and annulus harmonic comparisons are complete. The next milestone is to submit the revised manuscript with its commit-pinned reproduction link. A subsequent physics study can add emitter motion, frequency shifts, and radiative transfer to test which geometric harmonics survive in flux and interferometric visibilities. [Reproduction methods](reproducibility/methods.md)
+临界圆帽占据率和三个有限自旋下的移动亚临界边缘面积已通过区间认证，并已用独立复现包复算。薄带和赤道环带的复谐波比较也已完成。本次修订补充了引言文献、结论中的观测意义与适用范围，以及 Codex 计算致谢。[复现方法](reproducibility/methods.md)
+
+下一步是提交修订稿并附上固定到具体提交的复现包链接。后续研究将几何计算推广到远距离观测者，引入发射体运动、频移与相对论辐射输运，检验哪些几何谐波能在辐射通量和干涉可见度中保留，并评估仪器灵敏度。
