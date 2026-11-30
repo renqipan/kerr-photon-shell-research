@@ -1,40 +1,41 @@
-# 论文复现包
+# Kerr photon rings reproduction package
 
-这个归档用于核查近极端 Kerr 光子环稿件中的临界圆帽、移动亚临界面积区间和复谐波。首次复现可先读[计算与认证说明](methods.md)，再按下面的顺序运行。归档内的路径与代码库一致。
+This package reproduces the critical-cap calculation, the moving-subcritical area enclosures, and the complex arrival-phase harmonics reported in the [manuscript](https://github.com/renqipan/kerr-photon-shell-research/tree/main/manuscript). The [methods and numerical guarantees](methods.md) explain the arithmetic, coverage records, and scope of the replays.
 
-## 下载与运行
+## Download and run
 
-在 GitHub 上下载 [ZIP](kerr-prd-reproduction.zip) 的原始文件，并将 [SHA256SUMS](SHA256SUMS) 放在同一目录。也可从此代码库根目录直接运行下方的 Python 命令。在 Linux x86-64 和 Python 3.12.14 下测试。
+Download the [version 1.1 ZIP](https://github.com/renqipan/kerr-photon-shell-research/archive/refs/heads/reproducibility-v1.1.zip), extract it, and open its top-level directory, which contains `manifest.json`. The manuscript's Data availability statement identifies the exact snapshot commit. Every replay verifies the SHA-256 hashes recorded in the manifest. If you are working in a full checkout of the research repository, you can run the commands from the repository root. For a deterministic ZIP and its checksum from that checkout, run `python3.12 reproducibility/bundle.py` and then `(cd reproducibility && sha256sum kerr-prd-reproduction.zip)`.
 
-~~~sh
-sha256sum -c SHA256SUMS
-unzip kerr-prd-reproduction.zip -d kerr-prd-reproduction
-cd kerr-prd-reproduction
+The reference environment is Linux x86-64 with Python 3.12.14.
+
+```sh
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r reproducibility/requirements.txt
 .venv/bin/python reproducibility/replay.py audit
 .venv/bin/python reproducibility/replay.py edge
 .venv/bin/python reproducibility/replay.py cap
-~~~
+```
 
-`audit` 检查归档内每个文件的哈希，重组已保存的区间分块，重新计算球面条带的认证尾界，并导出复数数据与图。`edge` 默认从固定输入重算表 IV 中 $n=2560$ 的全域点区间。`cap` 从已认证的阶次区间和尾项出发，重算两个符号支在 $0\leq Z\leq8$ 的圆帽积分，再与其余区间合并。圆帽运行需要数分钟，按条带追加保存。重复使用同一输出目录可继续未完成的圆帽计算。
+- `audit` checks archived coverage and inequalities, recomputes the outward strip-tail bound, and exports the complex coefficients and figures.
+- `edge` recomputes the full-band point enclosure for $n=2560$ in Table IV by default.
+- `cap` recomputes the mixed-precision direct integral on $0\leq Z\leq8$ for both signs and combines it with the archived outer bounds. The direct classifier uses binary64 with explicit margins in addition to Arb. It saves completed strips and resumes when run again with the same output directory.
 
-## 复算全部数值对照
+## Full numerical replays
 
-~~~sh
+```sh
 .venv/bin/python reproducibility/replay.py edge --all-spins --window
 .venv/bin/python reproducibility/replay.py harmonics
-~~~
+```
 
-`harmonics` 重跑图 5 和表 V 的 Sobol 抽样。复算输出包含未舍入的实部、虚部以及种子、积分和精度诊断。默认结果写入 `replay-output/`。可用 `--output DIR` 指定输出目录，用 `--workers N` 控制并行进程数。区间程序通过断言检查覆盖和停止条件，请使用普通 Python 执行。
+The first command covers all three spins and the parameter window in Table IV. The second reruns the Sobol samples for Fig. 5 and Table V and exports unrounded real and imaginary parts, with seeds and integration and precision diagnostics. Output goes to `replay-output/` by default. Use `--output DIR` to change the directory and `--workers N` to set the number of worker processes for the replays. Run Python with assertions enabled.
 
-## 已归档数据
+## Archived inputs and outputs
 
-| 内容 | 路径 |
+| Contents | Files |
 | --- | --- |
-| 固定配置和软件版本 | [settings.json](settings.json) · [requirements.txt](requirements.txt) |
-| 临界圆帽和移动边缘区间 | [圆帽](../research/stage44/results/cap_certificate.json) · [移动边缘点区间](../research/stage44/results/edge_certificate.json) · [参数窗](../research/stage44/results/edge_window.json) |
-| 图 5 的复谐波及截断 | [实部、虚部及分辨率诊断](../research/stage43/results/strip.json) · [球面条带的严格尾界](../research/stage43/results/strip_tail.json) |
-| 表 V 的环盘复谐波 | [高分辨率结果](../research/stage44/results/disk_refinement.json) · [低分辨率对照](../research/stage44/results/disk.json) |
+| Fixed inputs and software versions | [Settings](settings.json) · [Dependencies](requirements.txt) |
+| Critical cap and moving-edge areas | [Mixed-precision cap result](../research/stage44/results/cap_certificate.json) · [Moving-edge point enclosures](../research/stage44/results/edge_certificate.json) · [Parameter-window enclosures](../research/stage44/results/edge_window.json) |
+| Figure 5 complex harmonics and truncation | [Coefficients and refinement diagnostics](../research/stage43/results/strip.json) · [Outward strip-tail bound](../research/stage43/results/strip_tail.json) |
+| Table V annulus harmonics | [High-resolution results](../research/stage44/results/disk_refinement.json) · [Lower-resolution comparison](../research/stage44/results/disk.json) |
 
-区间证书和浮点抽样分别保存。归档中的 `manifest.json` 记录各文件的 SHA-256。GitHub 上的固定提交与 ZIP 校验值共同标识稿件所引用的版本。
+[Version 1.0 and its ZIP checksum](https://github.com/renqipan/kerr-photon-shell-research/tree/1e221e990694934a160f0c0d85ed2b7329120239/reproducibility)

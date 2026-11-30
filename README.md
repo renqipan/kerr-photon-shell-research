@@ -2,7 +2,7 @@
 
 This project studies the solid angle of returning rays of one exact polar order as a Kerr black hole approaches extremal spin, and asks what their travel times reveal about the source. The reference geometry uses a zero-angular-momentum observer at $R_o=30M$ and an emitting sphere at $R_s=10M$. The order $n$ counts polar turning points over both legs of the radial return. The equatorial disk extension uses an annulus of fixed inner and outer radii.
 
-[Manuscript PDF](manuscript/kerr-photon-rings.pdf) · [LaTeX source](manuscript/main.tex) · [Reproduction package](reproducibility/kerr-prd-reproduction.zip) · [Research summary](research/project_summary.md)
+[Manuscript PDF](manuscript/kerr-photon-rings.pdf) · [LaTeX source](manuscript/main.tex) · [Reproduction package](https://github.com/renqipan/kerr-photon-shell-research/archive/9533599df6006be1c4cb8b5e9f75586698636802.zip) · [Research summary](research/project_summary.md)
 
 ## Main results
 
@@ -14,15 +14,15 @@ This project studies the solid angle of returning rays of one exact polar order 
 
 | Configuration | Result | Supporting data |
 | --- | --- | --- |
-| Critical source cap with $\kappa=10^{-3}$, $n=20$, $i=i_*$, and cap radius $0.4$ rad | The cap selects $[3.746353\%,4.031630\%]$ of the full one-order solid angle. The relative half-width is below $3.668\%$. | [Outward-rounded enclosure](research/stage44/results/cap_certificate.json) |
+| Critical source cap with $\kappa=10^{-3}$, $n=20$, $i=i_*$, and cap radius $0.4$ rad | The mixed-precision calculation gives $[3.746353\%,4.031630\%]$ of the full one-order solid angle. The relative half-width is below $3.668\%$. | [Mixed-precision interval](research/stage44/results/cap_certificate.json) |
 | Moving edge with $s=2$, $\tau_{\rm edge}=0.45$, and $n=2560,10240,40960$ | The full-area interval has relative half-width below $0.094\%$ at each of the three finite spins. | [Fixed-parameter enclosures](research/stage44/results/edge_certificate.json) · [Parameter-window enclosures](research/stage44/results/edge_window.json) |
 | Simultaneous flashes from a strip and from equatorial annuli | Figure 5 and Table V compare the phase, magnitude, and occultation effects using complex harmonics from ray integrations. The data include sampling seeds and resolution checks. | [Strip data](research/stage43/results/strip.json) · [Annulus data](research/stage44/results/disk_refinement.json) |
 
-The area and cap occupation bounds use outward-rounded interval arithmetic. The arrival-time distributions and finite-order complex harmonics use floating-point ray integrals with numerical resolution checks.
+The geometric area enclosures use outward-rounded interval arithmetic. The direct cap classifier combines Arb with binary64 operations and explicit margins. The arrival-time distributions and finite-order complex harmonics use floating-point ray integrals with numerical resolution checks.
 
 ## Reproduction and manuscript build
 
-The [standalone ZIP archive](reproducibility/kerr-prd-reproduction.zip) contains fixed inputs, dependencies, interval coverage records, saved complex coefficients, and reproduction scripts. Run these commands from the unpacked archive or the repository root.
+The [standalone ZIP archive](https://github.com/renqipan/kerr-photon-shell-research/archive/9533599df6006be1c4cb8b5e9f75586698636802.zip) contains fixed inputs, dependencies, interval coverage records, saved complex coefficients, and reproduction scripts. Run these commands from the unpacked archive or the repository root.
 
 ~~~sh
 python3.12 -m venv .venv
@@ -32,12 +32,12 @@ python3.12 -m venv .venv
 .venv/bin/python reproducibility/replay.py cap
 ~~~
 
-`audit` checks the archived coverage and data, `edge` recomputes a representative moving-edge enclosure from Table IV, and `cap` recomputes the main cap integral and combines it with the tail bounds. The reproduction guide includes commands for all three spins, the parameter window, Figure 5, and Table V. [Reproduction guide](reproducibility/README.md) · [Archive checksums](reproducibility/SHA256SUMS)
+`audit` checks the archived coverage and data, `edge` recomputes a representative moving-edge enclosure from Table IV, and `cap` recomputes the mixed-precision direct cap integral and combines it with the tail bounds. The reproduction guide includes commands for all three spins, the parameter window, Figure 5, and Table V. [Reproduction guide](reproducibility/README.md) · [Archive file manifest](https://github.com/renqipan/kerr-photon-shell-research/blob/9533599df6006be1c4cb8b5e9f75586698636802/manifest.json)
 
 The manuscript uses REVTeX 4.2 with the `aps, prd, preprint` options. The `manuscript/` directory contains the text, appendices, bibliography, and compiled PDF. The `research/` directory preserves derivations, scripts, and numerical results by research stage. The `reproducibility/` directory contains the entry points for checking the manuscript's certificates, figures, and tables. [Build instructions](manuscript/README.md) · [Research-stage index](research/project_summary.md)
 
 ## 下一研究里程碑
 
-临界圆帽占据率和三个有限自旋下的移动亚临界边缘面积已通过区间认证，并已用独立复现包复算。薄带和赤道环带的复谐波比较也已完成。本次修订补充了引言文献、结论中的观测意义与适用范围，以及 Codex 计算致谢。[复现方法](reproducibility/methods.md)
+三个有限自旋的移动亚临界边缘面积已得到 Arb 区间包络。临界圆帽占据率采用含浮点裕量的混合精度计算，直接分类器的完整舍入误差证明仍待补齐。第三轮修订补引近极端球轨道的先行工作，明确单阶计时律的观测适用范围，并将复现包固定到具体提交。[复现方法](reproducibility/methods.md)
 
-下一步是提交修订稿并附上固定到具体提交的复现包链接。后续研究将几何计算推广到远距离观测者，引入发射体运动、频移与相对论辐射输运，检验哪些几何谐波能在辐射通量和干涉可见度中保留，并评估仪器灵敏度。
+下一步是完成修订稿投稿。后续计算可用有向舍入重新实现圆帽分类，并将几何模型推广到远距离观测者，引入发射体运动、频移和相对论辐射输运，检验哪些谐波能在辐射通量和干涉可见度中保留。

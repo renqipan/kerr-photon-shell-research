@@ -127,6 +127,7 @@ def audit(output):
     run("research/stage44/validate.py", "--output", output / "archived-checks.json")
     run("research/stage43/strip_tail.py", "--output", output / "strip-tail.json")
     run("research/stage43/figures.py", "--output", output / "figures")
+    run("research/stage44/figures.py", "--output", output / "figures")
     run("reproducibility/phase_drift.py", "--output", output / "phase-drift.json")
     export_harmonics(output / "complex-harmonics.csv", ROOT / "research/stage43/results/strip.json",
                      ROOT / "research/stage44/results/disk_refinement.json")

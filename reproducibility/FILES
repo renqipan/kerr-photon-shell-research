@@ -85,6 +85,7 @@ research/stage44/cap_atlas.py
 research/stage44/cap_summary.py
 research/stage44/disk.py
 research/stage44/edge_certificate.py
+research/stage44/figures.py
 research/stage44/results/cap_atlas.jsonl
 research/stage44/results/cap_certificate.json
 research/stage44/results/disk.json

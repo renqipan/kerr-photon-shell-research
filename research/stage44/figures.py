@@ -1,4 +1,4 @@
-"""Render the fixed-source figure using the revised full-band cap certificate."""
+"""Render the fixed-source figure using the mixed-precision full-band cap interval."""
 import argparse
 import json
 from pathlib import Path
@@ -31,7 +31,7 @@ def figure(output):
     left.legend(frameon=False,fontsize=8,loc="lower right")
     lo = 100*float(arb(cap["cap_fraction"]["lower"]))
     hi = 100*float(arb(cap["cap_fraction"]["upper"]))
-    right.hlines(1,lo,hi,color=BLUE,lw=3,label="Full-band certificate")
+    right.hlines(1,lo,hi,color=BLUE,lw=3,label="Mixed-precision interval")
     right.scatter([100*cap["independent_ray_fraction"]],[1],marker="D",s=28,color=ORANGE,
                   label="Finite ray quadrature",zorder=3)
     right.scatter([100*limit[0]],[0],color=BLUE,label="Limiting occupation")

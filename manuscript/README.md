@@ -1,42 +1,42 @@
-# Kerr 光子环 PRD 稿件
+# Kerr photon rings manuscript
 
-英文审稿修订稿依据[研究总结](../research/project_summary.md)及第 1–44 轮的研究记录，使用 REVTeX 4.2 的 `aps, prd, preprint` 选项。第43轮补足了临界倾角的跨阶次验证、移动边缘的时延与复谐波检验，以及相对反演证明和区间预算。第44轮收紧临界圆帽证书，认证三个有限自旋的移动边缘面积，并加入赤道盘交点、遮挡和谐波。第二轮审稿小修补写数据可用性声明，并以固定提交标识论文的数值复现包。
+*Nonuniform Near-Extremal Limits of High-Order Kerr Photon Rings: Critical Inclination, Scaling Laws, and Source Selection*
 
-- [编译后的 PDF](kerr-photon-rings.pdf) · [复现入口和数据](../reproducibility/README.md)
-- [正文](main.tex) · [证明附录](appendices.tex) · [参考文献](references.bib)
-- [审稿补算与计算材料](../research/stage43/README.md) · [收尾研究与复算](../research/stage44/README.md) · [历史图件索引](../research/stage42/figure_index.md)
+- [Compiled PDF](kerr-photon-rings.pdf) · [LaTeX source](main.tex) · [Appendices](appendices.tex) · [Bibliography](references.bib)
+- [Reproduction package and data](../reproducibility/README.md) · [Research summary](../research/project_summary.md) · [Figure index](../research/stage42/figure_index.md)
 
-## 编译
+Stages 43 and 44 supply the finite-spin cross-checks for the inclination crossover, moving-edge timing and complex harmonics, the full-band area enclosures, and the equatorial-disk calculations. The third-round revision credits earlier results on near-extremal spherical orbits, documents the mixed-precision critical-cap calculation, and clarifies the connection between the finite-observer geometry and astronomical measurements.
 
-安装含 REVTeX 4.2、pdfLaTeX、BibTeX 和 latexmk 的 TeX 发行版。在仓库根目录运行：
+## Build the PDF
+
+Install a TeX distribution with REVTeX 4.2, pdfLaTeX, BibTeX, and latexmk. From the repository root, run:
 
 ```sh
 cd manuscript
 latexmk -pdf -halt-on-error -outdir=../tmp/manuscript -jobname=kerr-photon-rings main.tex
 ```
 
-新构建的 PDF 位于 `tmp/manuscript/kerr-photon-rings.pdf`。稿件引用第42至44轮保存的矢量图。[当前图件复现](../research/stage44/README.md)
+The output is `tmp/manuscript/kerr-photon-rings.pdf`. The source uses the REVTeX options `aps,prd,preprint` and the vector figures in Stages 42–44. See the [Stage 44 replay instructions](../research/stage44/README.md) for figure generation.
 
-## 结果与数据
+## Results and supporting data
 
-| 稿件内容 | 证明与数据 |
+| Manuscript result | Derivations and data |
 | --- | --- |
-| 精确极向单阶、全壳尾部和倾角匹配 | [全壳证明审查](../research/stage38/proof_audit.md) · [临界与普通倾角](../research/stage31/crossover_theory.md) · [移动亚临界边缘](../research/stage37/negative_matching.md) |
-| 有限自旋面积与源区选择 | [端点修正](../research/stage34/first_correction.md) · [圆帽区间](../research/stage44/results/cap_certificate.json) · [独立射线积分](../research/stage34/results_summary.md) |
-| 屏幕与到达时间联合律 | [联合概率](../research/stage39/joint_observables.md) · [跨自旋面积证书](../research/stage44/results/validation.json) · [时间差推导](../research/stage40/edge_lapses.md) |
-| 薄源闪光的时间相干 | [全壳谐波证明](../research/stage42/coherence.md) · [逐射线对照](../research/stage42/numerical_results.md) |
-| 赤道盘交点与遮挡 | [几何模型与谐波](../research/stage44/results_summary.md) · [有限射线数据](../research/stage44/results/disk_refinement.json) |
+| Exact polar order, full-shell tails, and inclination matching | [Full-shell proof audit](../research/stage38/proof_audit.md) · [Critical and ordinary inclinations](../research/stage31/crossover_theory.md) · [Moving subcritical edge](../research/stage37/negative_matching.md) |
+| Finite-spin areas and source selection | [Endpoint correction](../research/stage34/first_correction.md) · [Mixed-precision cap result](../research/stage44/results/cap_certificate.json) · [Independent ray integration](../research/stage34/results_summary.md) |
+| Joint screen and arrival-time law | [Joint law](../research/stage39/joint_observables.md) · [Finite-spin area enclosures](../research/stage44/results/validation.json) · [Time-deficit derivation](../research/stage40/edge_lapses.md) |
+| Temporal coherence of a thin-source flash | [Full-shell harmonic derivation](../research/stage42/coherence.md) · [Ray-by-ray comparison](../research/stage42/numerical_results.md) |
+| Equatorial-disk crossings and occultation | [Geometric model and harmonics](../research/stage44/results_summary.md) · [Finite-ray data](../research/stage44/results/disk_refinement.json) |
 
+## Research-stage index
 
-## 逐轮研究索引
-
-| 研究轮次 | 核对重点 |
+| Stages | Main topics |
 | --- | --- |
-| 1–5 | [束缚壳测度](../research/stage1/README.md)、[入射截面](../research/stage2/README.md)、[共同法向带与端点](../research/stage3/README.md)、[全壳时钟和二维区域](../research/stage4/README.md)、[整数计数与缩小截断](../research/stage5/README.md)。 |
-| 6–11 | [全域根与有限端点](../research/stage6/README.md)、[屏幕尾部和有限源](../research/stage7/README.md)、[精确单阶图](../research/stage8/README.md)、[事件导数与有限外包](../research/stage9/README.md)、[导数常数和临界覆盖](../research/stage10/README.md)、[主域圆帽变差证书](../research/stage11/README.md)。 |
-| 12–18 | [正面积预算](../research/stage12/README.md)、[中点密度消项](../research/stage13/README.md)、[配对曲率](../research/stage14/README.md)、[方位驻点](../research/stage15/README.md)、[扩展窗口](../research/stage16/README.md)、[标签输运](../research/stage17/README.md)、[内支延拓](../research/stage18/README.md)。 |
-| 19–24 | [周期感知排除](../research/stage19/README.md)、[103 个声明主域](../research/stage20/README.md)、[几何尾部与独立中点尾部](../research/stage21/README.md)、[事件再定心](../research/stage22/README.md)、[全壳几何余项](../research/stage23/README.md)、[圆帽领先系数](../research/stage24/README.md)。 |
-| 25–30 | [圆帽定量余项](../research/stage25/README.md)、[相位和时钟](../research/stage26/README.md)、[共享径向核](../research/stage27/README.md)、[联合速度比和有限证书](../research/stage28/README.md)、[约定与文献对照](../research/stage29/README.md)、[正规形与截断](../research/stage30/README.md)。 |
-| 31–36 | [倾角匹配](../research/stage31/README.md)、[传播时差与绕转](../research/stage32/README.md)、[一般固定源弱选择](../research/stage33/README.md)、[端点修正与独立射线](../research/stage34/README.md)、[条件相空间](../research/stage35/README.md)、[红移加权](../research/stage36/README.md)。 |
-| 37–42 | [移动亚临界边缘](../research/stage37/README.md)、[证明与证书复算范围](../research/stage38/README.md)、[联合概率及有限区间](../research/stage39/README.md)、[精确球形时间中心](../research/stage40/README.md)、[固定闪光和角度尺度](../research/stage41/README.md)、[薄带全壳谐波](../research/stage42/README.md)。 |
-| 43–44 | [审稿补算与论文大修](../research/stage43/README.md)、[面积认证和赤道盘扩展](../research/stage44/README.md)。 |
+| 1–5 | [Bound photon-shell measure](../research/stage1/README.md), [incoming section](../research/stage2/README.md), [common normal band and endpoints](../research/stage3/README.md), [full-shell clock and two-dimensional region](../research/stage4/README.md), [integer counts and shrinking cutoff](../research/stage5/README.md). |
+| 6–11 | [Global roots and finite endpoints](../research/stage6/README.md), [screen tails and finite sources](../research/stage7/README.md), [exact-order chart](../research/stage8/README.md), [event derivatives and finite bounds](../research/stage9/README.md), [derivative constants and critical coverage](../research/stage10/README.md), [main-domain cap variation bounds](../research/stage11/README.md). |
+| 12–18 | [Positive area budgets](../research/stage12/README.md), [midpoint-density cancellations](../research/stage13/README.md), [paired curvature](../research/stage14/README.md), [azimuthal stationary points](../research/stage15/README.md), [extended window](../research/stage16/README.md), [label transport](../research/stage17/README.md), [inner-branch continuation](../research/stage18/README.md). |
+| 19–24 | [Phase-periodic exclusions](../research/stage19/README.md), [103 specified main domains](../research/stage20/README.md), [geometric and independent midpoint tails](../research/stage21/README.md), [event recentering](../research/stage22/README.md), [full-shell geometric remainder](../research/stage23/README.md), [leading cap coefficient](../research/stage24/README.md). |
+| 25–30 | [Quantitative cap remainder](../research/stage25/README.md), [phase and clock](../research/stage26/README.md), [common radial kernel](../research/stage27/README.md), [joint speed ratio and finite bounds](../research/stage28/README.md), [conventions and literature](../research/stage29/README.md), [normal form and truncation](../research/stage30/README.md). |
+| 31–36 | [Inclination matching](../research/stage31/README.md), [travel times and winding](../research/stage32/README.md), [weak source selection for fixed masks](../research/stage33/README.md), [endpoint correction and independent rays](../research/stage34/README.md), [conditional phase space](../research/stage35/README.md), [redshift weighting](../research/stage36/README.md). |
+| 37–42 | [Moving subcritical edge](../research/stage37/README.md), [scope of proofs and replays](../research/stage38/README.md), [joint probability and finite bounds](../research/stage39/README.md), [exact spherical timing center](../research/stage40/README.md), [fixed flash and angular scales](../research/stage41/README.md), [full-shell harmonics for a thin strip](../research/stage42/README.md). |
+| 43–44 | [Referee cross-checks and manuscript revision](../research/stage43/README.md), [area enclosures and equatorial-disk extension](../research/stage44/README.md). |
