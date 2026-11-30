@@ -4,6 +4,7 @@
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage[hidelinks]{hyperref}
+\hyphenation{arXiv}
 \hypersetup{
   pdftitle={Nonuniform Near-Extremal Limits of High-Order Kerr Photon Rings: Critical Inclination, Scaling Laws, and Source Selection},
   pdfauthor={Ren-Qi Pan},
@@ -573,7 +574,7 @@ The same radial selection ties arrival time to the screen. Rays at larger absolu
 
 The folded phase of a thin flash ties arrival time to source longitude through the residual azimuth in the corotating frame. A finite normalized harmonic can survive with vanishing absolute weight. A disk adds phases from different emission radii, so a wider annulus can increase the geometric weight while reducing the normalized modulation. Attenuation at disk crossings changes the contributing radii.
 
-The inclination crossover supplies a geometric correction for models of high-order subrings on long interferometric baselines near $i_*$ \cite{JohnsonEtAl,GrallaLupsascaMarrone,PaugnatEtAl}. At the moving subcritical edge, Eq.~\eqref{eq:screen-time} gives the geometric arrival-time distribution for a simultaneous flash within a single polar order at a finite observer. It predicts where the earliest rays of that order lie on the screen and provides a geometric input for models of photon-ring correlations and light echoes \cite{HadarAutocorrelations,WongEchoes}. The exponentially small solid angle suppresses the absolute geometric response even when normalized harmonics survive. Predicting interferometric visibilities or measurable echoes requires propagation to a distant observer, emission and velocity fields, frequency shifts and radiative transfer, and an instrument response. In particular, emission with a correlation time longer than the echo delay can erase a secondary peak in a light-curve autocorrelation \cite{CardenasGammieLupsascaEchoes}.
+The inclination crossover supplies a geometric correction for models of high-order subrings on long interferometric baselines near $i_*$ \cite{JohnsonEtAl,GrallaLupsascaMarrone,PaugnatEtAl}. At the moving subcritical edge, Eq.~\eqref{eq:screen-time} gives the geometric arrival-time distribution for a simultaneous flash within a single polar order at a finite observer. Within the concentrating layer, rays at larger absolute screen height arrive earlier at leading order. This ordering provides a geometric input for models of photon-ring correlations and light echoes \cite{HadarAutocorrelations,WongEchoes}. The exponentially small solid angle suppresses the absolute geometric response even when normalized harmonics survive. Predicting interferometric visibilities or measurable echoes requires propagation to a distant observer, emission and velocity fields, frequency shifts and radiative transfer, and an instrument response. In particular, emission with a correlation time longer than the echo delay can erase a secondary peak in a light-curve autocorrelation \cite{CardenasGammieLupsascaEchoes}.
 
 \begin{acknowledgments}
 The author gratefully acknowledges OpenAI and its Codex tool, which was used to perform most of the calculations in this work.
@@ -588,6 +589,8 @@ The source code and numerical data supporting this work are publicly available i
 \input{appendices}
 
 \bibliographystyle{apsrev4-2}
+% Allow a short line before an arXiv identifier without stretching the entry.
+\newcommand{\Eprint}[2]{\hfil\penalty0\hfilneg\href{#1}{#2}}
 \bibliography{references}
 
 \end{document}
