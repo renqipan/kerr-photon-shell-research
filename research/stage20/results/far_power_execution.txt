@@ -1,1 +1,0 @@
-fixed far relative power absorption passed

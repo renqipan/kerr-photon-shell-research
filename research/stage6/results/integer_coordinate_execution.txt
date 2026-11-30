@@ -1,9 +1,0 @@
-Integer areas 7.0 30 17 elapsed 17.69037699999899
-Integer areas 7.0 60 17 elapsed 33.41432394000003
-Integer areas 7.0 80 17 elapsed 48.98249163199944
-Integer areas 8.0 30 17 elapsed 64.65349059800064
-Integer areas 8.0 60 17 elapsed 80.39986090100138
-Integer areas 8.0 80 17 elapsed 95.91819775900512
-Integer areas 9.0 30 17 elapsed 112.0200357270005
-Integer areas 9.0 60 17 elapsed 127.66040220000286
-Integer areas 9.0 80 17 elapsed 143.55195809400175

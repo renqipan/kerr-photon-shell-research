@@ -1,2 +1,0 @@
-annulus 31 upper 1.753632051454964e-25 failures 0 seconds 16.6
-annulus 30 upper 1.9481295658541538e-25 failures 0 seconds 16.7

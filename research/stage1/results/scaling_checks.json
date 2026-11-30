@@ -1,6 +1,0 @@
-{
-  "observed_error_power_at_s1": 0.6684050800926854,
-  "small_s_F_over_leading_at_001": 0.9999718054694688,
-  "large_s_F_over_leading_at_16": 1.0229503324856617,
-  "scope": "Numerical asymptotic checks; not a proof of an optimal remainder."
-}

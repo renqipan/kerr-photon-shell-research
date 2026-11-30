@@ -1,2 +1,0 @@
-curvature group 32 chosen 1.1661986879717822e-12 seconds 6.6
-curvature group 33 chosen 1.3965635916980473e-12 seconds 6.6

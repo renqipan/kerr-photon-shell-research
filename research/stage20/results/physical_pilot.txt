@@ -1,4 +1,0 @@
-physical atlas 0 strips 1024 leaves 2705
-physical main 0 complete False unresolved 256 seconds 14.2
-physical atlas 18 strips 1024 leaves 18500
-physical main 18 complete False unresolved 10982 seconds 119.7

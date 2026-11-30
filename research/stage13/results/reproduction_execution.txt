@@ -1,5 +1,0 @@
-{
-  "relative_predictor_error": 0.04509016970368369,
-  "relative_scalar_error": 0.009129010746593322,
-  "audit_passed": true
-}

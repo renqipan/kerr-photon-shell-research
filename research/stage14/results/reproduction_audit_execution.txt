@@ -1,7 +1,0 @@
-Running audit.py
-{
-  "midpoint_relative_error": 0.019340028808012645,
-  "original_deviation_relative_upper": 0.05730848770394067,
-  "scalar_relative_error": 0.010058282046053696,
-  "audit_passed": true
-}

@@ -1,8 +1,0 @@
-{
-  "polar_ODE_rays": 12,
-  "max_polar_theta_error": 2.379851871125993e-11,
-  "full_Hamilton_rays": 4,
-  "max_Hamilton_cap_dot_error": 1.3429274914322775e-08,
-  "all_event_counts_match": true,
-  "scope": "Independent finite-ray checks; not certificates for untested trajectories or numerical integration over the full screen."
-}

@@ -1,4 +1,0 @@
-finite midpoint MP80 3 ordinary passed
-finite midpoint MP80 3 outer passed
-finite midpoint MP80 10 ordinary passed
-finite midpoint MP80 10 outer passed

@@ -1,4 +1,0 @@
-Full shell 0.001 elapsed 3.669488060993899
-Full shell 0.0001 elapsed 5.618506879996858
-Full shell 1e-06 elapsed 24.478331252998032
-Full shell 1e-08 elapsed 40.77959855499648

@@ -1,8 +1,0 @@
-audit passed inputs
-audit passed curvature
-audit passed Peano
-audit passed assembly
-audit passed physical
-audit passed BV
-audit passed constants
-audit passed budgets

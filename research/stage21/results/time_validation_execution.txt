@@ -1,4 +1,0 @@
-integrated time/inverse MP80 1e-21 -1 passed
-integrated time/inverse MP80 1e-21 1 passed
-integrated time/inverse MP80 1e-24 -1 passed
-integrated time/inverse MP80 1e-24 1 passed

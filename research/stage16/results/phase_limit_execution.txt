@@ -1,6 +1,0 @@
-phase limit MP80 .05 X 1.0 difference/b 0.03632532336
-phase limit MP80 .05 X 4.0 difference/b 0.0245390031383
-phase limit MP80 .025 X 1.0 difference/b 0.0181521715164
-phase limit MP80 .025 X 4.0 difference/b 0.012299501293
-phase limit MP80 .0125 X 1.0 difference/b 0.00907175305927
-phase limit MP80 .0125 X 4.0 difference/b 0.00615267189836

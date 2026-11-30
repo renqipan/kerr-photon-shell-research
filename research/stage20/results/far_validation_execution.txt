@@ -1,4 +1,0 @@
-far MP80 ('1e-9', -1, 64, 'ordinary', '.1') passed
-far MP80 ('1e-12', 1, 128, 'ordinary', '1.7') passed
-far MP80 ('1e-9', 0, 64, 'outer', '0') passed
-far MP80 ('1e-12', 1, 128, 'outer', '4') passed

@@ -1,2 +1,0 @@
-audit passed inputs
-audit passed constants

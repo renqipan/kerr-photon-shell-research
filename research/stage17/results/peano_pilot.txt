@@ -1,2 +1,0 @@
-Peano stage16_curvature_curvature_g16_p64_0031 factor 1.203217357967773
-Peano stage16_curvature_curvature_g8_p64_0192 factor 1.1686829437951318

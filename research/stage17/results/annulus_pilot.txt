@@ -1,3 +1,0 @@
-phase annulus 64 seconds 1.5
-phase annulus 96 seconds 1.7
-phase annulus 127 seconds 1.8

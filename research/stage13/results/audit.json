@@ -1,7 +1,0 @@
-{
-  "all_passed": true,
-  "complete_midpoint_leaves": 3072,
-  "time_derivative_replay_leaves": 16,
-  "independent_scalar_diagnostics": 12,
-  "limitation": "Reuses validated historical root rectangles; does not re-integrate every retained time-derivative kernel or certify E_mid."
-}

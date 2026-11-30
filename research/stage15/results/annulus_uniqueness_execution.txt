@@ -1,8 +1,0 @@
-annulus event uniqueness 0 positive finite boxes 256
-annulus event uniqueness 1 positive finite boxes 512
-annulus event uniqueness 2 positive finite boxes 768
-annulus event uniqueness 3 positive finite boxes 1024
-annulus event uniqueness 4 positive finite boxes 1280
-annulus event uniqueness 5 positive finite boxes 1536
-annulus event uniqueness 6 positive finite boxes 1792
-annulus event uniqueness 7 positive finite boxes 2048

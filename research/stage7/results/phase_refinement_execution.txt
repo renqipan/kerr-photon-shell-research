@@ -1,2 +1,0 @@
-Source phase 1e-06 60 19 elapsed 80.21498106900253
-Source phase 1e-06 critical 19 elapsed 162.09277299100359

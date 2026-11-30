@@ -1,9 +1,0 @@
-BV targeted split 0 successful 1 seconds 5.3
-BV targeted split 16 successful 17 seconds 20.8
-BV targeted split 32 successful 33 seconds 35.6
-BV targeted split 48 successful 49 seconds 46.2
-BV targeted split 64 successful 65 seconds 55.8
-BV targeted split 80 successful 81 seconds 61.7
-BV targeted split 96 successful 97 seconds 69.7
-BV targeted split 112 successful 113 seconds 78.7
-BV complete [1.0184383164387078470100778746857683698268699856e-10 +/- 8.25e-58]

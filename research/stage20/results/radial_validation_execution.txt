@@ -1,6 +1,0 @@
-radial MP80 1e-12 -1 passed
-radial MP80 1e-12 0 passed
-radial MP80 1e-12 1 passed
-radial MP80 1e-15 -1 passed
-radial MP80 1e-15 0 passed
-radial MP80 1e-15 1 passed

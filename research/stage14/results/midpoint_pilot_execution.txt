@@ -1,2 +1,0 @@
-midpoint refinement 0 successful 1 seconds 1.0
-midpoint_s64 leaves 3136 relative error 0.04042927628846683 seconds 14.576924323999265

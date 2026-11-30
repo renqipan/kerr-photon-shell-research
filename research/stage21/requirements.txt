@@ -1,1 +1,0 @@
--r ../stage20/requirements.txt

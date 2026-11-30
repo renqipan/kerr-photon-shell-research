@@ -1,4 +1,0 @@
-Peano stage17_curvature_curvature_g4_p64_0238 factor 1.186240236125539
-Peano stage17_curvature_curvature_g4_p64_0239 factor 1.1681001462058904
-Peano stage17_curvature_curvature_g4_p64_0254 factor 1.1736949548034359
-Peano stage17_curvature_curvature_g4_p64_0255 factor 1.1689661005692094
