@@ -399,6 +399,15 @@ research/stage6/critical_screen.py
 research/stage6/explicit_bounds.py
 research/stage6/screen_limit.py
 research/stage6/全域显式常数与有限参数误差.md
+research/stage60/cap.json
+research/stage60/cap.py
+research/stage60/controls.json
+research/stage60/controls.py
+research/stage60/disk.json
+research/stage60/disk.py
+research/stage60/rates.py
+research/stage60/timing.json
+research/stage60/timing.py
 research/stage7/full_screen.py
 research/stage7/phase_selection.py
 research/stage7/全壳屏幕极限与尾部控制.md

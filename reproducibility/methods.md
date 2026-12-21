@@ -1,4 +1,4 @@
-# Reproduction notes for the revised manuscript, supplement 1.3
+# Reproduction notes for the revised manuscript, supplement 1.4
 
 Run the following commands in the unpacked directory containing `manifest.json` with Python 3.12 in a virtual environment. The last three commands perform the longer numerical replays. Each command verifies the archive manifest first. Results go to `replay-output/` unless a different directory is selected with `--output DIR`.
 
@@ -12,7 +12,7 @@ python reproducibility/replay.py cap
 python reproducibility/replay.py harmonics
 ```
 
-Figures 1 through 4 and Table I belong to the article. Figures S1 through S3 and Tables S1 through S3 belong to the Supplemental Material (SM). The older command name `table-ii` now reproduces SM Table S1. The historical notes preserve the numbering of their original drafts.
+Figures 1 through 5 and Tables I and II belong to the article. Figures S1 and S2 and Tables S1 through S5 belong to the Supplemental Material (SM). The older command name `table-ii` now reproduces SM Table S1. The historical notes preserve the numbering of their original drafts.
 
 The portable archive contains the source code, coefficient and cell files, analytic notes, and archived outputs used by the replay commands. The original ray integrations used Python 3.12.14 on Linux x86-64, python-flint 0.8.0 with FLINT 3.3.1, and one thread per BLAS process. The resolved Python dependencies and fixed scene and sampling inputs are listed in `requirements.txt` and `settings.json`. Paths in these notes are relative to the archive root. The `audit` command runs the structural and numerical checks and renders the figures from the archived tables. On another platform the numerical outputs and serialized ball radii can differ in their last digits. The moving-edge replays check containment in the outward-rounded endpoints printed in the paper. The legacy `cap` replay checks agreement with the mixed-precision interval in version 1.2. The current cap enclosures use separate interval and fixed-point calculations.
 
@@ -30,16 +30,39 @@ $$
 
 This chart resolves the shrinking $x=O(b^2)$ region at ordinary inclinations. The observer potential is evaluated by a divided difference from the nearer endpoint in $u$. We split at detected crossings of the width ceiling $w=0.01$ and use 192 and 384 Gauss nodes per interval. The leading and shifted predictions use 220 and 440 nodes in the critical layer, or 360 and 720 at ordinary inclinations. The replay checks a relative refinement threshold of $10^{-9}$ and verifies the four printed fixed-spin percentages. These are quadrature diagnostics. In particular, for $i=60^\circ$, $\kappa=10^{-7}$ and $n=431$, the fixed-spin area is $3.61658786\times10^{-18}\,{\rm sr}$ and the relative error is $+8.88\%$. The earlier single 220-node integration in $x=x_-+(x_+-x_-)\sin^2u$ gave $+16.41\%$ because it undersampled the inner region.
 
-The `audit` command includes `table-ii` and regenerates [Fig. 1](../research/stage45/figures.py) from the model and saved ray quadratures, together with the other six figures. The stored refinement values on the ray samples do not include model quadrature error.
+The `audit` command includes `table-ii` and regenerates [Fig. 2](../research/stage45/figures.py) from the model and saved ray quadratures, together with the other six figures. The stored refinement values on the ray samples do not include model quadrature error.
 
-## Finite-order calculations in version 1.3
+## Finite-order calculations in version 1.4
 
 The `finite` command is part of `audit`. It uses the archived certificates and raw sample moments. It does not redo the full grid of physical rays, classify every cap cell, or generate new scrambles. The links below give the separate regeneration commands. The new replay was tested with Python 3.12.14 and the pinned packages on macOS. Use a fresh copy for runs that regenerate inputs.
 
-- **Figure 3 and Appendix G.** Reassemble the [order-20](../research/stage54/fixed_s_cap.md) and [order-93](../research/stage55/exact_order_93.md) bounds at exact $s=2$, checking both denominators and numerators. The [turnover window](../research/stage56/contrasts.md) uses independent uniform field errors over $|\nu+14|\le2^{-26}$. This is a sixth inclination test at order 20 only. The [angular regression](../research/stage56/check_flow.py) compares turn counts and vectors. It is separate from the proof of regularity.
-- **Time distribution and Appendix H.** The [independent phase boundaries](../research/stage46/validation/validation.md) supply Fig. 4(a), including the high orders where the exponential width is kept logarithmically. Check the [single-order reduction](../research/stage49/uniform_bound.md), [three-order rectangle](../research/stage52/scaling.md), [302 intervals of orders](../research/stage57/order_range.md), [small-parameter expansion](../research/stage57/small_tau.md) and [finite obstruction](../research/stage57/critical_path.md). The reference grid in Table S2 measures a different approximation. The corrected-law error bounds hold for all real thresholds.
-- **Table I.** The [annulus analysis](../research/stage47/disk_sampling.md) pools moments before division, deletes complete scrambles and uses marginal Student half-widths. It checks the effects of radial resolution and longitude selection separately. The [table exporter](../research/stage59/table_disk.py) reads the recomputed estimates, writes `table-disk.csv`, and checks the full and half transmission comparisons against the directed bounds for the inner annulus. The finite area column of the paper uses the `area_value` field. The two magnitudes use `c1_abs_value` and `c2_abs_value`.
-- **Figure 4(b) and Appendix I.** Check the [annulus coefficients](../research/stage53/second_correction.md), [window bound](../research/stage58/enclosure.md) and [physical reduction](../research/stage58/physical.md). The [three-order exponent intervals](../research/stage58/results.md) use the enclosed physical phases. A separate experiment uses five different orders and 16 randomizations. The [plotter](../research/stage59/figures.py) uses both sets without mixing their uncertainties.
+- **Figure 4 and Appendix G.** Reassemble the [order-20](../research/stage54/fixed_s_cap.md) and [order-93](../research/stage55/exact_order_93.md) bounds at exact $s=2$, checking both denominators and numerators. The [turnover window](../research/stage56/contrasts.md) uses independent uniform field errors over $|\nu+14|\le2^{-26}$. This is a sixth inclination test at order 20 only. The [angular regression](../research/stage56/check_flow.py) compares turn counts and vectors. It is separate from the proof of regularity.
+- **Time distribution and Appendix H.** The [independent phase boundaries](../research/stage46/validation/validation.md) supply Fig. 5(a), including the high orders where the exponential width is kept logarithmically. Check the [single-order reduction](../research/stage49/uniform_bound.md), [three-order rectangle](../research/stage52/scaling.md), [302 intervals of orders](../research/stage57/order_range.md), [small-parameter expansion](../research/stage57/small_tau.md) and [finite obstruction](../research/stage57/critical_path.md). The reference grid in Table S2 measures a different approximation. The corrected-law error bounds hold for all real thresholds.
+- **Table II.** The [annulus analysis](../research/stage47/disk_sampling.md) pools moments before division, deletes complete scrambles and uses marginal Student half-widths. It checks the effects of radial resolution and longitude selection separately. The [table exporter](../research/stage59/table_disk.py) reads the recomputed estimates, writes `table-disk.csv`, and checks the full and half transmission comparisons against the directed bounds for the inner annulus. The finite area column of the paper uses the `area_value` field. The two magnitudes use `c1_abs_value` and `c2_abs_value`.
+- **Figure 5(b,c) and Appendix I.** Check the [annulus coefficients](../research/stage53/second_correction.md), [window bound](../research/stage58/enclosure.md) and [physical reduction](../research/stage58/physical.md). The [three-order exponent intervals](../research/stage58/results.md) use the enclosed physical phases. A separate experiment uses five different orders and 16 randomizations. The [plotter](../research/stage60/rates.py) uses both sets without mixing their uncertainties.
+
+## Additional checks for version 1.4
+
+The figure names and their order are in `settings.json`. The [geometry drawing](../research/stage43/figures.py) has moved from SM Fig. S1 to Fig. 1. The strip and crossover plots become SM Figs. S1 and S2. The historical figure routine also writes an earlier timing plot. In `audit` the current Fig. 3 replaces it before the file check. The filename `table-disk.csv` is independent of the printed table number.
+
+| Output | Calculation and scope |
+| --- | --- |
+| `controls.json` | [Two charts](../research/stage60/controls.py) for SM Table S1, same spherical integrand and ray denominator at 220, 440, 880 and 1760 nodes. This additional check runs under `audit`. |
+| `timing.json` | [Cutoff integrals and interval sums](../research/stage60/timing.py) for Fig. 3 and Table S4. Compare two quadratures at each of $I_e$ and 8. Recombine unrounded costs on each of 302 intervals, scaling by its upper order to the power $4/3$. |
+| `cap.json` | [Absolute and fractional areas](../research/stage60/cap.py) for Fig. 4. Ratios use opposite interval endpoints. The three longitude means use a separate numerical quadrature on the inner sheet. |
+| `disk.json` | [Inner-annulus bounds](../research/stage60/disk.py) for Table II, Fig. 5 and Table S5. Recompute the adjacent physical slopes, the eight edge heights and the five-order slope of $h_e$. Fitted phase slopes use the stored sampling results. |
+
+For fresh calculations of the numerical tests and interval constants, run the following from the archive root. The last command repeats the complete 264-bit calculation for the continuous parameter window. All commands keep the published inputs intact.
+
+~~~sh
+mkdir -p replay-output
+python research/stage46/validation/direct.py --output replay-output/direct.json
+python research/stage46/validation/quartic.py --output replay-output/quartic.json
+python research/stage58/mean.py --output replay-output/mean.json
+python research/stage58/oscillation.py --output replay-output/oscillation.json
+python research/stage58/bounds.py --directory replay-output
+python research/stage57/certify_range.py --workers 3 --check
+~~~
 
 ## Critical benchmark and historical mixed-precision comparison
 

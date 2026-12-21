@@ -183,18 +183,27 @@ def finite(output):
     estimates = output / "estimates.json"
     run("research/stage47/analyze.py", "--output", estimates)
     run("research/stage59/table_disk.py", "--estimates", estimates, "--output", output / "table-disk.csv")
-    run("research/stage59/figures.py", "--output", output / "figures")
+    run("research/stage60/timing.py", "--output", output)
+    run("research/stage60/cap.py", "--output", output)
+    run("research/stage60/disk.py", "--output", output / "disk.json")
+    run("research/stage60/rates.py", "--output", output)
 
 
 def audit(output):
+    # Stage 43 also emits a historical timing panel. Replace it in finite().
+    run("research/stage43/figures.py", "--output", output / "figures")
     finite(output)
+    run("research/stage60/controls.py", "--output", output / "controls.json")
     table_ii(output)
     run("research/stage43/audit.py", "--raw", "--output", output / "archived-geometry.json")
     run("reproducibility/check_coverage.py", "--output", output / "coverage.json")
     run("research/stage44/validate.py", "--output", output / "archived-checks.json")
     run("research/stage43/strip_tail.py", "--output", output / "strip-tail.json")
-    run("research/stage43/figures.py", "--output", output / "figures")
     run("research/stage45/figures.py", "--output", output / "figures")
+    for figures in CONFIG["figures"].values():
+        for name in figures:
+            if not (output / "figures" / (name + ".pdf")).is_file():
+                raise ValueError(f"Missing figure {name}")
     run("research/stage45/diagnostics.py", "--output", output / "diagnostics.json")
     run("reproducibility/phase_drift.py", "--output", output / "phase-drift.json")
     export_harmonics(output / "complex-harmonics.csv", ROOT / "research/stage43/results/strip.json",

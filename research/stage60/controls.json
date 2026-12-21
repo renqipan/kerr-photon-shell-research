@@ -1,0 +1,56 @@
+{
+  "kappa": 1e-07,
+  "n": 431,
+  "inclination_deg": 60,
+  "ray_area_sr": 3.3216411558607955e-18,
+  "rows": [
+    {
+      "chart": "x",
+      "nodes": 220,
+      "area_sr": 3.866746603902115e-18,
+      "error_percent": 16.410726579525914
+    },
+    {
+      "chart": "log_x",
+      "nodes": 220,
+      "area_sr": 3.616587858857892e-18,
+      "error_percent": 8.87954746335813
+    },
+    {
+      "chart": "x",
+      "nodes": 440,
+      "area_sr": 3.615396404225791e-18,
+      "error_percent": 8.843678006779454
+    },
+    {
+      "chart": "log_x",
+      "nodes": 440,
+      "area_sr": 3.6165878588578945e-18,
+      "error_percent": 8.879547463358195
+    },
+    {
+      "chart": "x",
+      "nodes": 880,
+      "area_sr": 3.616587868657556e-18,
+      "error_percent": 8.879547758382888
+    },
+    {
+      "chart": "log_x",
+      "nodes": 880,
+      "area_sr": 3.616587858857559e-18,
+      "error_percent": 8.879547463348114
+    },
+    {
+      "chart": "x",
+      "nodes": 1760,
+      "area_sr": 3.616587858854833e-18,
+      "error_percent": 8.879547463266025
+    },
+    {
+      "chart": "log_x",
+      "nodes": 1760,
+      "area_sr": 3.616587858857967e-18,
+      "error_percent": 8.879547463360371
+    }
+  ]
+}
