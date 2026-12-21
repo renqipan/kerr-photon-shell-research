@@ -1,0 +1,41 @@
+{
+  "seed": 7919,
+  "n": 40960,
+  "nodes": 20,
+  "power": 16,
+  "annulus": "inner",
+  "comparisons": [
+    {
+      "transmission": 1.0,
+      "coefficient_change_same_environment": [
+        5.117875266520903e-16,
+        1.9869968258640557e-16
+      ],
+      "coefficient_change_vs_archived": [
+        1.938361253286885e-05,
+        1.3264636006401823e-05
+      ],
+      "magnitude_change_vs_archived": [
+        2.8902649384932033e-08,
+        3.099898437941562e-08
+      ],
+      "relative_area_change_vs_archived": 3.355093980417223e-13
+    },
+    {
+      "transmission": 0.5,
+      "coefficient_change_same_environment": [
+        4.0029660424867215e-16,
+        1.1188630228279524e-16
+      ],
+      "coefficient_change_vs_archived": [
+        2.2426929831527785e-05,
+        1.5494497369055695e-05
+      ],
+      "magnitude_change_vs_archived": [
+        2.501063955939742e-08,
+        3.359020145365932e-08
+      ],
+      "relative_area_change_vs_archived": 3.914646384828302e-13
+    }
+  ]
+}
