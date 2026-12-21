@@ -2,7 +2,7 @@
 
 本项目研究近极端 Kerr 黑洞中，具有相同极向转折次数的返回光线在观测者天空中占据的立体角，以及传播时间携带的光源信息。基准几何采用位于 $R_o=30M$ 的零角动量观测者和半径 $R_s=10M$ 的发射球面。阶数 $n$ 统计径向往返两段的极向转折点。圆盘模型采用内外半径固定的赤道环带。
 
-[单栏主文 PDF](manuscript/kerr-photon-rings.pdf) · [补充材料 PDF](manuscript/kerr-photon-rings-supplement.pdf) · [LaTeX 源码](manuscript/main.tex) · [修订说明](research/stage59/revision.md) · [复现包 1.3](reproducibility/README.md) · [研究总览](research/project_summary.md)
+[单栏主文 PDF](manuscript/kerr-photon-rings.pdf) · [补充材料 PDF](manuscript/kerr-photon-rings-supplement.pdf) · [LaTeX 源码](manuscript/main.tex) · [修订说明](research/stage60/revision.md) · [复现包 1.4](reproducibility/README.md) · [研究总览](research/project_summary.md)
 
 ## 论文主要结果
 
@@ -12,7 +12,9 @@
 
 ## 最新研究结果
 
-[第 59 阶段修订稿](research/stage59/revision.md)将第 46 至 58 阶段的主要结果纳入 28 页单栏主文，另附 39 页独立补充材料。正文给出三次径向势、临界投影和有限阶时间分布的推导，讨论圆帽占比反转与圆盘遮挡如何改变可观测的几何量。图 3 和表 I 更新了有限阶数据，图 4 对照晚到概率与谐波相位的收敛。归一化圆帽占比记为 $f=G_{\rm cap}/G$，倾角为 $i=i_*+\nu\kappa^{2/3}$。圆帽位于赤道，经度为零，角半径为 $0.4$ rad。
+[第 60 阶段修订稿](research/stage60/revision.md)含 33 页单栏主文和 43 页独立补充材料。原补充图 S1 移至主文图 1，说明极向转折与赤道穿越两种计数。表 I 列出各倾角区间的适用条件。图 3 比较两个截止时刻的误差，图 4 同列占比与立体角，图 5 区分三阶数认证和五阶数采样，表 II 比较圆盘归一化与绝对谐波。补充表 S4、S5 给出时间和圆盘的误差分解。
+
+归一化圆帽占比记为 $f=G_{\rm cap}/G$，倾角为 $i=i_*+\nu\kappa^{2/3}$。圆帽位于赤道，经度为零，角半径为 $0.4$ rad。
 
 | 研究问题 | 主要结论 | 证明与复算 |
 | --- | --- | --- |
@@ -36,13 +38,13 @@
 | 内环、宽环与窄环，$n=640,2560,10240,40960,163840$ | 内环一阶谐波相位的有效指数在全透射和半透射时分别为 $0.3263\pm0.0066$ 和 $0.3302\pm0.0047$。误差为近似的单项 $95\%$ 采样半宽。二阶谐波在此范围内仍偏离单一的 $n^{-1/3}$ 幂律。 | [首阶修正](research/stage50/first_correction.md) · [五阶采样与复测](research/stage50/convergence.md) |
 | 内环二阶谐波，$s=2$、$\tau_{\rm edge}=0.45$ | 加入 $n^{-2/3}$ 项后，全透射和半透射在五个阶数上的相位指数预测为 $0.32832$ 和 $0.32919$。事后仅替换最高阶样本后，拟合值从 $0.31576$、$0.31868$ 变为 $0.32586$、$0.32932$。 | [二次修正](research/stage53/second_correction.md) · [数值比较](research/stage53/results.md) · [最高阶样本敏感性](research/stage53/holdout_slope.md) |
 | 移动边缘，$s=2$、$\tau_{\rm edge}=0.45$、$n=2560,10240,40960$ | 三个有限自旋点的全阶立体角区间相对半宽均小于 $0.094\%$。 | [单点包络](research/stage44/results/edge_certificate.json) · [参数窗口包络](research/stage44/results/edge_window.json) |
-| 条带和赤道圆盘的同时闪光 | 补充图 S2 的窄带积分和 1.2 版的圆盘双样本对照保留了采样种子及分辨率检验。正文表 I 使用[独立随机化](research/stage47/disk_sampling.md)。 | [条带数据](research/stage43/results/strip.json) · [圆盘数据](research/stage44/results/disk_refinement.json) |
+| 条带和赤道圆盘的同时闪光 | 补充图 S1 的窄带积分和 1.2 版的圆盘双样本对照保留了采样种子及分辨率检验。正文表 II 使用[独立随机化](research/stage47/disk_sampling.md)。 | [条带数据](research/stage43/results/strip.json) · [圆盘数据](research/stage44/results/disk_refinement.json) |
 
-第 46 至 58 阶段的研究记录各有复算说明。可查阅[早期汇总图](research/figures/finite_order.png)与[研究总览](research/project_summary.md)。
+第 46 至 60 阶段的研究记录各有复算说明。可查阅[早期汇总图](research/figures/finite_order.png)与[研究总览](research/project_summary.md)。
 
 ## 复现与稿件编译
 
-本版使用[复现包 1.3](https://github.com/renqipan/kerr-photon-shell-research/archive/43fe8f87131d703baadafd29b3c942d51ed4d008.zip)，含归档文件清单、数值程序与区间记录。以下命令可在完整仓库或解压后的复现包中运行。
+本版使用[复现包 1.4](https://github.com/renqipan/kerr-photon-shell-research/archive/130b94d42f97f2318cb773bfda92bca8a5651119.zip)，含归档文件清单、数值程序与区间记录。以下命令可在完整仓库或解压后的复现包中运行。
 
 ~~~sh
 python3.12 -m venv .venv
@@ -51,12 +53,12 @@ python3.12 -m venv .venv
 .venv/bin/python reproducibility/replay.py audit
 ~~~
 
-`finite` 复核本轮新增的区间界、独立采样和临界路径，绘制图 3、4 并输出正文表 I。`audit` 包含 `finite`，另行复算补充表 S1 的模型预测、检查此前的覆盖与积分记录，绘制正文四幅图和补充材料三幅图。完整重算说明见[复现指南](reproducibility/README.md)。在仓库根目录执行 `python3.12 reproducibility/bundle.py` 可生成独立 ZIP 与 SHA-256 校验文件。
+`finite` 复核区间界、采样矩和临界路径，绘制图 3–5，输出正文表 II 的采样数据和区间校验。`audit` 还会复算补充表 S1 的模型预测，检查几何覆盖与积分记录，生成正文五幅图和补充材料两幅图。完整重算说明见[复现指南](reproducibility/README.md)。在仓库根目录执行 `python3.12 reproducibility/bundle.py` 可生成独立 ZIP 与 SHA-256 校验文件。
 
-论文使用 REVTeX 4.2 的 `aps,prd,preprint` 选项。[稿件说明](manuscript/README.md)列出了编译命令、各图表来源和附录。历史复现包 [1.2](https://github.com/renqipan/kerr-photon-shell-research/archive/dd40fa81e3da2d6721462a9995e5c16a92fbae4b.zip) 和 [1.1](https://github.com/renqipan/kerr-photon-shell-research/archive/9533599df6006be1c4cb8b5e9f75586698636802.zip) 保留了早期版本的输入与计算。
+论文使用 REVTeX 4.2 的 `aps,prd,preprint` 选项。[稿件说明](manuscript/README.md)列出了编译命令、各图表来源和附录。上一版[论文和补充材料](https://github.com/renqipan/kerr-photon-shell-research/tree/7926044919e2f67fa2ad8bf5e673828f476c0541/manuscript)及历史复现包 [1.3](https://github.com/renqipan/kerr-photon-shell-research/archive/43fe8f87131d703baadafd29b3c942d51ed4d008.zip)、[1.2](https://github.com/renqipan/kerr-photon-shell-research/archive/dd40fa81e3da2d6721462a9995e5c16a92fbae4b.zip) 和 [1.1](https://github.com/renqipan/kerr-photon-shell-research/archive/9533599df6006be1c4cb8b5e9f75586698636802.zip) 保留了早期版本的输入与计算。
 
 ## 下一研究里程碑
 
-- **圆帽占比。** [第 55 阶段](research/stage55/exact_order_93.md)已完成 $n=93$、精确 $s=2$ 的复算，五个缩放偏移下的占比均严格高于 $n=20$。[第 56 阶段](research/stage56/contrasts.md)证实 $n=20$ 的占比在宽区间内出现反转，主文第 VI 节给出极值存在的证明，补充材料附录 G 说明连续性和分段单调性。下一步用边界积分定位 $n=20$ 的极值，检验 $[-0.5,0.5]$ 上的导数符号。对 $n=93$ 要收紧经度窗口误差，优先分离中心三点。
-- **到达时间。** [第 57 阶段](research/stage57/order_range.md)已覆盖 98,801 个连续整数阶，并给出[趋零失效路径](research/stage57/critical_path.md)。主文第 V 节和补充材料附录 H 已区分全分布误差与晚到概率的两种标度。下一步对 $\tau_{\rm edge}\propto n^{-1}$ 附近的过渡建立显式有限阶界，量化增加二阶径向项后能扩大到的参数区间。
-- **圆盘谐波。** [第 58 阶段](research/stage58/results.md)已在内环的三个阶数上控制二次展开余项，并用五个新阶数独立检验指数。图 4 中扣除二次相位项后的残差仍超过采样半宽。下一步推导三次相位项，分离模型误差和采样偏差，将区间认证扩展至宽环、窄环与连续整数阶。
+- **圆帽占比与绝对立体角。** 精确固定 $s=2$ 时，[区间比较](research/stage60/cap.json)给出 $n=20$ 从 $\nu=-14$ 到 $-8$ 的占比下降 $0.18276$–$0.30147$ 个百分点，圆帽立体角却增至原来的 $42.42641$–$43.79758$ 倍。经度平均的数值对照呈上升趋势。下一步在 $[-0.5,0.5]$ 上用边界积分检验导数符号，定位宽区间内的极值。$n=93$ 内部十组倾角比较仍未分离，优先收紧中心三点的经度截取界。
+- **到达时间。** [全阈值界](research/stage57/order_range.md)覆盖 98,801 个整数阶，302 个区间已用 264 位算术重算。[误差分解](research/stage60/timing.json)给出向上舍入的两个系数 $0.87643002$ 和 $0.88464713$。下一步为 $\tau_{\rm edge}\propto n^{-1}$ 附近建立显式过渡界，检验二阶径向修正能否扩大有效窗口。固定掩膜的弱收敛尚不能控制收窄的晚到概率。
+- **圆盘谐波。** [内环三个阶数](research/stage60/disk.json)的二次余项和两组相邻相位斜率已认证。五阶数的 $h_e$ 拟合基准为 $0.333402$，扣除二次项后的两种透射率拟合仍与它相差约 $0.000167$ 和 $0.000785$，均超过相应的采样半宽。下一步推导三次相位项，区分有限阶截断、积分模型与采样的贡献，并扩展宽环、窄环和连续阶数的余项认证。

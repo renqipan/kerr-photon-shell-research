@@ -12,7 +12,17 @@ All estimates here concern the exterior-return band in Eq.~\eqref{eq:normal-band
 \end{align}
 Compare with $4[y^3+hy^2-w(y+x)]$, whose positive root $p_0$ satisfies $p_0^2(p_0+h)=w(p_0+x)\equiv C_0$. In particular $p_0\leq\sqrt w$. For $0<\kappa\leq0.01$, $0<w\leq0.01$, substitution using $w/(p_0+x)=p_0 t_0+z_0t_0^2$, $t_0=p_0/(p_0+x)$, gives $\RR(r_c+p_0/3)/C_0<-1/32$ and $\RR(r_c+4p_0)>0$. For the lower trial radius, use $1-z_0\geq r_c/4$ and maximize the resulting convex quadratic in $t_0$ at $0$ and $1$. For the upper trial radius, at $y=\xi p_0$, $\xi\geq1$, a lower bound on $\RR/C_0$ is $r_c(3.29878\xi^2-8.01044\xi-15.392)$. The quartic derivative has one positive zero, so the outer displacement $\rho=r_t-r_c$ is simple and $p_0/3<\rho<4p_0$.
 
-In $y=\rho+u^2$, the exact square-root denominator is $\sqrt{A_1+B_1u^2+4r_tu^4+u^6}$, with $A_1=\RR'(r_t)$ and $B_1=\RR''(r_t)/2$. The root brackets give $A_1\geq C_0/(128p_0)$ and $B_1\geq C_0/(1024p_0^2)$, using $2\rho B_1>A_1$. The first three coefficients bound those of the regularized comparison cubic from below by a factor $2^{-14}$. The band bounds $|\ell|<7.2$, $q<28$ imply $T\geq\pi/18$ by the elliptic formula. Extending both legs to infinity gives $J_0(X,w/b^4)\geq c_0' b\Lambda/T$ with $c_0'=\pi/(2304T_*)$. Thus for $s\geq s_0>0$ and small $b$, each selected width obeys
+In $y=\rho+u^2$, the exact square-root denominator is $\sqrt{A_1+B_1u^2+4r_tu^4+u^6}$, with $A_1=\RR'(r_t)$ and $B_1=\RR''(r_t)/2$. Since $\RR'''(r_c+y)=24(r_c+y)>0$, the derivative $\RR'$ is convex on $0\le y\le\rho$. Its left endpoint value $c_1$ is negative and its right endpoint value $A_1$ is positive. The secant from the lower trial radius to the outer root thus gives
+\begin{equation}
+ A_1\ge\frac{-\RR(r_c+p_0/3)}{\rho-p_0/3}>
+ \frac{C_0}{32(\rho-p_0/3)}>\frac{C_0}{128p_0}.
+\end{equation}
+The second derivative bound follows directly from Eq.~\eqref{eq:quartic},
+\begin{equation}
+ 2\rho B_1-A_1=8\rho^3+12r_c\rho^2-c_1>0,\qquad
+ B_1>\frac{A_1}{2\rho}>\frac{C_0}{1024p_0^2}.
+\end{equation}
+In the same substitution about $p_0$, the comparison cubic has coefficients $4(3p_0^2+2hp_0-w)\le12C_0/p_0$, $4(3p_0+h)\le12C_0/p_0^2$ and $4$. Each corresponding exact coefficient is at least $2^{-14}$ times as large. The band bounds $|\ell|<7.2$, $q<28$ imply $T\geq\pi/18$ by the elliptic formula. Extending both legs to infinity gives $J_0(X,w/b^4)\geq c_0' b\Lambda/T$ with $c_0'=\pi/(2304T_*)$. Thus for $s\geq s_0>0$ and small $b$, each selected width obeys
 \begin{equation}
  w\leq b^4\delta_{\widetilde s}(X)\leq D_0 b^4,\qquad
  \widetilde s=c_0's_0/2 .
@@ -50,7 +60,7 @@ For the large-$s$ model peak, put $\psi=2T_*\sqrt H$ and $\zeta=(L-X_*)\sqrt{s\p
 \begin{equation}
  \mathcal F(\zeta)=\int_0^\infty t^{-1/2}e^{-(\zeta+t)^2}\,\dif t
 \end{equation}
-after removing $s^{-1/4}e^{-s\psi(X_*)}$. The exponential gap outside the neighborhood of $X_*$ and the vanishing tails of the rescaled profile confine the peak and half-height crossings to bounded $\zeta$. The equation $\mathcal F''+2\zeta\mathcal F'+\mathcal F=0$ makes each stationary point a strict maximum, hence the peak is unique. Quadrature with $t=u^2$ gives a maximum at $\zeta\simeq-0.540902$ and half-height points at $-2.862797$ and $0.493326$. Multiplying their separation by $[g'(X_*)/c_i]\sqrt{2/[s\psi''(X_*)]}$ gives the width in Sec.~\ref{sec:inclination}.
+after removing $s^{-1/4}e^{-s\psi(X_*)}$. The exponential gap outside the neighborhood of $X_*$ and the vanishing tails of the rescaled profile confine the peak and half-height crossings to bounded $\zeta$. Integration of $\partial_t[t^{1/2}e^{-(\zeta+t)^2}]$ gives $\mathcal F''+2\zeta\mathcal F'+\mathcal F=0$. At any stationary point $\mathcal F''=-\mathcal F<0$. Since $\mathcal F$ decays at both ends, it has exactly one maximum. This uniqueness statement concerns the rescaled limiting profile $\mathcal F$ and leaves open the number of maxima of $C(s,\nu)$ at finite $s$. Quadrature with $t=u^2$ gives a maximum at $\zeta\simeq-0.540902$ and half-height points at $-2.862797$ and $0.493326$. Multiplying their separation by $[g'(X_*)/c_i]\sqrt{2/[s\psi''(X_*)]}$ gives the width in Sec.~\ref{sec:inclination}.
 
 \emph{Radial correction.}
 To isolate the order-$b$ shift in Eq.~\eqref{eq:BR}, take $R^{-1}\le X\le R^2$ and positive trial widths with $J_0$ in a compact positive interval. Here $R$ is a growing cutoff, distinct from either physical endpoint $R_j$. The displacement $p=Y_t-X$ obeys $p^2(p+H)=\delta(p+X)$ and $p\le\sqrt{\delta}$. With $t=(r-r_c)/b^2$, the exact potential $b^{-6}\RR/4$ takes the form $U_b(t)-\delta V_b(t,v)$. Equation~\eqref{eq:quartic} gives

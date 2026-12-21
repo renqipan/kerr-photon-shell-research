@@ -92,10 +92,81 @@ For fixed $s,t$ the factor $\sqrt A\sim\sqrt{T_*}(st/n)^{1/6}$ gives the late fr
 
 The largest discrepancy from $G_0$ changes origin earlier. For $Z_t$ its leading value is $\max\{\sqrt A\,\Phi(0),\delta_e\max C_1\}$. For the leading uniform bin average, the positive and negative shifts separately contribute at most $\tfrac12\int_0^1G_0(Au)\,\dif u\sim\sqrt A\,\Phi(0)$ by the decreasing Gamma density. At zero only the positive shift contributes. Replacing $p_e$ by $1/2$ here costs $O(h_e)$ in total variation. Outside any fixed neighborhood of zero that shift costs $O(A)$, while $C_1$ vanishes at zero and peaks at $(4+\sqrt{19})/6$. Taking the neighborhood to zero separates the two contributions. Their ratio changes scale at $p=1$ since $\delta_e/\sqrt A\sim(T_*^3snt)^{-1/2}$.
 
-\emph{Finite bounds.}
-For $1200\le n\le100000$ on the rectangle in Sec.~\ref{sec:finite-bounds}, interval Newton bounds the edge on 302 adjacent order intervals after using the integer phase identity. Comparing the log-width bin endpoints, the time displacement and both sky tails bounds the CDF error of replacing the physical law by the spherical law on $z\le32$ by $7.768\times10^{-13}$. Taylor polynomials through degrees 13 in $z$ and 6 in the edge displacement about its interval midpoint, with interval derivative remainders, give $\partial_z\xi>0.624$ and $\xi(32,u)>25.088$. We integrate bounds for both signs of the density differences against $\mu$ on 384 cells in $\sqrt z$ and six per phase sign, including normalization and the Gamma tail. The minimum phase slope converts the bounded time displacement into a phase length at any threshold. Adding the signed expansion error where applicable and multiplying each interval total by its upper order to the power $4/3$ gives maxima below $0.876431$ for $S$ and $0.884648$ for $F_+$. The interval inequalities and programs are supplied in Ref.~\cite{PanKerrReproduction}.
+\emph{Uniform finite bounds.}
+We apply the integer-period identity for $P_x$ first, then enclose the remaining functions over 302 adjacent closed order intervals covering $1200\le n\le100000$. Each interval $[n_0,n_1]$ includes the full independent parameter rectangle of Sec.~\ref{sec:finite-bounds}. The resulting estimates apply at every integer order in the interval.
 
-Finally, take $s=2$, $L=3/2$ and $n\ge1200$, so $t=4L^{3/2}/n^2$. Bounding $\Theta_i(b^2 l,0)/b^2$ at $l=1.499,1.501$ for $0<b^2\le600^{-2}$ brackets $x_e/b^2$. The spherical formulas then give $B_t>11.14$, $0.936<\delta_e<0.943$, $A<0.001$ and $\varepsilon<3\times10^{-6}$. Positive exterior travel time gives $D_t\le h_e^3 n\tau_e<11.903$. In Eq.~\eqref{eq:finite-timing}, at $y=x_e v$ one has $x_e[K_t^e(r_e)-K_t^e(r_e+y)]/v\ge(4-1024x_e)/(1+v)$ by $y<29$. Keeping $0<v<4096$ on both legs gives
+On the core $0\le z\le32$ let $\alpha$ bound the unnormalized physical-to-spherical discrepancy at any cut, relative to the spherical core mass. The radial comparison controls the two bin boundaries and the time threshold in phase units. With $\Delta_u$ the phase error and $\Delta_t$ the unscaled time error, the nominal time slope exceeds one, so the affected length on either sign is at most $4\Delta_u+2\Delta_t$. The nominal density varies as $e^{-\gamma u}$. Since $\gamma<1$ and $\Delta_u<10^{-28}$, both densities on the enlarged bin are below three times the nominal unit-bin mean. Including the relative sky density error on the common part gives $\alpha=3(4\Delta_u+2\Delta_t)+10^{-68}$. The same bound holds for the mass error. For a lower bound $m_c$ on core area and upper bounds $m_n,m_f$ on the omitted near and far areas in common units, the physical reduction therefore costs
+\begin{equation}
+ E_{\rm phys}=\frac{2\alpha}{1-\alpha}+\frac{m_n+m_f}{m_c}
+ <7.768\times10^{-13}.
+\end{equation}
+The first term allows for normalization. The second bounds the probability of leaving the core. The logarithmic width comparison gives $\Delta_u<10^{-28}$ and $\Delta_t<10^{-13}$. The near tail uses the positive lower bound on $\partial_z[n(\gamma(x)-\gamma_e)]$ beyond $z=32$. The far estimate uses the necessary width bound on the remaining arc.
+
+\emph{Density and normalization.}
+An interval Newton step iterated at the extreme inclinations encloses the edge on each order interval. Taylor expansions through degrees 13 in $z$ and 6 in the edge displacement from its interval midpoint, with interval derivative remainders, give $\partial_z\xi>0.624$ and $\xi(32,u)>25.088$. In particular the map in Eq.~\eqref{eq:time-transport} is invertible. Push Eq.~\eqref{eq:time-density} into $(\xi,u)$, retaining the Jacobian $1/\partial_z\xi$. Denote the resulting unnormalized measure by $V$, extended by zero outside the core. Its overall scale cancels upon normalization. To reproduce the numerical bounds, choose it so that the limit of $\log(\dif V/\dif\mu)-\omega$ at $z=u=0$ is $-\delta_e^2/2$ for the signed comparison and $-\delta_e^2/5$ for the positive one.
+
+Use the two target measures $M_j=w_j\mu$ with $w_s=1+\omega$ and $w_p=(1+\omega/2)^2$, and let $N_j$ denote their masses. Direct integration gives
+\begin{equation}
+ N_s=1+\frac{A\delta_e}2(\coth\gamma_e-1/\gamma_e)
+       -\frac{2\varepsilon}{\sqrt\pi}\tanh(\gamma_e/2),
+ \qquad 0.99<N_s<1,\qquad N_p\ge N_s .
+\end{equation}
+On 384 intervals in $\sqrt z$ and six phase intervals per sign, bound the positive and negative parts of $\dif V/\dif\mu-w_j$ separately. For a cell with phase interval $U$ and enclosing radial interval $[\xi_-,\xi_+]$ obtained at its radial endpoints, its mass under $\mu$ is at most
+$[G_0(\xi_+)-G_0(\xi_-)]\int_U p_e\,\dif u$.
+Sum the two bounds weighted by these masses to obtain $D_j^+$ and $D_j^-$. A common upper bound $T_{\rm tail}$ on the absolute target mass outside the core follows by integrating $(1+|\omega|/2)^2$ against $\mu$ above the lower bound on $\xi(32,u)$, using the triangle inequality on $\omega$.
+
+For any decision set $B$, put $P=V(B)/V(\mathrm{all})$ and $D_j=V-M_j$. Then
+\begin{equation}
+ P-M_j(B)=(1-P)D_j(B)-P D_j(B^c)+P(1-N_j).
+\end{equation}
+The last term cancels when comparing $N_p P$ with $M_p(B)$. We can therefore use
+\begin{align}
+ E_{\rho,s}&=\max(D_s^+,D_s^-+1-N_s)+T_{\rm tail},\nonumber\\
+ E_{\rho,p}&=[\max(D_p^+,D_p^-)+T_{\rm tail}]/N_s .
+\end{align}
+
+\emph{Threshold and boundary.}
+On each radial cell and sign we enclose the error of replacing the spherical time by $\xi-Au-cP_*(u)+\sigma\varepsilon\sqrt\xi$ using
+\begin{equation}
+ \Delta_Y=
+ \left|c[\tau(x)d+P_x(d)]-\varepsilon\sqrt\xi\right|
+ +c\sup_v|P_x(v)-P_*(v)|.
+\end{equation}
+At fixed $\xi$ the absolute phase slope of the replacement is bounded below by $a_0=A-cT_*\cos^2 i_*>0$. A switch of either orientation at any threshold occupies phase length at most $\sup\Delta_Y/a_0$ on that sign. Multiply this length by $\sup p_e$, the enclosing radial Gamma mass for the whole sign, and $\sup w_p/N_s$ or $\sup(w_s)_++\sup(-w_s)_+$. The latter allows opposite switch directions for opposite weight signs. Summing gives $E_{Y,p}$ or $E_{Y,s}$, uniformly in the threshold. Outside the transported core we use the model decision in both measures, since $V$ vanishes there.
+
+The positive law retains both roots in $\sqrt\xi$ whenever they are admissible. For $S$, let $W$ bound $2e^{-v^2}|\omega(v^2,u)|/\sqrt\pi$ over $v\ge0$, $|u|<1$, and set $p_{\max}=\sup p_e$. At $r>0$ the upper root moves by at most $\varepsilon$. Its displacement differs from $-\sigma\varepsilon/2$ by at most $\varepsilon^2/(8\sqrt r)$. Taylor expansion of $\operatorname{erf}$, with $\int_{r>0}r^{-1/2}\dif u\le2\sqrt{2/a_0}$, bounds the leading weight error. Moving the endpoint in the correction costs at most $W\varepsilon$. For $-\varepsilon^2/4\le r<0$ the negative sign adds a radial interval of length at most $\varepsilon$ in $\sqrt\xi$. Together these give
+\begin{equation}
+ E_{\rm root}=\varepsilon^2\left(1+\frac{p_{\max}}{2\sqrt\pi}
+ \sqrt{\frac2{a_0}}\right)+W\varepsilon+
+ \left(\frac2{\sqrt\pi}+W\right)\frac{p_{\max}\varepsilon^3}{4a_0}.
+\end{equation}
+We use $W=(2/\sqrt\pi)[\delta_e(1/16+1/\mathrm e+3/\mathrm e^2)+A\delta_e/2+2\varepsilon/\sqrt{2\mathrm e}]$ by maximizing each power of $v$ times $e^{-v^2}$, where $\mathrm e=\exp(1)$. The uniform bounds follow by addition,
+\begin{align}
+ \|F-S\|_\infty&\le E_{\rm phys}+E_{\rho,s}+E_{Y,s}+E_{\rm root},\nonumber\\
+ \|F-F_+\|_\infty&\le E_{\rm phys}+E_{\rho,p}+E_{Y,p}.
+ \label{eq:budget-time}
+\end{align}
+Table~\ref{tab:budget-time} gives one example. Multiplying each interval's unrounded bounds by $n_1^{4/3}$ and taking the maxima gives upper bounds $0.87643002$ and $0.88464713$, respectively. These estimates refer to exact integrals. Their numerical evaluation adds a separate quadrature error. The 264-bit interval calculation, its analytic estimates and the individual interval records are in Ref.~\cite{PanKerrReproduction}.
+
+\begin{table}[tbp]
+ \caption{Absolute CDF error bounds on $2536\le n\le2568$ for the parameter rectangle of Sec.~\ref{sec:finite-bounds}. Entries are rounded upward independently. Totals use the unrounded components of Eq.~\eqref{eq:budget-time}.}
+ \label{tab:budget-time}
+ \begin{ruledtabular}
+ \begin{tabular}{lcc}
+ Contribution & Signed $S$ & Positive $F_+$\\
+ \midrule
+ Physical reduction and tails & $6.882\times10^{-13}$ & $6.882\times10^{-13}$\\
+ Density and normalization & $1.977788\times10^{-5}$ & $2.052939\times10^{-5}$\\
+ Threshold displacement & $3.387209\times10^{-6}$ & $3.387669\times10^{-6}$\\
+ Root expansion & $7.546638\times10^{-7}$ & $0$\\
+ \midrule
+ Total & $2.392\times10^{-5}$ & $2.392\times10^{-5}$\\
+ \end{tabular}
+ \end{ruledtabular}
+\end{table}
+
+\emph{A counterexample at finite $L$.}
+Take $s=2$, $L=3/2$ and $n\ge1200$, so $t=4L^{3/2}/n^2$. Bounding $\Theta_i(b^2 l,0)/b^2$ at $l=1.499,1.501$ for $0<b^2\le600^{-2}$ brackets $x_e/b^2$. The spherical formulas then give $B_t>11.14$, $0.936<\delta_e<0.943$, $A<0.001$ and $\varepsilon<3\times10^{-6}$. Positive exterior travel time gives $D_t\le h_e^3 n\tau_e<11.903$. In Eq.~\eqref{eq:finite-timing}, at $y=x_e v$ one has $x_e[K_t^e(r_e)-K_t^e(r_e+y)]/v\ge(4-1024x_e)/(1+v)$ by $y<29$. Keeping $0<v<4096$ on both legs gives
 \begin{equation}
  I_e\ge\frac{4-1024x_e}{\sqrt{r_e+1024x_e}}
  \left(\frac{2\operatorname{asinh}\sqrt\zeta}{\sqrt\zeta}-\frac1{32}\right)>7.486 .
@@ -105,4 +176,4 @@ Thus $Z_t<0.397$. At $y=1/2$, $0<r<0.502$ and the positive model requires $\xi<0
  F(1/2)=1,\qquad S(1/2)<0.804,\qquad F_+(1/2)<0.829 .
  \label{eq:time-obstruction}
 \end{equation}
-Here the relative radial width $\delta_e$ stays of order unity. The moving-edge expansion cannot be continued uniformly into the critical layer.
+Here the relative radial width $\delta_e$ stays of order unity. This path disproves a uniform continuation into the critical layer. Other finite values of $L$ may behave differently.

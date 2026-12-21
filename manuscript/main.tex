@@ -1,4 +1,4 @@
-\documentclass[aps,prd,preprint]{revtex4-2}
+\documentclass[aps,prd,preprint,longbibliography]{revtex4-2}
 
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
@@ -12,7 +12,7 @@
   pdfkeywords={Kerr black holes, photon rings, gravitational lensing}
 }
 
-\graphicspath{{../research/stage59/figures/}{../research/stage45/figures/}{../research/stage43/figures/}}
+\graphicspath{{../research/stage60/figures/}{../research/stage45/figures/}{../research/stage43/figures/}}
 \newcommand{\dif}{\mathrm{d}}
 \newcommand{\Mtime}{\mathsf{t}}
 \newcommand{\RR}{\mathcal{R}}
@@ -27,7 +27,7 @@
 \date{December 21, 2026}
 
 \begin{abstract}
-We calculate the solid angle and arrival-time distribution of Kerr rays that return after exactly $n$ polar turns, weighting directions uniformly on the sky of a finite-radius observer. We take $\kappa=\sqrt{1-a_{\rm Kerr}^2/M^2}\to0$ at fixed $s=n\kappa^{1/3}$. A cubic radial potential sets the width of one order. A fold on the observer's sky changes the solid-angle scaling from $\kappa^{7/3}$ at fixed inclination above $i_*\simeq47.06^\circ$ to $\kappa^2$ within $O(\kappa^{2/3})$ of $i_*$. For inclinations approaching $i_*$ from below outside this layer, the rescaled screen height becomes Gaussian and the travel-time deficit is quadratic in height. Along paths with $i_*-i$ proportional to $\kappa^{2/9}$, a fraction of order $n^{-1/6}$ arrives beyond the limiting time cutoff. We derive a finite-order correction and show why it fails inside the critical layer. A fixed source cap can preserve the leading time distribution while its finite-order occupation varies nonmonotonically with inclination. For a disk flash, occultation can enhance the normalized first harmonic even as it nearly halves the absolute harmonic.
+We calculate the solid angle and arrival times of light returning from a sphere around a near-extremal Kerr black hole. We define a complete order by exactly $n$ polar turns, including both initial polar signs and the full phase bin in an exterior band of normal offsets $0<w\le0.01$ from the critical curve in impact space. We weight directions by solid angle on the sky of a finite-radius observer. As $\kappa=\sqrt{1-a_{\rm Kerr}^2/M^2}\to0$ at fixed $s=n\kappa^{1/3}$, a cubic radial potential determines the width of one order. A projection fold changes its solid angle from order $\kappa^{7/3}$ at fixed inclination above $i_*\simeq47.06^\circ$ to order $\kappa^2$ within $O(\kappa^{2/3})$ of $i_*$. Approaching $i_*$ from below outside this layer, the rescaled screen height becomes Gaussian and the time deficit is quadratic in height. For $i_*-i$ proportional to $\kappa^{2/9}$, a fraction of order $n^{-1/6}$ arrives beyond the limiting cutoff. For the unmasked sphere we construct a positive finite-order distribution, bound its error uniformly in the time threshold on a specified parameter window, and exhibit a path on which uniformity fails. A fixed source cap can preserve the leading time law while its finite-order occupation reverses with inclination. In a disk flash, occultation can enhance the normalized first harmonic while nearly halving its absolute amplitude.
 \end{abstract}
 
 \maketitle
@@ -45,9 +45,9 @@ At a radial double root the usual logarithmic strong-deflection expansion resolv
  \kappa\to0,\qquad n\to\infty,\qquad s=n\kappa^{1/3}\ \text{fixed and positive}.
  \label{eq:limit}
 \end{equation}
-The polar amplitude stays finite. Equatorial strong-deflection calculations, in which an image is indexed by azimuthal windings, probe a different scaling \cite{FeleppaBozzaDeGraaf,Chowdhury,GonzalezMoyaEtAl}.
+The polar amplitude stays finite. In equatorial and nearly equatorial strong-deflection limits the image index counts azimuthal windings $n_{\rm wind}$ and the crossover can instead involve $n_{\rm wind}\kappa$ \cite{FeleppaBozzaDeGraaf,Chowdhury,GonzalezMoyaEtAl}.
 
-A second transition occurs on the observer's sky. For distant observers the near-horizon segment of the critical curve contracts to a point at inclination $i_*=\arccos\sqrt{2\sqrt3-3}\simeq47.06^\circ$ from the spin axis \cite{GrallaLupsascaStrominger}. The two signs of the polar momentum meet there. We show how this projection fold changes both the area of a ring and its time profile for an observer at finite radius. Above the threshold the area of one order scales as $\kappa^{7/3}$. Within $O(\kappa^{2/3})$ of the threshold it scales as $\kappa^2$. Below the layer an exponentially small patch of sky carries almost all the area of the order.
+The inclination characterizing a spherical orbit is fixed by its angular momentum and Carter constant. The viewing inclination $i$ used here is the polar angle of the observer. It controls which part of the orbit family is visible. For distant observers the near-horizon segment of the critical curve contracts to a point at inclination $i_*=\arccos\sqrt{2\sqrt3-3}\simeq47.06^\circ$ from the spin axis \cite{GrallaLupsascaStrominger}. The two signs of the polar momentum meet there. We show how this projection fold changes both the area of a ring and its time profile for an observer at finite radius. Above the threshold the area of one order scales as $\kappa^{7/3}$. Within $O(\kappa^{2/3})$ of the threshold it scales as $\kappa^2$. Below the layer an exponentially small patch of sky carries almost all the area of the order.
 
 The fold has a further consequence for a flash viewed just below the layer. A small shift in time moves a much larger fraction of the rays past the latest arrival allowed by the limiting distribution. We calculate that fraction, give a corrected distribution at finite order and identify a path on which the correction fails. We then follow the rays back to an extended source. A fixed emitting region can preserve the leading time profile, yet a periodic component of the same signal can retain information about the emission longitude. An equatorial disk illustrates how selective obscuration changes the amplitude of that component.
 
@@ -56,7 +56,14 @@ The fold has a further consequence for a flash viewed just below the layer. A sm
 
 \subsection{Geometry and impact constants}
 
-Set $G=c=M=1$ and $a=a_{\rm Kerr}/M=\sqrt{1-\kappa^2}>0$. We use a zero-angular-momentum observer (ZAMO) at Boyer--Lindquist radius $R_o=30$ and inclination $\pi/6\le i\le\pi/2$. A sphere at $R_s=10$ serves as the reference source surface. The physical ray initially moves inward from that surface, turns at $r_t>1+\kappa$, and reaches the observer. To label sky directions we follow the reverse radial and polar paths, starting inward from $R_o$ and stopping at the outward crossing of $R_s$. Combining reversal of the affine parameter with the Kerr isometry $(t,\phi)\mapsto(-t,-\phi)$ preserves the impact constants and the elapsed coordinate time and azimuth. Figure S1 of the Supplemental Material (SM) shows the two legs.
+Set $G=c=M=1$ and $a=a_{\rm Kerr}/M=\sqrt{1-\kappa^2}>0$. We use a zero-angular-momentum observer (ZAMO) at Boyer--Lindquist radius $R_o=30$ and inclination $\pi/6\le i\le\pi/2$. A sphere at $R_s=10$ serves as the reference source surface. The physical ray initially moves inward from that surface, turns at $r_t>1+\kappa$, and reaches the observer. To label sky directions we follow the reverse radial and polar paths, starting inward from $R_o$ and stopping at the outward crossing of $R_s$. Combining reversal of the affine parameter with the Kerr isometry $(t,\phi)\mapsto(-t,-\phi)$ preserves the impact constants and the elapsed coordinate time and azimuth. Figure~\ref{fig:return} shows both legs in the physical direction.
+
+\begin{figure}[tbp]
+ \centering
+ \includegraphics[width=\linewidth]{return-geometry.pdf}
+ \caption{An exterior return from emission at $R_s$ to reception at $R_o$ (schematic). The radial turn at $r_t$ is outside the horizon $r_+$. The dotted vertical line marks the same event in the polar motion. The four polar turns (diamonds) and three equator crossings (circles) illustrate how the definition of order depends on the events counted.}
+ \label{fig:return}
+\end{figure}
 
 For positive energy $E$ let $\ell=L_z/E$ and $q=Q/E^2$. Use the energy-rescaled Mino parameter $\lambda$ in the separated equations \cite{Carter,Mino,GrallaLupsascaExterior}. With $\Delta=(r-1)^2-\kappa^2$ and $P=r^2+a^2-a\ell$,
 \begin{align}
@@ -86,7 +93,7 @@ On the exterior arc with $q_c\ge0$ displace the impacts along the outward normal
  q=q_c\left(1+\frac{wx}{2(1+x)^{3/2}}\right)^2 .
  \label{eq:normal}
 \end{equation}
-Here $0<w\le0.01$. We require $\Theta_i=\Theta(i)\ge0$ and an accessible outer turn $1+\kappa<r_t<R_s$. These conditions define the exterior band of returning rays studied here. Any smaller fixed positive upper cutoff on $w$ gives the same asymptotic results (SM, Appendix A).
+Here $0<w\le0.01$. We require $\Theta_i=\Theta(i)\ge0$ and an accessible outer turn $1+\kappa<r_t<R_s$. These conditions define the exterior band of returning rays studied here. For any smaller fixed positive cutoff, the selected order is unchanged at sufficiently high $n$ in Eq.~\eqref{eq:limit} (Appendix A of the Supplemental Material, hereafter SM \cite{SupplementalMaterial}). We make no claim about returning families outside this band.
 
 \subsection{A complete order and its measure}
 
@@ -107,7 +114,7 @@ Exactly $n$ polar turns occur after launch through the endpoint if
    =n+j_\sigma-\tfrac12+\eta,\qquad 0\le\eta<1 .
  \label{eq:bin}
 \end{equation}
-For example, the number of equator crossings is $\lfloor\mathcal E\rfloor-\lfloor\varphi_\sigma\rfloor$, differing from $n$ by at most one. Either convention produces the same limiting $s$. Near a northern visibility edge $d_o\to0$ and the two initial phases approach each other, yet $j_-=0$ and $j_+=1$ on the two branches. The integer difference survives in a flash phase when rays are grouped by polar turns.
+As illustrated in Fig.~\ref{fig:return}, the number of equator crossings is $\lfloor\mathcal E\rfloor-\lfloor\varphi_\sigma\rfloor$, differing from $n$ by at most one. Either convention produces the same limiting $s$. Near a northern visibility edge $d_o\to0$ and the two initial phases approach each other, yet $j_-=0$ and $j_+=1$ on the two branches. The integer difference survives in a flash phase when rays are grouped by polar turns.
 
 To obtain an area on the unit sky, project the local ray onto the tangent plane normal to the radial direction of the ZAMO \cite{BardeenPressTeukolsky,GrenzebachPerlickLaemmerzahl}. With subscript $o$ denoting evaluation at $R_o$, define
 \begin{align}
@@ -132,6 +139,13 @@ In particular, $D_o=\RR_o+\Delta_o\Theta_i$ is independent of $q$. Differentiati
 Thus at a regular visibility edge the divergence is entirely in $\Theta_i^{-1/2}$. It is integrable and records how much solid angle corresponds to a small interval of polar potential.
 
 Write $G_{\kappa,n}(i)$ for the integral of Eq.~\eqref{eq:measure} over both signs and the full bin in Eq.~\eqref{eq:bin}. Dividing this restricted measure by $G_{\kappa,n}$ defines all unweighted probabilities below. This choice gives equal weight to equal solid angles. A measured light curve would also weight each direction by the received intensity.
+
+\subsection{Computational methods}
+\label{sec:methods}
+
+We evaluated the separated geodesic integrals by quadrature after removing the turning-point singularities. A second calculation uses the spherical radial logarithm where the returning widths become exponentially small. We compared the two on common rays and integrated the admissible phase intervals independently of sampling the time distribution. Interval estimates use Arb ball arithmetic \cite{JohanssonArb} and outward-rounded integer bounds. For discontinuous source windows we either enclose the admitted part of each cell or estimate the moments using independent randomizations. We distinguish interval enclosures from changes on numerical refinement and from sampling uncertainty throughout.
+
+OpenAI Codex assisted in deriving expansions, writing and debugging the integration and interval codes, running calculations, analyzing their output and preparing the plotting scripts. The figures are drawn by those scripts from the specified geometry and numerical records. The SM gives the proof and validation details, including the elliptic asymptotics \cite{NISTHandbook} and the analytic and definability results used for the cap \cite{Mityagin2020,CluckersMiller2011,vdDMiller1996}.
 
 \section{From a cubic radial potential to the solid angle}
 \label{sec:area}
@@ -327,7 +341,24 @@ The relative overlap below the threshold is $1\ll-\nu\ll b^{-4/3}$. A fixed posi
 
 To identify the origin of the correction, consider the minimum exponent $\Gamma_i$ on the visible arc of the extremal spacetime at the same physical inclination. At fixed $i<i_*$ the visible arc stays away from the horizon and $n^{-1}\log G_{\kappa,n}\to-\Gamma_i<0$. Evaluating $\Gamma_i$ at each moving inclination in Eq.~\eqref{eq:moving} gives $n(\gamma_e-\Gamma_i)\sim(3/2)sT_*L^{-5/2}\to0$. The order-one effect in Eq.~\eqref{eq:failure} thus comes from truncating the inclination dependence of the geometry.
 
-For $s=2$, $\tau_{\rm edge}=0.45$ and $n=2560$, the difference $2sT_*\sqrt L-n\gamma_e$ is $0.24863$, close to its limiting value $0.24882$. Replacing $\gamma_e$ by the same-angle $\Gamma_i$ changes the exponent by only $6.08\times10^{-10}$. The full log area ratio is still $0.10210$ because the prefactors converge more slowly (SM, Fig.~S3 and Table S2). The actual solid angle is about $2.77\times10^{-199}\,{\rm sr}$. The following time distributions are conditional on membership in the order.
+For $s=2$, $\tau_{\rm edge}=0.45$ and $n=2560$, the difference $2sT_*\sqrt L-n\gamma_e$ is $0.24863$, close to its limiting value $0.24882$. Replacing $\gamma_e$ by the same-angle $\Gamma_i$ changes the exponent by only $6.08\times10^{-10}$. The full log area ratio is still $0.10210$ because the prefactors converge more slowly (SM, Fig.~S2 and Table S2). The actual solid angle is about $2.77\times10^{-199}\,{\rm sr}$. The following time distributions are conditional on membership in the order.
+
+Table~\ref{tab:regimes} distinguishes the moving limit from a fixed subcritical view. At a fixed $i<i_*$ the visible edge stays a finite distance from the horizon. The radial logarithm still gives a decay rate, but the near-horizon timing coefficients derived below need not apply.
+
+\begin{table}[tbp]
+ \caption{Domains of the area and timing laws. We take Eq.~\eqref{eq:limit} with $b=\kappa^{1/3}$, $\nu=(i-i_*)/b^2$ and $L=g^{-1}(-c_i\nu)$. The statements concern the exterior band of Eq.~\eqref{eq:normal}.}
+ \label{tab:regimes}
+ \begin{ruledtabular}
+ \begin{tabular}{p{.30\linewidth}p{.61\linewidth}}
+ Viewing inclination & Solid angle and scope of the limit\\
+ \midrule
+ Fixed $i>i_*$ & $G_{\kappa,n}\sim b^7 C_{\rm ord}$ on compact subsets of $(i_*,\pi/2]$. The overlap with the critical law is $1\ll\nu\ll b^{-2}$.\\[3pt]
+ Bounded $\nu$ & $G_{\kappa,n}\sim b^6 C$. The uniform source average in Sec.~\ref{sec:source-selection} uses $1\le s\le6$ and $|\nu|\le1$.\\[3pt]
+ $L\to\infty$, $b^2L\to0$ & Equation~\eqref{eq:edge} and the height--time law~\eqref{eq:time} apply. The $n^{-1/6}$ law~\eqref{eq:late} additionally fixes $\tau_{\rm edge}>0$.\\[3pt]
+ Fixed $i<i_*$ & $n^{-1}\log G_{\kappa,n}\to-\Gamma_i$ for $\pi/6\le i<i_*$.\\
+ \end{tabular}
+ \end{ruledtabular}
+\end{table}
 
 \section{Arrival times within a ring}
 \label{sec:time}
@@ -374,13 +405,13 @@ Larger deficits correspond to earlier arrivals. Restoring $M$, the spread betwee
 \begin{figure}[tbp]
  \centering
  \includegraphics[width=\linewidth]{timing-validation.pdf}
- \caption{Time deficit at $s=2$, $\tau_{\rm edge}=0.45$. Left, median and 10th--90th percentiles in screen bins compared with Eq.~\eqref{eq:time}. Right, cumulative distributions of $(D_t-8)/4$ compared with the Gamma limit. The dashed comparison uses $(D_t-I_e)/B_t$ with $I_e=7.68102$ and $B_t=4.00991$ at $n=2560$.}
+ \caption{Arrival times on the unmasked sphere at $s=2$, $\tau_{\rm edge}=0.45$. (a) Median and 10th--90th percentiles in screen bins compared with Eq.~\eqref{eq:time}. (b) Cumulative distribution of $(D_t-8)/4$. The dashed curve uses $(D_t-I_e)/B_t$ at $n=2560$. (c) Absolute differences of $S$ (open) and $F_+$ (filled) from the spherical phase-boundary integral at $D_t=I_e$ (circles) and $8$ (squares). Symbols are offset horizontally for clarity. These point checks are distinct from the uniform bounds in Eq.~\eqref{eq:bounds}.}
  \label{fig:time}
 \end{figure}
 
 \subsection{Rays beyond the limiting time cutoff}
 
-The limiting distribution assigns zero probability to $D_t<8$. Yet in Fig.~\ref{fig:time} more than a quarter of the order at $n=2560$ lies below this threshold. Part of the discrepancy comes from replacing $I_e$ by its limit. A second effect persists after recentering. Each polar order covers a finite interval of Mino time even at a fixed screen label.
+The limiting distribution assigns zero probability to $D_t<8$. Yet in Fig.~\ref{fig:time}(b) more than a quarter of the order at $n=2560$ lies below this threshold. Part of the discrepancy comes from replacing $I_e$ by its limit. A second effect persists after recentering. Each polar order covers a finite interval of Mino time even at a fixed screen label.
 
 To resolve this interval take $s$ and $t=\tau_{\rm edge}$ in compact subsets of $(0,\infty)$. Define
 \begin{equation}
@@ -404,6 +435,13 @@ Thus the fraction of late rays scales as the square root of the bin width. The e
  \frac{\Pr(D_t\le8)}{\Pr(D_t\le I_e)}\to (1+B_R)^{3/2}.
  \label{eq:late}
 \end{equation}
+
+The exponent is set by the fold, whereas the coefficient depends on the event counted. To see this, group the unmasked sphere by exactly $k$ equator crossings, with $s=kb$ and $t$ fixed, and use $k$ in the spherical center. Near the fold $\lfloor\varphi_\sigma\rfloor=0$ on both signs. The terminal phase is in $[k,k+1)$ and $\Lambda/T-k$ tends to a uniform offset on $[-1/2,1/2]$. At $I_e$, the leading probability is $2\sqrt{A/\pi}$ times the mean of $\sqrt{u_+}$. The ratio of this mean to its polar-turn value is
+\[
+ \frac{\int_0^{1/2}\sqrt u\,\dif u}{\tfrac12\int_0^1\sqrt u\,\dif u}
+ =\frac{1}{\sqrt2}.
+\]
+This is a leading-order comparison only. The finite-order bounds below use the polar-turn count.
 
 \subsection{A finite-order distribution}
 
@@ -450,11 +488,13 @@ Alternatively, integrate the linear weight and expand the upper root at $r>0$. T
 \end{aligned}
 \label{eq:time-signed}
 \end{equation}
-Both approximations have uniform absolute error $O(n^{-4/3})$. Only Eq.~\eqref{eq:time-positive} enforces positivity and unit mass. At $y=0$, $C_1(r)=O(\sqrt A)$ over the admitted phases and $P_*(u)=O(u)$. These terms change the leading probability by a relative $O(n^{-2/3})$, smaller than the tilt and Gamma corrections in Eq.~\eqref{eq:tilted-bin}.
+Both approximations have uniform absolute error $O(n^{-4/3})$. We use $S$ as a signed expansion and $F_+$ for probabilities. At $y=0$, $C_1(r)=O(\sqrt A)$ over the admitted phases and $P_*(u)=O(u)$. These terms change the leading probability by a relative $O(n^{-2/3})$, smaller than the tilt and Gamma corrections in Eq.~\eqref{eq:tilted-bin}.
 
 \subsection{Finite-spin tests and the approach to the critical layer}
 
-We tested the late probabilities by solving for the admitted phase interval at each radial label and integrating its width [Fig.~\ref{fig:rates}(a)]. At $s=2$, $t=0.45$, the probabilities at $I_e$ and $8$ are $0.09761$ and $0.27409$ at $n=2560$, and $0.06614$ and $0.17919$ at $n=40960$. The phase calculation uses the logarithmic radial width. At $n=640,2560,40960$, numerical inversion of the finite-width quartic clock at seven thresholds changed the contribution of either sign by less than $6.4\times10^{-13}$. The two calculations share the angular geometry. On five paths with different fixed $(s,t)$, the final pairs of orders give effective exponents of approximately $0.16567$ to $0.16628$ at $I_e$, close to $1/6$ (SM, Sec.~V).
+At $s=2$, $t=0.45$ and $n=2560$, the spherical center and slope give $I_e=7.6810220$ and $B_t=4.0099055$. The recentered Gamma law assigns zero probability to $D_t\le I_e$. The positive model gives $0.09761001$, compared with $0.09760938$ from solving the phase boundaries in the spherical logarithmic-width approximation. At $D_t=8$ the corresponding probabilities are $0.27409501$ and $0.27409407$. The residuals at these two cuts decrease to about $1.06\times10^{-8}$ and $2.20\times10^{-8}$ at $n=40960$ [Fig.~\ref{fig:time}(c)]. These differences measure agreement with a reduced integral. The SM describes the checks against finite-width quartic rays and the terms shared by the two calculations.
+
+On five paths with different fixed $(s,t)$, the final pairs of orders give effective exponents between approximately $0.16567$ and $0.16628$ at $I_e$, close to $1/6$ [Fig.~\ref{fig:rates}(a) and SM, Sec.~V].
 
 For the full unmasked return, interval arithmetic gives bounds uniform over all real thresholds,
 \begin{equation}
@@ -462,7 +502,7 @@ For the full unmasked return, interval arithmetic gives bounds uniform over all 
  \|F_t-F_+\|_\infty<0.885\,n^{-4/3}.
  \label{eq:bounds}
 \end{equation}
-They cover every integer $1200\le n\le100000$, with $1.99\le s\le2.01$ and $0.449\le t\le0.451$ varied independently. The bounds include the reduction from the physical rays, the omitted sky area and the changes of threshold under radial transport. A numerical evaluation of either integral incurs its own quadrature error. At $n=2560$ both model errors are below $2.53\times10^{-5}$ throughout the window.
+They cover every integer $1200\le n\le100000$, with $1.99\le s\le2.01$ and $0.449\le t\le0.451$ varied independently. The bounds include the reduction from the physical rays, the omitted sky area and the changes of threshold under radial transport. A numerical evaluation of either integral incurs its own quadrature error. For example, the error budget for $2536\le n\le2568$ gives a common upper bound of $2.392\times10^{-5}$ throughout the window (SM, Table S4).
 
 The width of the bin and that of the radial layer can shrink at different rates. Take $t=c_0n^{-p}$ with $s,c_0>0$ fixed and $0<p<2$. The small radial ratio is $\delta_e\sim(nT_*h_e)^{-1}$. The next radial term gives both uniform errors the exact order $\delta_e^2\asymp(n^2t)^{-2/3}$. At $y=1$ its coefficients are strictly positive,
 \begin{equation}
@@ -482,7 +522,7 @@ At $p=2$, $L$ remains finite. Take $s=2$, $L=3/2$, so $t=4(3/2)^{3/2}/n^2$. For 
 \begin{equation}
  F_t(1/2)=1,\qquad S(1/2)<0.804,\qquad F_+(1/2)<0.829 .
 \end{equation}
-The scaled phase shift $A$ tends to zero on this path, yet the radial layer spans a finite fraction of the edge radius. Resolving the arrival times then requires the radial excursion in the critical layer.
+Thus the errors exceed $0.196$ and $0.171$, respectively, even as $A\to0$. The radial layer still spans a finite fraction of the edge radius. This one path disproves a uniform continuation to $t=0$ and leaves other finite values of $L$ unclassified.
 
 \section{What a fixed source selects}
 \label{sec:source-selection}
@@ -491,7 +531,7 @@ A patch on the source sphere samples only part of the solid angle of an order. I
 
 \subsection{Time and azimuth in the critical layer}
 
-We return first to the critical layer and fix the reception longitude at zero, so $\phi_s=-\phd\bmod 2\pi$. In Eq.~\eqref{eq:kernels} the radial terms dominate both lapses. At $r=1+b^2Y$ the leading terms are $P\sim 2b^2Y$ and $\Delta\sim b^4Y^2$. Thus $b^2K_\phi\to 2/Y$ and $b^2K_t\to 4/Y$. Each leg contributes a Mino lapse element $b^{-1}|\dif Y|/\sqrt F$ to leading order by Eq.~\eqref{eq:cubic}. The angular kernels remain bounded along the limiting polar oscillation and contribute only $O(b^{-1})$ after integration. Summing both legs gives
+We fix the reception event at longitude zero, so $\phi_s=-\phd\bmod 2\pi$. Different rays can leave the source at different times. The occupied fraction measures the image of a spatial mask on this single sky. A simultaneous flash received by a moving observer requires a separate calculation (Sec.~\ref{sec:flash}). In the critical layer the radial terms of Eq.~\eqref{eq:kernels} dominate both lapses. At $r=1+b^2Y$ the leading terms are $P\sim 2b^2Y$ and $\Delta\sim b^4Y^2$. Thus $b^2K_\phi\to 2/Y$ and $b^2K_t\to 4/Y$. Each leg contributes a Mino lapse element $b^{-1}|\dif Y|/\sqrt F$ to leading order by Eq.~\eqref{eq:cubic}. The angular kernels remain bounded along the limiting polar oscillation and contribute only $O(b^{-1})$ after integration. Summing both legs gives
 \begin{align}
  (\kappa\phd,\kappa\Mtime)&\longrightarrow(\Psi_0,2\Psi_0),\nonumber\\
  \Psi_0(X,\delta)&=4\int_{Y_t}^{\infty}\frac{\dif Y}{Y\sqrt{F(Y;X,\delta)}} .
@@ -526,7 +566,7 @@ This measure is independent of $Z$. For a fixed mask $\mathcal D$ with $p(\parti
 \end{equation}
 uniformly for $1\le s\le6$ and $|\nu|\le1$. The support estimates allow us to remove the compact cutoffs in $Z$ after averaging (SM, Appendix D).
 
-At the moving edge the corresponding sweep obeys $x_e\partial_\eta\phd\to2T_*$ and $x_e\partial_\eta\Mtime\to4T_*$. The bin changes $D_t$ by only $O(\sqrt{x_e})$. The same argument now gives independence of the source angles and the pair in Eq.~\eqref{eq:time}. For $p(\mathcal D)>0$, dividing by the selected probability leaves the leading normalized time law unchanged in either regime. This weak limit alone gives no bound on the relative error for a vanishing late fraction. Equations~\eqref{eq:late} and \eqref{eq:bounds} refer to the unmasked return.
+At the moving edge the corresponding sweep obeys $x_e\partial_\eta\phd\to2T_*$ and $x_e\partial_\eta\Mtime\to4T_*$. The bin changes $D_t$ by only $O(\sqrt{x_e})$. The same argument now gives independence of the source angles and the pair in Eq.~\eqref{eq:time}. For $p(\mathcal D)>0$, dividing by the selected probability leaves the leading normalized time law unchanged in either regime. A threshold that moves through a shrinking part of the bin would require control of the source phase on that scale. The weak limit gives no relative accuracy for such a late fraction. Equations~\eqref{eq:late} and \eqref{eq:bounds} refer to the unmasked return.
 
 \subsection{A reversal of the inclination response}
 
@@ -543,14 +583,20 @@ At $n=20$ the fraction increases across the three offsets $-1/2,0,1/2$, with $1.
  100f_{20}(-1/2)&\in[3.845066,3.859683].
 \end{aligned}
 \end{equation}
-The middle two offsets alone establish a decrease of more than $0.18$ percentage points (Fig.~\ref{fig:cap}). The first three offsets lie outside the stated range of the critical source limit.
+The first three offsets lie outside the stated range of the critical source limit. Over the step from $\nu=-14$ to $-8$, the fraction drops by $0.18276$--$0.30147$ percentage points, even though the cap image expands. With $G=G_{\kappa,20}$ at $\kappa=10^{-3}$, the area bounds give
+\begin{equation}
+ \frac{G_{\rm cap}(-8)}{G_{\rm cap}(-14)}\in[42.42641,43.79758],\qquad
+ \frac{G(-8)}{G(-14)}\in[46.07769,46.11526].
+ \label{eq:cap-areas}
+\end{equation}
+The order as a whole grows faster than the portion selected by the cap (Fig.~\ref{fig:cap}).
 
-A numerical check isolates the effect of the chosen longitude. Averaging over rotations of the cap center replaces the binary cut by the longitude fraction at each ray's actual $\theta_s$. At $n=20$, $\nu=-16$, the resulting estimate is $3.13\%$ of the order, well above the fixed-center upper bound of $2.43\%$. The rotated average uses numerical quadrature through $Z=32$ on the inner sheet \cite{PanKerrReproduction}. Only the fixed-center calculation enters the interval bounds.
+To isolate the role of longitude, rotate the cap center uniformly about the spin axis. This replaces the binary cut by the longitude fraction at each ray's actual $\theta_s$. At $n=20$ the mean occupations at $\nu=-16,-14,-8$ are approximately $3.1315\%$, $3.2071\%$ and $3.4636\%$. The increase across the last pair suggests that the reversal depends on the chosen longitude. The means are numerical estimates on the inner sheet through $Z=32$ (SM, Appendix G). Only the fixed-center calculation enters the interval bounds.
 
 \begin{figure}[tbp]
  \centering
  \includegraphics[width=\linewidth]{cap-inclination.pdf}
- \caption{Fraction selected by the equatorial cap at $s=2$. Bars enclose the physical fractions at $n=20$ (solid) and $93$ (dashed). Pairs are offset vertically for clarity. The two horizontal scales differ. (a) The middle bar covers $|\nu+14|\le2^{-26}$ at $n=20$. (b) The dotted line is the limiting occupation from Eq.~\eqref{eq:source}.}
+ \caption{The equatorial cap at $s=2$. Bars bound the fraction of one order, and the aligned intervals give the absolute cap area. Each pair shows $n=20$ above $n=93$. The two panels use different horizontal scales. (a) The single bar at $-14$ covers $|\nu+14|\le2^{-26}$ for $n=20$. Diamonds show a numerical average over cap longitudes. (b) The dotted line is the limiting fraction from Eq.~\eqref{eq:source}.}
  \label{fig:cap}
 \end{figure}
 
@@ -565,11 +611,12 @@ At $i_*$ the fraction lies in $[3.866941,3.880085]\%$ for $n=20$ and in $[3.8872
 
 \subsection{Cancellation in the arrival phase}
 
-At the moving subcritical edge, Eq.~\eqref{eq:time} describes a spread of order $Mx_e^{-3/2}$ in the arrival times. A simultaneous flash also allows us to compare arrival times modulo a period of order $M$. The distinction matters because near the horizon the largest contributions to the elapsed time and the azimuthal lapse are proportional.
+Section~\ref{sec:source-selection} measured the solid angle of a cap at fixed reception longitude. We now follow one circular ZAMO through the arrivals from a flash emitted at Boyer--Lindquist time zero. The cap fraction alone does not give this receiver's light curve. At the moving subcritical edge the spread of arrival times is of order $Mx_e^{-3/2}$ [Eq.~\eqref{eq:time}]. Can the arrivals also carry information on the much shorter scale $M$?
 
-Let the source flash at Boyer--Lindquist time zero. The circular ZAMO starts at longitude zero and has dimensionless angular velocity
+Let the observer start at longitude zero. With $\mathcal A_o=(R_o^2+a^2)^2-a^2\Delta_o\sin^2i$, the dimensionless angular velocity and the time component of the four-velocity are
 \begin{equation}
- \Omega_o=\frac{2aR_o}{(R_o^2+a^2)^2-a^2\Delta_o\sin^2 i}.
+ \Omega_o=\frac{2aR_o}{\mathcal A_o},\qquad
+ u_o^t=\sqrt{\frac{\mathcal A_o}{\Delta_o(R_o^2+a^2\cos^2i)}} .
 \end{equation}
 Write $\Psi=\phd-\Omega_o\Mtime$, so the emission longitude is $\phi_s=-\Psi$ modulo $2\pi$. Folding at the extremal horizon angular velocity relative to this observer gives the exact identity
 \begin{equation}
@@ -577,7 +624,7 @@ Write $\Psi=\phd-\Omega_o\Mtime$, so the emission longitude is $\phi_s=-\Psi$ mo
       =-\phi_s+(D-D_{\rm c})/2\pmod{2\pi},\qquad D=\Mtime-2\phd .
  \label{eq:phase}
 \end{equation}
-The corresponding Boyer--Lindquist period is $4\pi M/(1-2\Omega_o)$. We choose a common phase origin for the two screen signs and all emission radii. Using Eq.~\eqref{eq:spherical-lapses}, define
+The period is $4\pi M/(1-2\Omega_o)$ in coordinate time and $4\pi M/[(1-2\Omega_o)u_o^t]$ in the receiver's proper time. We choose a common phase origin for the two screen signs and all emission radii. Using Eq.~\eqref{eq:spherical-lapses}, define
 \begin{align}
  H_\kappa(x)&=\tau_\kappa(x)-2\varphi_\kappa(x),&
  J(R)&=\int_1^R\sqrt{\frac{r+3}{r-1}}\,\dif r,\nonumber\\
@@ -613,11 +660,11 @@ The latitude slope $|\partial_\eta\theta_s|\to T_*\sqrt3$ at the equator restric
  \frac{\widehat f_m}{\widehat f_0}\cos\!\left(\frac{mH_*}{4}\right).
  \label{eq:strip-flash}
 \end{equation}
-For a rectangular window of half-width $0.30$ rad the first-harmonic magnitude tends to $0.84462$. A uniform profile gives zero at every nonzero $m$. The complex coefficients of a localized strip can have nearly converged magnitudes while retaining substantial phase shifts (SM, Fig.~S2).
+For a rectangular window of half-width $0.30$ rad the first-harmonic magnitude tends to $0.84462$. A uniform profile gives zero at every nonzero $m$. The complex coefficients of a localized strip can have nearly converged magnitudes while retaining substantial phase shifts (SM, Fig.~S1).
 
-The cosine depends on the order convention. When the emission crossing is included, the two signs in order $n$ have equator-crossing indices $n$ and $n+1$. Grouping by a common crossing index $k$ instead pairs polar orders $k$ and $k-1$ \cite{CardenasLupsascaZhu}. Both then accumulate $(k-1/2)H_\kappa(x_e)$ to leading phase accuracy, so the relative shift vanishes for a common phase origin.
+The cosine comes from adding the two signs in a Fourier moment of the arrival-time distribution. It requires no optical phase coherence and depends on the order convention. When the emission crossing is included, the two signs in order $n$ have equator-crossing indices $n$ and $n+1$. Grouping by a common crossing index $k$ instead pairs polar orders $k$ and $k-1$ \cite{CardenasLupsascaZhu}. Both then accumulate $(k-1/2)H_\kappa(x_e)$ to leading phase accuracy, so the relative shift vanishes for a common phase origin.
 
-For a fixed equatorial annulus $1<R_-<R_+<R_o$, count turns up to the emitting crossing. Replace $R_s$ by $R$ in the ray integrals while keeping $R_s=10$ in $D_{\rm c}$ and $G_{\kappa,n}$. Each candidate carries the geometric weight $W(R)f(\phi_s)\mathcal T^{N_{\rm pre}}$, with bounded nonnegative piecewise continuous $W$. The transmission $0\le\mathcal T\le1$ applies at every disk crossing between emission and reception, independently of the emitting window. An unobstructed ray has unit transmission even for an opaque disk. We take $0^0=1$ for unobstructed rays. This prescription isolates the geometric part of disk transfer \cite{CunninghamDisk,BeckwithDone}.
+For a fixed equatorial annulus $1<R_-<R_+<R_o$, count turns up to the emitting crossing. Replace $R_s$ by $R$ in the ray integrals while keeping $R_s=10$ in $D_{\rm c}$ and $G_{\kappa,n}$. Each candidate carries the geometric weight $W(R)f(\phi_s)\mathcal T^{N_{\rm pre}}$, with bounded nonnegative piecewise continuous $W$. The transmission $0\le\mathcal T\le1$ applies at every disk crossing between emission and reception, independently of the emitting window. An unobstructed ray has unit transmission, with $0^0=1$ for an opaque disk. This prescription isolates the geometric part of disk transfer \cite{CunninghamDisk,BeckwithDone}.
 
 In backward tracing, the inbound lapse through the annulus stays bounded, so emission at high order occurs on return in the concentrating layer. Put
 \begin{equation}
@@ -653,8 +700,10 @@ For a positive limiting area ratio and each fixed integer $m$,
 \end{equation}
 The final factor averages phases with radial slope $mJ'(R)/2$. It approaches unit modulus as the surviving annulus narrows about a fixed radius. A wider annulus can collect more rays yet have a smaller normalized harmonic.
 
+Define $M_m=|c_m^{\rm d}|$ and $Q_m=(A_{\rm d}/G_{\kappa,n})c_m^{\rm d}$. The absolute harmonic has solid angle $G_{\kappa,n}|Q_m|$. Table~\ref{tab:disk-harmonics} compares annuli of different widths.
+
 \begin{table}[tbp]
- \caption{Equatorial annuli at $s=2$, $\tau_{\rm edge}=0.45$, $n=40960$. We take $W=1$ and a longitude window of half-width $0.30$ rad centered at $0.70$ rad. $G=G_{\kappa,n}$ is the unmasked sphere area. The sampling half-widths of $A_{\rm d}/G$ are 4, 105, 144 and 74 in units of $10^{-6}$, in row order. We estimate $M_m=|c_m^{\rm d}|$ with 16 independent scrambles for the inner annulus and eight for each outer annulus. All errors are approximate marginal $95\%$ sampling half-widths and exclude systematic errors. The limits follow from Eq.~\eqref{eq:disk}.}
+ \caption{Annuli at $s=2$, $\tau_{\rm edge}=0.45$, $n=40960$, with $W=1$ and a longitude window centered at $0.70$ rad of half-width $0.30$ rad. Only the columns marked $\infty$ give limits. In the upper panel $G=G_{\kappa,n}$ and $A_{\rm d}/G$ is the finite area ratio, with sampling half-widths of 4, 105, 144 and 74 in units of $10^{-6}$ in row order. The errors are approximate marginal $95\%$ sampling half-widths from 16 independent scrambles for the inner annulus and eight for each outer annulus. They exclude systematic errors. The lower panel gives interval enclosures at the same finite order for $[1.24,10]$. The last column uses unrounded intervals and the same $G$ in both cases.}
  \label{tab:disk-harmonics}
  \begin{ruledtabular}
  \begin{tabular}{ccrcrcr}
@@ -666,18 +715,21 @@ The final factor averages phases with radial slope $mJ'(R)/2$. It approaches uni
  $[1.24,10]$ & $1/2$ & $0.051029$ & $0.6323$ & $0.62746\pm0.00072$ & $0.2300$ & $0.22619\pm0.00118$\\
  \end{tabular}
  \end{ruledtabular}
+ \begin{ruledtabular}
+ \begin{tabular}{lccc}
+ Inner annulus & $\mathcal T=1$ & $\mathcal T=1/2$ & Half/full\\
+ \midrule
+ $A_{\rm d}/G$ & $[0.1133527,0.1133551]$ & $[0.0510422,0.0510434]$ & $[0.45028,0.45031]$\\
+ $M_1$         & $[0.537117,0.537150]$   & $[0.627842,0.627880]$   & $[1.16884,1.16898]$\\
+ $M_2$         & $[0.197344,0.197369]$   & $[0.227141,0.227169]$   & $[1.15085,1.15113]$\\
+ $|Q_1|$       & $[0.060884,0.060888]$   & $[0.032047,0.032049]$   & $[0.52633,0.52638]$\\
+ \end{tabular}
+ \end{ruledtabular}
 \end{table}
 
 \subsection{Occultation and finite-order corrections}
 
-The transparent annulus $[3,18]$ collects about 30 times the area of $[9.5,10.5]$ with less than half its modulation at $m=1$ (Table~\ref{tab:disk-harmonics}). The inner annulus has one inbound blocker and, in the limit, another on return above $R\simeq2.86139$. The second crossing suppresses radii with partially canceling phases. The finite calculation tracks the moving boundary.
-
-At the table parameters the inner-annulus bounds on $M_1$ are $[0.537117,0.537150]$ and $[0.627842,0.627880]$ for full and half transmission. Both lie within the sampling ranges. With $Q_m=(A_{\rm d}/G_{\kappa,n})c_m^{\rm d}$ and transmission as argument, interval integration gives
-\begin{equation}
- \frac{M_1(1/2)}{M_1(1)}\in[1.16884,1.16898],\qquad
- \frac{|Q_1(1/2)|}{|Q_1(1)|}\in[0.52633,0.52638].
-\end{equation}
-Thus the normalized first harmonic increases by nearly $17\%$ while its absolute amplitude $G_{\kappa,n}|Q_1|$ falls to about $53\%$ of the transparent value. Since the reference area is common to both transmissions, its exponential suppression cancels from these ratios.
+The transparent annulus $[3,18]$ collects about 30 times the area of $[9.5,10.5]$ with less than half its normalized first harmonic. In the inner annulus one inbound crossing attenuates all rays equally in the limit. A second crossing on return preferentially suppresses radii above $R\simeq2.86139$, reducing phase cancellation. The finite calculation tracks the moving boundary. At half transmission the normalized first harmonic grows by about $16.9\%$, yet the absolute harmonic retains only $52.63$--$52.64\%$ of its transparent value. The common reference area cancels in the half-to-full ratios in Table~\ref{tab:disk-harmonics}.
 
 To isolate the phase drift define $\phi_m=\arg(c_m^{\rm d}/c_{m,*}^{\rm d})$ on the branch continuous at the limit, for $c_{m,*}^{\rm d}\ne0$. Keep $s$ and $t=\tau_{\rm edge}$ fixed and positive, and put $h_e=\sqrt{x_e}\sim(st/n)^{1/3}$. The radial integral for the gap on each leg has first correction $-6h_e$. The variation of $nH_\kappa/2$ contributes $h_e z_e$. Thus the first correction to $(D-D_{\rm c})/2$ is $h_e(z_e-6)$, whose average is $-11h_e/2$. The sign and endpoint corrections multiply the leading area element by $1-h_e[\sigma T_*+2(y-\mathcal Y(R_s))]+O(h_e^2)$. Writing $\langle\cdot\rangle$ for the normalized $\mu_{\rm d}$ average and $r_m=e^{im[J(R)-J(R_s)]/2}$, we obtain for the annuli in the table
 \begin{align}
@@ -699,36 +751,60 @@ For the second harmonic of this annulus the resulting phase polynomial is
 \end{equation}
 At $s=2$, $t=0.45$, $n=2560,10240,40960$, for $m=1,2$ at both transmissions, the unrounded quadratic predictions have magnitude error below $2.158/n$ and phase error below $9.850/n$ rad. These bounds include the physical longitude window and apply only to the three stated orders. For instance, at $n=2560$ and half transmission, the quadratic contribution to $M_2$ is about $0.00455$, well above the bound $1.302/2560<0.000509$ for the remainder in that mode.
 
+\subsection{Finite-range exponents}
+
+Holding $s=2$ changes the spin with order, $\kappa=8/n^3$. Already at $n=2560$, $1-a=\kappa^2/(1+a)\simeq1.14\times10^{-19}$. These fits compare different spins and viewing angles. They do not describe successive images of one black hole at fixed spin.
+
+Let $\alpha_2$ be minus the equally weighted fitted slope of $\log|\phi_2|$ against $\log n$. The positive quadratic coefficient reduces the absolute phase most at lower orders, flattening this slope. For the three equally spaced log orders the middle point has zero slope weight,
+\begin{equation}
+ \alpha_2=\frac{\log|\phi_2(2560)/\phi_2(40960)|}{\log16}.
+ \label{eq:three-phase}
+\end{equation}
+For full transmission we obtain $\alpha_2\in[0.32808,0.32969]$. For half transmission the interval is $[0.32967,0.33104]$. The slopes for each adjacent pair, defined with denominator $\log4$, use the middle order as well. Applying the log ratio to the physical phase intervals gives
+\begin{equation}
+ \begin{array}{c|cc}
+ \mathcal T & 2560\ \text{to}\ 10240 & 10240\ \text{to}\ 40960\\ \hline
+ 1 & [0.32605,0.32978] & [0.32938,0.33033]\\
+ 1/2 & [0.32833,0.33153] & [0.33034,0.33122]
+ \end{array}
+ \label{eq:adjacent-phase}
+\end{equation}
+All four bounds lie strictly below $1/3$.
+
 \begin{figure}[tbp]
  \centering
  \includegraphics[width=\linewidth]{finite-rates.pdf}
- \caption{Convergence at $s=2$, $\tau_{\rm edge}=0.45$. (a) Late probabilities from phase-boundary integrals and the leading predictions in Eq.~\eqref{eq:late}. (b) Second-harmonic phase exponent in the inner annulus. Segments give three-order interval bounds. Circles and diamonds use five other orders before and after subtraction of the quadratic phase term. Their error bars show approximate marginal $95\%$ sampling half-widths.}
+ \caption{Convergence at $s=2$, $\tau_{\rm edge}=0.45$. (a) Late probabilities from phase-boundary integrals and the leading predictions in Eq.~\eqref{eq:late}. (b) Second-harmonic phase exponent of the inner annulus. Segments enclose the physical three-order slopes in Eq.~\eqref{eq:three-phase}. The separate five-order fits use a spherical width and extremal radial residuals. (c) The five-order fits after quadratic subtraction, compared with the slope of $h_e$ and the asymptotic exponent $1/3$. Error bars give approximate marginal $95\%$ sampling half-widths from 16 scrambles.}
  \label{fig:rates}
 \end{figure}
 
-Define $\alpha_2$ as minus the equally weighted fitted slope of $\log|\phi_2|$ against $\log n$. The positive quadratic coefficient reduces the absolute phase most at lower orders, flattening the slope. For the three equally spaced log orders above,
-\begin{equation}
- \alpha_2=\frac{\log|\phi_2(2560)/\phi_2(40960)|}{\log16}.
-\end{equation}
-For full transmission we obtain $\alpha_2\in[0.32808,0.32969]$. For half transmission the interval is $[0.32967,0.33104]$. Both lie strictly below $1/3$.
+A separate test uses $n=1280\times4^j$, $j=0,\ldots,4$. It samples the allowed longitude and winding and then inverts the radial phase. The spherical logarithmic width, extremal radial residuals and finite polar and blocking geometry define this numerical approximation (SM, Appendix I). Each of 16 independent scrambled Sobol nets spans all five orders. Deleting one net at a time in the jackknife preserves correlations between orders.
 
-We tested the direction of this shift with independent samples at $n=1280\times4^j$, $j=0,\ldots,4$. We sampled the admitted longitude and an allowed winding, then inverted the radial phase on each side of the moving boundary. Each of 16 independent scrambled Sobol nets spans all five orders. We delete one net at a time in the jackknife to retain correlations between orders. The fitted exponents are $0.329524\pm0.000105$ and $0.330838\pm0.000052$. Subtracting $h_e^2\Im K_2$ before fitting gives $0.333569\pm0.000103$ and $0.334187\pm0.000051$ [Fig.~\ref{fig:rates}(b)]. The quoted half-widths describe approximate marginal $95\%$ sampling uncertainty alone. The quadratic correction moves both estimates closer to $1/3$, leaving shifts that still exceed their sampling errors. The asymptotic exponent follows from the nonzero linear phase coefficient in Eq.~\eqref{eq:disk-corr}.
+The fitted exponents at full and half transmission are $0.329524\pm0.000105$ and $0.330838\pm0.000052$ [Fig.~\ref{fig:rates}(b)]. Subtracting $h_e^2\Im K_2$ before fitting gives $0.333569\pm0.000103$ and $0.334187\pm0.000051$ [Fig.~\ref{fig:rates}(c)]. Fitting the linear variable $h_e$ itself on these five orders gives $0.333402$ using the finite-spin visibility equation. The quadratic correction moves both estimates closer to this value. Both residuals still exceed their marginal $95\%$ sampling half-widths, which exclude systematic errors. The three-order bounds do not extend to the five sampled orders. The asymptotic exponent $1/3$ follows from the nonzero linear phase coefficient in Eq.~\eqref{eq:disk-corr}.
 
 \section{Discussion and conclusions}
 
 The cubic radial potential sets the width of a polar order. In the critical layer the distance from the critical curve is of order $\kappa^{4/3}$ and the width of one order is of order $\kappa^{5/3}$. The projection fold enhances the solid angle by a factor of order $\kappa^{-1/3}$ and shifts the peak toward the least unstable orbit as $s$ grows.
 
-The two angular scales have different physical origins. The scale $\kappa^{2/3}$ resolves the change of projection. At $i_*-i$ of order $\kappa^{2/9}$, a small error in the spherical instability accumulates over many turns and changes the area by a finite factor. On the latter paths most rays lie close to the horizontal axis. Their screen heights are asymptotically Gaussian after rescaling and their travel times decrease quadratically with height. At fixed positive $\tau_{\rm edge}$ a fraction proportional to $n^{-1/6}$ arrives later than the limiting cutoff, even if the spherical time is evaluated at the exact spin. The finite-bin distribution resolves this tail. The counterexample at $L=3/2$ shows where a radial expansion about one spherical orbit loses predictive power.
+The two angular scales have different physical origins. The scale $\kappa^{2/3}$ resolves the change of projection. At $i_*-i$ of order $\kappa^{2/9}$, truncating the inclination dependence of the instability changes the area by a finite factor after $n$ turns. The extremal exponent evaluated at the same moving inclination has a vanishing accumulated error. On the latter paths most rays lie close to the horizontal axis. Their screen heights are asymptotically Gaussian after rescaling and their travel times decrease quadratically with height. At fixed positive $\tau_{\rm edge}$ a fraction proportional to $n^{-1/6}$ arrives later than the limiting cutoff, even if the spherical time is evaluated at the exact spin. The finite-bin distribution resolves this tail. The counterexample at $L=3/2$ shows where a radial expansion about one spherical orbit loses predictive power.
 
 Source averaging depends on the time resolution. On the scale of the spread within an order, a fixed mask satisfying the conditions of Sec.~\ref{sec:source-selection} changes the total weight while preserving the leading normalized time profile. On the corotation period, a simultaneous equatorial flash can retain a longitude harmonic. The polar-turn convention sets the relative phase of the two signs. For a disk, the slope of $J(R)$ then determines how the contributions of different radii add in the Fourier coefficient. This phase cancellation occurs in a distribution of ray arrival times and requires no wave coherence. Suppressing some radii can strengthen its normalized modulation while reducing the absolute amplitude.
 
-The exponentially small area in Eq.~\eqref{eq:edge} limits the absolute response for any bounded received intensity. A flux prediction must weight the solid angle and time kernel together, accounting for the plasma velocity and emissivity, redshift, radiative transfer and flash duration \cite{LindquistTransfer,GrallaHolzWald,CardenasGammieLupsascaEchoes}.
+The exponentially small area in Eq.~\eqref{eq:edge} limits the absolute response for any bounded received intensity. A flux prediction must weight the solid angle and time kernel together, accounting for the plasma velocity and emissivity, redshift, radiative transfer, flash duration and instrumental response \cite{LindquistTransfer,GrallaHolzWald,CardenasGammieLupsascaEchoes}.
 
 \section*{Data availability}
 
-The \href{https://github.com/renqipan/kerr-photon-shell-research/archive/43fe8f87131d703baadafd29b3c942d51ed4d008.zip}{reproduction archive} \cite{PanKerrReproduction} supplies the interval records, ray integrals, sampling data and code for the article and its Supplemental Material.
+The data, code and interval records supporting the article and its Supplemental Material are openly available in the version 1.4 reproduction archive \cite{PanKerrReproduction}. It includes the input files, a checksum manifest and instructions for reproducing the figures, numerical comparisons and error bounds.
 
-\bibliographystyle{apsrev4-2}
+\section*{AI Use Disclosure}
+
+The author used OpenAI Codex for the calculations described in Sec.~\ref{sec:methods}, to assess the interpretation of the results and to draft and revise the manuscript and Supplemental Material. This revision used GPT-6 with Codex CLI 0.179.0-alpha.5.1. The author checked the main derivations, key code and numerical results and takes responsibility for the work.
+
 \newcommand{\Eprint}[2]{\hfil\penalty0\hfilneg\href{#1}{#2}}
+\bibliographystyle{apsrev4-2}
+% Pass the APS style control to BibTeX without creating a reference number.
+\makeatletter
+\if@filesw\immediate\write\@auxout{\string\citation{KerrBibliography}}\fi
+\makeatother
 \bibliography{references}
 \end{document}

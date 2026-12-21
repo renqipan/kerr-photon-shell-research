@@ -37,3 +37,16 @@ The branch and positive denominator are verified on every patch. Injectivity fol
 We interpolate this density, $\eta$ and the longitude before the final angular integral on sheared rectangles in $(Z,\log\rho)$. A complex contraction for the fold and bounds on the regularized integrals give a field bound $M_f$ on a product of Bernstein ellipses of parameter $r$. With $N$ Chebyshev nodes per axis the error is at most $16M_f r^{-N}/(1-r^{-1})^2$ by summing the omitted modes and their aliases. For $|\nu+14|\le2^{-26}$ we also bound each field on the complex disk of radius $2^{-5}$ about $-14$, adding $M_f/(2^{21}-1)$ by Cauchy's estimate.
 
 Outward angular tables bound the final longitude contribution and the allowed half-width $\arccos[\cos(0.4)/\sin\theta_s]$ wherever the cap is visible. On dyadic cells we shrink and expand this width by the errors in an affine approximation to the longitude, including interpolation, integer rounding, polynomial curvature, terminal phase and period reduction. Integrating the periodic bands of the affine function counts all longitude images. We round the occupied fraction outward in units of $2^{-24}$ and multiply by nonnegative density bounds. Only certified bin membership contributes to the lower area. We enclose the denominator separately without the cap test. Outside the direct calculation we bound omitted areas by the full geometric weights, using $\Lambda/T\ge n-1$ and the integrated fold estimate of Appendix~\ref{app:bounds} on the outer cover. Opposite endpoints in the final division give the fraction bounds. The interval calculations use Arb \cite{JohanssonArb} and directed integer operations.
+
+\emph{Absolute area and rotation of the cap.}
+For the comparison at $n=20$, write $A=G_{\rm cap}$ and $G=G_{\kappa,20}$, with subscripts $a,b$ here denoting $\nu=-14,-8$, respectively. For either area $U$ use its positive lower and upper bounds $U^\pm$. The intervals in the article follow from
+\begin{equation}
+ \frac{U_b}{U_a}\in
+ \left[\frac{U_b^-}{U_a^+},\frac{U_b^+}{U_a^-}\right],\qquad
+ f_a-f_b\in
+ \left[\frac{A_a^-}{G_a^+}-\frac{A_b^+}{G_b^-},
+       \frac{A_a^+}{G_a^-}-\frac{A_b^-}{G_b^+}\right].
+\end{equation}
+We use the archived full-area endpoints before rounding them for display \cite{PanKerrReproduction}.
+
+For the numerical longitude average, the selected integral uses the angular fraction of the cap at fixed source colatitude. On each sign of the inner sheet we locate both order boundaries and both grazing contacts by bisection in $\log w$, assuming one interval of each type. A sine substitution in $w$ removes the square-root behavior at grazing contact. At $\nu=-16,-14,-8$ we split the $Z$ integral at $0,2,5,9,14,19,24,28,32$. With Gauss orders $(12,14,64)$, $(22,26,104)$ and $(28,32,144)$ in $Z$, width and radial coordinate, the changes in the mean fraction are below $10^{-10}$. This refinement test gives no bound on the omitted sky. It integrates out the rapid longitude oscillation responsible for the sensitivity of direct fixed-center estimates to the width grid.

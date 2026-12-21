@@ -1,4 +1,4 @@
-\documentclass[aps,prd,preprint,notitlepage]{revtex4-2}
+\documentclass[aps,prd,preprint,longbibliography,notitlepage]{revtex4-2}
 
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
@@ -84,14 +84,7 @@ For regular rays, $T=\int_{\theta_-}^{\theta_+}\dif\theta/\sqrt\Theta$ is the po
 \end{equation}
 Thus $|n-\Lambda/T|<1$. At the northern visibility fold both launch phases tend to $1/2$, while $j_-=0$ and $j_+=1$ persist on the respective one-sided branches.
 
-Equator crossings interleave with turns (Fig.~\ref{fig:return}). Thus $N_{\rm eq}=\lfloor\mathcal E\rfloor-\lfloor\varphi_\sigma\rfloor$ differs from $n$ by at most one.
-
-\begin{figure}[tbp]
- \centering
- \includegraphics[width=\linewidth]{return-geometry.pdf}
- \caption{Schematic exterior return in the physical direction. The ray leaves the source sphere inward, turns at $r_t>r_+$, then reaches the observer. The polar motion on the same path illustrates four turns and three equator crossings. The dotted vertical line marks the radial turn in the polar panel.}
- \label{fig:return}
-\end{figure}
+Equator crossings interleave with turns, as illustrated in Fig.~1 of the main text. Thus $N_{\rm eq}=\lfloor\mathcal E\rfloor-\lfloor\varphi_\sigma\rfloor$ differs from $n$ by at most one.
 
 For the sky of a zero-angular-momentum observer (ZAMO) \cite{BardeenPressTeukolsky,GrenzebachPerlickLaemmerzahl}, let $\Delta_o=\Delta(R_o)$ and $\mathcal A_o=(R_o^2+a^2)^2-a^2\Delta_o\sin^2 i$. The gnomonic projection gives
 \begin{equation}
@@ -279,7 +272,7 @@ Fix $\phi_o=0$ and $b=2/n$. The finite-order bounds for $f_n(\nu)=G_{\rm cap}/G_
  \end{aligned}
  \label{eq:cap-reversal}
 \end{equation}
-The second enclosure covers $|\nu+14|\le2^{-26}$. The first three tests lie outside the range of Eq.~\eqref{eq:critical-product}. At $\nu=0$ direct quadrature with 384, 640 and 1024 width nodes gives $3.87735\%$, $3.84660\%$ and $3.85155\%$. The last two values fall outside the enclosure, illustrating the need to resolve the longitude cut even when the total area is well determined.
+The second enclosure covers $|\nu+14|\le2^{-26}$. The first three tests lie outside the range of Eq.~\eqref{eq:critical-product}. At $\nu=0$ direct quadrature with 384, 640 and 1024 width nodes gives $3.87735\%$, $3.84660\%$ and $3.85155\%$. The last two estimates miss the interval. The longitude cut changes across many periods, so convergence of the total area does not ensure convergence of the cap integral. In particular, the $3.85155\%$ estimate cannot serve as the fixed-center fraction. For the rotated control in Fig.~4 of the main text we integrate the fraction of longitude admitted at the actual terminal latitude. This integral has no periodic binary cut. It is a numerical control on the inner sheet and carries no bound on omitted sky area.
 
 \subsection{Moving-edge normalizations}
 \label{sec:subcritical-sources}
@@ -429,7 +422,7 @@ for finite $N$, with the second argument held fixed. The quartic term accounts f
 
 For the fixed-spin comparison let $x_\pm$ be the spherical visibility edges. At each $x$ and sign we use the spherical launch phase $\varphi_\sigma^c$ and $N_\sigma=n+j_\sigma-1/2-\varphi_\sigma^c$. The two model widths are $A_\kappa(x)\exp[-\gamma_\kappa(x)(N_\sigma+j)]$ for $j=0,1$, with $A_\kappa$ from Eq.~\eqref{eq:intercept}. We clip each width at $0.01$ and integrate their difference against the spherical sky density. The substitution $\log(x/x_-)=\log(x_+/x_-)\sin^2 u$, $0\le u\le\pi/2$, resolves both the folds and the shrinking region $x=O(b^2)$. We split the integral at detected clipping transitions.
 
-Increasing the Gauss--Legendre rule from 192 to 384 nodes per interval changes the fixed-spin estimates by less than $10^{-12}$ in relative terms over the 36 cases. Doubling the cubic-model rules from 220 nodes at critical inclination and 360 at ordinary inclinations also gives relative changes below $10^{-12}$. These differences are numerical diagnostics. Table~\ref{tab:areas} compares the three predictions. The shift improves the leading cubic prediction in all four rows. The fixed-spin expansion remains competitive at larger $s$. For example, at $\kappa=10^{-3}$ and $n=30$ its critical error is $+0.61\%$, compared with $-3.59\%$ for the shifted model.
+Increasing the Gauss--Legendre rule from 192 to 384 nodes per interval changes the fixed-spin estimates by less than $10^{-12}$ in relative terms over the 36 cases. Doubling the cubic-model rules from 220 nodes at critical inclination and 360 at ordinary inclinations also gives relative changes below $10^{-12}$. These differences are numerical diagnostics. Table~\ref{tab:areas} compares the three predictions. For $\kappa=10^{-7}$, $n=431$ and $i=60^\circ$, using 220 nodes in a sine-squared interpolation of $x$ gives a fixed-spin error of $+16.41\%$. It undersamples $x=O(b^2)$. Interpolation of $\log x$ gives $3.61658786\times10^{-18}\,{\rm sr}$, or $+8.88\%$ with the same ray denominator. The shift improves the leading cubic prediction in all four rows. The fixed-spin expansion remains competitive at larger $s$. For example, at $\kappa=10^{-3}$ and $n=30$ its critical error is $+0.61\%$, compared with $-3.59\%$ for the shifted model.
 
 \begin{table}[tbp]
  \caption{Solid-angle prediction errors $100(G_{\rm pred}/G_{\rm ray}-1)$ in percent. The last column gives the fractional change of the ray integral on refinement. The critical rows use $\nu=0$. The shifted prediction uses Eq.~\eqref{eq:BR}.}
@@ -502,7 +495,13 @@ At the moving edge, the full-band certificate in Table~\ref{tab:edge-certificate
 \subsection{Time-distribution errors at finite order}
 \label{sec:finite-bounds}
 
-For the sampled CDFs in Table~\ref{tab:edge-checks}, the largest discrepancies occur at the two cutoffs. We integrated the phase boundaries independently at $(s,t)=(1,0.2)$, $(1.5,0.3)$, $(2,0.45)$, $(3,0.65)$ and $(4,0.8)$. The test covers seven orders per path and $n=640$ on the reference path. The final pair $n=167\,772\,160$ and $16n=2\,684\,354\,560$ gives the effective exponent $-\log[P(16n)/P(n)]/\log16$. It lies between $0.1656$ and $0.1664$ for both $P=\Pr(D_t\le I_e)$ and $P=\Pr(D_t\le8)$. At the largest order, dividing $\Pr(D_t\le I_e)$ by its leading value, subtracting one and dividing by $A$ gives values between $-1.400$ and $-1.398$, compared with the predicted $-7/5$. These are numerical checks of the logarithmic width approximation. The separate quartic inversion uses the same angular geometry.
+For the sampled CDFs in Table~\ref{tab:edge-checks}, the largest discrepancies occur at the two cutoffs. We integrated the phase boundaries independently at $(s,t)=(1,0.2)$, $(1.5,0.3)$, $(2,0.45)$, $(3,0.65)$ and $(4,0.8)$. The test covers seven orders per path and $n=640$ on the reference path. The final pair $n=167\,772\,160$ and $16n=2\,684\,354\,560$ gives the effective exponent $-\log[P(16n)/P(n)]/\log16$. It lies between $0.1656$ and $0.1664$ for both $P=\Pr(D_t\le I_e)$ and $P=\Pr(D_t\le8)$. At the largest order, dividing $\Pr(D_t\le I_e)$ by its leading value, subtracting one and dividing by $A$ gives values between $-1.400$ and $-1.398$, compared with the predicted $-7/5$. These are numerical checks of the logarithmic width approximation.
+
+For Fig.~3(c) of the main text we integrate the allowed phase interval at each radial label. Increasing the label and radial rules from 24 and 32 nodes to 36 and 40, the derivative rule from 12 to 16, and the cutoff in $z_e$ from 64 to 81 changes the six reference values by less than $1.9\times10^{-13}$. Increasing the model phase rule from 128 to 256 nodes changes $S$ and $F_+$ by less than $1.4\times10^{-14}$. These changes measure sensitivity to refinement. The 551 sampled thresholds in Table~\ref{tab:edge-checks} compare the two simpler normalizations with the Gamma law. Neither test establishes a uniform physical error bound.
+
+We also solved for the finite-width radial turn, clock and time boundaries at seven thresholds per order for $n=640,2560,40960$, $s=2$, $t=0.45$. The largest change in either sign's contribution was below $6.4\times10^{-13}$. This comparison shares the polar functions, spherical sky factors and label panels with the logarithmic calculation. It neglects changes of order $w$ in those factors. The radial lapse retains $\log w$ even when explicit powers of $w$ underflow in binary64 arithmetic.
+
+A separate calculation retained nonzero impact offsets for twelve boundary rays at 40 and 65 decimal digits \cite{PanKerrReproduction}. With binary64 log-width inputs, the residuals in polar phase and $Z_t/A$ were below $4.90\times10^{-12}$. At $n=640$ and $\sqrt{z_e/A}=0.6$, two 105-digit integrations resolved differences $|\lambda_r\Lambda-\log(A_\kappa/w)|$ of approximately $5.49\times10^{-73}$ and $4.19\times10^{-73}$. The check concerns individual rays. Appendix~\ref{app:time-law} accounts separately for the measure of the omitted tails.
 
 Here $F$ denotes the unmasked CDF $F_t$ of the main text. For the signed approximation $S$ and positive cumulative distribution function $F_+$ of Eq.~\eqref{eq:time-models}, take all integers $1200\le n\le100000$, $1.99\le s\le2.01$ and $0.449\le t\le0.451$ independently. The uniform errors including the reduction from physical rays satisfy
 \begin{equation}
@@ -510,7 +509,7 @@ Here $F$ denotes the unmasked CDF $F_t$ of the main text. For the signed approxi
  \|F-F_+\|_\infty<0.885\,n^{-4/3}.
  \label{eq:finite-cdf-bound}
 \end{equation}
-The bounds refer to the integrals in Eq.~\eqref{eq:time-models}. For example, at $n=2560$ both errors are below $2.53\times10^{-5}$. The uncorrected Gamma discrepancy after spherical recentering still exceeds $0.0975$ throughout that parameter rectangle at this order, already at $Z_t=0$.
+The bounds refer to the integrals in Eq.~\eqref{eq:time-models}. At $n=2560$ both errors are below $2.392\times10^{-5}$ (Table~\ref{tab:budget-time}). The uncorrected Gamma discrepancy after spherical recentering still exceeds $0.0975$ throughout that parameter rectangle at this order, already at $Z_t=0$.
 Appendix~\ref{app:time-law} gives the interval estimates and the failure of uniformity at $L=3/2$.
 
 \subsection{Strip and disk sampling checks}
@@ -521,7 +520,7 @@ Terminal phase residuals are below $3\times10^{-11}$ half-period units, and doub
 
 At $n=40960$ the two-scramble means for the localized strip are approximately $0.539-0.649\mathrm{i}$ and $-0.095-0.430\mathrm{i}$ for $m=1,2$, compared with limiting values $0.646-0.544\mathrm{i}$ and $0.075-0.436\mathrm{i}$. Their magnitudes are $0.844$ and $0.440$ compared with limits $0.845$ and $0.443$, and their phase offsets from the limits are $-0.178$ and $-0.387$ rad. Part of the phase drift comes from the radial gap near the turning point. For example, evaluating the two subtracted radial legs with the extremal spherical kernel at the finite $x_e$ gives a gap smaller than $J_*$ by $0.334$ at this order. The first harmonic for uniform longitude is below $0.002$ in both scrambles.
 
-For Table~I of the main text we use the same ZAMO and longitude window with $W=1$ and $n=40960$. The outer annuli $[9.5,10.5]$ and $[3,18]$ are transparent. In the limit the inner annulus $[1.24,10]$ contains the first of the inbound crossings at $1.95164$ and $1.18884$ and adds a return blocker above $R\simeq2.86139$. The finite calculations track the moving boundary. It is tested at $\mathcal T=1$ and $1/2$.
+For Table~II of the main text we use the same ZAMO and longitude window with $W=1$ and $n=40960$. The outer annuli $[9.5,10.5]$ and $[3,18]$ are transparent. In the limit the inner annulus $[1.24,10]$ contains the first of the inbound crossings at $1.95164$ and $1.18884$ and adds a return blocker above $R\simeq2.86139$. The finite calculations track the moving boundary. It is tested at $\mathcal T=1$ and $1/2$.
 For the inner annulus we use 16 independent Sobol scrambles with $2^{20}$ central samples per sign and scramble. Each outer annulus uses eight scrambles with $2^{19}$ central samples. The three strata in $\sqrt{z_e}$ have boundaries $0,0.025,\sqrt{12},6$. The first and last strata use $1/64$ and $1/32$ of the central count. We pair signs and transmissions within each scramble and apply a delete-one-scramble jackknife with a Student multiplier. Doubling the radial rule from 20 to 40 nodes on 1,097,728 test rays changed 39 longitude decisions and no crossing counts. The largest change in a pooled complex coefficient was below $2.37\times10^{-4}$. This is a sensitivity test on a coarser sample.
 
 Appendix~\ref{app:disk-correction} derives the quadratic approximation to $M_m=|c_m^{\rm d}|$ and the phase $\phi_m$ relative to the limiting coefficient. For the inner annulus at $s=2$, $t=0.45$, $\mathcal T=1,1/2$ and $m=1,2$, the physical bounds at $n=2560,10240,40960$ are
@@ -539,9 +538,13 @@ For $m=2$ at half transmission the magnitude bound tightens to $1.302/n$. The co
 \input{time-law}
 \input{disk-correction}
 
-\bibliographystyle{apsrev4-2}
 % Allow a short line before an arXiv identifier without stretching the entry.
 \newcommand{\Eprint}[2]{\hfil\penalty0\hfilneg\href{#1}{#2}}
+\bibliographystyle{apsrev4-2}
+% Pass the APS style control to BibTeX without creating a reference number.
+\makeatletter
+\if@filesw\immediate\write\@auxout{\string\citation{KerrBibliography}}\fi
+\makeatother
 \bibliography{references}
 
 \end{document}

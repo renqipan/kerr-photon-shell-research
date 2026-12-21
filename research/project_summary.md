@@ -1,8 +1,10 @@
 # Near-extremal Kerr photon rings
 
-**Research summary through Stage 59 · 21 December 2026**
+**Research summary through Stage 60 · 21 December 2026**
 
-The [Stage 59 revision](stage59/revision.md) presents the [single-column article](../manuscript/kerr-photon-rings.pdf) and its [separate proofs and numerical checks](../manuscript/kerr-photon-rings-supplement.pdf). It uses the [version 1.3 archive](https://github.com/renqipan/kerr-photon-shell-research/archive/43fe8f87131d703baadafd29b3c942d51ed4d008.zip) with these [replay instructions](../reproducibility/README.md). The main text connects the fold in the observer's sky to the late probability within one order. It distinguishes the geometric response of an equatorial flash from its normalized harmonics. The [Stage 45 revision](stage45/revision.md) documents the earlier fixed-spin quadrature correction and the comparison at equal physical inclination.
+The [Stage 60 revision](stage60/revision.md) updates the [single-column article](../manuscript/kerr-photon-rings.pdf) and [Supplemental Material](../manuscript/kerr-photon-rings-supplement.pdf). The [version 1.4 archive](https://github.com/renqipan/kerr-photon-shell-research/archive/130b94d42f97f2318cb773bfda92bca8a5651119.zip) includes [replay instructions](../reproducibility/README.md) and four additional checks. The [two quadratures](stage60/controls.json) resolve the earlier fixed-spin comparison. The [cutoff residuals](stage60/timing.json) test the two corrected laws separately from the uniform bounds. The [cap areas](stage60/cap.json) distinguish declining occupation from growth in absolute area. The [disk calculation](stage60/disk.json) gives adjacent slopes and the finite-range reference for the linear term.
+
+The [Stage 59 revision](stage59/revision.md) and [version 1.3 archive](https://github.com/renqipan/kerr-photon-shell-research/archive/43fe8f87131d703baadafd29b3c942d51ed4d008.zip) retain the earlier numbering. The [Stage 45 revision](stage45/revision.md) documents the fixed-spin quadrature correction and the comparison at equal physical inclination.
 
 ## Fixed scaled order, continuous ranges and finite remainders
 
