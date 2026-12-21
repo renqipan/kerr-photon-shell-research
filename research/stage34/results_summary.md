@@ -1,5 +1,7 @@
 # WP5 finite-spin results
 
+> Historical run. The [Stage 45 revision](../stage45/revision.md) supersedes the fixed-spin predictions below. The updated [geometry data](results/geometry.json) give $+8.88\%$ at $60^\circ$, $\kappa=10^{-7}$ and $n=431$. Ray areas and historical timing fields are unchanged.
+
 The independent solver reproduces the principal $\kappa=10^{-3}$, $n=20$ critical area $G_n=1.60219513\times10^{-8}$ sr. The older central estimate is $1.60219512\times10^{-8}$ sr and the [Stage 28 geometry enclosure](../stage28/case_precision.md) has radius $0.4594\%$ relative to its midpoint. The ordinary $60^\circ$ counterpart gives $4.86626386\times10^{-9}$ sr, inside the prior 103-case ledger interval. The former Stage 9 main-domain estimate for that case is $4.86615245\times10^{-9}$ sr.
 
 ![Finite-spin area collapse, model residuals and subcritical rate](results/finite_spin.png)

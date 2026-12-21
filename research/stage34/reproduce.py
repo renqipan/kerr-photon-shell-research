@@ -19,14 +19,27 @@ sys.path.insert(0,str(HERE.parent/"stage31"))
 from model import T_STAR, integrate, mass, sky_factor
 
 
-def fixed_spin(screen, nodes=220):
-    """Logarithmic spherical-orbit prediction with exact finite endpoints."""
-    q, weights = rule(nodes)
-    u, weights = np.pi*(q+1)/4, np.pi*weights/4
-    x, dx = screen.label(u,0.)
-    parameters = screen.impacts(x,0.)
-    ell, carter = parameters[:2]
+FIXED_NODES = 384
+
+
+def spherical_bin(screen, edges, u):
+    """Spherical labels, visibility and log widths at both ends of each bin."""
+    # Interpolate log x to resolve the shrinking x ~ b^2 region at ordinary i.
+    lo, hi = edges
+    span = np.log(hi/lo)
+    left = u <= np.pi/4
+    e = np.where(left, lo, hi)
+    offset = e*np.expm1(span*np.where(left, np.sin(u)**2, -np.cos(u)**2))
+    x = e+offset
+    dx = x*span*np.sin(2*u)
+    ell, carter = screen.impacts(x,0.)[:2]
     a = screen.a
+    # Evaluate Theta(x) = (x-e) [Theta(x)-Theta(e)]/(x-e) without
+    # cancellation at either fold. Theta(e) vanishes by construction.
+    q_sec = (8+6*(x+e)-(x+e)*(x*x+e*e)
+             -4*screen.k**2*(1-3/(x*e)-(x+e)/(x*e)**2))/a**2
+    ell_sec = -(x+e+2*screen.k**2/(x*e))/a
+    theta = offset*(q_sec-screen.cot2*ell_sec*(ell+screen.impacts(e,0.)[0]))
     r = 1+x
     h = x+screen.k**2/x**2
     inst = 2*np.sqrt(r*h)
@@ -43,18 +56,85 @@ def fixed_spin(screen, nodes=220):
     m = -a*a*V/W
     K = ellipk(m)
     period = 2*K/np.sqrt(W)
-    theta = screen.visibility(x,0.)[0]
     cm = np.sqrt(theta)*screen.sine*np.sqrt(W)/(np.sqrt(V)*(W+a*a*screen.cosine**2))
     half_phase = ellipkinc(np.arcsin(cm),m)/(2*K)
     gamma = inst*period
-    total = 0.
-    for sign in (-1,1):
-        initial = .5+sign*half_phase
-        N = screen.n+(sign>0)-.5-initial
-        a0 = np.minimum(np.exp(intercept-gamma*N),.01)
-        a1 = np.minimum(np.exp(intercept-gamma*(N+1)),.01)
-        total += np.dot(weights,dx*screen.area_jacobian(parameters)*(a0-a1))
+    start = np.array([screen.n-1+half_phase,screen.n-half_phase])
+    upper = intercept-gamma*start
+    log_widths = np.stack([upper,upper-gamma])
+    sky = sky_factor(screen.ends[-1],screen.angle,a,ell,carter,theta)
+    return log_widths, gamma, dx*sky*8*r**1.5*h/(a*x), theta
+
+
+def fixed_spin(screen, nodes=FIXED_NODES):
+    """Logarithmic spherical-orbit prediction with exact finite endpoints."""
+    edges = np.array(screen.x_edges)
+    theta, slope = screen.visibility(edges,0.)
+    edges -= theta/slope
+    grid, weights = rule(nodes)
+    # A low-order bin may cross w=0.01. Split the Gauss rule at each
+    # detected clipping transition so the sampled integrands are smooth.
+    trial = np.r_[0., np.pi*(grid+1)/4, np.pi/2]
+    ceiling = np.log(.01)
+    widths = spherical_bin(screen,edges,trial)[0]-ceiling
+    cuts = [0.,np.pi/2]
+    for end, sign, j in np.argwhere(np.diff(widths>0,axis=-1)):
+        def residual(u):
+            return spherical_bin(screen,edges,u)[0][end,sign]-ceiling
+        cuts.append(brentq(residual,trial[j],trial[j+1]))
+    cuts = np.unique(cuts)
+    half = np.diff(cuts)[:,None]/2
+    u = (cuts[:-1,None]+half*(grid+1)).ravel()
+    logs, gamma, density, theta = spherical_bin(screen,edges,u)
+    upper, lower = np.minimum(logs,ceiling)
+    width = np.sum(np.exp(upper)*(-np.expm1(lower-upper)),axis=0)
+    total = np.dot((half*weights).ravel(),density*width/np.sqrt(theta))
     return total, float(np.min(gamma))
+
+
+def joint_predictions(screen, family, shift, refinement=1):
+    """Leading and shifted cubic models, with an independent resolution knob."""
+    angle, b = screen.angle, screen.b
+    s = screen.n*b
+    endpoint_shift = sum(np.sqrt((R+3)/(R-1))/2 for R in screen.ends)/T_STAR
+    if family in ("critical","moderate"):
+        predictor = lambda s: b**6*integrate(s,shift,nodes=220*refinement)
+    elif family=="ordinary":
+        d = 3+np.cos(angle)**2-4/np.tan(angle)**2
+        factor = b**7*2*sky_factor(30.,angle,theta=d)/np.sqrt(d)
+        predictor = lambda s: factor*mass(s,nodes=360*refinement)
+    else:
+        return None, None
+    return predictor(s), predictor(s+b*endpoint_shift)
+
+
+def predictors(screen, family, shift, exact):
+    """Evaluate models and monitor their own refinement, separately from the rays."""
+    start = perf_counter()
+    logarithmic, gamma = fixed_spin(screen)
+    fixed_seconds = perf_counter()-start
+    start = perf_counter()
+    leading, corrected = joint_predictions(screen,family,shift)
+    model_seconds = (perf_counter()-start)/2
+    coarse, _ = fixed_spin(screen,FIXED_NODES//2)
+    fine_leading, fine_corrected = joint_predictions(screen,family,shift,refinement=2)
+
+    def change(lo,hi):
+        if hi is None:
+            return None
+        relative = abs(lo-hi)/hi
+        if not (hi>0 and relative < 1e-9):
+            raise ArithmeticError(f"Unresolved predictor at {family}, kappa={screen.k}, "
+                                  f"n={screen.n}: {lo} vs {hi}")
+        return relative
+
+    return dict(leading=leading,corrected=corrected,strong_deflection=logarithmic,
+                leading_error=leading/exact-1 if leading is not None else None,
+                corrected_error=corrected/exact-1 if corrected is not None else None,
+                strong_error=logarithmic/exact-1,strong_seconds=fixed_seconds,model_seconds=model_seconds,
+                gamma_min_sampled=gamma,strong_relative_refinement=change(coarse,logarithmic),
+                leading_relative_refinement=change(leading,fine_leading),
+                corrected_relative_refinement=change(corrected,fine_corrected))
 
 
 def comparison(case):
@@ -71,31 +151,36 @@ def comparison(case):
         row = screen.integrate(label)
         row["seconds"] = perf_counter()-started
         rows.append(row)
-    start = perf_counter()
-    logarithmic, gamma = fixed_spin(screen)
-    fixed_seconds = perf_counter()-start
-    start = perf_counter()
-    s = n*b
-    endpoint_shift = sum(np.sqrt((R+3)/(R-1))/2 for R in screen.ends)/T_STAR
-    if family in ("critical","moderate"):
-        predictor = lambda s: b**6*integrate(s,shift,nodes=220)
-    elif family=="ordinary":
-        d = 3+np.cos(angle)**2-4/np.tan(angle)**2
-        factor = b**7*2*sky_factor(30.,angle,theta=d)/np.sqrt(d)
-        predictor = lambda s: factor*mass(s,nodes=360)
-    else:
-        predictor = lambda s: None
-    leading, corrected = predictor(s), predictor(s+b*endpoint_shift)
-    model_seconds = (perf_counter()-start)/2
     exact = rows[-1]["area"]
-    return dict(family=family,kappa=k,b=b,n=n,s=s,angle_degrees=np.rad2deg(angle),setting=shift,
+    return dict(family=family,kappa=k,b=b,n=n,s=n*b,angle_degrees=np.rad2deg(angle),setting=shift,
                 spin=float(screen.a) if a_input is None else a_input,replays=rows,
                 area=exact,relative_refinement=abs(rows[-2]["area"]-exact)/exact,
-                leading=leading,corrected=corrected,strong_deflection=logarithmic,
-                leading_error=leading/exact-1 if leading is not None else None,
-                corrected_error=corrected/exact-1 if corrected is not None else None,
-                strong_error=logarithmic/exact-1,strong_seconds=fixed_seconds,model_seconds=model_seconds,
-                gamma_min_sampled=gamma, log_area_per_turn=np.log(exact)/n)
+                **predictors(screen,family,shift,exact), log_area_per_turn=np.log(exact)/n)
+
+
+def replay_predictors(geometry):
+    """Recompute all predictions against the stored rays and check Table II."""
+    expected = {("critical",.001,20): "6.45", ("ordinary",.001,20): "7.02",
+                ("critical",1e-7,431): "7.37", ("ordinary",1e-7,431): "8.88"}
+    rows = []
+    for row, case in zip(geometry, selected_cases(), strict=True):
+        family, k, n, shift, _ = case
+        if (row["family"],row["kappa"],row["n"],row["setting"]) != case[:4]:
+            raise ValueError(f"Unexpected geometry row for {case}")
+        angle = I_STAR+k**(2/3)*shift if family in ("critical","moderate") else np.deg2rad(shift)
+        screen = Screen(k,angle,n)
+        result = predictors(screen,family,shift,row["area"])
+        for key in ("leading","corrected","strong_deflection"):
+            if result[key] is not None:
+                np.testing.assert_allclose(result[key],row[key],rtol=1e-9,atol=0)
+        if (family,k,n) in expected:
+            if f"{100*result['strong_error']:.2f}" != expected.pop((family,k,n)):
+                raise ArithmeticError(f"Table II fixed-spin error changed at {case}")
+        rows.append(dict(family=family,kappa=k,n=n,area=row["area"],
+                         **{key: value for key,value in result.items() if not key.endswith("_seconds")}))
+    if expected:
+        raise ValueError("Missing Table II rows")
+    return rows
 
 
 def cap_replay(case):
@@ -206,9 +291,19 @@ def historical():
 if __name__=="__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--workers",default=2,type=int)
-    p.add_argument("--only",choices=("geometry","caps","plot"))
+    p.add_argument("--only",choices=("geometry","caps","plot","predictors"))
+    p.add_argument("--output",type=Path,help="JSON file for --only predictors (default stdout)")
     args = p.parse_args()
     path = HERE/"results"
+    if args.only=="predictors":
+        rows = replay_predictors(json.loads((path/"geometry.json").read_text())["geometry"])
+        report = json.dumps(rows,indent=2,allow_nan=False)
+        if args.output:
+            args.output.write_text(report+"\n")
+        else:
+            print(report)
+    elif args.output:
+        p.error("--output applies to --only predictors")
     if args.only is None or args.only=="geometry":
         with ProcessPoolExecutor(args.workers) as pool:
             geometry = []

@@ -8,7 +8,8 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-ARCHIVE = HERE / "kerr-prd-reproduction.zip"
+VERSION = json.loads((HERE / "settings.json").read_text())["supplement_version"]
+ARCHIVE = HERE / f"kerr-prd-reproduction-v{VERSION}.zip"
 
 
 def build(output):
@@ -27,7 +28,10 @@ def build(output):
             hashes[name] = sha256(data).hexdigest()
             archive.writestr(ZipInfo(name), data, compress_type=ZIP_DEFLATED, compresslevel=9)
         archive.writestr(ZipInfo("manifest.json"), json.dumps(hashes, indent=2) + "\n")
-    print(f"{len(hashes)} files in {output}")
+    checksum = output.with_name(output.name + ".sha256")
+    digest = sha256(output.read_bytes()).hexdigest()
+    checksum.write_text(f"{digest}  {output.name}\n")
+    print(f"{len(hashes)} files in {output}\nSHA-256 {digest}  ({checksum.name})")
 
 
 if __name__ == "__main__":

@@ -3,9 +3,9 @@
 *Nonuniform Near-Extremal Limits of High-Order Kerr Photon Rings: Critical Inclination, Scaling Laws, and Source Selection*
 
 - [Compiled PDF](kerr-photon-rings.pdf) · [LaTeX source](main.tex) · [Appendices](appendices.tex) · [Bibliography](references.bib)
-- [Reproduction package and data](../reproducibility/README.md) · [Research summary](../research/project_summary.md) · [Figure index](../research/stage42/figure_index.md)
+- [Reproduction package and data](../reproducibility/README.md) · [Research summary](../research/project_summary.md) · [修订说明](../research/stage45/revision.md)
 
-Stages 43 and 44 supply the finite-spin cross-checks for the inclination crossover, moving-edge timing and complex harmonics, the full-band area enclosures, and the equatorial-disk calculations. The third-round revision credits earlier results on near-extremal spherical orbits, documents the mixed-precision critical-cap calculation, and clarifies the connection between the finite-observer geometry and astronomical measurements.
+当前修订稿以 2026 年 11 月 30 日的投稿版本为基准。表 II 的固定自旋预测已重新积分，表 V 新增采样加密差异。附录 B 至 D 分别补充径向计时修正、同一倾角下的指数比较及角向端点项。数值核对请下载[复现包 1.2](https://github.com/renqipan/kerr-photon-shell-research/archive/dd40fa81e3da2d6721462a9995e5c16a92fbae4b.zip)并阅读[使用说明](../reproducibility/README.md)。
 
 ## Build the PDF
 
@@ -16,7 +16,7 @@ cd manuscript
 latexmk -pdf -halt-on-error -outdir=../tmp/manuscript -jobname=kerr-photon-rings main.tex
 ```
 
-The output is `tmp/manuscript/kerr-photon-rings.pdf`. The source uses the REVTeX options `aps,prd,preprint` and the vector figures in Stages 42–44. See the [Stage 44 replay instructions](../research/stage44/README.md) for figure generation.
+输出为 `tmp/manuscript/kerr-photon-rings.pdf`。稿件采用 REVTeX 的 `aps,prd,preprint` 选项。图 1、4、5、6 来自第 43 阶段，图 3 来自第 44 阶段，图 2 来自[第 45 阶段](../research/stage45/figures.py)。在项目根目录运行 `python3.12 reproducibility/replay.py audit` 可重新生成六幅图。
 
 ## Results and supporting data
 
@@ -40,3 +40,4 @@ The output is `tmp/manuscript/kerr-photon-rings.pdf`. The source uses the REVTeX
 | 31–36 | [Inclination matching](../research/stage31/README.md), [travel times and winding](../research/stage32/README.md), [weak source selection for fixed masks](../research/stage33/README.md), [endpoint correction and independent rays](../research/stage34/README.md), [conditional phase space](../research/stage35/README.md), [redshift weighting](../research/stage36/README.md). |
 | 37–42 | [Moving subcritical edge](../research/stage37/README.md), [scope of proofs and replays](../research/stage38/README.md), [joint probability and finite bounds](../research/stage39/README.md), [exact spherical timing center](../research/stage40/README.md), [fixed flash and angular scales](../research/stage41/README.md), [full-shell harmonics for a thin strip](../research/stage42/README.md). |
 | 43–44 | [Referee cross-checks and manuscript revision](../research/stage43/README.md), [area enclosures and equatorial-disk extension](../research/stage44/README.md). |
+| 45 | [表 II 的数值修正、图 2 重绘与同倾角比较](../research/stage45/revision.md) · [谐波采样与指数核对](../research/stage45/diagnostics.py) |

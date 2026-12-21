@@ -43,6 +43,55 @@ def check_archive():
     print(f"Verified {len(entries)} archive members.", flush=True)
 
 
+def check_widths(output):
+    """Recompute the three Stage 21 constants used in the moving-edge bounds."""
+    folder = ROOT / "research/stage21"
+    sys.path.insert(0, str(folder))
+    import global_width
+    import growing_tail
+    from stage21_common import decode
+
+    far = global_width.calculate()
+    near = growing_tail.calculate()
+    archived_far = load(folder / "results/global_width.json")
+    archived_near = load(folder / "results/growing_tail.json")
+    assert far["all_passed"] and near["all_passed"]
+    assert far["integer_D_upper"] == archived_far["integer_D_upper"] == 989157765
+    assert far["inherited_source_sha256"] == archived_far["inherited_source_sha256"]
+    assert near["R_min"] == archived_near["R_min"] == 64
+    amp = "necessary_relative_width_amplitude_upper_exact"
+    rate = "exponential_rate_lower_exact"
+    # The edge enclosure uses the archived directed endpoints. A fresh
+    # enclosure must support the same or a stronger inequality.
+    assert decode(near[amp]) <= decode(archived_near[amp])
+    assert decode(near[rate]) >= decode(archived_near[rate])
+    report = {"integer_D_upper": far["integer_D_upper"], amp: near[amp], rate: near[rate]}
+    (output / "width-bounds.json").write_text(json.dumps(report, indent=2) + "\n")
+    print("Recomputed the global width cap and near-edge amplitude and rate.", flush=True)
+
+
+def table_ii(output):
+    path = output / "table-ii-predictions.json"
+    run("research/stage34/reproduce.py", "--only", "predictors", "--output", path)
+    archived = load(ROOT / "research/stage34/results/geometry.json")["geometry"]
+    with (output / "table-ii.csv").open("w", newline="") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(("family", "kappa", "n", "leading_percent", "shifted_percent",
+                         "fixed_spin_percent", "ray_refinement", "max_predictor_refinement"))
+        for row, saved in zip(load(path), archived, strict=True):
+            if (row["kappa"], row["n"]) not in ((1e-3, 20), (1e-7, 431)):
+                continue
+            if row["family"] not in ("critical", "ordinary"):
+                continue
+            coarse, fine = (r["area"] for r in saved["replays"][-2:])
+            assert fine == row["area"]
+            names = ("leading", "corrected", "strong")
+            errors = [100*row[name+"_error"] for name in names]
+            change = max(row[name+"_relative_refinement"] for name in names)
+            writer.writerow((row["family"], row["kappa"], row["n"], *errors,
+                             abs(fine-coarse)/fine, change))
+
+
 def check_cap(path):
     from flint import arb
 
@@ -122,12 +171,15 @@ def export_harmonics(output, strip_path, disk_path):
 
 
 def audit(output):
+    table_ii(output)
     run("research/stage43/audit.py", "--raw", "--output", output / "archived-geometry.json")
     run("reproducibility/check_coverage.py", "--output", output / "coverage.json")
     run("research/stage44/validate.py", "--output", output / "archived-checks.json")
     run("research/stage43/strip_tail.py", "--output", output / "strip-tail.json")
     run("research/stage43/figures.py", "--output", output / "figures")
     run("research/stage44/figures.py", "--output", output / "figures")
+    run("research/stage45/figures.py", "--output", output / "figures")
+    run("research/stage45/diagnostics.py", "--output", output / "diagnostics.json")
     run("reproducibility/phase_drift.py", "--output", output / "phase-drift.json")
     export_harmonics(output / "complex-harmonics.csv", ROOT / "research/stage43/results/strip.json",
                      ROOT / "research/stage44/results/disk_refinement.json")
@@ -179,10 +231,10 @@ def harmonics(output, workers):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="task", required=True)
-    for name in ("audit", "cap", "edge", "harmonics"):
+    for name in ("audit", "table-ii", "cap", "edge", "harmonics"):
         command = commands.add_parser(name)
         command.add_argument("--output", type=Path, default=Path("replay-output"))
-        if name != "audit":
+        if name not in ("audit", "table-ii"):
             command.add_argument("--workers", type=int, default=2)
         if name == "edge":
             command.add_argument("--all-spins", action="store_true")
@@ -193,8 +245,12 @@ def main():
     check_archive()
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
+    if args.task in ("audit", "edge"):
+        check_widths(output)
     if args.task == "audit":
         audit(output)
+    elif args.task == "table-ii":
+        table_ii(output)
     elif args.task == "cap":
         cap(output, args.workers)
     elif args.task == "edge":
