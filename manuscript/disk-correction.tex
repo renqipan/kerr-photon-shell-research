@@ -1,0 +1,79 @@
+\section{Finite-order corrections for an equatorial annulus}
+\label{app:disk-correction}
+
+Consider the annuli and transmissions of Table~I of the main text with positive limiting area ratio. Keep $s$ and $\tau_{\rm edge}$ in compact subsets of $(0,\infty)$. Set $h_e=\sqrt{x_e}\sim(s\tau_{\rm edge}/n)^{1/3}$ and $Q_m=(A_{\rm d}/G_{\kappa,n})c_m^{\rm d}$, so $Q_0$ is the disk area in units of the unmasked reference area. Write $y=\mathcal Y(R)$, $y_s=\mathcal Y(10)$, $y_o=\mathcal Y(30)$, and $[y_0,y_1]=[\mathcal Y(R_+),\mathcal Y(R_-)]$. The coordinate increases inward. Define
+\[
+ b_y=y-y_s,\qquad B(y)=\frac{(y^2-1/4)^2}{y^2},\qquad
+ r_m(y)=e^{im[J(R)-J(10)]/2},\qquad
+ p(y)=\mathcal T^{N_{\rm pre}^*(R)} .
+\]
+
+\emph{Area and blocking.}
+Use $x=x_0=x_e+\ell_e z_e$ in spherical quantities. On $z_e\le C\log(1/h_e)$, $\ell_e=O(h_e^4)$ and $\kappa^2=O(h_e^{18})$. The width errors in Appendix~\ref{app:edge} are exponentially small here. Taking $C$ large in the tail bound of Appendix~\ref{app:disk} makes the omitted relative area smaller than any prescribed power. Below, remainders on this interval may carry polynomial factors in $z_e$ integrable against the limiting Gamma density.
+
+Before transmission, divide the disk density for sign $\sigma$ by the sphere density summed over signs at the same label. Per unit $y$ the ratio is
+\begin{equation}
+ \frac{F_c(R-r_c)}{F_c(10-r_c)}\,
+ \frac{\rho}{T_c}\,
+ \frac{\gamma e^{-\sigma\gamma(1/2-d_o)}}
+ {4\sinh(\gamma/2)\cosh[\gamma(1/2-d_o)]},
+ \qquad \rho=\sqrt{\frac{\RR_*(R)}{\RR_c(R)}} ,
+\end{equation}
+up to the width error. Here $\RR_c$ uses the spherical impacts and $\gamma=\gamma_\kappa(x)$. The last denominator integrates both full bins in Eq.~\eqref{eq:event}. Equation~\eqref{eq:intercept} gives $\partial_y\log F_c(R-r_c)=-\lambda_r\rho$. Also $\rho=1+xB+O(x^2)$ and $T_c/T_*=1-2x/3+O(x^2)$ by Eq.~\eqref{eq:spherical}. Using $d_o=O(h_e^2\sqrt{z_e})$ and $\gamma=2T_*h_e+O(h_e^3)$ gives the ratio $(1+h_e a_\sigma+h_e^2 b_\sigma)/(2T_*)+O(h_e^3)$, where
+\[
+ a_\sigma=-2b_y-\sigma T_* ,\qquad
+ b_\sigma=2b_y^2+2\sigma T_*b_y+B+2/3-T_*^2/6 .
+\]
+The incoming count is stable because the limiting rim phases avoid integers. An interior return transition solves $\int_y^{y_1}\rho(v)\,\dif v=jT_c$. Thus the limiting transition $Y_j=y_1-jT_*$ moves to $Y_j+h_e^2 D_j^{\rm b}+O(h_e^4)$, where $D_j^{\rm b}=\int_{Y_j}^{y_1}[B(v)+2/3]\,\dif v$. The added interval carries the difference $\Delta_j=p(Y_j^-)-p(Y_j^+)$. For the inner annulus $D_1^{\rm b}\simeq3.10427$ and $\Delta_1=\mathcal T^2-\mathcal T$.
+
+\emph{Gap and coefficients.}
+With $t=r-1$, the subtracted radial gap on one leg at extremality is
+\[
+ \int_x^{R-1}\frac{4+t+x-2x/t}{\sqrt{4t+(t+x)^2}}\,\dif t
+ = J(R)-6h_e+2yh_e^2+O(h_e^3).
+\]
+Indeed the integrand is $J'(1+t)-2x/[t\sqrt{4t+t^2}]$ up to an error bounded by a constant times $x^2 t^{-3/2}$. The lower limit removes $4\sqrt x+O(x^{3/2})$ and the second term integrates to $2x[y-\mathcal Y(1+x)]$. Restoring the spin costs $O(\kappa^2/x^3)$ after subtraction of the spherical kernel.
+
+In the spherical identity $\tau_\kappa=\ell_c\varphi_\kappa+\int_{\theta_-}^{\theta_+}\sqrt{\Theta^c}\,\dif\theta$, the integral has derivative $-\ell_c'\varphi_\kappa$ by the double-root conditions. Thus $H_\kappa'=(\ell_c-2)\varphi_\kappa'=2T_*+O(x)$ and $n[H_\kappa(x)-H_\kappa(x_e)]/2=h_e z_e+O(h_e^3)$ by Eq.~\eqref{eq:edge-width}. The launch correction is $O[d_o(x+d_o^2)]$ because $K_t+A_t-2(K_\phi+A_\phi)$ vanishes at the limiting northern turn. Hence
+\begin{equation}
+ \frac{D-D_{\rm c}}2=\frac{J(R)-J(10)}2+\frac{\sigma H_*}4
+ +h_e(z_e-6)+h_e^2(y+y_o+\sigma T_*/2)+O(h_e^3).
+\end{equation}
+The Gamma averages of $z_e-6$ and $(z_e-6)^2$ are $-11/2$ and $123/4$. The $O(h_e^2)$ correction to the normalized sphere density integrates to zero against the leading, label-independent factor. For fixed $m$ write $Q_m=\sum_{l=0}^2 h_e^l q_{lm}+O(h_e^3)$. With $\beta_m=mH_*/4$, the resulting coefficients are
+\begin{equation}
+\begin{aligned}
+ k_{0\sigma}&=1,\qquad k_{1\sigma}=a_\sigma-11im/2,\\
+ k_{2\sigma}&=b_\sigma-11im a_\sigma/2+im(y+y_o+\sigma T_*/2)-123m^2/8,\\
+ q_{lm}&=\frac{\widehat f_m}{2T_*}\sum_{\sigma=\pm1}e^{i\sigma\beta_m}
+       \int_{y_0}^{y_1}p(y)r_m(y)k_{l\sigma}(y)\,\dif y\\
+ &\quad+\delta_{l2}\frac{\widehat f_m}{T_*}\cos\beta_m
+       \sum_{j}\Delta_j D_j^{\rm b} r_m(Y_j) .
+\end{aligned}
+\label{eq:disk-coefficients}
+\end{equation}
+For $q_{0m}\ne0$ let $U_m=q_{1m}/q_{0m}$, $V_m=q_{2m}/q_{0m}-U_m^2/2$, $L_m=U_m-U_0$ and $K_m=V_m-V_0$. Expanding about $c_{m,*}^{\rm d}=q_{0m}/q_{00}$ gives
+\begin{equation}
+ \log(c_m^{\rm d}/c_{m,*}^{\rm d})=h_e L_m+h_e^2 K_m+O(h_e^3).
+ \label{eq:disk-log}
+\end{equation}
+The quadratic approximations to $M_m=|c_m^{\rm d}|$ and $\phi_m=\arg(c_m^{\rm d}/c_{m,*}^{\rm d})$ are
+\begin{align*}
+ M_m^{[2]}&=|c_{m,*}^{\rm d}|\left[1+h_e\Re L_m+h_e^2
+ \left(\Re K_m+\tfrac12(\Re L_m)^2\right)\right],\\
+ \phi_m^{[2]}&=h_e\Im L_m+h_e^2\Im K_m .
+\end{align*}
+
+\emph{Longitude average.}
+Replacing $f(-\Psi)e^{im\Psi}$ by $\widehat f_m$ costs $O(h_e^{7/2})$. In the spherical approximation, $\Psi_y=2(1-2\Omega_o)/x+O(1)$ by the subtracted kernels. This slope also controls the preimages of window edges under the exponentially small physical phase perturbation. Integrating twice in $y$ on each constant-transmission interval with bounded periodic primitives leaves $O(h_e^4)$ and first boundary terms of amplitude $O(h_e^2)$. Along each rim or moving jump, put $u=\sqrt{z_e}$. The leading phase $(1-2\Omega_o)n\varphi_\kappa(x)$ gives $\Psi_{uu}\sim-4(1-2\Omega_*)h_e^{-3}$. The subtracted azimuth and its first two logarithmic $x$ derivatives are $O(x^{-3/2})$, hence contribute only $O(h_e^{-1})$ to this curvature. The fold Jacobian cancels in $u$, so the boundary amplitudes also have total variation $O(h_e^2)$. The portion $|\Psi_u|\le h_e^{-3/2}$ has length $O(h_e^{3/2})$. Integrating by parts on its complement gives the same gain.
+
+\emph{Finite bounds and sampling.}
+For the three inner-annulus tests, continuing the ray from either emission leg to the returning sphere gives the necessary inequality $\Lambda_{10}/T\ge n-1$. The corresponding width bound limits all contributions outside $0\le z_e\le32$ to $3.6\times10^{-13}G_{\rm fe}$. On the core use $U=\log[A_\kappa(x)/w]/\gamma-n+\sigma d_o$, with $|\dif w|=\gamma w|\dif U|$. The nominal emission coordinate is $U=\sigma/2+T_c^{-1}\int_{y_s}^y\rho(v)\,\dif v$. The physical rim and blocking decisions can change only within $10^{-40}$ of their nominal thresholds in $U$. Including the longitude-edge preimages gives a conservative physical reduction error below $10^{-11}G_{\rm fe}$ per integral~\cite{PanKerrReproduction}.
+
+Interval Gauss integration split at the finite blocking transition encloses the cycle means $\bar N_m$ of the disk numerators. For each nonzero Fourier index $k$ integrate in $y$ with phase $k\Psi+m(D-D_{\rm c})/2$, then bound the fold integral by a short Fresnel integral and a monotone phase estimate. Summing with weights $|\widehat f_{m-k}|/|k|$ gives the window error. With this error and the physical allowance combined in $e_m$, the bounds on $M_m$ and $\phi_m$ about their cycle means are respectively
+\[
+ \frac{e_m+|\bar N_m/\bar N_0|e_0}{\bar N_0-e_0},\qquad
+ \arcsin(e_m/|\bar N_m|).
+\]
+Adding the corresponding absolute discrepancies from the quadratic predictions gives the finite remainders.
+
+The separate five-order test uses 16 independent scrambled Sobol nets of $2^{16}$ points. At uniform $u\in[0,6]$ on each sign and transmission interval we invert $\Psi=2\pi k-0.70+\delta$ for uniform $\delta\in[-0.30,0.30]$ and a uniform choice among the $N$ admissible windings. The radial weight acquires $0.60N/\Psi_y$. We average opposite offsets and delete one whole net across all five orders per jackknife replicate. The approximate marginal $95\%$ half-widths use $t_{15,0.975}$ and exclude systematic errors from the spherical width model and extremal radial residuals.

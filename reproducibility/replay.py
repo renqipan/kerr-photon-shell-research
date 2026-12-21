@@ -170,14 +170,30 @@ def export_harmonics(output, strip_path, disk_path):
         writer.writerows(rows)
 
 
+def finite(output):
+    """Replay certified comparisons and sampling estimates from the ledgers."""
+    for script in ("stage46/check.py", "stage49/check.py", "stage52/check.py",
+                   "stage53/check.py", "stage57/check_range.py", "stage57/check_decay.py",
+                   "stage58/check.py"):
+        run("research/" + script)
+    for script in ("stage54/report.py", "stage55/verify55.py", "stage56/verify.py",
+                   "stage56/check_flow.py", "stage57/critical_path.py"):
+        run("research/" + script, "--check")
+    run("research/stage56/band.py", "check")
+    estimates = output / "estimates.json"
+    run("research/stage47/analyze.py", "--output", estimates)
+    run("research/stage59/table_disk.py", "--estimates", estimates, "--output", output / "table-disk.csv")
+    run("research/stage59/figures.py", "--output", output / "figures")
+
+
 def audit(output):
+    finite(output)
     table_ii(output)
     run("research/stage43/audit.py", "--raw", "--output", output / "archived-geometry.json")
     run("reproducibility/check_coverage.py", "--output", output / "coverage.json")
     run("research/stage44/validate.py", "--output", output / "archived-checks.json")
     run("research/stage43/strip_tail.py", "--output", output / "strip-tail.json")
     run("research/stage43/figures.py", "--output", output / "figures")
-    run("research/stage44/figures.py", "--output", output / "figures")
     run("research/stage45/figures.py", "--output", output / "figures")
     run("research/stage45/diagnostics.py", "--output", output / "diagnostics.json")
     run("reproducibility/phase_drift.py", "--output", output / "phase-drift.json")
@@ -231,10 +247,10 @@ def harmonics(output, workers):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="task", required=True)
-    for name in ("audit", "table-ii", "cap", "edge", "harmonics"):
+    for name in ("audit", "finite", "table-ii", "cap", "edge", "harmonics"):
         command = commands.add_parser(name)
         command.add_argument("--output", type=Path, default=Path("replay-output"))
-        if name not in ("audit", "table-ii"):
+        if name not in ("audit", "finite", "table-ii"):
             command.add_argument("--workers", type=int, default=2)
         if name == "edge":
             command.add_argument("--all-spins", action="store_true")
@@ -249,6 +265,8 @@ def main():
         check_widths(output)
     if args.task == "audit":
         audit(output)
+    elif args.task == "finite":
+        finite(output)
     elif args.task == "table-ii":
         table_ii(output)
     elif args.task == "cap":
