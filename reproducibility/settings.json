@@ -1,5 +1,6 @@
 {
   "format_version": "1.0",
+  "supplement_version": "1.2",
   "reference_environment": {
     "python": "3.12.14",
     "platform": "Linux x86_64",
