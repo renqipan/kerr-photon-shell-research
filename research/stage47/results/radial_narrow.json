@@ -1,0 +1,37 @@
+{
+  "annulus": "narrow",
+  "power": 14,
+  "rays": 274432,
+  "mask_flips": 6,
+  "flips_by_seed": [
+    0,
+    0,
+    2,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "max_phase_change": 0.00010880827903747559,
+  "max_relative_weight_change": 2.955868882992263e-11,
+  "maximum_moment_difference_from_archived": 3.4370277092894465e-12,
+  "coefficient_changes": [
+    {
+      "transmission": 1.0,
+      "area_change": 2.848716571684541e-08,
+      "fixed_mask": [
+        8.780204954583146e-05,
+        8.709832129167824e-05
+      ],
+      "changed_mask": [
+        1.4890899015065601e-05,
+        3.281190554982505e-05
+      ],
+      "combined": [
+        0.00010202760163664371,
+        0.0001183675995940211
+      ]
+    }
+  ]
+}
