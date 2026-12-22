@@ -1,7 +1,7 @@
 \section{Finite-order distribution of the time deficit}
 \label{app:time-law}
 
-Condition on the complete unmasked order in Eq.~\eqref{eq:event}. Write $Z_t=(D_t-I_e)/B_t$, $F(y)=\Pr(Z_t\le y)$ and $t=\tau_{\rm edge}$. Positive $B_t$ makes $F$ a late-arrival probability. In this appendix $\tau=\tau_\kappa$, $\gamma=\gamma_\kappa$, and
+Condition on the complete unmasked order in equation~(8). Write $Z_t=(D_t-I_e)/B_t$, $F(y)=\Pr(Z_t\le y)$ and $t=\tau_{\rm edge}$. Positive $B_t$ makes $F$ a late-arrival probability. In this appendix $\tau=\tau_\kappa$, $\gamma=\gamma_\kappa$, and
 \begin{equation}
  h_e=\sqrt{x_e},\qquad c=\frac{h_e^3}{B_t},\qquad
  A=c\tau_e,\qquad \delta_e=\frac{\ell_e}{x_e},\qquad
@@ -9,25 +9,14 @@ Condition on the complete unmasked order in Eq.~\eqref{eq:event}. Write $Z_t=(D_
 \end{equation}
 The bin has half-width $A$ in $Z_t$ at the fold to leading order. Its phase $u=j_\sigma-1+\eta$ runs from $-1$ to $1$, with $\sigma=\operatorname{sgn}u$. Here $\tau_e=\tau_\kappa(x_e)$. Let $a_t(u)$ be the spherical $A_t^c$ at phase $1/2+u$. The period-one primitive $P_x$ satisfies $P_x(0)=0$ and $P_x'(u)=T_c[a_t(u)-\int_0^1 a_t(v)\,\dif v]$. Write $P_*$ for its limit at $(a,\ell,q)=(1,2,3)$.
 
-\emph{Two approximations.}
-The observer phase near the turn varies as $2\sqrt{\Theta_i}/(T_*c_i)$, with $\Theta_x\to8$. Put $d_0=2\sqrt8/(T_*c_i)$ and $\varepsilon=A d_0\sqrt{\ell_e}$. On $\xi>0$, $|u|<1$ introduce the product probability measure
-\begin{equation}
- \dif\mu=g_0(\xi)p_e(u)\,\dif\xi\,\dif u,\qquad
- g_0(\xi)=\frac{e^{-\xi}}{\sqrt{\pi\xi}},\quad
- p_e(u)=\frac{\gamma_e e^{-\gamma_e u}}{2\sinh\gamma_e}.
-\end{equation}
-Define $a_1(\xi)=1/16+\xi-3\xi^2/4$. The primitives from zero of $g_0$ and $g_0a_1$ are $G_0(r)=\operatorname{erf}\sqrt r$ and $C_1(r)=e^{-r}\sqrt{r/\pi}(1/8+3r/4)$ for $r>0$, zero otherwise. With $r=y+Au+cP_*(u)$ and $\omega=\delta_e(a_1(\xi)-Au/2)+2\sigma\varepsilon\sqrt\xi$, the signed approximation and the normalized positive law are
-\begin{equation}
-\begin{aligned}
- S(y)&=\int_{r>0}p_e(u)\left[(1-A\delta_e u/2)G_0(r)+\delta_e C_1(r)\right.\\
- &\hspace{37mm}\left.{}+\frac{\sigma\varepsilon}{\sqrt\pi}(2-3e^{-r})\right]\dif u,\\
- F_+(y)&=\frac{\displaystyle\int_{\xi+\sigma\varepsilon\sqrt\xi\le r}
-              (1+\omega/2)^2\,\dif\mu}
-             {\displaystyle\int(1+\omega/2)^2\,\dif\mu}.
-\end{aligned}
-\label{eq:time-models}
-\end{equation}
-The phase integral in $S$ is restricted to $-1<u<1$. Only $F_+$ is constructed to be a probability distribution.
+We compare the positive law (48) and signed expansion (49) with $F$. Put $d_0=2\sqrt8/(T_*c_i)$, $\varepsilon=A d_0\sqrt{\ell_e}$ and $r=y+Au+cP_*(u)$. The reference measure and relative correction on $\xi>0$, $|u|<1$ are
+\begin{align}
+ \dif\mu&=\frac{e^{-\xi}}{\sqrt{\pi\xi}}\frac{\gamma_e e^{-\gamma_e u}}{2\sinh\gamma_e}\,\dif\xi\,\dif u
+   =g_0(\xi)p_e(u)\,\dif\xi\,\dif u,\\
+ \omega&=\delta_e[a_1(\xi)-Au/2]+2\sigma\varepsilon\sqrt\xi,\qquad
+ a_1(\xi)=1/16+\xi-3\xi^2/4 .
+\end{align}
+The primitives $G_0$ and $C_1$ of $g_0$ and $g_0a_1$ vanish for nonpositive arguments.
 
 \emph{Radial change of variable.}
 Take $t=c_0 n^{-p}$ with $s,c_0$ in compact positive intervals. We consider $p=0$ and $p$ in compact subsets of $(0,2)$. The edge expansion gives
@@ -37,7 +26,7 @@ Take $t=c_0 n^{-p}$ with $s,c_0$ in compact positive intervals. We consider $p=0
 \end{equation}
 Set $e=h_e^2+\zeta=O(\delta_e)$, with $e=o(\delta_e)$ for $p>0$. In Appendix~\ref{app:edge} retain $z=z_e\le K_0\log n$ and denote the spherical label by $x=x_e+\ell_e z$. The relative tail is below any prescribed inverse power for sufficiently large $K_0$. Here $w/x^2$ is exponentially small in $nh_e$, which grows as a positive power of $n$. The split at $\sqrt{p_t}$ in the scaled radial displacement gives errors $O(\sqrt{p_t}(1+|\log p_t|))$ in the normalized clock and its log-width derivative. For the derivative, truncate the rescaled weight $(1+v^2)^{-3/2}$ at $p_t^{-1/4}$, where the higher powers in the quotient are still relatively $O(\sqrt{p_t})$. Thus the spherical replacement, including the subtracted lapse of Appendix~\ref{app:timing}, costs less than any power of $1/n$.
 
-Write $\mathcal J(x)=I(x)/x^{3/2}$ using Eq.~\eqref{eq:finite-timing} at $x$. Absorb both radial legs into the increasing coordinate
+Write $\mathcal J(x)=I(x)/x^{3/2}$ using equation~(39) at $x$. Absorb both radial legs into the increasing coordinate
 \begin{align}
  \xi &=c\{(n+u)[\tau_e-\tau(x)]+\mathcal J(x)-\mathcal J(x_e)\},\label{eq:time-transport}\\
  Z_t &\simeq \xi-Au-cP_x(u)+\sigma c[\tau(x)d+P_x(d)] ,
@@ -53,20 +42,20 @@ For $\zeta_x=\kappa^2/x^3$, the two endpoint expansions are
  A_\kappa(x)/(64x^2)&=1-2T_*B_R\sqrt x+O(x+\zeta_x),\\
  I(x)&=8-4T_*B_R\sqrt x-\tfrac43\zeta_x+O(x+\zeta_x^2).
 \end{align}
-The first follows from Eq.~\eqref{eq:intercept}. In the second, $v=(r_{\rm ray}-1)/x$ gives the integrand $4/[v\sqrt{v(4+xv)+4\zeta_x}]$ up to relative $O(x)$. At $\zeta_x=0$ its integral to $(R-1)/x$ from 1 is $2\sqrt{4+x}-2\sqrt{x}\sqrt{1+4/(R-1)}$. The spin term per leg is $-\zeta_x\int_1^\infty v^{-5/2}\dif v$ to the stated accuracy. The estimates persist under $x\partial_x$ at fixed spin by the same integrable bounds.
+The first follows from equation~\eqref{eq:intercept}. In the second, $v=(r_{\rm ray}-1)/x$ gives the integrand $4/[v\sqrt{v(4+xv)+4\zeta_x}]$ up to relative $O(x)$. At $\zeta_x=0$ its integral to $(R-1)/x$ from 1 is $2\sqrt{4+x}-2\sqrt{x}\sqrt{1+4/(R-1)}$. The spin term per leg is $-\zeta_x\int_1^\infty v^{-5/2}\dif v$ to the stated accuracy. The estimates persist under $x\partial_x$ at fixed spin by the same integrable bounds.
 
 For clarity, expand first at $p>0$. Below, errors $o(\delta_e^2)$ in local expansions may carry polynomial factors in $1+z$. Expanding the launch integral at its simple turning point gives $d=d_0\sqrt{\ell_e z}[1+O(e(1+z))]$. Using $\gamma(x)=2T_*\sqrt{x}[1+O(x+\zeta_x)]$ and $\tau(x)=(4T_*/x)[1+O(x+\zeta_x)]$, also under logarithmic differentiation, gives
 \begin{equation}
  \xi=z-\delta_e(z^2+3z)+A\delta_e(B_R+u)z
        +\delta_e^2(z^3+15z^2/4)+o(\delta_e^2)z .
 \end{equation}
-Relative to $g_0(z)p_e(u)$ and a constant, Eq.~\eqref{eq:time-density} becomes
+Relative to $g_0(z)p_e(u)$ and a constant, equation~\eqref{eq:time-density} becomes
 \begin{align}
  1&+\delta_e(5z/2+z^2/4)
  +\delta_e^2(15z^2/8+z^3/2+z^4/32)\nonumber\\
  &-A\delta_e(B_R+u)z+2\sigma\varepsilon\sqrt z+o(\delta_e^2).
 \end{align}
-Indeed the radial prefactor gives $(1+\delta_e z)^{5/2}$ before the endpoint correction, and $n(\gamma-\gamma_e)=z-\delta_e z^2/4+\delta_e^2 z^3/8+o(\delta_e^2)$. Divide by the integral and multiply by $e^{\xi-z}\sqrt{\xi/z}/\partial_z\xi$. The linear dilation cancels $B_R$. The density relative to $\mu$ is $1+\omega+\delta_e^2(g_0 R)'/g_0+o(\delta_e^2)$. The normalized square in Eq.~\eqref{eq:time-models} gives the same expression with $R_+$ in place of $R$, since $\int a_1^2g_0\,\dif\xi=13/8$. Explicitly,
+Indeed the radial prefactor gives $(1+\delta_e z)^{5/2}$ before the endpoint correction, and $n(\gamma-\gamma_e)=z-\delta_e z^2/4+\delta_e^2 z^3/8+o(\delta_e^2)$. Divide by the integral and multiply by $e^{\xi-z}\sqrt{\xi/z}/\partial_z\xi$. The linear dilation cancels $B_R$. The density relative to $\mu$ is $1+\omega+\delta_e^2(g_0 R)'/g_0+o(\delta_e^2)$. The normalized square in (48) gives the same expression with $R_+$ in place of $R$, since $\int a_1^2g_0\,\dif\xi=13/8$. Explicitly,
 \begin{align}
  256 R(y)&=377y+582y^2+100y^3-72y^4,\\
  512 R_+(y)&=-415y-266y^2-60y^3-72y^4 .
@@ -81,7 +70,7 @@ Replacing the polar terms in $Z_t$ costs $O(h_e^3 e)+O(\varepsilon(\delta_e+e)\s
 with the products zero for $y\le0$. Both coefficients are nonzero at $y=1$. At $p=0$ the discarded $O(e\delta_e)$ terms also enter at second order, giving the uniform $O(\delta_e^2)=O(n^{-4/3})$ bound for either error.
 
 \emph{Onset and approach to the critical layer.}
-Putting $z=A\rho$ in Eq.~\eqref{eq:time-density} gives $Z_t/A\to\rho-u$ for bounded $\rho$. The inverse square root is integrable and only bounded $\rho$ contribute at bounded $v$. Hence
+Putting $z=A\rho$ in equation~\eqref{eq:time-density} gives $Z_t/A\to\rho-u$ for bounded $\rho$. The inverse square root is integrable and only bounded $\rho$ contribute at bounded $v$. Hence
 \begin{equation}
  F(Av)\sim\sqrt A\,\Phi(v),\qquad
  \Phi(v)=\frac{2}{3\sqrt\pi}[(v+1)_+^{3/2}-(v-1)_+^{3/2}]
@@ -93,17 +82,21 @@ For fixed $s,t$ the factor $\sqrt A\sim\sqrt{T_*}(st/n)^{1/6}$ gives the late fr
 The largest discrepancy from $G_0$ changes origin earlier. For $Z_t$ its leading value is $\max\{\sqrt A\,\Phi(0),\delta_e\max C_1\}$. For the leading uniform bin average, the positive and negative shifts separately contribute at most $\tfrac12\int_0^1G_0(Au)\,\dif u\sim\sqrt A\,\Phi(0)$ by the decreasing Gamma density. At zero only the positive shift contributes. Replacing $p_e$ by $1/2$ here costs $O(h_e)$ in total variation. Outside any fixed neighborhood of zero that shift costs $O(A)$, while $C_1$ vanishes at zero and peaks at $(4+\sqrt{19})/6$. Taking the neighborhood to zero separates the two contributions. Their ratio changes scale at $p=1$ since $\delta_e/\sqrt A\sim(T_*^3snt)^{-1/2}$.
 
 \emph{Uniform finite bounds.}
-We apply the integer-period identity for $P_x$ first, then enclose the remaining functions over 302 adjacent closed order intervals covering $1200\le n\le100000$. Each interval $[n_0,n_1]$ includes the full independent parameter rectangle of Sec.~\ref{sec:finite-bounds}. The resulting estimates apply at every integer order in the interval.
+We apply the integer-period identity for $P_x$ first, then enclose the remaining functions over 302 adjacent closed order intervals covering $1200\le n\le100000$. Each interval $[n_0,n_1]$ includes the full independent parameter rectangle of section~\ref{sec:finite-bounds}. The resulting estimates apply at every integer order in the interval.
 
-On the core $0\le z\le32$ let $\alpha$ bound the unnormalized physical-to-spherical discrepancy at any cut, relative to the spherical core mass. The radial comparison controls the two bin boundaries and the time threshold in phase units. With $\Delta_u$ the phase error and $\Delta_t$ the unscaled time error, the nominal time slope exceeds one, so the affected length on either sign is at most $4\Delta_u+2\Delta_t$. The nominal density varies as $e^{-\gamma u}$. Since $\gamma<1$ and $\Delta_u<10^{-28}$, both densities on the enlarged bin are below three times the nominal unit-bin mean. Including the relative sky density error on the common part gives $\alpha=3(4\Delta_u+2\Delta_t)+10^{-68}$. The same bound holds for the mass error. For a lower bound $m_c$ on core area and upper bounds $m_n,m_f$ on the omitted near and far areas in common units, the physical reduction therefore costs
+On the core $0\le z\le32$ let $\alpha$ bound the unnormalized physical-to-spherical discrepancy at any cut, relative to the spherical core mass. The radial comparison controls the two bin boundaries and the time threshold in phase units. With $\Delta_u$ the phase error and $\Delta_t$ the unscaled time error, the nominal time slope exceeds one, so the affected length on either sign is at most $4\Delta_u+2\Delta_t$. The nominal density varies as $e^{-\gamma u}$. Since $\gamma<1$ and $\Delta_u<3\times10^{-30}$, both densities on the enlarged bin are below three times the nominal unit-bin mean. The relative density error on the common part is below $10^{-68}$. Let $m_c$ bound the spherical core mass from below, and $m_n,m_f$ the near and far tails from above in the same units. Beyond $z=32$ use the positive lower slope of $n(\gamma-\gamma_e)$ for the near tail and the necessary width bound on the remaining arc. The archive \cite{PanKerrReproduction} records the two drifts and three masses for each interval in \nolinkurl{research/stage57/results/bands.json.gz}.
+
+Across all 302 intervals the time and phase drifts and omitted mass satisfy
+$\Delta_t<4.8151\times10^{-14}$, $\Delta_u<3\times10^{-30}$ and
+$(m_n+m_f)/m_c<1.9891\times10^{-13}$.
+With $\alpha=3(4\Delta_u+2\Delta_t)+10^{-68}$, normalization and the tails thus cost
 \begin{equation}
- E_{\rm phys}=\frac{2\alpha}{1-\alpha}+\frac{m_n+m_f}{m_c}
- <7.768\times10^{-13}.
+ E_{\rm phys}=\frac{2\alpha}{1-\alpha}+\frac{m_n+m_f}{m_c}<7.7673\times10^{-13}.
+ \label{eq:phys}
 \end{equation}
-The first term allows for normalization. The second bounds the probability of leaving the core. The logarithmic width comparison gives $\Delta_u<10^{-28}$ and $\Delta_t<10^{-13}$. The near tail uses the positive lower bound on $\partial_z[n(\gamma(x)-\gamma_e)]$ beyond $z=32$. The far estimate uses the necessary width bound on the remaining arc.
 
 \emph{Density and normalization.}
-An interval Newton step iterated at the extreme inclinations encloses the edge on each order interval. Taylor expansions through degrees 13 in $z$ and 6 in the edge displacement from its interval midpoint, with interval derivative remainders, give $\partial_z\xi>0.624$ and $\xi(32,u)>25.088$. In particular the map in Eq.~\eqref{eq:time-transport} is invertible. Push Eq.~\eqref{eq:time-density} into $(\xi,u)$, retaining the Jacobian $1/\partial_z\xi$. Denote the resulting unnormalized measure by $V$, extended by zero outside the core. Its overall scale cancels upon normalization. To reproduce the numerical bounds, choose it so that the limit of $\log(\dif V/\dif\mu)-\omega$ at $z=u=0$ is $-\delta_e^2/2$ for the signed comparison and $-\delta_e^2/5$ for the positive one.
+An interval Newton step iterated at the extreme inclinations encloses the edge on each order interval. Taylor expansions through degrees 13 in $z$ and 6 in the edge displacement from its interval midpoint, with interval derivative remainders, give $\partial_z\xi>0.624$ and $\xi(32,u)>25.088$. In particular the map in equation~\eqref{eq:time-transport} is invertible. Push equation~\eqref{eq:time-density} into $(\xi,u)$, retaining the Jacobian $1/\partial_z\xi$. Denote the resulting unnormalized measure by $V$, extended by zero outside the core. Its overall scale cancels upon normalization. To reproduce the numerical bounds, choose it so that the limit of $\log(\dif V/\dif\mu)-\omega$ at $z=u=0$ is $-\delta_e^2/2$ for the signed comparison and $-\delta_e^2/5$ for the positive one.
 
 Use the two target measures $M_j=w_j\mu$ with $w_s=1+\omega$ and $w_p=(1+\omega/2)^2$, and let $N_j$ denote their masses. Direct integration gives
 \begin{equation}
@@ -132,7 +125,7 @@ On each radial cell and sign we enclose the error of replacing the spherical tim
  \left|c[\tau(x)d+P_x(d)]-\varepsilon\sqrt\xi\right|
  +c\sup_v|P_x(v)-P_*(v)|.
 \end{equation}
-At fixed $\xi$ the absolute phase slope of the replacement is bounded below by $a_0=A-cT_*\cos^2 i_*>0$. A switch of either orientation at any threshold occupies phase length at most $\sup\Delta_Y/a_0$ on that sign. Multiply this length by $\sup p_e$, the enclosing radial Gamma mass for the whole sign, and $\sup w_p/N_s$ or $\sup(w_s)_++\sup(-w_s)_+$. The latter allows opposite switch directions for opposite weight signs. Summing gives $E_{Y,p}$ or $E_{Y,s}$, uniformly in the threshold. Outside the transported core we use the model decision in both measures, since $V$ vanishes there.
+At fixed $\xi$ the absolute phase slope of the replacement is bounded below by $a_0=A-cT_*\cos^2 i_*>0$. At fixed $\xi$ on one sign, switches of each direction lie in a separate one-sided interval of model times of length at most $\sup\Delta_Y$. The slope bound limits each phase length to $\sup\Delta_Y/a_0$. The two directions enter the CDF difference with opposite signs, so for a nonnegative weight the larger bound suffices. For $w_s$ apply this argument to its positive and negative parts separately. Multiply the phase length by $\sup p_e$, the enclosing radial Gamma mass for the whole sign, and $\sup w_p/N_s$ or $\sup(w_s)_++\sup(-w_s)_+$. Summing gives $E_{Y,p}$ or $E_{Y,s}$, uniformly in the threshold. Outside the transported core we use the model decision in both measures, since $V$ vanishes there.
 
 The positive law retains both roots in $\sqrt\xi$ whenever they are admissible. For $S$, let $W$ bound $2e^{-v^2}|\omega(v^2,u)|/\sqrt\pi$ over $v\ge0$, $|u|<1$, and set $p_{\max}=\sup p_e$. At $r>0$ the upper root moves by at most $\varepsilon$. Its displacement differs from $-\sigma\varepsilon/2$ by at most $\varepsilon^2/(8\sqrt r)$. Taylor expansion of $\operatorname{erf}$, with $\int_{r>0}r^{-1/2}\dif u\le2\sqrt{2/a_0}$, bounds the leading weight error. Moving the endpoint in the correction costs at most $W\varepsilon$. For $-\varepsilon^2/4\le r<0$ the negative sign adds a radial interval of length at most $\varepsilon$ in $\sqrt\xi$. Together these give
 \begin{equation}
@@ -146,13 +139,14 @@ We use $W=(2/\sqrt\pi)[\delta_e(1/16+1/\mathrm e+3/\mathrm e^2)+A\delta_e/2+2\va
  \|F-F_+\|_\infty&\le E_{\rm phys}+E_{\rho,p}+E_{Y,p}.
  \label{eq:budget-time}
 \end{align}
-Table~\ref{tab:budget-time} gives one example. Multiplying each interval's unrounded bounds by $n_1^{4/3}$ and taking the maxima gives upper bounds $0.87643002$ and $0.88464713$, respectively. These estimates refer to exact integrals. Their numerical evaluation adds a separate quadrature error. The 264-bit interval calculation, its analytic estimates and the individual interval records are in Ref.~\cite{PanKerrReproduction}.
+Table~\ref{tab:budget-time} gives one example. Multiplying each interval's unrounded bounds by $n_1^{4/3}$ and taking the maxima gives upper bounds $0.87643002$ and $0.88464713$, respectively. These estimates refer to exact integrals. Their numerical evaluation adds a separate quadrature error. The 264-bit interval calculation, its analytic estimates and the individual interval records are in reference~\cite{PanKerrReproduction}.
 
-\begin{table}[tbp]
- \caption{Absolute CDF error bounds on $2536\le n\le2568$ for the parameter rectangle of Sec.~\ref{sec:finite-bounds}. Entries are rounded upward independently. Totals use the unrounded components of Eq.~\eqref{eq:budget-time}.}
+\begin{table}[htbp]
+ \caption{Absolute CDF error bounds on $2536\le n\le2568$ for the parameter rectangle of section~\ref{sec:finite-bounds}. Entries are rounded upward independently. Totals use the unrounded components of equation~\eqref{eq:budget-time}.}
  \label{tab:budget-time}
- \begin{ruledtabular}
+ \par\centering\small
  \begin{tabular}{lcc}
+ \toprule
  Contribution & Signed $S$ & Positive $F_+$\\
  \midrule
  Physical reduction and tails & $6.882\times10^{-13}$ & $6.882\times10^{-13}$\\
@@ -161,17 +155,18 @@ Table~\ref{tab:budget-time} gives one example. Multiplying each interval's unrou
  Root expansion & $7.546638\times10^{-7}$ & $0$\\
  \midrule
  Total & $2.392\times10^{-5}$ & $2.392\times10^{-5}$\\
+ \bottomrule
  \end{tabular}
- \end{ruledtabular}
+
 \end{table}
 
 \emph{A counterexample at finite $L$.}
-Take $s=2$, $L=3/2$ and $n\ge1200$, so $t=4L^{3/2}/n^2$. Bounding $\Theta_i(b^2 l,0)/b^2$ at $l=1.499,1.501$ for $0<b^2\le600^{-2}$ brackets $x_e/b^2$. The spherical formulas then give $B_t>11.14$, $0.936<\delta_e<0.943$, $A<0.001$ and $\varepsilon<3\times10^{-6}$. Positive exterior travel time gives $D_t\le h_e^3 n\tau_e<11.903$. In Eq.~\eqref{eq:finite-timing}, at $y=x_e v$ one has $x_e[K_t^e(r_e)-K_t^e(r_e+y)]/v\ge(4-1024x_e)/(1+v)$ by $y<29$. Keeping $0<v<4096$ on both legs gives
+Take $s=2$, $L=3/2$ and $n\ge1200$, so $t=4L^{3/2}/n^2$. Bounding $\Theta_i(b^2 l,0)/b^2$ at $l=1.499,1.501$ for $0<b^2\le600^{-2}$ brackets $x_e/b^2$. The spherical formulas then give $B_t>11.14$, $0.936<\delta_e<0.943$, $A<0.001$ and $\varepsilon<3\times10^{-6}$. Positive exterior travel time gives $D_t\le h_e^3 n\tau_e<11.903$. In equation~(39), at $y=x_e v$ one has $x_e[K_t^e(r_e)-K_t^e(r_e+y)]/v\ge(4-1024x_e)/(1+v)$ by $y<29$. Keeping $0<v<4096$ on both legs gives
 \begin{equation}
  I_e\ge\frac{4-1024x_e}{\sqrt{r_e+1024x_e}}
  \left(\frac{2\operatorname{asinh}\sqrt\zeta}{\sqrt\zeta}-\frac1{32}\right)>7.486 .
 \end{equation}
-Thus $Z_t<0.397$. At $y=1/2$, $0<r<0.502$ and the positive model requires $\xi<0.51$. Using $0\le a_1\le0.4$ there, its primitive against $g_0$, and the normalizer bound $1-A\delta_e/2-2\varepsilon$ from below, Eq.~\eqref{eq:time-models} yields
+Thus $Z_t<0.397$. At $y=1/2$, $0<r<0.502$ and the positive model requires $\xi<0.51$. Using $0\le a_1\le0.4$ there, its primitive against $g_0$, and the normalizer bound $1-A\delta_e/2-2\varepsilon$ from below, equations (48) and (49) give
 \begin{equation}
  F(1/2)=1,\qquad S(1/2)<0.804,\qquad F_+(1/2)<0.829 .
  \label{eq:time-obstruction}

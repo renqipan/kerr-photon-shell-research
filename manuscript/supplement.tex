@@ -1,550 +1,221 @@
-\documentclass[aps,prd,preprint,longbibliography,notitlepage]{revtex4-2}
-
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=24mm,headheight=15pt,footskip=12mm]{geometry}
+\usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb}
-\usepackage{graphicx}
-\usepackage{booktabs}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype,graphicx,booktabs,caption,titlesec}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
-\hyphenation{arXiv}
-\hypersetup{
-  pdftitle={Supplemental Material for "Solid angles and arrival times of high-order Kerr photon rings near extremality"},
-  pdfauthor={Ren-Qi Pan},
-  pdfsubject={Near-extremal Kerr lensing in a finite observer sky},
-  pdfkeywords={Kerr black holes, photon rings, gravitational lensing}
-}
-
-\graphicspath{{../research/stage43/figures/}}
+\hypersetup{pdftitle={Supplementary material for Solid angles and arrival times of high-order Kerr photon rings near extremality},pdfauthor={Ren-Qi Pan},
+ pdfkeywords={Kerr black holes, photon rings, gravitational lensing, time delays, geometric optics}}
+\captionsetup{font=small,labelfont=bf,labelsep=period,justification=justified}
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.55em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection.}{0.55em}{}
+\titlespacing*{\section}{0pt}{2.3ex plus .5ex minus .2ex}{1.1ex}
+\titlespacing*{\subsection}{0pt}{1.9ex plus .4ex minus .2ex}{0.85ex}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\renewcommand{\floatpagefraction}{.80}
+\renewcommand{\topfraction}{.89}
+\renewcommand{\bottomfraction}{.8}
+\renewcommand{\textfraction}{.09}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{5}
+\setlength{\bibsep}{3pt}
 \newcommand{\dif}{\mathrm{d}}
 \newcommand{\Mtime}{\mathsf{t}}
 \newcommand{\RR}{\mathcal{R}}
 \newcommand{\phd}{\Delta\phi}
-
+\raggedbottom
+\widowpenalty=7000
+\clubpenalty=7000
+\graphicspath{{../research/stage43/figures/}}
+\newcommand{\eprint}[2][]{\href{https://arxiv.org/abs/#2}{arXiv:\nolinkurl{#2}}}
 \begin{document}
 \renewcommand{\thetable}{S\arabic{table}}
 \renewcommand{\thefigure}{S\arabic{figure}}
 \renewcommand{\theequation}{S\arabic{equation}}
+\begin{center}
+{\large\bfseries Kerr photon ring calculations\par}
+\smallskip
+{\Large\bfseries Solid angles and arrival times of high-order Kerr photon rings near extremality\par}
+\medskip
+{\large Ren-Qi Pan\par}
+\smallskip
+Hangzhou Parity Microelectronics Technology Co., Ltd., Hangzhou, Zhejiang 311611, China\\
+\href{mailto:renqipan@zju.edu.cn}{renqipan@zju.edu.cn}
+\end{center}
 
-\title{Supplemental Material for ``Solid angles and arrival times of high-order Kerr photon rings near extremality''}
-\author{Ren-Qi Pan}
-\email[E-mail: ]{renqipan@zju.edu.cn}
-\affiliation{Hangzhou Parity Microelectronics Technology Co.,~Ltd., Hangzhou, Zhejiang 311611, China}
-\date{December 21, 2026}
-\raggedbottom
-% Suppress the space REVTeX reserves for a preprint abstract.
-\makeatletter
-\def\frontmatter@abstract@produce{\par\mini@notes\par}
-\makeatother
-\maketitle
+\noindent\emph{Supplementary material.} Derivations and numerical tests of the solid angle, arrival times and source selection within one polar order, including finite-order error bounds.
 
-\section{Ray labels and solid-angle measure}
+Equation numbers without a letter refer to the article. Appendices A--C establish the area laws, D and E derive source averages, and F--I give finite-order estimates. The archive \cite{PanKerrReproduction} contains the quadratures and interval records.
+
+\section{Coordinates for the quadratures}
 \label{sec:setup}
 
-We specify the exact order and the area element used in the proofs and numerical tests. Appendices~\ref{app:bounds}--\ref{app:edge} control the radial approximations, and Appendices~\ref{app:timing} and \ref{app:disk} derive the source and phase averages. Section~\ref{sec:numerics} gives the numerical comparisons. Appendices~\ref{app:numerical-budget}--\ref{app:disk-correction} detail their error estimates. The computational data and reconstruction procedures are in Ref.~\cite{PanKerrReproduction}.
-
-Use $G=c=1$ and measure radii and time in units of $M$. Set $a=a_{\rm Kerr}/M=\sqrt{1-\kappa^2}>0$, $R_s=10$, $R_o=30$, and take the observer inclination $i\in[\pi/6,\pi/2]$. For positive energy $E$, the impact constants are $\ell=L_z/(ME)$ and $q=Q/(M^2E^2)$. In the dimensionless Mino parameter $\lambda$, the separated null equations are \cite{Carter,Mino,GrallaLupsascaExterior}
+\emph{Folds and polar phase.}
+We set $G=c=M=1$, $a=\sqrt{1-\kappa^2}$, $b=\kappa^{1/3}$ and $s=nb$. We use the exterior band (5), both signs in (8) and the sky measure (10), with $R_s=10$ and $R_o=30$. If $u_-<0<u_+$ are the roots of $q-(q+\ell^2-a^2)u-a^2u^2=0$ in $u=\cos^2\theta$, the half-period is $T=2K(u_+/u_-)/(a\sqrt{-u_-})$, with $K$ in elliptic parameter notation. Write $T_*$ for $T$ at $(a,\ell,q)=(1,2,3)$. At the spherical anchor $r_c=1+x$ set $h=x+\kappa^2/x^2$. The exact impact Jacobian and the density per sign at fixed $Z=\sqrt{\Theta_i}/b$ are
 \begin{align}
- \left(\frac{\dif r}{\dif\lambda}\right)^2
- &=\RR=P^2-\Delta\bigl[q+(\ell-a)^2\bigr],
- & P&=r^2+a^2-a\ell,\quad \Delta=(r-1)^2-\kappa^2,\\
- \left(\frac{\dif\theta}{\dif\lambda}\right)^2
- &=\Theta=q+a^2\cos^2\theta-\ell^2\cot^2\theta .
- \label{eq:potentials}
-\end{align}
-Follow an inward auxiliary ray from the observer to its accessible outer turn $r_t>1+\kappa$, then out to $R_s$. Reversing the parameter and applying the Kerr isometry $(t,\phi)\mapsto(-t,-\phi)$ gives the corresponding future-directed ray from source to observer. The radial and polar paths run in reverse order, with the same impact constants. The elapsed Mino parameter $\Lambda$, Boyer--Lindquist time $\Mtime=\Delta t_{\rm BL}/M$, and unwrapped azimuthal lapse $\phd$ are obtained from
-\begin{align}
- \Lambda&=\sum_{R=R_s,R_o}\int_{r_t}^R \frac{\dif r}{\sqrt{\RR}},\\
- \frac{\dif\Mtime}{\dif\lambda}&=K_t+A_t,
- & K_t&=\frac{(r^2+a^2)P}{\Delta}, & A_t&=a\ell-a^2\sin^2\theta,
- \label{eq:time-kernel}\\
- \frac{\dif\phi}{\dif\lambda}&=K_\phi+A_\phi,
- & K_\phi&=\frac{aP}{\Delta}, & A_\phi&=\ell\csc^2\theta-a .
- \label{eq:lapses}
-\end{align}
-For a fixed observer longitude, $\phi_s=\phi_o-\phd\bmod 2\pi$.
-
-The double-root conditions at the spherical anchor $r_c=1+x$ give \cite{Teo}
-\begin{equation}
- \ell_c=\frac{2-x^2+\kappa^2+2\kappa^2/x}{a},\qquad
- q_c=\frac{(1+x)^3}{a^2}\left(3-x-\frac{4\kappa^2}{x^2}\right).
- \label{eq:spherical}
-\end{equation}
-On the exterior arc $q_c\ge0$ use a displacement along the outward normal in $(\ell,\sqrt q)$,
-\begin{equation}
- \ell=\ell_c+w\frac{\sqrt{1+x}(2-x)}{2a},\qquad
- q=q_c\left(1+\frac{wx}{2(1+x)^{3/2}}\right)^2,\qquad 0<w\leq0.01 .
- \label{eq:normal-band}
-\end{equation}
-Require $\Theta_i=\Theta(i)\ge0$ and $1+\kappa<r_t<R_s$. Both polar signs and all eligible widths contribute. The asymptotics are unchanged by reducing the fixed upper cutoff in $w$ (Appendix~\ref{app:bounds}).
-
-For regular rays, $T=\int_{\theta_-}^{\theta_+}\dif\theta/\sqrt\Theta$ is the polar half-period. In elliptic parameter notation, $T=2K(u_+/u_-)/(a\sqrt{-u_-})$ with $u_-<0<u_+$ the roots of $q-(q+\ell^2-a^2)u-a^2u^2$ in $u=\cos^2\theta$. Use a phase in units of $T$, with equator crossings at integers and the northern turn at $1/2$. On the two launch branches $\sigma=\operatorname{sgn}(\dif\theta/\dif\lambda)$ of the auxiliary ray the initial phase is $\varphi_\sigma=1/2+\sigma d_o$, where $d_o=T^{-1}\int_{\theta_-}^i\dif\theta/\sqrt{\Theta}\in(0,1/2]$. A bin of exactly $n$ turns, excluding launch and including arrival on that path, satisfies
-\begin{equation}
- \mathcal E\equiv\frac{\Lambda}{T}+\varphi_\sigma
- =n+j_\sigma-\tfrac12+\eta,\qquad
- j_\sigma=\lfloor\varphi_\sigma+\tfrac12\rfloor,\qquad 0\leq\eta<1 .
- \label{eq:event}
-\end{equation}
-Thus $|n-\Lambda/T|<1$. At the northern visibility fold both launch phases tend to $1/2$, while $j_-=0$ and $j_+=1$ persist on the respective one-sided branches.
-
-Equator crossings interleave with turns, as illustrated in Fig.~1 of the main text. Thus $N_{\rm eq}=\lfloor\mathcal E\rfloor-\lfloor\varphi_\sigma\rfloor$ differs from $n$ by at most one.
-
-For the sky of a zero-angular-momentum observer (ZAMO) \cite{BardeenPressTeukolsky,GrenzebachPerlickLaemmerzahl}, let $\Delta_o=\Delta(R_o)$ and $\mathcal A_o=(R_o^2+a^2)^2-a^2\Delta_o\sin^2 i$. The gnomonic projection gives
-\begin{equation}
- C_o=\frac{(R_o^2+a^2\cos^2 i)\sqrt{\Delta_o}}{\sqrt{\mathcal A_o}\sin i},\qquad
- (\alpha,\beta)=\left(-\frac{C_o\ell}{\sqrt{\RR_o}},
-             \sigma\sqrt{\frac{\Delta_o\Theta_i}{\RR_o}}\right),
- \label{eq:sky}
-\end{equation}
-where $\RR_o=\RR(R_o)$. The gnomonic slopes have sky measure $|\dif\alpha\,\dif\beta|/(1+\alpha^2+\beta^2)^{3/2}$. The square root in $\beta$ gives a factor $\Theta_i^{-1/2}$ when converting this area to impact constants. The solid angle for one sign is
-\begin{align}
- \dif\Omega_\sigma&=\frac{S_o B_o}{\sqrt{\Theta_i}}\,\dif x\,\dif w,
- & S_o&=\frac{C_o\sqrt{\Delta_o}|D_o-\ell\partial_\ell D_o/2|}
-              {2\RR_o^2(1+\alpha^2+\beta^2)^{3/2}},\\
  B_o&=\frac{8(1+x)^{3/2}h}{ax}
  \left(1+\frac{wx}{2(1+x)^{3/2}}\right)
- \left(1+\frac{3wx}{8h\sqrt{1+x}}\right),
- & h&=x+\frac{\kappa^2}{x^2}.
- \label{eq:jacobians}
+ \left(1+\frac{3wx}{8h\sqrt{1+x}}\right),\label{eq:jacobians}\\
+ \frac{\dif\Omega_\sigma}{\dif Z\,\dif\eta}
+ &=\frac{2b S_oB_o}{|\Theta_x|}\frac{w}{|\partial_v\mathcal E|_Z},
+ \qquad v=\log w,\qquad \Theta_x=\partial_x\Theta_i|_w .
 \end{align}
-Here $D_o=\RR_o+\Delta_o\Theta_i=P(R_o)^2-\Delta_o(\ell\csc i-a\sin i)^2$. The sky factor $S_o$ is regular at the fold. The Jacobian $B_o=|\partial(\ell,q)/\partial(x,w)|$ converts the area in impact space to the labels $(x,w)$.
+Here $\partial_Zx|_w=2b^2Z/\Theta_x$. On the critical inner sheet the factors $B_o$ and $\Theta_x$ both tend to $g'(X_0)$ from (14) and (20), leaving a regular quadrature through $Z=0$.
 
-Set $v=\log w$. On a regular inverse branch at fixed radial label or fixed $\Theta_i$ we have $|\dif w|=w\,\dif\eta/|\partial_v\mathcal E|$. Summing the areas for the bin gives $G_{\kappa,n}(i)$, with normalized measure $P_{\kappa,n,i}$.
-
-\section{Radial clock and inclination matching}
-\label{sec:inclination}
-
-\subsection{One complete polar order}
-
-At $w=0$, $\RR(r_c+y)=4r_chy^2+4r_cy^3+y^4$. The spherical growth rate is $\lambda_r=2\sqrt{r_ch}$ in Mino time, or $\gamma_\kappa(x)=\lambda_r T_c$ per polar half-period with $T_c$ evaluated at $(\ell_c,q_c)$. Set
-\begin{equation}
- b=\kappa^{1/3},\qquad s=nb,\qquad X=x/b^2,\qquad Y=(r-1)/b^2 .
-\end{equation}
-Write $H=X+X^{-2}$ and $g(X)=8X-4X^{-2}$. Then $\gamma_\kappa/b\to2T_*\sqrt H$ with $T_*=T(1,2,3)=1.21432532\ldots$ in $(a,\ell,q)$ notation. The minimum occurs at $X_*=2^{1/3}$. For $w=b^4\delta$, on compact positive labels $\ell=2+O(b^4)$, $q=3+b^2g(X)+O(b^4)$ and
-\begin{equation}
- b^{-6}\RR(1+b^2Y)=F(Y;X,\delta)+O(b^2),\qquad
- F=4\bigl[(Y-X)^2(Y+X^{-2})-\delta Y\bigr].
- \label{eq:cubic}
-\end{equation}
-The outer root is $Y_t=X+d$, where $\delta=d^2(d+H)/(d+X)$ is strictly increasing in $d>0$. The limiting scaled clock is
-\begin{equation}
- J_0(X,\delta)=\frac{2}{T_*}\int_{Y_t}^\infty\frac{\dif Y}{\sqrt F}
- =\frac{4}{T_*}\int_0^\infty\frac{\dif u}{\sqrt{A+B u^2+4u^4}},
- \label{eq:clock}
-\end{equation}
-where $Y=Y_t+u^2$, $A=4(3d^2+2Hd-\delta)$ and $B=4H+12d$. Both coefficients increase with $d$, so the clock decreases from infinity to zero. Define
-\begin{equation}
- J_0(X,\delta_s(X))=s,\qquad
- W_s(X)=\frac{\delta_s(X)}{-\partial_{\log\delta}J_0(X,\delta_s(X))}
-       =-\partial_s\delta_s(X)>0 .
- \label{eq:weight}
-\end{equation}
-The exact integrals have an additional $b^2u^6$ term in the squared denominator and upper endpoints of order $b^{-1}$. Their scaled sum and log-width derivative converge on compact trial labels. Equation~\eqref{eq:event} then gives $w/b^4=\delta_s(X)+o(1)$ and $b\,\partial_v\mathcal E=\partial_{\log\delta}J_0(X,\delta_s)+o(1)$ at the roots, with $X$ taken at its limiting value on each chart. The width element is $|\dif w|=b^5[W_s(X)+o(1)]\dif\eta$, since one polar turn spans $b$ in the scaled count. Appendix~\ref{app:bounds} controls the rest of the physical order.
-
-\subsection{Critical layer and ordinary inclinations}
-
-At the limiting impacts, set
-\begin{equation}
- \Theta_*(i)=3+\cos^2 i-4\cot^2 i,\qquad
- i_*=\arccos\sqrt{2\sqrt3-3},\qquad c_i=\Theta_*'(i_*)>0 .
-\end{equation}
-For $i=i_*+b^2\nu$, $\Theta_i/b^2\to g(X)+c_i\nu$. The minimum visible anchor is asymptotically $L=g^{-1}(-c_i\nu)$ in $X$. At fixed $Z=\sqrt{\Theta_i}/b$ on the inner sheet, $X\to X_0=g^{-1}(Z^2-c_i\nu)$. Transforming to $(Z,\eta)$ gives
-\begin{equation}
- \rho_\sigma=\frac{2bS_oB_o}{|\Theta_x|}\,\frac{w}{|\partial_v\mathcal E|_Z},
- \qquad \Theta_x=\partial_x\Theta_i\big|_w .
- \label{eq:fold-density}
-\end{equation}
-Indeed $\partial_Z x|_w=2b^2Z/\Theta_x$. Both $B_o$ and $\Theta_x$ tend to $g'(X_0)$ there. The limit of $\rho_\sigma/b^6$ is $2S_*W_s(X_0)$, where $S_*=S_o$ at $(a,\ell,q,i)=(1,2,3,i_*)$. At fixed visible $i>i_*$ the one-sign density in $(X,\eta)$ instead tends after division by $b^7$ to $S_*(i)g'(X)W_s(X)/\sqrt{\Theta_*(i)}$, with $S_*(i)$ evaluated at the same limiting impacts.
-
-For $s$ in compact positive intervals the full exact-order area obeys
-\begin{align}
- G_{\kappa,n}(i_*+b^2\nu)&=b^6C(s,\nu)[1+o(1)],&
- C(s,\nu)&=4S_*\int_0^\infty W_s(X_0)\,\dif Z, \label{eq:critical}\\
- G_{\kappa,n}(i)&=b^7C_{\rm ord}(s,i)[1+o(1)],&
- C_{\rm ord}(s,i)&=\frac{2S_*(i)}{\sqrt{\Theta_*(i)}}\,\mathcal M(s).
- \label{eq:ordinary}
-\end{align}
-Here $\mathcal M(s)=\int_0^\infty g'(X)W_s(X)\,\dif X$. These statements hold for bounded $\nu$ and for compact subsets of $i\in(i_*,\pi/2]$, respectively. For example, $C(2,0)\simeq0.02149239$ and $C_{\rm ord}(2,60^\circ)\simeq0.07317916$ in steradians.
-
-\subsection{Matching to both sides of the layer}
-
-Changing from $Z$ to $X$ in Eq.~\eqref{eq:critical} gives the smooth positive coefficient
-\begin{equation}
- C(s,\nu)=2S_*\int_L^\infty
-       \frac{g'(X)W_s(X)}{\sqrt{g(X)-g(L)}}\,\dif X .
- \label{eq:abel}
-\end{equation}
-In either radial tail, $X\to0$ or $X\to\infty$, the inverse has
-\begin{equation}
- \delta_s\sim64\,\frac{H^3}{X}e^{-2sT_*\sqrt H},\qquad
- W_s\sim128T_*\,\frac{H^{7/2}}{X}e^{-2sT_*\sqrt H}.
- \label{eq:modeltails}
-\end{equation}
-These equivalents follow from the elliptic logarithm (Appendix~\ref{app:clock}). The first inclination asymptotic follows by taking the large positive $\nu$ limit at fixed $X$ and bounding the small-$X$ fold tail. On the other side $L\sim c_i|\nu|/8$. Substitution of $X=(\sqrt L+y)^2$ leaves an endpoint Laplace integral in $y$ with weight $y^{-1/2}e^{-2sT_* y}$. The results are
-\begin{align}
- C(s,\nu)&\sim\frac{2S_*\mathcal M(s)}{\sqrt{c_i\nu}},
- &&\nu\to+\infty, \label{eq:pos-model}\\
- C(s,\nu)&\sim1024S_*T_*\sqrt{\frac{\pi}{2sT_*}}\,
- L^{11/4}e^{-2sT_*\sqrt L},
- &&\nu\to-\infty . \label{eq:neg-model}
-\end{align}
-In the separate large-$s$ limit of the model the peak tends to $\nu=-g(X_*)/c_i\simeq-0.58624$ and the full width at half maximum is asymptotic to $3.04558/\sqrt{s}$ (Appendix~\ref{app:clock}). In the physical overlap $1\ll\nu\ll b^{-2}$ both area laws apply by Appendix~\ref{app:bounds}.
-
-For the moving subcritical limit, take
-\begin{equation}
- L\to\infty,\qquad u_e=b^2L\to0,\qquad s\ \text{in a compact positive interval}.
- \label{eq:moving-limit}
-\end{equation}
-Let $x_e$ be the inner finite-spin spherical visibility edge, determined by $\Theta_i(x_e,0)=0$, and set
-\begin{equation}
- \gamma_e=\gamma_\kappa(x_e),\qquad
- \ell_e=(n\gamma_\kappa'(x_e))^{-1}\sim\frac{\sqrt{x_e}}{nT_*}\ll x_e.
- \label{eq:edge-width}
-\end{equation}
-The visibility edge $x_e\sim u_e$ lies on the increasing branch of the instability. The exponential narrowing selects the scale $\ell_e$ over which $n\gamma_\kappa(x)$ changes by order unity. Define the spherical label $x_0$ by $\Theta_i(x,w)=\Theta_i(x_0,0)$. Uniform logarithmic matching of the two-leg clock gives, on $x_0=x_e+O(\ell_e)$,
-\begin{equation}
- w=64x_0^2 e^{-n\gamma_\kappa(x_0)}[1+o(1)],\qquad
- |\partial_v\mathcal E|_{\Theta_i}=\gamma_\kappa(x_0)^{-1}[1+o(1)] .
- \label{eq:edge-width-law}
-\end{equation}
-The sky factor is asymptotic to $S_*\sqrt{8/(x_0-x_e)}$. On putting $z_e=(x_0-x_e)/\ell_e$, the width density contributes $64x_e^2\gamma_e e^{-n\gamma_e}e^{-z_e}$. Integrating the square-root factor and summing the signs gives the relative area law
-\begin{equation}
- G_{\kappa,n}(i)\sim512 S_*\sqrt{2\pi T_*}\,
- x_e^{11/4}n^{-1/2}e^{-n\gamma_e}.
- \label{eq:edge-area}
-\end{equation}
-The fold and instability factors give normalized density $z_e^{-1/2}e^{-z_e}/\sqrt\pi$, or $\mathrm{Gamma}(1/2,1)$ with shape $1/2$ and rate one. In the limit, $z_e$, the equiprobable screen sign, and the uniform bin phase are independent. Appendix~\ref{app:edge} controls the tails relative to the exponentially small area. On the concentration layer $x-x_0=O(w)=o(\ell_e)$, so $x$ gives the same radial limit.
-
-Equation~\eqref{eq:edge-area} retains the full spherical exponent. To compare it with the leading critical-layer model, expand the visibility equation and the spherical period about $u_e=b^2L$. This gives
-\begin{align}
- x_e&=u_e+K_e u_e^2+O(u_e^3+u_e^2 L^{-3}), & K_e&=\frac{3-\sqrt3}{12},\\
- \frac{\gamma_e}{2T_*\sqrt{u_e}}
- &=1-\frac{1+\sqrt3}{24}u_e+O(u_e^2+L^{-3}).
- \label{eq:edge-expanded}
-\end{align}
-With $\tau_{\rm edge}=b^2L^{3/2}$, the resulting matching formula is
-\begin{equation}
- \log\frac{G_{\kappa,n}(i)}{b^6 C(s,\nu)}
- =\frac{sT_*(1+\sqrt3)}{12}\,\tau_{\rm edge}+o(1+\tau_{\rm edge}) .
- \label{eq:neg-overlap}
-\end{equation}
-Since $n u_e^{3/2}=s\tau_{\rm edge}$, the critical-layer area remains relatively accurate for $1\ll-\nu\ll b^{-4/3}$. At a fixed subcritical inclination define $\Gamma_i=\min_{x\in I_i}2\sqrt{x(1+x)}T_c(1,x)$ on the extremal visible arc $I_i$. Then $n^{-1}\log G_{\kappa,n}\to-\Gamma_i$. Along the moving sequence, evaluating $\Gamma_i$ at the actual inclination gives $n(\gamma_e-\Gamma_i)\sim(3/2)sT_* L^{-5/2}$ by Eq.~\eqref{eq:same-angle}.
-
-\section{Source averages and finite-order timing}
-\label{sec:critical-sources}
-
-\subsection{Critical layer and fixed cap}
-
-On compact critical labels $b^2K_\phi\to2/Y$ and $b^2K_t\to4/Y$. The angular contributions are $O(b^{-1})$, so $\kappa\phd\to\Psi_0$ and $\kappa\Mtime\to2\Psi_0$ with
-\begin{equation}
- \Psi_0(X,\delta)=4\int_{Y_t}^\infty\frac{\dif Y}{Y\sqrt F}.
- \label{eq:psi}
-\end{equation}
-In $D=\Mtime-2\phd$ the leading radial terms cancel,
-\begin{equation}
- D=nH_*+O(1),\qquad H_*=4T_*+\int_{\rm half}(A_t^*-2A_\phi^*)\,\dif\lambda
-     =2.1621794914\ldots ,
- \label{eq:gap}
-\end{equation}
-with the bounded remainder on compact fold cores. The star denotes the limiting impacts and $a=1$. The radial difference kernel is $(r^2+a^2-2a)P/\Delta=4+O(b^2(1+Y))$ on the legs. Its nonconstant part integrates to $O(1)$ with fixed endpoints, while the angular kernel contributes its half-period integral times $n$ plus $O(1)$.
-
-For $s\in[1,6]$ and $|\nu|\leq1$, the joint leading law $\mu_{s,\nu}$ of the scaled winding and coordinate time $(U,V)=(\kappa\phd/(2\pi),\kappa\Mtime)$ is the image of $4S_*W_s(X_0)\dif Z/C(s,\nu)$ under $Z\mapsto(\Psi_0/(2\pi),2\Psi_0)$, with $\delta=\delta_s(X_0)$. Corotation gives its support on $V=4\pi U$. The emission position has limiting probability measure
-\begin{equation}
- \Theta_0(\theta)=3+\cos^2\theta-4\cot^2\theta,\qquad
- p(\dif\theta\,\dif\phi)
- =\frac{\mathbf 1_{i_*<\theta<\pi-i_*}}{T_*\sqrt{\Theta_0(\theta)}}\,
-    \dif\theta\,\frac{\dif\phi}{2\pi}.
- \label{eq:source-law}
-\end{equation}
-A complete bin samples a polar half-period and sweeps $O(b^{-2})$ radians in longitude. The scaled lapses vary by $o(1)$ over that bin. Appendix~\ref{app:timing} gives
-\begin{equation}
- \int f(\theta_s,\phi_s)F_1(U,V)\,\dif P_{\kappa,n,i}
- =p[f]\int F_1\,\dif\mu_{s,\nu}+o(1)
- \label{eq:critical-product}
-\end{equation}
-for continuous source tests and bounded continuous lapse tests. This extends to fixed masks of positive $p$ measure and $p$-null boundary. For the equatorial cap of radius $0.4$ rad at longitude zero, $p(\mathcal D)\simeq0.0391970$.
-
-Fix $\phi_o=0$ and $b=2/n$. The finite-order bounds for $f_n(\nu)=G_{\rm cap}/G_{\kappa,n}$ used in Appendix~\ref{app:cap-inclination} include
-\begin{equation}
- \begin{aligned}
- 100 f_{20}(-16)&\in[2.329896,2.426170],\\
- 100 f_{20}(-14)&\in[3.693297,3.768729],\\
- 100 f_{20}(-8)&\in[3.467261,3.510537],\\
- 100 f_{20}(-1/2)&\in[3.845066,3.859683],\\
- 100 f_{20}(0)&\in[3.866941,3.880085].
- \end{aligned}
- \label{eq:cap-reversal}
-\end{equation}
-The second enclosure covers $|\nu+14|\le2^{-26}$. The first three tests lie outside the range of Eq.~\eqref{eq:critical-product}. At $\nu=0$ direct quadrature with 384, 640 and 1024 width nodes gives $3.87735\%$, $3.84660\%$ and $3.85155\%$. The last two estimates miss the interval. The longitude cut changes across many periods, so convergence of the total area does not ensure convergence of the cap integral. In particular, the $3.85155\%$ estimate cannot serve as the fixed-center fraction. For the rotated control in Fig.~4 of the main text we integrate the fraction of longitude admitted at the actual terminal latitude. This integral has no periodic binary cut. It is a numerical control on the inner sheet and carries no bound on omitted sky area.
-
-\subsection{Moving-edge normalizations}
-\label{sec:subcritical-sources}
-
-In the moving regime the spherical time and azimuth per polar half-period follow from Eqs.~\eqref{eq:time-kernel} and \eqref{eq:lapses}. For the anchor at $r_c=1+x$ define
-\begin{equation}
- f_j(x)=T_c K_j^c(r_c)+
-   \int_{\theta_-}^{\theta_+}\frac{A_j^c(\theta)}{\sqrt{\Theta^c(\theta)}}\,\dif\theta,
- \qquad (f_t,f_\phi)=(\tau_\kappa,\varphi_\kappa).
- \label{eq:spherical-lapses}
-\end{equation}
-The superscript $c$ evaluates the kernels and polar potential at $(\ell_c,q_c)$. Define
-\begin{align}
- B_e^2&=\frac{\Delta_o}{\RR_o(x_e,0)}\,\Theta_x(x_e,0)\ell_e,
- & Y_\beta&=\beta/B_e,\\
- D_t&=x_e^{3/2}[n\tau_\kappa(x_e)-\Mtime],
- & D_\phi&=x_e^{3/2}[n\varphi_\kappa(x_e)-\phd].
- \label{eq:deficits}
-\end{align}
-With $z_e=(x_0-x_e)/\ell_e$ each sign contributes $Y_\beta\to\sigma\sqrt{z_e}$ on compact labels. The scaled deficit gains $k_jz_e$ from $-x_e^{3/2}nf_j'(x_e)\ell_e\to k_j$ and $k_j$ from each radial leg, where $(k_t,k_\phi)=(4,2)$ (Appendix~\ref{app:timing}). Thus
-\begin{equation}
- (Y_\beta,D_t,D_\phi)\ \Longrightarrow\
- \bigl(Y_\infty,\,8+4Y_\infty^2,\,4+2Y_\infty^2\bigr),
- \qquad Y_\infty\sim N(0,1/2).
- \label{eq:screen-time}
-\end{equation}
-The spherical centers have $f_j(x_e)=k_jT_*/u_e+d_j+O(u_e+L^{-3})$ with $d_t\simeq7.45684$ and $d_\phi\simeq2.64733$. For finite spin put $r_e=1+x_e$, $\lambda_{r,e}=\lambda_r(x_e)$ and use a superscript $e$ for the edge impacts. In $D_t\simeq I_e+B_tz_e$ the intercept and slope are
-\begin{align}
- I_e&=x_e^{3/2}\sum_{R_j=R_s,R_o}\int_0^{R_j-r_e}
-  \frac{K_t^e(r_e)-K_t^e(r_e+y)}
-       {y\sqrt{\lambda_{r,e}^2+4r_e y+y^2}}\,\dif y,\\
- B_t&=-x_e^{3/2}\frac{\tau_\kappa'(x_e)}{\gamma_\kappa'(x_e)} .
- \label{eq:finite-timing}
-\end{align}
-For the unmasked order define
-\begin{equation}
- Z_t=\frac{D_t-I_e}{B_t},\qquad F(y)=\Pr(Z_t\le y),\qquad
- A=\frac{x_e^{3/2}\tau_\kappa(x_e)}{B_t}.
- \label{eq:finite-time}
-\end{equation}
-For $s$ and $t=\tau_{\rm edge}$ in compact positive intervals, the phase $u=j_\sigma-1+\eta$ is asymptotically uniform on $[-1,1]$. Appendix~\ref{app:time-law} derives the corrections at finite order and the changes of scale as $t$ tends to zero.
-
-\section{Flash phase and annular crossings}
-\subsection{Equatorial strip}
-
-For a flash at Boyer--Lindquist time zero set $\Omega_o=M\omega_o=2aR_o/\mathcal A_o$ for the circular ZAMO, or $\Omega_o=0$ for fixed reception longitude on the ZAMO reference sky. Put $\Omega_*=\lim\Omega_o$. For initial longitude $\phi_{o,0}$, $\phi_s=\phi_{o,0}-\Psi\bmod 2\pi$ with $\Psi=\phd-\Omega_o\Mtime$. At fixed fold label,
+\emph{Moving edge.}
+With $x_e$ and $\ell_e$ from (29), define $x_0$ by $\Theta_i(x,w)=\Theta_i(x_0,0)$ and $z_e=(x_0-x_e)/\ell_e$. The two lapse kernels have coefficients $(k_t,k_\phi)=(4,2)$ in $K_j^c(r_c)\sim k_j/x$. Write $f_j$ as in (37) and $D_j=x_e^{3/2}[nf_j(x_e)-\mathcal L_j]$, with $(\mathcal L_t,\mathcal L_\phi)=(\Mtime,\phd)$. The common variable $z_e$ gives $D_j=k_j(2+z_e)+o(1)$ on compact labels. For the circular observer use $\Psi=\phd-\Omega_o\Mtime$, $\Omega_*=\lim\Omega_o$. At fixed fold label,
 \begin{equation}
  x_e\partial_\eta\Mtime\to4T_*,\qquad
  x_e\partial_\eta\Psi\to2T_*(1-2\Omega_*) .
  \label{eq:bin-speed}
 \end{equation}
-Averaging yields the product of Eq.~\eqref{eq:source-law} with the law in Eq.~\eqref{eq:screen-time} for fixed source tests. For a strip $|\theta_s-\pi/2|\le c x_e/2$, $c>0$, the latitude slope $|\partial_\eta\theta_s|\to T_*\sqrt3$ restricts the longitude sweep at fixed label to $O(1)$. Use the weight $f(\phi_s)\dif\Omega$ for a bounded nonnegative profile with mean $\bar f>0$ and discontinuities of measure zero. Define $H_\kappa=\tau_\kappa-2\varphi_\kappa$ and
-\begin{align}
- J_*&=\sum_{R=R_s,R_o}\int_1^R\sqrt{\frac{r+3}{r-1}}\,\dif r,
- & D_{\rm c}&=nH_\kappa(x_e)+J_*, \label{eq:gap-center}\\
- \chi&=(1/2-\Omega_o)\Mtime-\phi_{o,0}-D_{\rm c}/2\pmod{2\pi}.
- \label{eq:phase}
-\end{align}
-The rate $1/2-\Omega_o$ is the extremal horizon angular speed relative to the receiver in units of $M^{-1}$. The strip weighted by $f$ has area $G_{\kappa,n}c x_e\bar f/(T_*\sqrt 3)[1+o(1)]$. Normalizing by this area, for every fixed integer $m$,
-\begin{equation}
- \mathbb E_f[e^{im\chi}]\longrightarrow
- \frac{\int_0^{2\pi}f(\phi)e^{-im\phi}\,\dif\phi}{\int_0^{2\pi}f(\phi)\,\dif\phi}
- \cos\!\left(\frac{mH_*}{4}\right).
- \label{eq:harmonics}
-\end{equation}
-Indeed $\chi=-\phi_s+(D-D_{\rm c})/2\bmod 2\pi$. Since the terminal phase tends to $n+j_\sigma$ relative to the bin and the launch phase tends to $1/2$, the gap on compact intervals of $0<z_e<\infty$ is
-\begin{equation}
- D=D_{\rm c}+(j_\sigma-\tfrac12)H_*+o(1) .
- \label{eq:two-gap}
-\end{equation}
-The two shifts $\pm H_*/4$ give the cosine. The radial sweep $\partial_{z_e}\Psi\sim-2(1-2\Omega_*)x_e^{-3/2}$ at fixed strip latitude averages the source longitude (Appendix~\ref{app:timing}). The window in Fig.~\ref{fig:coherence} gives a limiting first-harmonic magnitude of $[\sin(0.30)/0.30]\cos(H_*/4)\simeq0.84462$.
+The second limit permits averaging over longitude for \emph{fixed} source masks at the broad time scale (Appendix D). The narrowing strip in figure~\ref{fig:coherence} requires an additional average across $z_e$.
 
-\begin{figure}[tbp]
- \centering
- \includegraphics[width=\linewidth]{complex-harmonics.pdf}
- \caption{Real and imaginary parts of the normalized arrival-phase coefficients $\mathbb E_f[e^{im\chi}]$ for a strip of latitude width $x_e$ at $s=2$, $\tau_{\rm edge}=0.45$. The circular ZAMO starts at longitude zero, and the source window has center $0.70$ rad and half-width $0.30$ rad. Both panels use $\chi$ from Eq.~\eqref{eq:phase} with the center in Eq.~\eqref{eq:gap-center}. Symbols are two independent scrambles with $2^{17}$ points per sign in the central stratum and separate end strata, covering $0\leq z_e\leq36$. Solid lines connect the two-scramble means. Dotted lines give the limits in Eq.~\eqref{eq:harmonics}. The unnormalized strip area scales as $x_eG_{\kappa,n}$.}
- \label{fig:coherence}
-\end{figure}
-
-\subsection{Equatorial disks and occultation}
-\label{sec:disk}
-
-Take a fixed equatorial annulus $1<R_-\le R\le R_+<R_o$. At a candidate emission crossing use the geometric weight $W(R)f(\phi_s)\mathcal T^{N_{\rm pre}}$, with bounded nonnegative piecewise continuous $W$, transmission $0\le\mathcal T\le1$ and $N_{\rm pre}$ preceding disk intersections in backward tracing.
-On the two radial legs define the polar phases
+\emph{Disk intersections.}
+The inbound and return phases on the auxiliary ray are
 \begin{equation}
-\begin{aligned}
- \mathcal E_{\rm in}(R)&=\varphi_\sigma+
-  \frac{1}{T}\int_R^{R_o}\frac{\dif r}{\sqrt{\RR}},\\
- \mathcal E_{\rm ret}(R)&=\varphi_\sigma+
-  \frac{1}{T}\left(\int_{r_t}^{R_o}+\int_{r_t}^{R}\right)
-      \frac{\dif r}{\sqrt{\RR}} .
-\end{aligned}
+ \mathcal E_{\rm in}(R)=\varphi_\sigma+\frac1T\int_R^{R_o}\frac{\dif r}{\sqrt{\RR}},
+ \qquad
+ \mathcal E_{\rm ret}(R)=\mathcal E_{\rm in}(R)+\frac2T\int_{r_t}^{R}\frac{\dif r}{\sqrt{\RR}} .
  \label{eq:disk-phases}
 \end{equation}
-The phases increase along the ray. Integers in the accessible parts of the two phase intervals count disk intersections, with a crossing at the turn counted once. Exclude the candidate itself from $N_{\rm pre}$. The order-$n$ bin contains the single integer $n+j_\sigma$.
+Count integers on the two accessible radial segments, counting a hit at $r_t$ only once. The attenuation count excludes the emitting hit. In (62) use $J_*=J(R_s)+J(R_o)$ with
+$J(R)=\sqrt{(R-1)(R+3)}+4\operatorname{asinh}(\sqrt{R-1}/2)$.
 
-At the moving edge the turn lies between the horizon and $R_-$ on each compact concentration interval. Write
-\begin{equation}
-\begin{aligned}
- \RR_*(R)&=(R-1)^3(R+3),&
- \mathcal Y(R)&=\tfrac12\sqrt{\frac{R+3}{R-1}},\\
- J(R)&=\sqrt{(R-1)(R+3)}+
-                4\operatorname{asinh}\left(\frac{\sqrt{R-1}}{2}\right).
-\end{aligned}
- \label{eq:disk-kernels}
-\end{equation}
-The limiting inbound phase is $1/2+[\mathcal Y(R)-\mathcal Y(R_o)]/T_*$. Let $N_{\rm in}^*$ be the number of integers between its values at $R_+$ and $R_-$. Take annular edges for which neither endpoint phase is an integer. Away from return-crossing ties the limiting total number of blockers is
-\begin{equation}
- N_{\rm pre}^*(R)=N_{\rm in}^*
-  +\left\lfloor\frac{\mathcal Y(R_-)-\mathcal Y(R)}{T_*}\right\rfloor .
- \label{eq:disk-blockers}
-\end{equation}
-At high order on the concentration layer the bounded inbound phase excludes inbound emission. Keep $D_{\rm c}$ evaluated at $R_s=10$. The returning gap at radius $R$ is $D_{\rm c}+J(R)-J(10)+(j_\sigma-\tfrac12)H_*+o(1)$. Appendix~\ref{app:disk} derives the emitting area $A_{\rm d}$ and normalized harmonic $c_m^{\rm d}=\mathbb E_{\rm d}[e^{im\chi}]$,
-\begin{equation}
-\begin{aligned}
- \frac{A_{\rm d}}{G_{\kappa,n}}&\longrightarrow
-   \frac{\bar f}{T_*}\int_{R_-}^{R_+}\dif\mu_{\rm d}(R),\\
- c_m^{\rm d}&\longrightarrow
-  \frac{\widehat f_m}{\bar f}\cos\left(\frac{mH_*}{4}\right)
-  \frac{\displaystyle\int_{R_-}^{R_+}
-           e^{im[J(R)-J(10)]/2}\,\dif\mu_{\rm d}(R)}
-       {\displaystyle\int_{R_-}^{R_+}\dif\mu_{\rm d}(R)},\\
- \dif\mu_{\rm d}(R)&=
-  W(R)\mathcal T^{N_{\rm pre}^*(R)}\,\frac{\dif R}{\sqrt{\RR_*(R)}},
- &\widehat f_m&=\frac{1}{2\pi}\int_0^{2\pi}f(\phi)e^{-im\phi}\,\dif\phi .
-\end{aligned}
- \label{eq:disk-harmonics}
-\end{equation}
-Here $0^0=1$ and the normalized harmonic requires a positive limiting area ratio.
+\begin{figure}[htbp]
+ \centering
+ \includegraphics[width=\linewidth]{complex-harmonics.pdf}
+ \caption{Real and imaginary parts of the normalized arrival-phase coefficients $\mathbb E_f[e^{im\chi}]$ for a strip of latitude width $x_e$ at $s=2$, $\tau_{\rm edge}=0.45$. The circular ZAMO starts at longitude zero, and the source window has center $0.70$ rad and half-width $0.30$ rad. Both panels use $\chi$ from equation~(61) with the reference in equation~(62). Symbols are two independent scrambles with $2^{17}$ points per sign in the central stratum and separate end strata, covering $0\leq z_e\leq36$. Solid lines connect the two-scramble means. Dotted lines give the limits in equation~(65). The unnormalized strip area scales as $x_eG_{\kappa,n}$.}
+ \label{fig:coherence}
+\end{figure}
 
 \section{Finite-spin comparisons}
 \label{sec:numerics}
 
 \subsection{Ray areas and independent model refinement}
 
-For the critical and ordinary inclinations, an independent ray quadrature brackets the accessible outer root, regularizes the radial legs with $r=r_t+u^2$, and resolves both phase boundaries of each detected width interval for each sign. At fixed width, a sine-squared interpolation between visibility edges removes the square-root singularities in the sky integral. The width search uses $10^{-230}\le w\le0.01$ for these tests. Appendix~\ref{app:numerical-budget} describes a separate logarithmic integration for the much smaller widths at the moving edge. Over the 36 reference geometries the fractional change $\epsilon_Q=|G_{\rm fine}-G_{\rm coarse}|/G_{\rm fine}$ is below $0.005$. This measures sensitivity to ray resolution. We refine each model prediction separately.
+For the ray areas in Table~\ref{tab:areas} we bracket the outer turn, set $r=r_t+u^2$ and locate both bin boundaries on each detected interval for each sign. We use sine-squared interpolation between visibility edges and search $10^{-230}\le w\le0.01$ (see Appendix~\ref{app:numerical-budget} for smaller widths). Across 36 cases $\epsilon_Q=|G_{\rm fine}-G_{\rm coarse}|/G_{\rm fine}<0.005$.
 
-The first correction to the cubic clock comes from the outer part of the radial integral. Write $(m,\mathcal C)=(6,C)$ in the critical range $1\le s\le6$, $|\nu|\le1$ and $(7,C_{\rm ord})$ on compact sets of ordinary inclinations. Then
-\begin{equation}
- \begin{aligned}
- b^{-m}G_{\kappa,n}&=\mathcal C(s+bB_R)+O\bigl(b^2(1+|\log b|)^N\bigr),\\
- B_R&=\frac{1}{2T_*}\sum_{R=R_s,R_o}\sqrt{1+\frac{4}{R-1}}\simeq0.93409438 ,
- \end{aligned}
- \label{eq:BR}
-\end{equation}
-for finite $N$, with the second argument held fixed. The quartic term accounts for $1/T_*\simeq0.82350255$ of the loss in half-periods. Finite endpoints add $0.11059183\ldots$. Integrating both bins cancels the first-order launch offsets (Appendix~\ref{app:clock}).
+At fixed spin, the endpoint widths are $A_\kappa(x)\exp[-\gamma_\kappa(x)(n+j_\sigma-1/2-\varphi_\sigma^c+j)]$, $j=0,1$, from equation~\eqref{eq:intercept}. We clip each at $0.01$ and integrate their difference against the spherical sky density, splitting at clipping transitions. For spherical visibility edges $x_\pm$, $\log(x/x_-)=\log(x_+/x_-)\sin^2 u$ resolves both folds and the scale $x=O(b^2)$. At $60^\circ$, $\kappa=10^{-7}$ and $n=431$, 220 nodes in a sine-squared rule in $x$ give an error of $+16.41\%$ compared with $+8.88\%$ in the logarithmic coordinate. Doubling the Gauss orders (192 per interval at fixed spin, 220 for the critical model and 360 for the ordinary model) changes each prediction by less than $10^{-12}$ in relative terms.
 
-For the fixed-spin comparison let $x_\pm$ be the spherical visibility edges. At each $x$ and sign we use the spherical launch phase $\varphi_\sigma^c$ and $N_\sigma=n+j_\sigma-1/2-\varphi_\sigma^c$. The two model widths are $A_\kappa(x)\exp[-\gamma_\kappa(x)(N_\sigma+j)]$ for $j=0,1$, with $A_\kappa$ from Eq.~\eqref{eq:intercept}. We clip each width at $0.01$ and integrate their difference against the spherical sky density. The substitution $\log(x/x_-)=\log(x_+/x_-)\sin^2 u$, $0\le u\le\pi/2$, resolves both the folds and the shrinking region $x=O(b^2)$. We split the integral at detected clipping transitions.
-
-Increasing the Gauss--Legendre rule from 192 to 384 nodes per interval changes the fixed-spin estimates by less than $10^{-12}$ in relative terms over the 36 cases. Doubling the cubic-model rules from 220 nodes at critical inclination and 360 at ordinary inclinations also gives relative changes below $10^{-12}$. These differences are numerical diagnostics. Table~\ref{tab:areas} compares the three predictions. For $\kappa=10^{-7}$, $n=431$ and $i=60^\circ$, using 220 nodes in a sine-squared interpolation of $x$ gives a fixed-spin error of $+16.41\%$. It undersamples $x=O(b^2)$. Interpolation of $\log x$ gives $3.61658786\times10^{-18}\,{\rm sr}$, or $+8.88\%$ with the same ray denominator. The shift improves the leading cubic prediction in all four rows. The fixed-spin expansion remains competitive at larger $s$. For example, at $\kappa=10^{-3}$ and $n=30$ its critical error is $+0.61\%$, compared with $-3.59\%$ for the shifted model.
-
-\begin{table}[tbp]
- \caption{Solid-angle prediction errors $100(G_{\rm pred}/G_{\rm ray}-1)$ in percent. The last column gives the fractional change of the ray integral on refinement. The critical rows use $\nu=0$. The shifted prediction uses Eq.~\eqref{eq:BR}.}
+\begin{table}[htbp]
+ \caption{Solid-angle prediction errors $100(G_{\rm pred}/G_{\rm ray}-1)$ in percent. The last column gives the fractional change of the ray integral on refinement. The critical rows use $\nu=0$. The shifted prediction uses equation~(27).}
  \label{tab:areas}
- \begin{ruledtabular}
+ \par\centering\small
  \begin{tabular}{lccrrrr}
+ \toprule
  Inclination & $\kappa$ & $n$ & Leading & Shifted & Fixed spin & $\epsilon_Q$\\
  \midrule
  Critical    & $10^{-3}$ & 20  & $+34.14$ & $-4.19$   & $+6.45$ & $4.9\times10^{-13}$\\
  $60^\circ$   & $10^{-3}$ & 20  & $+50.38$ & $-1.67$   & $+7.02$ & $6.8\times10^{-8}$\\
  Critical    & $10^{-7}$ & 431 & $+1.57$  & $-0.0100$ & $+7.37$ & $2.6\times10^{-7}$\\
  $60^\circ$   & $10^{-7}$ & 431 & $+2.01$  & $-0.00281$& $+8.88$ & $1.3\times10^{-7}$\\
+ \bottomrule
  \end{tabular}
- \end{ruledtabular}
+
 \end{table}
 
-At $s=2$ we compare $\nu=-3,-1,0,1,3$ at $n=20,80,320$, together with $60^\circ$ controls. The critical ratios $G/(b^6C)$ span $0.651$--$0.745$, $0.885$--$0.922$, and $0.967$--$0.979$, respectively (Fig.~\ref{fig:crossover}). Four further cases use $b=0.025$, $s=1,4$ and $\nu=\pm1$. Across these 22 comparisons the largest ray refinement difference is $3.90\times10^{-6}$. The finite-spin area deficits exceed this resolution diagnostic.
+At $s=2$ we compare $\nu=-3,-1,0,1,3$ at $n=20,80,320$, together with $60^\circ$ controls. The critical ratios $G/(b^6C)$ span $0.651$--$0.745$, $0.885$--$0.922$, and $0.967$--$0.979$, respectively (figure~\ref{fig:crossover}). Four further cases use $b=0.025$, $s=1,4$ and $\nu=\pm1$. Across these 22 comparisons the largest ray refinement difference is $3.90\times10^{-6}$. The finite-spin area deficits exceed this resolution diagnostic.
 
 We enclose the full-band geometric area using outward-rounded ball arithmetic \cite{JohanssonArb}. At $\kappa=10^{-3}$, $n=20$, $\nu=0$, the interval $[1.5948455858,1.6095650373]\times10^{-8}\,{\rm sr}$ contains the ray result $1.60219513\times10^{-8}\,{\rm sr}$.
 
 \subsection{Moving-edge area and timing}
 
-Let $G_{\rm edge}$ denote the right side of Eq.~\eqref{eq:edge-area}. A comparison retaining finite factors is
+Write $t=\tau_{\rm edge}$. Let $G_{\rm edge}$ be the second line of (32), with prefactor $512S_*\sqrt{2\pi T_*}$. Retaining finite-spin factors gives
 \begin{equation}
  G_{\rm fe}=
  2(S_oB_o)_e A_\kappa(x_e)\sinh\gamma_e
   \sqrt{\frac{\pi\ell_e}{\Theta_x(x_e,0)}}\,e^{-n\gamma_e}.
  \label{eq:finite-edge-area}
 \end{equation}
-The $2\sinh\gamma_e$ factor integrates both bins at the fold. At $n=2560$, $s=2$, $t=0.45$, the exponent difference $2sT_*\sqrt L-n\gamma_e\simeq0.24863$ nearly reaches the predicted limit $0.24882$. The full log ratio is only $0.10210$ because of the prefactors (Fig.~\ref{fig:crossover} and Table~\ref{tab:edge-checks}). Changing to the extremal exponent at the same inclination changes $n\gamma_e$ by $6.08\times10^{-10}$ at both 65 and 90 decimal digits. Area refinement differences are below $1.4\times10^{-12}$ along this sequence.
+The factor $2\sinh\gamma_e$ integrates both bins at the fold. With the same inclination the extremal exponent changes $n\gamma_e$ by $6.08\times10^{-10}$ at $n=2560$, at both 65 and 90 decimal digits. Area refinement differences stay below $1.4\times10^{-12}$ along this sequence.
 
-\begin{figure}[tbp]
+\begin{figure}[htbp]
  \centering
  \includegraphics[width=\linewidth]{crossover-validation.pdf}
- \caption{Finite-spin area checks at actual $s=2$. The left panel compares $G/(b^6C)$ across the signed inclination offsets for three orders. The isolated points use $G/(b^7C_{\rm ord})$ at $60^\circ$. Bars show the ray refinement differences and are smaller than the symbols. The right panel compares the critical and moving-edge predictions along $b^2L^{3/2}=0.45$, with the dotted line from Eq.~\eqref{eq:neg-overlap}.}
+ \caption{Finite-spin area checks at actual $s=2$. The left panel compares $G/(b^6C)$ across the signed inclination offsets for three orders. The isolated points use $G/(b^7C_{\rm ord})$ at $60^\circ$. Bars show the ray refinement differences and are smaller than the symbols. The right panel compares the critical and moving-edge predictions along $b^2L^{3/2}=0.45$, with the dotted line from equation~(35).}
  \label{fig:crossover}
 \end{figure}
 
-\begin{table}[tbp]
- \caption{Moving-edge checks at $s=2$, $\tau_{\rm edge}=0.45$. Here $\Delta_e$ and $\Delta_{\rm fe}$ are $100(G/G_{\rm pred}-1)$ in percent, with the ray area in the numerator. The distances $d_\Gamma$ and $d_{\rm sph}$ are the maximum absolute differences from the Gamma cumulative distribution function (CDF) on 551 thresholds in $[-0.5,5]$ for $(D_t-8)/4$ and $(D_t-I_e)/B_t$, respectively. The last column gives the largest CDF change on refinement across both normalizations.}
+\begin{table}[htbp]
+ \caption{Moving-edge checks at $s=2$, $\tau_{\rm edge}=0.45$. Errors $\Delta_e$ and $\Delta_{\rm fe}$ are $100(G/G_{\rm pred}-1)$ in percent for $G_{\rm pred}=G_{\rm edge}$ and $G_{\rm fe}$, respectively. The distances $d_\Gamma$ and $d_{\rm sph}$ are the maximum absolute differences from the Gamma cumulative distribution function (CDF) on 551 thresholds in $[-0.5,5]$ for $(D_t-8)/4$ and $(D_t-I_e)/B_t$, respectively. The last column gives the largest CDF change on refinement across both normalizations.}
  \label{tab:edge-checks}
- \begin{ruledtabular}
+ \par\centering\small
  \begin{tabular}{rrrrrrr}
+ \toprule
  $n$ & $\log[G/(b^6C)]$ & $\Delta_e$ & $\Delta_{\rm fe}$ & $d_{\Gamma}$ & $d_{\rm sph}$ & $\epsilon_F$\\
  \midrule
  640   & 0.02820 & $-18.70$ & 1.628 & 0.343 & 0.115 & 0.0030\\
  2560  & 0.10210 & $-13.19$ & 0.645 & 0.274 & 0.098 & 0.0026\\
  10240 & 0.15329 & $-8.92$  & 0.257 & 0.222 & 0.081 & 0.0019\\
  40960 & 0.18740 & $-5.88$  & 0.102 & 0.179 & 0.066 & 0.0016\\
+ \bottomrule
  \end{tabular}
- \end{ruledtabular}
+
 \end{table}
 
 At the moving edge, the full-band certificate in Table~\ref{tab:edge-certificate} covers three finite spins. For $\tau_{\rm edge}=0.45$ the relative half-width of the area is below $0.094\%$ at each spin. The ratios $G/G_{\rm fe}$ are also enclosed across the stated interval in $\tau_{\rm edge}$ at each spin. At $n=2560$ a finer fixed-parameter quadrature gives the tighter area bound $[2.76625,2.76796]\times10^{-199}\,{\rm sr}$, which contains the ray value $2.76710499\times10^{-199}\,{\rm sr}$.
 
-\begin{table}[tbp]
+\begin{table}[htbp]
  \caption{Full-band moving-edge area enclosures at $s=2$. The first two interval columns use $\tau_{\rm edge}=0.45$. The last encloses the ratio uniformly on $0.449\le\tau_{\rm edge}\le0.451$ at each stated spin.}
  \label{tab:edge-certificate}
- \begin{ruledtabular}
+ \par\centering\small
  \begin{tabular}{rrccc}
+ \toprule
  $n$ & $b^{-1}$ & $\log(G/{\rm sr})$ & $G/G_{\rm fe}$ at $0.45$ & $G/G_{\rm fe}$ on the window\\
  \midrule
  2560  & 1280  & $[-457.19757,-457.19569]$   & $[1.00551,1.00740]$ & $[1.00323,1.00969]$\\
  10240 & 5120  & $[-1127.30082,-1127.29897]$ & $[1.00164,1.00349]$ & $[0.99961,1.00554]$\\
  40960 & 20480 & $[-2811.02545,-2811.02359]$ & $[1.00010,1.00195]$ & $[0.99816,1.00390]$\\
+ \bottomrule
  \end{tabular}
- \end{ruledtabular}
+
 \end{table}
 
 \subsection{Time-distribution errors at finite order}
 \label{sec:finite-bounds}
 
-For the sampled CDFs in Table~\ref{tab:edge-checks}, the largest discrepancies occur at the two cutoffs. We integrated the phase boundaries independently at $(s,t)=(1,0.2)$, $(1.5,0.3)$, $(2,0.45)$, $(3,0.65)$ and $(4,0.8)$. The test covers seven orders per path and $n=640$ on the reference path. The final pair $n=167\,772\,160$ and $16n=2\,684\,354\,560$ gives the effective exponent $-\log[P(16n)/P(n)]/\log16$. It lies between $0.1656$ and $0.1664$ for both $P=\Pr(D_t\le I_e)$ and $P=\Pr(D_t\le8)$. At the largest order, dividing $\Pr(D_t\le I_e)$ by its leading value, subtracting one and dividing by $A$ gives values between $-1.400$ and $-1.398$, compared with the predicted $-7/5$. These are numerical checks of the logarithmic width approximation.
+At $(s,t)=(1,0.2),(1.5,0.3),(2,0.45),(3,0.65),(4,0.8)$ we integrated the phase boundaries independently for seven orders each and for $n=640$ on the reference path. At $n=167\,772\,160$ and $16n=2\,684\,354\,560$, the exponent $-\log[P(16n)/P(n)]/\log16$ lies between $0.1656$ and $0.1664$ for both late fractions in (43). At the largest order $(P/P_{\rm leading}-1)/A$ ranges from $-1.400$ to $-1.398$ at $I_e$, consistent with $-7/5$.
 
-For Fig.~3(c) of the main text we integrate the allowed phase interval at each radial label. Increasing the label and radial rules from 24 and 32 nodes to 36 and 40, the derivative rule from 12 to 16, and the cutoff in $z_e$ from 64 to 81 changes the six reference values by less than $1.9\times10^{-13}$. Increasing the model phase rule from 128 to 256 nodes changes $S$ and $F_+$ by less than $1.4\times10^{-14}$. These changes measure sensitivity to refinement. The 551 sampled thresholds in Table~\ref{tab:edge-checks} compare the two simpler normalizations with the Gamma law. Neither test establishes a uniform physical error bound.
+For figure~3(c), raising the label, radial and derivative orders from $(24,32,12)$ to $(36,40,16)$ and the $z_e$ cutoff from 64 to 81 changes the six phase-boundary integrals by less than $1.9\times10^{-13}$. Raising the model phase order from 128 to 256 changes $S$ and $F_+$ by less than $1.4\times10^{-14}$.
 
-We also solved for the finite-width radial turn, clock and time boundaries at seven thresholds per order for $n=640,2560,40960$, $s=2$, $t=0.45$. The largest change in either sign's contribution was below $6.4\times10^{-13}$. This comparison shares the polar functions, spherical sky factors and label panels with the logarithmic calculation. It neglects changes of order $w$ in those factors. The radial lapse retains $\log w$ even when explicit powers of $w$ underflow in binary64 arithmetic.
+For $n=640,2560,40960$, $s=2$, $t=0.45$, replacing the logarithmic radial lapse by the finite-width turn and clock at seven thresholds per order changes either sign's contribution by less than $6.4\times10^{-13}$. Both calculations use the same polar functions, spherical sky factors and label panels, neglecting $O(w)$ changes there. The radial integral retains $\log w$ even when $w$ underflows in binary64 arithmetic.
 
-A separate calculation retained nonzero impact offsets for twelve boundary rays at 40 and 65 decimal digits \cite{PanKerrReproduction}. With binary64 log-width inputs, the residuals in polar phase and $Z_t/A$ were below $4.90\times10^{-12}$. At $n=640$ and $\sqrt{z_e/A}=0.6$, two 105-digit integrations resolved differences $|\lambda_r\Lambda-\log(A_\kappa/w)|$ of approximately $5.49\times10^{-73}$ and $4.19\times10^{-73}$. The check concerns individual rays. Appendix~\ref{app:time-law} accounts separately for the measure of the omitted tails.
+For twelve boundary rays we used binary64 values of $\log w$ and retained positive $w$ explicitly in the scaled radial polynomial \cite{PanKerrReproduction}. At 40 and 65 decimal digits the smooth impacts $(\ell,q)$ and polar quantities rounded to their spherical values. The polar phase and $Z_t/A$ residuals were below $4.90\times10^{-12}$. Recomputing the smooth factors alone at 125, 241 and 1262 digits for $n=640,2560,40960$ gave $\max\log_{10}|T(w)-T(0)|\simeq-78.06,-193.78,-1214.85$, respectively, over four rays per order. At $n=640$ and $\sqrt{z_e/A}=0.6$, two 105-digit integrations gave $|\lambda_r\Lambda-\log(A_\kappa/w)|\simeq5.49\times10^{-73}$ and $4.19\times10^{-73}$.
 
-Here $F$ denotes the unmasked CDF $F_t$ of the main text. For the signed approximation $S$ and positive cumulative distribution function $F_+$ of Eq.~\eqref{eq:time-models}, take all integers $1200\le n\le100000$, $1.99\le s\le2.01$ and $0.449\le t\le0.451$ independently. The uniform errors including the reduction from physical rays satisfy
-\begin{equation}
- \|F-S\|_\infty<0.877\,n^{-4/3},\qquad
- \|F-F_+\|_\infty<0.885\,n^{-4/3}.
- \label{eq:finite-cdf-bound}
-\end{equation}
-The bounds refer to the integrals in Eq.~\eqref{eq:time-models}. At $n=2560$ both errors are below $2.392\times10^{-5}$ (Table~\ref{tab:budget-time}). The uncorrected Gamma discrepancy after spherical recentering still exceeds $0.0975$ throughout that parameter rectangle at this order, already at $Z_t=0$.
-Appendix~\ref{app:time-law} gives the interval estimates and the failure of uniformity at $L=3/2$.
+These checks concern individual rays or selected cuts. Appendix~\ref{app:time-law} proves (50) for all thresholds on the unmasked sphere with $1200\le n\le100000$, $1.99\le s\le2.01$ and $0.449\le t\le0.451$ varied independently. At $n=2560$ the recentered Gamma error exceeds $0.0975$ at $Z_t=0$ throughout the rectangle, while Table~\ref{tab:budget-time} bounds both corrected errors by $2.392\times10^{-5}$.
+
+For the hemisphere in section~6.2 of the article we intersect each late phase interval with the northern half of the bin and normalize by the northern area. At $s=2$, $t=0.45$ the spherical logarithmic-width approximation gives conditional-to-unmasked late ratios $0.72443$ and $1.27525$ at $I_e$ for $n=40960$ and $40961$. Doubling the label order from 16 to 32, extending $z_e$ from 36 to 64 and refining the radial rules changed each ratio by less than $10^{-12}$. This tests quadrature sensitivity.
 
 \subsection{Strip and disk sampling checks}
 
-The strip integrations in Fig.~\ref{fig:coherence} cover $0\leq z_e\leq36$. At $n=2560$, restricting these integrations to $0.025^2\leq z_e\leq12$ would remove about $2.8\%$ of the uniform strip weight and $4.6$--$4.7\%$ with the shifted longitude window. At this order, outward rounding bounds the area beyond $z_e=36$ by $B=2.28\times10^{-16}G_{\rm fe}$. For either profile the omitted Fourier numerator has modulus at most $B$, so the normalized coefficient changes by at most $2B/A_{\rm in}$, where $A_{\rm in}$ is the retained strip area. At the other orders we estimate the tails by numerical integration of the positive area density.
+At $n=2560$, restricting figure~\ref{fig:coherence} to $0.025^2\le z_e\le12$ removes $2.8\%$ of the uniform strip weight and $4.6$--$4.7\%$ with the longitude window. The area beyond $z_e=36$ is at most $B=2.28\times10^{-16}G_{\rm fe}$ by outward rounding. The omitted numerator has modulus at most $B$, so the normalized coefficient changes by at most $2B/A_{\rm in}$ for retained area $A_{\rm in}$. At other orders we integrate the positive tail numerically.
 
-Terminal phase residuals are below $3\times10^{-11}$ half-period units, and doubling the radial rule at selected rays changes the phase by at most $1.1\times10^{-4}$ rad. For the localized strip at $n=40960$ and seed 41, raising the central sample from $2^{15}$ to $2^{17}$ changes the complex coefficients by $0.0143$ and $0.0209$ in absolute value for $m=1,2$. The corresponding differences between the two finer scrambles are $0.0029$ and $0.0056$.
+Terminal phase residuals are below $3\times10^{-11}$ half-periods. Doubling the radial rule on selected rays changes the phase by at most $1.1\times10^{-4}$ rad. For the localized strip at $n=40960$ and seed 41, raising the central count from $2^{15}$ to $2^{17}$ changes the first two coefficients by $0.0143$ and $0.0209$. The finer scrambles differ by $0.0029$ and $0.0056$. Their mean magnitudes are $0.844$ and $0.440$ (limits $0.845$ and $0.443$), with phase offsets $-0.178$ and $-0.387$ rad. With uniform longitude both first harmonics are below $0.002$.
 
-At $n=40960$ the two-scramble means for the localized strip are approximately $0.539-0.649\mathrm{i}$ and $-0.095-0.430\mathrm{i}$ for $m=1,2$, compared with limiting values $0.646-0.544\mathrm{i}$ and $0.075-0.436\mathrm{i}$. Their magnitudes are $0.844$ and $0.440$ compared with limits $0.845$ and $0.443$, and their phase offsets from the limits are $-0.178$ and $-0.387$ rad. Part of the phase drift comes from the radial gap near the turning point. For example, evaluating the two subtracted radial legs with the extremal spherical kernel at the finite $x_e$ gives a gap smaller than $J_*$ by $0.334$ at this order. The first harmonic for uniform longitude is below $0.002$ in both scrambles.
+In Table~2 of the article, $[1.24,10]$ includes only the first inbound crossing (limiting radii $1.95164$ and $1.18884$). We track the return blocker near $R=2.86139$ at finite spin.
 
-For Table~II of the main text we use the same ZAMO and longitude window with $W=1$ and $n=40960$. The outer annuli $[9.5,10.5]$ and $[3,18]$ are transparent. In the limit the inner annulus $[1.24,10]$ contains the first of the inbound crossings at $1.95164$ and $1.18884$ and adds a return blocker above $R\simeq2.86139$. The finite calculations track the moving boundary. It is tested at $\mathcal T=1$ and $1/2$.
 For the inner annulus we use 16 independent Sobol scrambles with $2^{20}$ central samples per sign and scramble. Each outer annulus uses eight scrambles with $2^{19}$ central samples. The three strata in $\sqrt{z_e}$ have boundaries $0,0.025,\sqrt{12},6$. The first and last strata use $1/64$ and $1/32$ of the central count. We pair signs and transmissions within each scramble and apply a delete-one-scramble jackknife with a Student multiplier. Doubling the radial rule from 20 to 40 nodes on 1,097,728 test rays changed 39 longitude decisions and no crossing counts. The largest change in a pooled complex coefficient was below $2.37\times10^{-4}$. This is a sensitivity test on a coarser sample.
 
-Appendix~\ref{app:disk-correction} derives the quadratic approximation to $M_m=|c_m^{\rm d}|$ and the phase $\phi_m$ relative to the limiting coefficient. For the inner annulus at $s=2$, $t=0.45$, $\mathcal T=1,1/2$ and $m=1,2$, the physical bounds at $n=2560,10240,40960$ are
-\begin{equation}
- |M_m-M_m^{[2]}|<2.158/n,\qquad
- |\phi_m-\phi_m^{[2]}|<9.850/n\ \text{rad}.
- \label{eq:disk-finite}
-\end{equation}
-For $m=2$ at half transmission the magnitude bound tightens to $1.302/n$. The constants apply only to the indicated discrete orders. The separate sampling experiment uses $1280\times4^j$ for $0\le j\le4$. Each randomization covers all five orders, with the same underlying points for both transmissions. The jackknife removes one entire randomization at a time.
+Appendix~\ref{app:disk-correction} separates the physical error bounds at three orders from the five-order sampling experiment.
 
 \appendix
+\numberwithin{equation}{section}
+%TC:ignore
+\titleformat{\section}{\large\bfseries}{Appendix \thesection.}{0.55em}{}
+%TC:endignore
 \renewcommand{\theequation}{\Alph{section}\arabic{equation}}
 \input{appendices}
 \input{cap-inclination}
 \input{time-law}
 \input{disk-correction}
 
-% Allow a short line before an arXiv identifier without stretching the entry.
-\newcommand{\Eprint}[2]{\hfil\penalty0\hfilneg\href{#1}{#2}}
-\bibliographystyle{apsrev4-2}
-% Pass the APS style control to BibTeX without creating a reference number.
-\makeatletter
-\if@filesw\immediate\write\@auxout{\string\citation{KerrBibliography}}\fi
-\makeatother
+\bibliographystyle{iopart-num}
 \bibliography{references}
-
 \end{document}

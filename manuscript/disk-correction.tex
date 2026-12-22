@@ -1,7 +1,7 @@
 \section{Finite-order corrections for an equatorial annulus}
 \label{app:disk-correction}
 
-Consider the annuli and transmissions of Table~II of the main text with positive limiting area ratio. Keep $s$ and $\tau_{\rm edge}$ in compact subsets of $(0,\infty)$. Set $h_e=\sqrt{x_e}\sim(s\tau_{\rm edge}/n)^{1/3}$ and $Q_m=(A_{\rm d}/G_{\kappa,n})c_m^{\rm d}$, so $Q_0$ is the disk area in units of the unmasked reference area. Write $y=\mathcal Y(R)$, $y_s=\mathcal Y(10)$, $y_o=\mathcal Y(30)$, and $[y_0,y_1]=[\mathcal Y(R_+),\mathcal Y(R_-)]$. The coordinate increases inward. Define
+Consider the annuli and transmissions of Table~2 of the main text with positive limiting area ratio. Keep $s$ and $\tau_{\rm edge}$ in compact subsets of $(0,\infty)$. Set $h_e=\sqrt{x_e}\sim(s\tau_{\rm edge}/n)^{1/3}$ and $Q_m=(A_{\rm d}/G_{\kappa,n})c_m^{\rm d}$, so $Q_0$ is the disk area in units of the unmasked reference area. Write $y=\mathcal Y(R)$, $y_s=\mathcal Y(10)$, $y_o=\mathcal Y(30)$, and $[y_0,y_1]=[\mathcal Y(R_+),\mathcal Y(R_-)]$. The coordinate increases inward. Define
 \[
  b_y=y-y_s,\qquad B(y)=\frac{(y^2-1/4)^2}{y^2},\qquad
  r_m(y)=e^{im[J(R)-J(10)]/2},\qquad
@@ -19,7 +19,7 @@ Before transmission, divide the disk density for sign $\sigma$ by the sphere den
  {4\sinh(\gamma/2)\cosh[\gamma(1/2-d_o)]},
  \qquad \rho=\sqrt{\frac{\RR_*(R)}{\RR_c(R)}} ,
 \end{equation}
-up to the width error. Here $\RR_c$ uses the spherical impacts and $\gamma=\gamma_\kappa(x)$. The last denominator integrates both full bins in Eq.~\eqref{eq:event}. Equation~\eqref{eq:intercept} gives $\partial_y\log F_c(R-r_c)=-\lambda_r\rho$. Also $\rho=1+xB+O(x^2)$ and $T_c/T_*=1-2x/3+O(x^2)$ by Eq.~\eqref{eq:spherical}. Using $d_o=O(h_e^2\sqrt{z_e})$ and $\gamma=2T_*h_e+O(h_e^3)$ gives the ratio $(1+h_e a_\sigma+h_e^2 b_\sigma)/(2T_*)+O(h_e^3)$, where
+up to the width error. Here $\RR_c$ uses the spherical impacts and $\gamma=\gamma_\kappa(x)$. The last denominator integrates both full bins in equation~(8). Equation~\eqref{eq:regular-factor} gives $\partial_y\log F_c(R-r_c)=-\lambda_r\rho$. Also $\rho=1+xB+O(x^2)$ and $T_c/T_*=1-2x/3+O(x^2)$ by equation~(4). Using $d_o=O(h_e^2\sqrt{z_e})$ and $\gamma=2T_*h_e+O(h_e^3)$ gives the ratio $(1+h_e a_\sigma+h_e^2 b_\sigma)/(2T_*)+O(h_e^3)$, where
 \[
  a_\sigma=-2b_y-\sigma T_* ,\qquad
  b_\sigma=2b_y^2+2\sigma T_*b_y+B+2/3-T_*^2/6 .
@@ -34,7 +34,7 @@ With $t=r-1$, the subtracted radial gap on one leg at extremality is
 \]
 Indeed the integrand is $J'(1+t)-2x/[t\sqrt{4t+t^2}]$ up to an error bounded by a constant times $x^2 t^{-3/2}$. The lower limit removes $4\sqrt x+O(x^{3/2})$ and the second term integrates to $2x[y-\mathcal Y(1+x)]$. Restoring the spin costs $O(\kappa^2/x^3)$ after subtraction of the spherical kernel.
 
-In the spherical identity $\tau_\kappa=\ell_c\varphi_\kappa+\int_{\theta_-}^{\theta_+}\sqrt{\Theta^c}\,\dif\theta$, the integral has derivative $-\ell_c'\varphi_\kappa$ by the double-root conditions. Thus $H_\kappa'=(\ell_c-2)\varphi_\kappa'=2T_*+O(x)$ and $n[H_\kappa(x)-H_\kappa(x_e)]/2=h_e z_e+O(h_e^3)$ by Eq.~\eqref{eq:edge-width}. The launch correction is $O[d_o(x+d_o^2)]$ because $K_t+A_t-2(K_\phi+A_\phi)$ vanishes at the limiting northern turn. Hence
+In the spherical identity $\tau_\kappa=\ell_c\varphi_\kappa+\int_{\theta_-}^{\theta_+}\sqrt{\Theta^c}\,\dif\theta$, the integral has derivative $-\ell_c'\varphi_\kappa$ by the double-root conditions. Thus $H_\kappa'=(\ell_c-2)\varphi_\kappa'=2T_*+O(x)$ and $n[H_\kappa(x)-H_\kappa(x_e)]/2=h_e z_e+O(h_e^3)$ by equation~(29). The launch correction is $O[d_o(x+d_o^2)]$ because $K_t+A_t-2(K_\phi+A_\phi)$ vanishes at the limiting northern turn. Hence
 \begin{equation}
  \frac{D-D_{\rm c}}2=\frac{J(R)-J(10)}2+\frac{\sigma H_*}4
  +h_e(z_e-6)+h_e^2(y+y_o+\sigma T_*/2)+O(h_e^3).
@@ -67,35 +67,38 @@ The quadratic approximations to $M_m=|c_m^{\rm d}|$ and $\phi_m=\arg(c_m^{\rm d}
 Replacing $f(-\Psi)e^{im\Psi}$ by $\widehat f_m$ costs $O(h_e^{7/2})$. In the spherical approximation, $\Psi_y=2(1-2\Omega_o)/x+O(1)$ by the subtracted kernels. This slope also controls the preimages of window edges under the exponentially small physical phase perturbation. Integrating twice in $y$ on each constant-transmission interval with bounded periodic primitives leaves $O(h_e^4)$ and first boundary terms of amplitude $O(h_e^2)$. Along each rim or moving jump, put $u=\sqrt{z_e}$. The leading phase $(1-2\Omega_o)n\varphi_\kappa(x)$ gives $\Psi_{uu}\sim-4(1-2\Omega_*)h_e^{-3}$. The subtracted azimuth and its first two logarithmic $x$ derivatives are $O(x^{-3/2})$, hence contribute only $O(h_e^{-1})$ to this curvature. The fold Jacobian cancels in $u$, so the boundary amplitudes also have total variation $O(h_e^2)$. The portion $|\Psi_u|\le h_e^{-3/2}$ has length $O(h_e^{3/2})$. Integrating by parts on its complement gives the same gain.
 
 \emph{Window and mode errors.}
-All finite bounds below concern the inner annulus at $s=2$, $\tau_{\rm edge}=0.45$ and $n=2560,10240,40960$. Use $G_{\rm fe}$ of Eq.~\eqref{eq:finite-edge-area} as area unit. Denote the reference area and Fourier numerators in these units by $g$ and $N_m$, so $Q_m=N_m/g$ and $c_m^{\rm d}=N_m/N_0$. The emitting crossing on either leg implies $\Lambda_{10}/T\ge n-1$ on continuing to the returning sphere. The corresponding width bound limits the area outside $0\le z_e\le32$ to $3.6\times10^{-13}$ in these units. On the core use
+All finite bounds below concern the inner annulus at $s=2$, $\tau_{\rm edge}=0.45$ and $n=2560,10240,40960$. Use $G_{\rm fe}$ of equation~\eqref{eq:finite-edge-area} as area unit. Denote the reference area and Fourier numerators in these units by $g$ and $N_m$, so $Q_m=N_m/g$ and $c_m^{\rm d}=N_m/N_0$. The emitting crossing on either leg implies $\Lambda_{10}/T\ge n-1$ on continuing to the returning sphere. The corresponding width bound limits the area outside $0\le z_e\le32$ to $3.6\times10^{-13}$ in these units. On the core use
 \[
  U=\log[A_\kappa(x)/w]/\gamma-n+\sigma d_o,\qquad
  |\dif w|=\gamma w|\dif U|.
 \]
 At emission the spherical approximation gives $U=\sigma/2+T_c^{-1}\int_{y_s}^y\rho(v)\,\dif v$. The physical rim and blocking decisions can change only within $10^{-40}$ of their nominal thresholds in $U$. Including the longitude-edge preimages and tails gives an allowance $e_g=10^{-11}$ for each integral~\cite{PanKerrReproduction}.
 
-Let $g^s$ be the spherical reference area and $\bar N_m$ the corresponding numerator after replacing $f(-\Psi)e^{im\Psi}$ by $\widehat f_m$. Interval Gauss integration split at the finite blocking transition encloses the means, including quadrature errors. We now bound the cost $w_m$ of the longitude replacement separately from $e_g$. For Fourier index $k\ne0$ set $\Phi=\Psi+(m/k)(D-D_{\rm c})/2$. Write $u=\sqrt{z_e}$ and let $A_\sigma$ denote the unmasked density in $(u,y)$ before transmission. At fixed $u$ integration by parts in $y$ with phase $k\Phi$ and $\Phi_y>0$ gives a factor $1/(ik)$, boundary values of $B=A_\sigma/\Phi_y$ at the rims and jump, and the integral of $-\partial_yB$ on each side. We use the absolute transmission jumps in these bounds. The signed jump $\mathcal T^2-\mathcal T$ in Eq.~\eqref{eq:disk-coefficients} is needed for the actual quadratic term.
+Let $g^s$ be the spherical reference area and $\bar N_m$ the corresponding numerator after replacing $f(-\Psi)e^{im\Psi}$ by $\widehat f_m$. Interval Gauss integration split at the finite blocking transition encloses the means, including quadrature errors. We now bound the cost $w_m$ of the longitude replacement separately from $e_g$. For the rectangular window use Fej\'er sums of $f(-\Psi)e^{im\Psi}$. They are uniformly bounded and converge off the edges, whose preimages have zero area since $\Psi_y>0$. The integrated majorants below are summable, so the limit passes through the frequency sum. For Fourier index $k\ne0$ set $\Phi=\Psi+(m/k)(D-D_{\rm c})/2$. Write $u=\sqrt{z_e}$ and let $A_\sigma$ denote the unmasked density in $(u,y)$ before transmission. At fixed $u$ integration by parts in $y$ with phase $k\Phi$ and $\Phi_y>0$ gives a factor $1/(ik)$, boundary values of $B=A_\sigma/\Phi_y$ at the rims and jump, and the integral of $-\partial_yB$ on each side. We use the absolute transmission jumps in these bounds. The signed jump $\mathcal T^2-\mathcal T$ in equation~\eqref{eq:disk-coefficients} is needed for the actual quadratic term.
 
 At a moving endpoint or fixed fractional position in either segment the remaining integral has the form $\int_0^{\sqrt{32}} b(u)e^{ik\psi(u)}\,\dif u$, with $\psi$ the restriction of $\Phi$ to that path. For the interior terms $b$ includes the segment Jacobian. On 96 equal $u$ panels, interval differentiation verifies $|\psi'(0)|\le1$ and $\psi''<0$, with $-\psi''\ge\lambda_0$ on the first panel. Put $j=|k|$, $M_0=\sup|b|$ and $V_1=\int|b'|$. Splitting at $u=2/\sqrt{j\lambda_0}+1/\lambda_0$ and integrating the monotone tail by parts bounds the modulus by
 \[
  \frac{M_0}{\lambda_0}+\frac{3M_0+V_1/2}{\sqrt{j\lambda_0}} .
 \]
-We also use the local quadratic phase estimate, which retains Fresnel cancellation on the initial interval of length $27/(8\sqrt{j\lambda_0})$. The archive~\cite{PanKerrReproduction} gives the derivative bounds and both estimates for each path. Sum each estimate with weights $|\widehat f_{m-k}|/j$ and take the smaller sum for each path and frequency group. Beyond $j=1024$ the rectangular window gives $|\widehat f_{m-k}|\le1024/(1022\pi j)$. Table~\ref{tab:disk-budget} gives lower curvature bounds and upper bounds on $w_m$ over both transmissions and all three modes.
+We also use the local quadratic phase estimate, which retains Fresnel cancellation on the initial interval of length $27/(8\sqrt{j\lambda_0})$. The second bound, including the Fresnel constant $0.965$, is given in the archive~\cite{PanKerrReproduction}, \nolinkurl{research/stage58/enclosure.md}, section~3. Sum each estimate with weights $|\widehat f_{m-k}|/j$ and take the smaller sum for each path and frequency group. Beyond $j=1024$ the rectangular window gives $|\widehat f_{m-k}|\le1024/(1022\pi j)$. Table~\ref{tab:disk-budget} gives lower curvature bounds and upper bounds on $w_m$ over both transmissions and all three modes.
 
-\begin{table}[tbp]
+\begin{table}[htbp]
  \caption{Interval bounds for the inner annulus. The first block bounds the initial phase curvature and the longitude error in units of $G_{\rm fe}$. The second block gives upper bounds on $n|X-X^{[2]}|$ for each quantity $X$ in the column headings, maximized over the three stated orders. The phase is in radians. For $m=0$, $Q_0$ is the area ratio.}
  \label{tab:disk-budget}
- \begin{ruledtabular}
+ \par\centering\small
  \begin{tabular}{rrr}
+ \toprule
  $n$ & Lower bound on $\lambda_0$ & Upper bound on $10^6w_m$\\
  \midrule
  2560 & 11220 & 37.666\\
  10240 & 45278 & 6.298\\
  40960 & 181668 & 1.183\\
+ \bottomrule
  \end{tabular}
- \end{ruledtabular}
- \begin{ruledtabular}
+
+ \par\centering\small
  \begin{tabular}{ccrrrr}
+ \toprule
  $\mathcal T$ & $m$ & $Q_m$ & $c_m^{\rm d}$ & $M_m$ & $\phi_m$\\
  \midrule
  $1$ & 0 & 0.805 & --- & --- & ---\\
@@ -104,8 +107,9 @@ We also use the local quadratic phase estimate, which retains Fresnel cancellati
  $1/2$ & 0 & 0.373 & --- & --- & ---\\
  $1/2$ & 1 & 0.738 & 16.492 & 2.158 & 2.769\\
  $1/2$ & 2 & 3.276 & 59.686 & 1.302 & 9.850\\
+ \bottomrule
  \end{tabular}
- \end{ruledtabular}
+
 \end{table}
 
 With $e_m=w_m+e_g$ we have $|N_m-\bar N_m|\le e_m$ and $|g-g^s|\le e_g$. The lower denominators are positive. Write $\bar Q_m=\bar N_m/g^s$, $\bar c_m=\bar N_m/\bar N_0$ and $\bar\phi_m=\arg(\bar c_m/c_{m,*}^{\rm d})$. The triangle inequality and the tangent to the complex error disk give
@@ -115,6 +119,17 @@ With $e_m=w_m+e_g$ we have $|N_m-\bar N_m|\le e_m$ and $|g-g^s|\le e_g$. The low
  & |\phi_m-\bar\phi_m|&\le\arcsin\frac{e_m}{|\bar N_m|}.
 \end{align}
 The complex coefficient bound also applies to $|M_m-|\bar c_m||$. Adding each bound to the absolute discrepancy of its cycle mean from the corresponding quadratic approximation gives the second block of Table~\ref{tab:disk-budget}. The physical phase intervals lie inside $(-\pi,0)$. We form log ratios of the absolute phases with opposite interval endpoints before decimal rounding.
+
+\emph{Relative phase.}
+For $\Delta_{21}=\phi_2-2\phi_1$, interval subtraction gives $[\phi_2^--2\phi_1^+,\phi_2^+-2\phi_1^-]$ at each order. Propagating these marginal bounds without using correlations gives
+\[
+ \frac{\log|\Delta_{21}(2560)/\Delta_{21}(40960)|}{\log16}\in
+ \begin{cases}
+ [0.31293,0.34070], &\mathcal T=1,\\
+ [0.27059,0.30572], &\mathcal T=1/2 .
+ \end{cases}
+\]
+Only the second interval excludes $1/3$. The last row of Table~2 in the article follows by dividing the absolute phase intervals at $n=40960$ with opposite endpoints. The real normalization cancels in $\Im L_m$ and $\Im K_m$. Denote the last term of equation~\eqref{eq:disk-coefficients} at $l=2$ by $q^{\rm b}_{2m}$. Its contribution to $\Im(K_2-2K_1)$ is $\Im(q^{\rm b}_{22}/q_{02}-2q^{\rm b}_{21}/q_{01})$. Integrating on either side of the limiting blocker gives $2.43224$ at half transmission and zero at full transmission.
 
 \emph{Separate sampling check.}
 The five-order experiment at $n=1280\times4^j$, $0\le j\le4$, uses the finite spherical width and polar functions with extremal subtracted radial kernels. It retains the finite blocking transition and the longitude cut. For uniform $u\in[0,6]$ on each sign and transmission interval we invert $\Psi=2\pi k-0.70+\delta$ for uniform $\delta\in[-0.30,0.30]$ and a uniform choice among the $N$ admissible windings. The radial weight acquires $0.60N/\Psi_y$. We average opposite offsets. The 16 independent scrambled Sobol nets each have $2^{16}$ points. Each jackknife replicate deletes one whole net over all five orders. The marginal $95\%$ half-widths use $t_{15,0.975}$ and exclude systematic errors. On 2048 additional points per sign and order, comparison with a 48-node radial inversion gave no window or blocking changes, a maximum phase change below $3.4\times10^{-6}$ rad and a maximum relative weight change below $7.2\times10^{-12}$. These point checks give no uniform error estimate for this separate grid.
